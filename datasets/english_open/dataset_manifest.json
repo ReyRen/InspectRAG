@@ -1,0 +1,359 @@
+﻿[
+    {
+        "layer":  "datasheets",
+        "filename":  "Cinch_Johnson_RF_Coaxial_SMA_Connector_Catalog.pdf",
+        "pages":  49,
+        "size_bytes":  10872780,
+        "sha256":  "B6FF2DDE6268D6F5F13B68DECC0C60032DAD759DD6AB601D28B663BAFD9293EC"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Glenair_MIL-DTL-38999_Series_III_IV_Connector_Catalog.pdf",
+        "pages":  74,
+        "size_bytes":  23403469,
+        "sha256":  "8349B34982274AD8FB420B86959F08B59A1A70DDA321E014254CDEFB95BECE8F"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "SV_Microwave_MIL-PRF-39012_SMA_RF_Connector_Datasheet.pdf",
+        "pages":  18,
+        "size_bytes":  3172146,
+        "sha256":  "02F0790844F0A3D589AEB39250E9667135DCAC9D3F2AD2BF66A5B9E7B0283DA6"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "TT_Electronics_PFC_Series_Precision_Thin_Film_Resistor_Datasheet.pdf",
+        "pages":  3,
+        "size_bytes":  428936,
+        "sha256":  "26EBB45E35F53AEE375EADDEF968DF2C3499A60FCB0EC769A444F058266498D9"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_150D_MIL-PRF-39003_Hermetic_Tantalum_Datasheet.pdf",
+        "pages":  16,
+        "size_bytes":  176713,
+        "sha256":  "197EEAEDF55A47633246A565A73C8C078CC7DA3A7246A472F0DB4A48DBF523A7"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_CDR_MIL-PRF-55681_MLCC_Datasheet.pdf",
+        "pages":  19,
+        "size_bytes":  168315,
+        "sha256":  "9E74AF340E786AF8EE8F3A8E048E5725971486638535BE4954683DC6958898B1"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_CLR65_CLR69_MIL-PRF-39006_Wet_Tantalum_Capacitor_Datasheet.pdf",
+        "pages":  11,
+        "size_bytes":  116600,
+        "sha256":  "3F8C323E601DB5B9F9889493DFE44C4E9165156D045F832834714DDD77662FBE"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_CLR79_CLR81_MIL-PRF-39006_Wet_Tantalum_Capacitor_Datasheet.pdf",
+        "pages":  13,
+        "size_bytes":  169500,
+        "sha256":  "E2AF25915457C7C058A424DA567F2095B62BEC180CC29ED813C6DD76667A3208"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_CWR11_MIL-PRF-55365_Solid_Tantalum_Chip_Datasheet.pdf",
+        "pages":  17,
+        "size_bytes":  458064,
+        "sha256":  "3097C8860A1214284B59BCCF521460F23A807E28CB496636A62769EC60F771AA"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_ERC_RNC_RNR_MIL-PRF-55182_Metal_Film_Resistor_Datasheet.pdf",
+        "pages":  4,
+        "size_bytes":  143415,
+        "sha256":  "A91C9A6FEDD6E67EE79A697FBDED6E7CDE4BFDB9082475DA88F4392AE3DA1EC2"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_HighRel_Rectifier_Diode_TVS_Application_Datasheet.pdf",
+        "pages":  43,
+        "size_bytes":  3633125,
+        "sha256":  "FC4DDBF68E47E7389C4C87639E38D6C0A2645F0AE4CC2405248010FD66A44E08"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_HighSpeed_Optocoupler_Design_and_Parameters_AN71.pdf",
+        "pages":  8,
+        "size_bytes":  265488,
+        "sha256":  "5D3F3641656DCFF5FDF9AC415208B4C80BF6ECEBB0A150212BB093037C8DC7E3"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_M39003-03_CSR23_Hermetic_Solid_Tantalum_Datasheet.pdf",
+        "pages":  6,
+        "size_bytes":  88524,
+        "sha256":  "3B607CA5B7A33EEF4FA1579A1A0035B2C1CC29E5284D0413460AC4F205F61043"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_M55342_MIL-PRF-55342_Thin_Film_Chip_Resistor_Datasheet.pdf",
+        "pages":  5,
+        "size_bytes":  108046,
+        "sha256":  "41BAECDE8DEC6B784AE4A5DFD2618F8545245088E973665DCD802031AD80A4FA"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_MIL-PRF-123_Space_Grade_MLCC_Datasheet.pdf",
+        "pages":  11,
+        "size_bytes":  139231,
+        "sha256":  "0E3CEDA428AD64A636BF3DC4236C8C53D9E50D0EC8BB5E6AE0383AC0B72DE7C3"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_Optocoupler_Parameters_and_Datasheet_Guide.pdf",
+        "pages":  13,
+        "size_bytes":  258078,
+        "sha256":  "ECFE21433352ABCDBA2BAF13983876142F6B5E872CE71E9388255741C30F9944"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_PTF_High_Precision_Metal_Film_Resistor_Datasheet.pdf",
+        "pages":  4,
+        "size_bytes":  159865,
+        "sha256":  "59087C451F7EB0C0CD546DC1B3C3CF49746C2B0C6525DBA2CD5AE3111A63B4EF"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_RWR_MIL-PRF-39007_Power_Wirewound_Resistor_Datasheet.pdf",
+        "pages":  4,
+        "size_bytes":  171562,
+        "sha256":  "FD8CD4FEEDDBD36582D5BF2F206D5EDC62ECBC1A1A6A20F2E98A54B4BB4AC509"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_VJ_HiRel_Series_C0G_X7R_MLCC_Datasheet.pdf",
+        "pages":  20,
+        "size_bytes":  4525593,
+        "sha256":  "F4CC08298D1E526E49AF8F294EC576E0F0CB63C7694844FE482613AB4A611B7F"
+    },
+    {
+        "layer":  "datasheets",
+        "filename":  "Vishay_VO617A_HighRel_Phototransistor_Optocoupler_Datasheet.pdf",
+        "pages":  11,
+        "size_bytes":  237004,
+        "sha256":  "145893B5422F68CC3F2016E2DDDFC33F6EE26F0D2444FE8889D0DC0388F805A1"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "MIL-HDBK-217F_CMU_Reliability_Prediction_Handbook.pdf",
+        "pages":  322,
+        "size_bytes":  24845325,
+        "sha256":  "2634B110BBBF69316F3AD93832B93E875F2BD9C05732F68D4FA8D95F6D92E492"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Accelerated_Reliability_Testing_and_Risk_Analysis_for_Electronics_Packaging.pdf",
+        "pages":  22,
+        "size_bytes":  6496510,
+        "sha256":  "74B7D9461FA16E3DA5BFB84C3A3AA99CEC4636B5B320AB190AA3749350BE84FD"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Advanced_Wet_Tantalum_Capacitors_Design_Specifications_and_Performance.pdf",
+        "pages":  63,
+        "size_bytes":  9612795,
+        "sha256":  "6D7CFD44036FDE3C401E2A612A66EE19E7EC2FE15C1C988043C8F01855947AC1"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Components_to_Assembly_Model_Based_Physics_of_Failure_Reliability_Assessment.pdf",
+        "pages":  24,
+        "size_bytes":  2001577,
+        "sha256":  "1EA7177E437EB14883626E4CEB9F1DCD2B76B9E3CF252AD678733AEAE90684B1"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_COTS_Ceramic_Chip_Capacitors_Evaluation_and_Assurance_Methodologies.pdf",
+        "pages":  13,
+        "size_bytes":  10228371,
+        "sha256":  "58FFACEF747AB1A9547F653A0846BD032EE0134CB90E5810A9FC18F849C673A4"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Degradation_and_Proton_Damage_in_Linear_and_Digital_Optocouplers.pdf",
+        "pages":  9,
+        "size_bytes":  526854,
+        "sha256":  "1D0FBB523BD25B582F0064CFB8807AD28EA34C60D4D319CEC3162B4C99F8BF59"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Electrical_Connectors_Contact_Reliability_and_Qualification_in_Space_Flight.pdf",
+        "pages":  27,
+        "size_bytes":  1336722,
+        "sha256":  "33E351FC55465326EE6CA508A3BC56BFE80230650E412A7C9E8464E14003E9DB"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Fracture_Mechanics_and_Quantitative_Accelerated_Life_Testing_of_Microelectronics.pdf",
+        "pages":  27,
+        "size_bytes":  1083845,
+        "sha256":  "7401BF4FB8030058813E1DC5F904DF03CDF908F6FC08DCD48EAC8ABEC2502307"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_GSFC_EEE_Parts_DPA_and_Failure_Analysis_Historical_Statistics.pdf",
+        "pages":  17,
+        "size_bytes":  3982670,
+        "sha256":  "D60C8B712ABE02E646E1A8E8474D67D73EB6E267983C5086F8B227DCA49E985D"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Inductance_and_Surge_Current_Testing_Requirements_for_Tantalum_Capacitors.pdf",
+        "pages":  15,
+        "size_bytes":  1479212,
+        "sha256":  "882BDAEC7AEEA51C072D117CA440D5BA8ECE9D38F685F8BCB8190FEB6FCA2818"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Insulation_Resistance_and_Leakage_Currents_in_Ceramic_Capacitors_with_Cracks.pdf",
+        "pages":  8,
+        "size_bytes":  396193,
+        "sha256":  "288520A1E290543BBE80EAFC7D8CA3362EF8FD15C2E743652B00D910DCA8002A"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_IRPS2022_Infant_Mortality_and_WearOut_Failures_in_Polymer_and_MnO2_Tantalum_Capacitors.pdf",
+        "pages":  8,
+        "size_bytes":  926139,
+        "sha256":  "C30AD891BB02050A8FAD3FA61D92FC92C30BC5C0B09F45EBC4D5EA0D6CA5E5BA"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Mechanical_Flex_and_Cracking_Testing_of_MLCCs.pdf",
+        "pages":  50,
+        "size_bytes":  1396139,
+        "sha256":  "489D81AA90AE9B4D30DBCB984D82A33117ECD7621910A100B08B57F537719A3D"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Pulsed_Power_Thermal_Screening_to_Detect_Defects_in_Metal_Foil_and_Thin_Film_Resistors.pdf",
+        "pages":  28,
+        "size_bytes":  4924624,
+        "sha256":  "39F3E9BB293E4609176D6897E0334D461DCAD3B772E4C1839CFC6A2BD1E06B7B"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Reliability_Issues_with_PME_and_BME_Multilayer_Ceramic_Capacitors.pdf",
+        "pages":  4,
+        "size_bytes":  632838,
+        "sha256":  "FE1AC911A6D523CE2BCE25AD03B25042322C741BC3DF1722006DBA6785F82867"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Significance_of_Breakdown_Voltages_for_Quality_Assurance_of_BME_Ceramic_Capacitors.pdf",
+        "pages":  20,
+        "size_bytes":  3996340,
+        "sha256":  "5C8FEF7520CF1A13A922AE1289B5E74E98ACDA24FA443940C8879FE026CFE80B"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_SPCD2024_Evaluation_of_HighRel_Resistors_for_Space_Flight.pdf",
+        "pages":  7,
+        "size_bytes":  1599518,
+        "sha256":  "19329E017480F5BEF5CE3BF7A829F3FA51983CB733DB07F8CA56C77BCB5950E5"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Temperature_Cycling_and_Extreme_Temperatures_on_Solid_Tantalum_Capacitors_MIL-PRF-55365.pdf",
+        "pages":  18,
+        "size_bytes":  2882166,
+        "sha256":  "415504C698B477E39A11BEBC4173A7B633DE5C5437A53D94C667203AA99F4C05"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Teverovsky_Reliability_Assessments_of_Tantalum_Capacitors_for_Space.pdf",
+        "pages":  16,
+        "size_bytes":  2796947,
+        "sha256":  "AC9A2D7D99A66D74164A025A217CDA5264728F235F5B48EB5DE80E85ED3C5B30"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Thin_Film_Chip_Resistor_FIT_Rate_vs_MIL-PRF-55342_Failure_Rate_Analysis.pdf",
+        "pages":  16,
+        "size_bytes":  1441479,
+        "sha256":  "35D17C9221ABC2617C986C292E3EC050C35776BE14C9533254A7AE016BC958BA"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "NASA_Useful_Life_and_Degradation_Models_of_Tantalum_Capacitors.pdf",
+        "pages":  14,
+        "size_bytes":  1694872,
+        "sha256":  "074635465079ED534EC04FA3A5E44119A2323340FB4CDB54D80731068389BB65"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "TI_Calculating_Useful_Lifetimes_and_Accelerated_Derating_for_Semiconductors.pdf",
+        "pages":  8,
+        "size_bytes":  779515,
+        "sha256":  "6DFC700791D4D373C8C529395FD7B21A0C42544DFC2A8E2E48ACA9940C50151E"
+    },
+    {
+        "layer":  "reliability_knowledge",
+        "filename":  "TI_Semiconductor_Package_Reliability_Derating_and_Blacks_Equation_Models.pdf",
+        "pages":  8,
+        "size_bytes":  1099589,
+        "sha256":  "97483668E94B015791724A08DF72318907CC3318AC07952B185469106419D216"
+    },
+    {
+        "layer":  "specifications",
+        "filename":  "ECSS-Q-ST-30-11C_European_Space_EEE_Components_Derating_Standard.pdf",
+        "pages":  83,
+        "size_bytes":  3536169,
+        "sha256":  "389CD7675F033DAC0DD16F5034FA328078D5E11B4D0A8DB3C61B6C054DBE71B6"
+    },
+    {
+        "layer":  "specifications",
+        "filename":  "MIL-STD-1580_Destructive_Physical_Analysis_DPA_for_EEE_Parts_Primer.pdf",
+        "pages":  52,
+        "size_bytes":  14312506,
+        "sha256":  "743818CE16EBE6395F595EAD707980550E0E7256A7759745879B6E00EDC53B55"
+    },
+    {
+        "layer":  "specifications",
+        "filename":  "MIL-STD-202G_Test_Method_Standard_Electronic_and_Electrical_Component_Parts.pdf",
+        "pages":  191,
+        "size_bytes":  1174615,
+        "sha256":  "C6A122331865DA54654CC6BD8DCBC7E74E18B9FF03AA6C0E322DB47878D43DC4"
+    },
+    {
+        "layer":  "specifications",
+        "filename":  "NASA_Commercial_EEE_Parts_Qualification_Processes.pdf",
+        "pages":  53,
+        "size_bytes":  1202196,
+        "sha256":  "25BC14E33D74B2AE5A3378FEC3F80FB28C6784D4BA4CDF0D95C7AC70A0E7AE01"
+    },
+    {
+        "layer":  "specifications",
+        "filename":  "NASA_EEE-INST-002_003_Revision_Overview.pdf",
+        "pages":  19,
+        "size_bytes":  1115013,
+        "sha256":  "D4A592E2D7B52674EB07A72B81492783D97DB24FDF2C75088A82C1AAB42C0FF6"
+    },
+    {
+        "layer":  "specifications",
+        "filename":  "NASA_EEE-INST-002_EEE_Parts_Selection_Screening_Qualification_Derating.pdf",
+        "pages":  338,
+        "size_bytes":  2060841,
+        "sha256":  "4BD84C11401D51613911A4CDFD4AFAACEFC113E7B538FD86B2A60F99AFA1D3DD"
+    },
+    {
+        "layer":  "specifications",
+        "filename":  "NASA_Spacecraft_Electrical_Connector_Selection_and_Application_Spec.pdf",
+        "pages":  17,
+        "size_bytes":  9343449,
+        "sha256":  "3120F352062D0888F45E307C8798C5E236B245BA9605139C7FE5F3C410F318B6"
+    },
+    {
+        "layer":  "specifications",
+        "filename":  "NASA-STD-8739.11_EEEE_Parts_Selection_Testing_Derating_Standard_Overview.pdf",
+        "pages":  19,
+        "size_bytes":  1282420,
+        "sha256":  "A3C0955C58289A5F8BE57925FEE5CCE887ED3EF1A9CF48BF1CE661D6D291E6C2"
+    }
+]
