@@ -366,6 +366,80 @@ def extract_series_codes(text: str) -> List[str]:
     return sorted(codes)
 
 
+UNIVERSAL_STANDARD_KEYWORDS = (
+    "EEE-INST-002",
+    "EEE-INST-003",
+    "ECSS-Q-ST-30-11",
+    "MIL-STD-202",
+    "MIL-STD-1580",
+    "NASA-STD-8739",
+    "COMMERCIAL_EEE_PARTS_QUALIFICATION",
+    "SPACECRAFT_ELECTRICAL_CONNECTOR_SELECTION",
+    "GJB599A",
+)
+
+VENDOR_NAME_TOKENS = (
+    "四川永星",
+    "振华",
+    "宏科",
+    "火炬",
+    "艾力特",
+    "七一八",
+    "晨晶",
+    "卫光",
+    "华星",
+    "苏半",
+    "VISHAY",
+    "GLENAIR",
+    "CINCH",
+    "TT_ELECTRONICS",
+    "SV_MICROWAVE",
+)
+
+
+def is_universal_baseline_standard(filename: str) -> bool:
+    fn_up = (filename or "").upper()
+    return any(kw in fn_up for kw in UNIVERSAL_STANDARD_KEYWORDS)
+
+
+def classify_normative_chunk_relation(
+    query_series: Set[str],
+    gold_norm_docs: Set[str],
+    gold_filenames_joined: str,
+    doc_id: str,
+    filename: str,
+) -> str:
+    """Classify a retrieved normative chunk into:
+    - 'gold': exact ground-truth specification/datasheet document
+    - 'general_standard': legitimate universal military/aerospace standard or non-conflicting companion vendor catalog
+    - 'wrong_sibling_model': true cross-model contamination from a conflicting component series or vendor spec
+    """
+    if doc_id in gold_norm_docs:
+        return "gold"
+    fn_up = (filename or "").upper()
+    if is_universal_baseline_standard(fn_up):
+        return "general_standard"
+    r_codes = set(extract_series_codes(fn_up))
+    if query_series and r_codes and not (query_series & r_codes):
+        return "wrong_sibling_model"
+    gold_up = (gold_filenames_joined or "").upper()
+    same_vendor = any(v in fn_up and v in gold_up for v in VENDOR_NAME_TOKENS)
+    if same_vendor and ("产品手册" in (filename or "") or "CATALOG" in fn_up or "GUIDE" in fn_up) and not r_codes:
+        return "general_standard"
+    return "wrong_sibling_model"
+
+
+def _format_hyperedge_text(he: Dict[str, Any]) -> str:
+    raw = he.get("raw") or {}
+    dc = str(raw.get("device_class") or " ".join(he.get("device_classes", []))).replace("_", " ")
+    st = str(raw.get("stress") or " ".join(he.get("stresses", []))).replace("_", " ")
+    pp = ", ".join(str(x) for x in (raw.get("primary_params") or []))
+    cp = ", ".join(str(x) for x in (raw.get("coupled_params") or []))
+    fm = str(raw.get("failure_mode") or "")
+    mech = str(raw.get("mechanism") or "")
+    return f"[{dc} | Stress: {st}] Primary: {pp} -> Coupled: {cp} | Failure Mode: {fm} | Mechanism: {mech}".strip()
+
+
 class BiBridgeCoupledIndex:
     """Shared-Ontology Bipartite Coupled Index connecting S_N (Instance Trees) <-> B <-> S_M (Causal Hypergraph + TOC Summaries)."""
 
@@ -380,6 +454,7 @@ class BiBridgeCoupledIndex:
         self.section_summaries: Dict[str, str] = {}
         self.section_summary_vecs: Dict[str, np.ndarray] = {}
         self.hyperedges: List[Dict[str, Any]] = []
+        self.hyperedge_vecs: Optional[np.ndarray] = None
         self.bipartite_graph = nx.Graph()
 
     async def build(self, hub: UnifiedModelHub, cache_path: Path) -> None:
@@ -392,6 +467,13 @@ class BiBridgeCoupledIndex:
             self.section_summary_vecs = data["section_summary_vecs"]
             self.hyperedges = data["hyperedges"]
             self.bipartite_graph = data["bipartite_graph"]
+            self.hyperedge_vecs = data.get("hyperedge_vecs")
+            if self.hyperedge_vecs is None and self.hyperedges:
+                print(f"[BiBridge-{self.store.lang}] Embedding {len(self.hyperedges)} causal hyperedges with BGE-M3...")
+                he_texts = [_format_hyperedge_text(he) for he in self.hyperedges]
+                self.hyperedge_vecs = await hub.embed_texts(he_texts)
+                data["hyperedge_vecs"] = self.hyperedge_vecs
+                cache_path.write_bytes(pickle.dumps(data))
             return
 
         # 1. Build Normative Instance-Parametric Trees (S_N)
@@ -509,6 +591,10 @@ class BiBridgeCoupledIndex:
                     prev_w = self.bipartite_graph[u][v]["weight"] if self.bipartite_graph.has_edge(u, v) else 0.0
                     self.bipartite_graph.add_edge(u, v, weight=prev_w + 1.0)
 
+        if self.hyperedges:
+            he_texts = [_format_hyperedge_text(he) for he in self.hyperedges]
+            self.hyperedge_vecs = await hub.embed_texts(he_texts)
+
         cache_path.parent.mkdir(parents=True, exist_ok=True)
         cache_path.write_bytes(
             pickle.dumps(
@@ -519,6 +605,7 @@ class BiBridgeCoupledIndex:
                     "section_summaries": self.section_summaries,
                     "section_summary_vecs": self.section_summary_vecs,
                     "hyperedges": self.hyperedges,
+                    "hyperedge_vecs": self.hyperedge_vecs,
                     "bipartite_graph": self.bipartite_graph,
                 }
             )
@@ -528,24 +615,37 @@ class BiBridgeCoupledIndex:
         """Resolve part number m in query to locked Normative Instance Subspace Omega(m)."""
         q_codes = extract_series_codes(query)
         matched_chunks: Set[int] = set()
-        matched_docs: Set[str] = set()
+        fn_matched_docs: Set[str] = set()
+        body_matched_docs: Set[str] = set()
 
         for qc in q_codes:
-            # Exact series match or prefix match (e.g. 'RJ14' or 'CAK45' or 'CWR11')
-            for idx_code, c_list in self.series_to_chunks.items():
-                if qc == idx_code or (len(qc) >= 4 and (idx_code.startswith(qc) or qc.startswith(idx_code))):
-                    matched_chunks.update(c_list)
-                    for ci in c_list:
-                        matched_docs.add(self.store.chunks[ci].doc_id)
+            # Prefer documents whose filename explicitly matches the target part series (prevents sibling comparison-mention leakage)
+            for did, idxs in self.store.doc_to_indices.items():
+                if not idxs or self.store.chunks[idxs[0]].space not in ("normative_spec", "normative_datasheet"):
+                    continue
+                fn_codes = extract_series_codes(self.store.chunks[idxs[0]].filename)
+                for fc in fn_codes:
+                    if qc == fc or (len(qc) >= 4 and len(fc) >= 4 and (fc.startswith(qc) or qc.startswith(fc))):
+                        fn_matched_docs.add(did)
 
-        # Also include general space/military screening & derating specs (e.g. NASA EEE-INST-002, ECSS, MIL-STD-202, GJB)
+            for idx_code, c_list in self.series_to_chunks.items():
+                if qc == idx_code or (len(qc) >= 4 and len(idx_code) >= 4 and (idx_code.startswith(qc) or qc.startswith(idx_code))):
+                    for ci in c_list:
+                        did_c = self.store.chunks[ci].doc_id
+                        # Exclude chunks belonging to a doc whose filename declares a conflicting series code
+                        fn_c_codes = set(extract_series_codes(self.store.chunks[ci].filename))
+                        if fn_c_codes and q_codes and not (set(q_codes) & fn_c_codes) and did_c not in fn_matched_docs:
+                            continue
+                        matched_chunks.add(ci)
+                        body_matched_docs.add(did_c)
+
+        matched_docs = fn_matched_docs if fn_matched_docs else body_matched_docs
+
+        # Include universal space/military baseline standards (e.g. NASA EEE-INST-002, ECSS, MIL-STD-202, GJB599A)
         general_spec_docs = {
             self.store.chunks[i].doc_id
             for i in self.store.norm_indices
-            if any(
-                kw in self.store.chunks[i].filename.upper()
-                for kw in ["EEE-INST-002", "ECSS-Q-ST-30-11", "MIL-STD-202", "MIL-STD-1580"]
-            )
+            if is_universal_baseline_standard(self.store.chunks[i].filename)
         }
 
         scoped_indices: Set[int] = set(matched_chunks)
@@ -559,46 +659,79 @@ class BiBridgeCoupledIndex:
 
     def discover_coupled_mechanisms_and_params(
         self,
+        query_vec: np.ndarray,
         device_classes: List[str],
         active_params: List[str],
         active_stresses: List[str],
         top_hyperedges: int = 8,
-    ) -> Tuple[List[int], List[str], List[str]]:
-        """Traverse Bipartite Causal Hypergraph from (C, P, S) to activate coupled mechanisms & unseen coupled parameters."""
-        he_scores: Dict[int, float] = defaultdict(float)
+    ) -> Tuple[List[int], List[str], List[str], Dict[int, str]]:
+        """Joint Dense-Semantic x Symbolic-Ontology traversal over Bipartite Causal Hypergraph:
+        - Ranks hyperedges by continuous semantic similarity + ontology synergy (zero alphabetical tie-breaking),
+        - Pinpoints the single best-matching chunk per activated hyperedge (no 4-chunk section flooding),
+        - Extracts explicit LLM-mined coupled parameter terms and maps verified chunk indices -> grounded causal clues.
+        """
+        if not self.hyperedges:
+            return [], [], [], {}
+
+        he_scores: Dict[int, float] = {}
         coupled_param_scores: Dict[str, float] = defaultdict(float)
+
+        q_flat = query_vec.reshape(-1)
+        if self.hyperedge_vecs is not None and len(self.hyperedge_vecs) == len(self.hyperedges):
+            sem_sims = self.hyperedge_vecs @ q_flat
+        else:
+            sem_sims = np.zeros(len(self.hyperedges), dtype=np.float32)
 
         c_set, p_set, s_set = set(device_classes), set(active_params), set(active_stresses)
         for h_idx, he in enumerate(self.hyperedges):
-            c_overlap = len(c_set & set(he["device_classes"]))
+            he_classes = set(he["device_classes"])
+            c_overlap = len(c_set & he_classes)
+            # Strict Device-Ontology Guard: never cross-contaminate across incompatible component physics (e.g. IC metallization into Tantalum/Resistor)
+            if c_set and c_overlap == 0:
+                continue
             p_overlap = len(p_set & set(he["params"]))
             s_overlap = len(s_set & set(he["stresses"]))
-            if c_overlap == 0 and p_overlap == 0:
+            sem_val = float(sem_sims[h_idx])
+            if (p_overlap == 0 and s_overlap == 0) or sem_val < 0.56:
                 continue
-            score = 2.2 * c_overlap + 1.8 * p_overlap + 1.5 * s_overlap
-            if c_overlap > 0 and (p_overlap > 0 or s_overlap > 0):
-                score += 2.0  # Synergy bonus for matching both physical class and stress/parameter
+            synergy = 0.08 if (c_overlap > 0 and p_overlap > 0 and s_overlap > 0) else 0.04
+            score = sem_val + 0.14 * min(1, c_overlap) + 0.08 * min(2, p_overlap) + 0.07 * min(2, s_overlap) + synergy
             he_scores[h_idx] = score
-            for pm in he["params"]:
-                if pm not in p_set:
-                    coupled_param_scores[pm] += score
+            if sem_val >= 0.60 and c_overlap > 0 and (p_overlap > 0 or s_overlap > 0):
+                for pm in he["params"]:
+                    if pm not in p_set:
+                        coupled_param_scores[pm] += max(0.0, score)
 
         top_hes = sorted(he_scores.items(), key=lambda x: x[1], reverse=True)[:top_hyperedges]
         cand_mech_chunks: List[int] = []
-        mech_clues: List[str] = []
+        chunk_to_clue: Dict[int, str] = {}
+        raw_coupled_terms: List[str] = []
         seen_c: Set[int] = set()
 
         for h_idx, _ in top_hes:
             he = self.hyperedges[h_idx]
-            raw_m = he.get("raw", {})
-            clue = f"{raw_m.get('failure_mode', '')}: {raw_m.get('mechanism', '')} (coupled: {raw_m.get('coupled_params', [])})"
-            mech_clues.append(clue)
-            for ci in he["chunk_indices"]:
-                if ci not in seen_c:
-                    seen_c.add(ci)
-                    cand_mech_chunks.append(ci)
+            c_idxs = he.get("chunk_indices") or []
+            if not c_idxs:
+                continue
+            # Pinpoint the single highest-similarity chunk within this hyperedge's section
+            best_ci = max(c_idxs, key=lambda ci: float(self.store.embeddings[ci] @ q_flat))
+            if best_ci not in seen_c:
+                seen_c.add(best_ci)
+                cand_mech_chunks.append(best_ci)
+
+            ch = self.store.chunks[best_ci]
+            raw_m = he.get("raw") or {}
+            cp_raw = [str(x).strip() for x in (raw_m.get("coupled_params") or []) if str(x).strip()]
+            for term in cp_raw[:3]:
+                if term not in raw_coupled_terms:
+                    raw_coupled_terms.append(term)
+            fm = str(raw_m.get("failure_mode") or "").strip()
+            mech = str(raw_m.get("mechanism") or "").strip()
+            if (mech or fm) and best_ci not in chunk_to_clue:
+                cp_str = f" | Coupled Parameters: {', '.join(cp_raw[:4])}" if cp_raw else ""
+                chunk_to_clue[best_ci] = f"- [{ch.doc_id}, Page {ch.page}] {fm + ': ' if fm else ''}{mech}{cp_str}"
 
         new_coupled_params = [
-            pm for pm, _ in sorted(coupled_param_scores.items(), key=lambda x: x[1], reverse=True)[:4]
+            pm for pm, _ in sorted(coupled_param_scores.items(), key=lambda x: x[1], reverse=True)[:2]
         ]
-        return cand_mech_chunks, new_coupled_params, mech_clues
+        return cand_mech_chunks, new_coupled_params, [], chunk_to_clue

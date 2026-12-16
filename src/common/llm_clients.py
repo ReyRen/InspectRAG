@@ -119,12 +119,12 @@ class UnifiedModelHub:
         self.emb_model = e_cfg["model"]
         self.emb_dim = int(e_cfg.get("dimension", 1024))
         self.emb_batch = int(e_cfg.get("batch_size", 32))
-        self.emb_sem = asyncio.Semaphore(8)
+        self.emb_sem = asyncio.Semaphore(24)
 
         r_cfg = cfg["endpoints"]["reranker"]
         self.rerank_url = r_cfg["base_url"].rstrip("/")
         self.rerank_model = r_cfg["model"]
-        self.rerank_sem = asyncio.Semaphore(8)
+        self.rerank_sem = asyncio.Semaphore(24)
 
         self._http: Optional[httpx.AsyncClient] = None
 

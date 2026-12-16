@@ -36,6 +36,7 @@ from src.baselines.sota_baselines import (
 from src.benchmark_gen.generate_benchmark import build_benchmark_for_lang
 from src.common.llm_clients import UnifiedModelHub
 from src.evaluation.evaluator import (
+    classify_error_bucket,
     compute_deterministic_sample_metrics,
     export_publication_tables_and_figures,
     judge_single_prediction,
@@ -166,9 +167,15 @@ async def evaluate_method_traces(
     to_eval: List[Tuple[Dict[str, Any], Dict[str, Any], Dict[str, Any]]] = []
     for s, tr in zip(samples, traces):
         key = f"{method_name}::{s['sample_id']}"
+        det = compute_deterministic_sample_metrics(s, tr, store)
         if key not in cached_eval:
-            det = compute_deterministic_sample_metrics(s, tr, store)
             to_eval.append((s, tr, det))
+        else:
+            row_prev = cached_eval[key]
+            row_prev.update(det)
+            row_prev["error_bucket"] = classify_error_bucket(
+                s["tier"], det, float(row_prev.get("tea", det["tea_rule"])), float(row_prev.get("akr", 0.0))
+            )
 
     if to_eval:
         print(f"  -> [Eval] Judging {len(to_eval)} predictions for {method_name} via deepseek-v4.1-flash-1214...")
@@ -265,6 +272,10 @@ async def async_main(stage: str = "all") -> None:
                 all_eval_rows.extend(er)
 
         if stage != "index_and_bench_only" and all_eval_rows:
+            # Persist refreshed deterministic fields cleanly across all cached + newly evaluated rows
+            with open(eval_jsonl, "w", encoding="utf-8") as fw:
+                for er_row in all_eval_rows:
+                    fw.write(json.dumps(er_row, ensure_ascii=False) + "\n")
             df_all = pd.DataFrame(all_eval_rows)
             export_publication_tables_and_figures(df_all, results_dir)
             print("\n=== ALL TABLES & FIGURES EXPORTED TO results/tables/ AND results/figures/ ===")

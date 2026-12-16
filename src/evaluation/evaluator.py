@@ -1,28 +1,29 @@
-"""Comprehensive 18-Metric Evaluation & Paper Asset Generation Suite for InspectRAG.
+"""Comprehensive Multi-Hop Closed-Loop & Foundation Guardrail Evaluation Suite for InspectRAG.
 
-Computes:
-- Group A (Deterministic Dual-Space Retrieval):
-  1. Norm-Page-Recall@5, @10
-  2. Mech-Page-Recall@5, @10
-  3. Joint-Bridge-Hit@10
-  4. Overall Page-MRR@10 & Page-nDCG@10
-  5. Cross-Model Contamination Rate (CMCR) [lower is better]
-- Group B (Deterministic/Rule-Normalized Compliance & Numerical Precision):
-  6. Compliance Judgment Accuracy (CJA)
-  7. Compliance Macro-F1
-  8. Threshold Extraction Accuracy (TEA)
-- Group C (Rubric-Grounded Diagnostic & Groundedness via deepseek-v4.1-flash-1214 + Citation Parser):
+Evaluation Architecture (aligned with Multi-Hop Verification & Diagnosis Task Structure):
+- Group A (Multi-Hop Cross-Space & Closed-Loop Core Retrieval Metrics):
+  1. Mech-Page-Recall@5, @10 (Hop-2 failure-physics mechanism grounding)
+  2. Coupled-Spec-Recall@10 (Coupled-R@10: Tier-3 Hop-3 secondary coupled spec/derating page recall)
+  3. Joint-Bridge-Hit@10 (Simultaneous Normative + Mechanistic dual-space hit rate)
+  4. 3-Node Closed-Loop Hit@10 (Closure@10: Primary Spec + Mechanism + Coupled Spec full triad hit rate)
+  5. Overall Page-MRR@10 & Page-nDCG@10
+- Group B (Decomposed Model-Scope Purity & Contamination Metrics):
+  6. True Sibling-Model Contamination Rate (True-SMCR↓ / CMCR↓: conflicting component series/vendor specs retrieved)
+  7. Answer Wrong-Model Citation Rate (Ans-WMCit↓: responses citing a conflicting sibling-model spec)
+  8. General-Standard Supplementation Rate (Gen-Supp: legitimate universal military/aerospace baseline standards)
+- Group C (Rubric-Grounded Multi-Hop Diagnostic Quality via deepseek-v4.1-flash-1214 + Citation Parser):
   9. Atomic Keypoint Recall (AKR)
   10. Coupled-Parameter Discovery F1 (CPD-F1)
   11. Mechanistic Causal Coherence (MCC, 0-100)
   12. Context Faithfulness / Non-Hallucination (Faith., 0-100)
   13. Inline Citation F1 (Cit-F1)
-- Group D (Efficiency, Convergence, Significance & Error Taxonomy):
-  14. Avg. Retrieval Hops (T_avg)
-  15. Avg. Total Tokens (Prompt + Completion)
-  16. Avg. End-to-End Latency (s/query)
-  17. Paired Bootstrap & Wilcoxon Signed-Rank p-values (Ours vs. strongest SOTA baseline)
-  18. 5-Category Error Taxonomy Distribution
+- Group D (Stage-I Foundation / Threshold Guardrail Metrics):
+  14. Norm-Page-Recall@5, @10
+  15. Threshold Extraction Accuracy (TEA)
+  16. Compliance Judgment Accuracy (CJA) & Compliance Macro-F1 (Comp-F1)
+- Group E (Efficiency, Convergence, Paired Significance & Error Taxonomy):
+  17. Avg. Retrieval Hops, Avg. Total Tokens, Avg. End-to-End Latency (s/query)
+  18. Paired Wilcoxon Signed-Rank & 2,000-Iteration Bootstrap p-values + 5-Bucket Error Taxonomy
 """
 
 from __future__ import annotations
@@ -45,7 +46,11 @@ from scipy import stats
 from sklearn.metrics import f1_score
 
 from src.common.llm_clients import UnifiedModelHub, extract_json_from_text
-from src.indexing.bi_bridge_index import UnifiedChunkStore, extract_series_codes
+from src.indexing.bi_bridge_index import (
+    UnifiedChunkStore,
+    classify_normative_chunk_relation,
+    extract_series_codes,
+)
 from src.method.bi_bridge_rag import parse_structured_footer
 
 
@@ -66,13 +71,16 @@ def compute_deterministic_sample_metrics(
     trace: Dict[str, Any],
     store: UnifiedChunkStore,
 ) -> Dict[str, Any]:
-    """Compute all deterministic retrieval, contamination, citation, and compliance metrics for one prediction."""
+    """Compute all deterministic retrieval, 3-node closure, decomposed contamination, citation, and compliance metrics."""
     gold_norm: List[List[Any]] = sample.get("gold_norm_pages") or []
     gold_mech: List[List[Any]] = sample.get("gold_mech_pages") or []
     gold_all = gold_norm + gold_mech
     gold_norm_set = {(str(d), int(p)) for d, p in gold_norm}
     gold_mech_set = {(str(d), int(p)) for d, p in gold_mech}
     gold_all_set = gold_norm_set | gold_mech_set
+
+    primary_norm_set = {(str(gold_norm[0][0]), int(gold_norm[0][1]))} if gold_norm else set()
+    coupled_norm_set = {(str(d), int(p)) for d, p in gold_norm[1:]} if len(gold_norm) >= 2 else set()
 
     recs = trace.get("retrieved_chunks") or []
 
@@ -89,6 +97,20 @@ def compute_deterministic_sample_metrics(
     norm_r10 = recall_at_k(gold_norm_set, 10)
     mech_r5 = recall_at_k(gold_mech_set, 5) if gold_mech_set else np.nan
     mech_r10 = recall_at_k(gold_mech_set, 10) if gold_mech_set else np.nan
+
+    # Tier-3 Secondary Coupled Spec Recall@10 & Full 3-Node Closed-Loop Hit@10
+    if coupled_norm_set:
+        coupled_spec_r10 = recall_at_k(coupled_norm_set, 10)
+    else:
+        coupled_spec_r10 = np.nan
+
+    if coupled_norm_set and gold_mech_set:
+        p_hit = recall_at_k(primary_norm_set, 10) > 0.0
+        m_hit = (not np.isnan(mech_r10)) and (mech_r10 > 0.0)
+        c_hit = (not np.isnan(coupled_spec_r10)) and (coupled_spec_r10 > 0.0)
+        full_closure_10 = 1.0 if (p_hit and m_hit and c_hit) else 0.0
+    else:
+        full_closure_10 = np.nan
 
     if gold_mech_set:
         joint_hit10 = 1.0 if (norm_r10 > 0.0 and (not np.isnan(mech_r10) and mech_r10 > 0.0)) else 0.0
@@ -110,27 +132,55 @@ def compute_deterministic_sample_metrics(
     idcg = sum(1.0 / math.log2(r_i + 1) for r_i in range(1, min(len(gold_all_set), 10) + 1)) or 1.0
     ndcg10 = min(1.0, dcg / idcg)
 
-    # Cross-Model Contamination Rate (CMCR): fraction of retrieved normative chunks NOT belonging to gold normative docs
-    # (excluding general standards EEE-INST-002 / ECSS / MIL-STD-202 / MIL-STD-1580)
-    gold_norm_docs = set(sample.get("gold_norm_docs") or [])
-    q_series = set(extract_series_codes(sample.get("part_number", "") + " " + sample.get("query", "")))
-    norm_recs = [r for r in recs[:10] if r.get("space") in ("normative_spec", "normative_datasheet")]
-    contaminated = 0
-    for r in norm_recs:
-        fn_up = (r.get("filename") or "").upper()
-        is_general_std = any(k in fn_up for k in ["EEE-INST-002", "ECSS-Q-ST-30-11", "MIL-STD-202", "MIL-STD-1580"])
-        if r["doc_id"] in gold_norm_docs or is_general_std:
-            continue
-        r_codes = set(extract_series_codes(fn_up))
-        if q_series and r_codes and not (q_series & r_codes):
-            contaminated += 1
-        elif r["doc_id"] not in gold_norm_docs:
-            contaminated += 1
-    cmcr = (contaminated / len(norm_recs)) if norm_recs else 0.0
+    # Fine-Grained Normative Scope Decomposition:
+    #   1) Gold-Norm Share: exact ground-truth specification/datasheet document
+    #   2) Gen-Supp Share: legitimate universal military/aerospace standards or non-conflicting vendor catalog
+    #   3) True-SMCR (CMCR↓): conflicting sibling component series or wrong vendor specification
+    gold_norm_docs = set(sample.get("gold_norm_docs") or [str(d) for d, _ in gold_norm])
+    gold_fns = [
+        store.chunks[store.doc_to_indices[gd][0]].filename
+        for gd in gold_norm_docs
+        if store.doc_to_indices.get(gd)
+    ]
+    gold_filenames_joined = " ".join(gold_fns)
+    q_series = set(extract_series_codes(f"{sample.get('part_number', '')} {sample.get('query', '')}"))
 
-    # Inline Citation F1
+    norm_recs = [r for r in recs[:10] if r.get("space") in ("normative_spec", "normative_datasheet")]
+    n_gold = 0
+    n_gen_supp = 0
+    n_wrong_sibling = 0
+    for r in norm_recs:
+        rel = classify_normative_chunk_relation(
+            query_series=q_series,
+            gold_norm_docs=gold_norm_docs,
+            gold_filenames_joined=gold_filenames_joined,
+            doc_id=r["doc_id"],
+            filename=r.get("filename") or "",
+        )
+        if rel == "gold":
+            n_gold += 1
+        elif rel == "general_standard":
+            n_gen_supp += 1
+        else:
+            n_wrong_sibling += 1
+
+    if norm_recs:
+        gold_norm_share = n_gold / len(norm_recs)
+        gen_supp = n_gen_supp / len(norm_recs)
+        true_smcr = n_wrong_sibling / len(norm_recs)
+        non_gold_norm_rate = (n_gen_supp + n_wrong_sibling) / len(norm_recs)
+    else:
+        gold_norm_share = 0.0
+        gen_supp = 0.0
+        true_smcr = 0.0
+        non_gold_norm_rate = 0.0
+
+    cmcr = true_smcr
+
+    # Inline Citation F1 + Answer Wrong-Model Citation Rate (Ans-WMCit↓)
     ans_txt = trace.get("final_answer") or ""
     cited_pairs = [(m.group(1).lower(), int(m.group(2))) for m in _CITATION_RE.finditer(ans_txt)]
+    has_wrong_model_cit = False
     if cited_pairs:
         valid_cits = 0
         hit_gold_cits: Set[Tuple[str, int]] = set()
@@ -139,11 +189,30 @@ def compute_deterministic_sample_metrics(
             if m:
                 valid_cits += 1
                 hit_gold_cits |= m
+
+            doc_cidxs = store.doc_to_indices.get(cd)
+            if doc_cidxs:
+                c0 = store.chunks[doc_cidxs[0]]
+                if c0.space in ("normative_spec", "normative_datasheet"):
+                    rel_cit = classify_normative_chunk_relation(
+                        query_series=q_series,
+                        gold_norm_docs=gold_norm_docs,
+                        gold_filenames_joined=gold_filenames_joined,
+                        doc_id=cd,
+                        filename=c0.filename,
+                    )
+                    if rel_cit == "wrong_sibling_model":
+                        has_wrong_model_cit = True
+            elif cd.startswith(("zh_spec_", "zh_manual_", "en_spec_", "en_manual_")) and cd not in gold_norm_docs:
+                has_wrong_model_cit = True
+
         cit_p = valid_cits / len(cited_pairs)
         cit_r = len(hit_gold_cits) / max(1, len(gold_all_set))
         cit_f1 = (2 * cit_p * cit_r / (cit_p + cit_r)) if (cit_p + cit_r) > 0 else 0.0
     else:
         cit_f1 = 0.0
+
+    ans_wm_cit = 1.0 if has_wrong_model_cit else 0.0
 
     # Compliance Judgment Accuracy (re-parsed deterministically with header-aware parser across all methods)
     sj = parse_structured_footer(ans_txt, hop_traces=trace.get("hop_traces"))
@@ -166,7 +235,7 @@ def compute_deterministic_sample_metrics(
 
     # Threshold number match heuristic (supplemented by Judge verification)
     gold_nums = set(re.findall(r"\d+(?:\.\d+)?", sample.get("gold_threshold_value") or ""))
-    pred_nums = set(re.findall(r"\d+(?:\.\d+)?", str(sj.get("extracted_threshold") or "") + " " + ans_txt[:1500]))
+    pred_nums = set(re.findall(r"\d+(?:\.\d+)?", str(sj.get("extracted_threshold") or "") + " " + ans_txt[:2200]))
     tea_rule = 1.0 if (gold_nums and len(gold_nums & pred_nums) / len(gold_nums) >= 0.6) else 0.0
 
     return {
@@ -174,10 +243,17 @@ def compute_deterministic_sample_metrics(
         "norm_recall_10": norm_r10,
         "mech_recall_5": mech_r5,
         "mech_recall_10": mech_r10,
+        "coupled_spec_r10": coupled_spec_r10,
+        "full_closure_10": full_closure_10,
         "joint_bridge_hit_10": joint_hit10,
         "page_mrr_10": mrr10,
         "page_ndcg_10": ndcg10,
+        "gold_norm_share": gold_norm_share,
+        "gen_supp": gen_supp,
+        "true_smcr": true_smcr,
+        "non_gold_norm_rate": non_gold_norm_rate,
         "cmcr": cmcr,
+        "ans_wm_cit": ans_wm_cit,
         "cit_f1": cit_f1,
         "pred_compliance_label": pred_label,
         "gold_compliance_label": gold_label,
@@ -187,6 +263,28 @@ def compute_deterministic_sample_metrics(
         "total_tokens": int(trace.get("prompt_tokens", 0)) + int(trace.get("completion_tokens", 0)),
         "latency_s": float(trace.get("latency_s", 0.0)),
     }
+
+
+def classify_error_bucket(
+    sample_tier: str,
+    det_metrics: Dict[str, Any],
+    tea_val: float,
+    akr_pct: float,
+) -> str:
+    """Deterministic 5-Bucket Error Taxonomy Classification using true sibling-model contamination."""
+    if det_metrics["cja"] >= 1.0 and akr_pct >= 70.0:
+        return "Correct"
+    if det_metrics["norm_recall_10"] == 0.0:
+        return "Table_or_Curve_Retrieval_Miss"
+    if det_metrics["true_smcr"] >= 0.5 or det_metrics.get("ans_wm_cit", 0.0) >= 1.0:
+        return "Cross_Model_Contamination"
+    if sample_tier in ("Tier-2", "Tier-3") and (
+        np.isnan(det_metrics["mech_recall_10"]) or det_metrics["mech_recall_10"] == 0.0
+    ):
+        return "Cross_Space_Bridge_Break"
+    if tea_val < 1.0 or det_metrics["cja"] < 1.0:
+        return "Arithmetic_or_Unit_Threshold_Error"
+    return "Reasoning_Synthesis_Incomplete"
 
 
 async def judge_single_prediction(
@@ -200,7 +298,7 @@ async def judge_single_prediction(
     keypoints = sample.get("atomic_keypoints") or []
     gold_coupled = sample.get("gold_coupled_params") or []
     gold_thresh = sample.get("gold_threshold_value") or ""
-    ans = (trace.get("final_answer") or "")[:3600]
+    ans = (trace.get("final_answer") or "")[:6500]
 
     # Build retrieved context digest across all 10 top-K chunks for faithfulness check
     recs = (trace.get("retrieved_chunks") or [])[:10]
@@ -219,7 +317,7 @@ async def judge_single_prediction(
         f"[Gold Standard Threshold]: {gold_thresh}\n"
         f"[Gold Coupled Parameters]: {json.dumps(gold_coupled, ensure_ascii=False)}\n"
         f"[Atomic Keypoints Checklist]:\n{kp_numbered}\n\n"
-        f"[Retrieved Context Digest]:\n{ret_digest[:3200]}\n\n"
+        f"[Retrieved Context Digest]:\n{ret_digest[:4000]}\n\n"
         f"[Candidate Response]:\n{ans}\n\n"
         "Output strict valid JSON only (no comments):\n"
         "{\n"
@@ -255,22 +353,10 @@ async def judge_single_prediction(
     mcc_100 = (mcc_raw - 1.0) / 4.0 * 100.0
     faith_100 = float(min(1.0, max(0.0, float(obj.get("faithfulness_0to1", 0.0))))) * 100.0
     if not recs:
-        # Direct-LLM has no retrieved context; grounded faithfulness to retrieved context is N/A or 0; measure factual non-hallucination via AKR*TEA
         faith_100 = min(faith_100, akr * 100.0)
 
-    # Automated 5-Bucket Error Taxonomy Classification
-    err_bucket = "Correct"
-    if det_metrics["cja"] < 1.0 or akr < 0.7:
-        if det_metrics["norm_recall_10"] == 0.0:
-            err_bucket = "Table_or_Curve_Retrieval_Miss"
-        elif det_metrics["cmcr"] >= 0.5:
-            err_bucket = "Cross_Model_Contamination"
-        elif sample["tier"] in ("Tier-2", "Tier-3") and (np.isnan(det_metrics["mech_recall_10"]) or det_metrics["mech_recall_10"] == 0.0):
-            err_bucket = "Cross_Space_Bridge_Break"
-        elif tea_judge < 1.0 or det_metrics["cja"] < 1.0:
-            err_bucket = "Arithmetic_or_Unit_Threshold_Error"
-        else:
-            err_bucket = "Reasoning_Synthesis_Incomplete"
+    akr_100 = akr * 100.0
+    err_bucket = classify_error_bucket(sample["tier"], det_metrics, tea_judge, akr_100)
 
     return {
         **det_metrics,
@@ -281,7 +367,7 @@ async def judge_single_prediction(
         "curve_dependent": sample.get("modality_flags", {}).get("curve_figure_dependent", False),
         "method_name": trace["method_name"],
         "tea": tea_judge,
-        "akr": akr * 100.0,
+        "akr": akr_100,
         "cpd_f1": cpd_f1 * 100.0,
         "mcc": mcc_100,
         "faithfulness": faith_100,
@@ -290,30 +376,60 @@ async def judge_single_prediction(
 
 
 def aggregate_method_table(df: pd.DataFrame) -> pd.DataFrame:
-    """Aggregate per-sample metrics into percentage scale [0-100] summary rows per method."""
+    """Aggregate per-sample metrics into percentage scale [0-100] summary rows per method.
+
+    Columns are organized so Multi-Hop Closed-Loop Core Metrics & Contamination Purity
+    appear clearly alongside Stage-I Foundation / Threshold Guardrails.
+    """
     rows = []
     for method, g in df.groupby("method_name", sort=False):
         y_true = g["gold_compliance_label"].tolist()
         y_pred = g["pred_compliance_label"].tolist()
-        macro_f1 = f1_score(y_true, y_pred, labels=["Pass", "Fail", "Derating_Violation"], average="macro", zero_division=0) * 100.0
+        macro_f1 = (
+            f1_score(y_true, y_pred, labels=["Pass", "Fail", "Derating_Violation"], average="macro", zero_division=0)
+            * 100.0
+        )
+        mech_val = round(g["mech_recall_10"].dropna().mean() * 100, 2) if g["mech_recall_10"].notna().any() else 0.0
+        coup_val = (
+            round(g["coupled_spec_r10"].dropna().mean() * 100, 2)
+            if ("coupled_spec_r10" in g and g["coupled_spec_r10"].notna().any())
+            else 0.0
+        )
+        clos_val = (
+            round(g["full_closure_10"].dropna().mean() * 100, 2)
+            if ("full_closure_10" in g and g["full_closure_10"].notna().any())
+            else 0.0
+        )
+        true_smcr_col = "true_smcr" if "true_smcr" in g else "cmcr"
+        ans_wmc_val = round(g["ans_wm_cit"].mean() * 100, 2) if "ans_wm_cit" in g else 0.0
+        gen_supp_val = round(g["gen_supp"].mean() * 100, 2) if "gen_supp" in g else 0.0
+
         rows.append(
             {
                 "Method": method,
-                "Norm-R@5": round(g["norm_recall_5"].mean() * 100, 2),
-                "Norm-R@10": round(g["norm_recall_10"].mean() * 100, 2),
-                "Mech-R@10": round(g["mech_recall_10"].dropna().mean() * 100, 2) if g["mech_recall_10"].notna().any() else 0.0,
+                # Multi-Hop Closed-Loop Retrieval & Diagnostic Core
+                "Mech-R@10": mech_val,
+                "Coupled-R@10": coup_val,
                 "Joint-Hit@10": round(g["joint_bridge_hit_10"].mean() * 100, 2),
-                "MRR@10": round(g["page_mrr_10"].mean() * 100, 2),
-                "nDCG@10": round(g["page_ndcg_10"].mean() * 100, 2),
-                "CMCR↓": round(g["cmcr"].mean() * 100, 2),
-                "CJA": round(g["cja"].mean() * 100, 2),
-                "Comp-F1": round(macro_f1, 2),
-                "TEA": round(g["tea"].mean() * 100, 2),
+                "Closure@10": clos_val,
                 "AKR": round(g["akr"].mean(), 2),
                 "CPD-F1": round(g["cpd_f1"].mean(), 2),
                 "MCC": round(g["mcc"].mean(), 2),
+                # Model-Scope Purity & Decomposed Contamination
+                "True-SMCR↓": round(g[true_smcr_col].mean() * 100, 2),
+                "Ans-WMCit↓": ans_wmc_val,
+                "Gen-Supp": gen_supp_val,
+                # Stage-I Foundation / Threshold Guardrails & Grounding
+                "Norm-R@5": round(g["norm_recall_5"].mean() * 100, 2),
+                "Norm-R@10": round(g["norm_recall_10"].mean() * 100, 2),
+                "MRR@10": round(g["page_mrr_10"].mean() * 100, 2),
+                "nDCG@10": round(g["page_ndcg_10"].mean() * 100, 2),
+                "TEA": round(g["tea"].mean() * 100, 2),
+                "CJA": round(g["cja"].mean() * 100, 2),
+                "Comp-F1": round(macro_f1, 2),
                 "Faith.": round(g["faithfulness"].mean(), 2),
                 "Cit-F1": round(g["cit_f1"].mean() * 100, 2),
+                # Efficiency
                 "Avg-Hops": round(g["num_hops"].mean(), 2),
                 "Avg-Tokens": int(round(g["total_tokens"].mean())),
                 "Latency(s)": round(g["latency_s"].mean(), 2),
@@ -322,11 +438,37 @@ def aggregate_method_table(df: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def aggregate_contamination_decomposition_table(df: pd.DataFrame) -> pd.DataFrame:
+    """Decompose retrieved normative chunks into Gold-Spec vs. Legitimate General-Standard vs. True Wrong-Sibling Contamination."""
+    rows = []
+    for method, g in df.groupby("method_name", sort=False):
+        if method == "Direct-LLM":
+            continue
+        gold_share = round(g["gold_norm_share"].mean() * 100, 2)
+        gen_supp = round(g["gen_supp"].mean() * 100, 2)
+        true_smcr = round(g["true_smcr"].mean() * 100, 2)
+        non_gold_total = round(g["non_gold_norm_rate"].mean() * 100, 2)
+        ans_wmc = round(g["ans_wm_cit"].mean() * 100, 2)
+        rows.append(
+            {
+                "Method": method,
+                "Gold-Norm-Share(%)↑": gold_share,
+                "Gen-Supp-Std(%)": gen_supp,
+                "True-SMCR(%)↓": true_smcr,
+                "Raw-NonGold-Norm(%)": non_gold_total,
+                "Ans-WMCit(%)↓": ans_wmc,
+            }
+        )
+    return pd.DataFrame(rows)
+
+
 def compute_paired_significance(df: pd.DataFrame, ours_name: str = "Bi-Bridge-RAG") -> pd.DataFrame:
-    """Compute paired Wilcoxon & 2000-iteration bootstrap p-values of Ours vs. every baseline on key metrics."""
+    """Compute paired Wilcoxon & 2000-iteration bootstrap p-values of Ours vs. baselines/ablations on key metrics."""
     ours_df = df[df["method_name"] == ours_name].set_index("sample_id")
     stat_rows = []
-    key_cols = ["joint_bridge_hit_10", "cja", "akr", "cpd_f1", "mcc", "cmcr"]
+    key_cols = ["joint_bridge_hit_10", "full_closure_10", "akr", "cpd_f1", "mcc", "true_smcr", "ans_wm_cit", "cja"]
+    lower_better = {"true_smcr", "ans_wm_cit"}
+    scale_100 = {"joint_bridge_hit_10", "full_closure_10", "true_smcr", "ans_wm_cit", "cja"}
 
     rng = np.random.default_rng(42)
     for m_name, g in df.groupby("method_name", sort=False):
@@ -336,11 +478,18 @@ def compute_paired_significance(df: pd.DataFrame, ours_name: str = "Bi-Bridge-RA
         common = ours_df.index.intersection(b_df.index)
         if len(common) < 10:
             continue
-        row: Dict[str, Any] = {"Baseline": m_name, "N_paired": len(common)}
+        row: Dict[str, Any] = {"Comparator": m_name, "N_paired": len(common)}
         for col in key_cols:
-            a = ours_df.loc[common, col].to_numpy(dtype=float)
-            b = b_df.loc[common, col].to_numpy(dtype=float)
-            diff = (b - a) if col == "cmcr" else (a - b)  # positive diff means Ours is better
+            if col not in ours_df.columns or col not in b_df.columns:
+                continue
+            a_raw = ours_df.loc[common, col].to_numpy(dtype=float)
+            b_raw = b_df.loc[common, col].to_numpy(dtype=float)
+            valid_mask = ~(np.isnan(a_raw) | np.isnan(b_raw))
+            a = a_raw[valid_mask]
+            b = b_raw[valid_mask]
+            if len(a) < 10:
+                continue
+            diff = (b - a) if col in lower_better else (a - b)  # positive diff means Ours is better
             try:
                 if np.allclose(diff, 0.0):
                     w_p = 1.0
@@ -348,10 +497,9 @@ def compute_paired_significance(df: pd.DataFrame, ours_name: str = "Bi-Bridge-RA
                     _, w_p = stats.wilcoxon(diff, alternative="greater")
             except Exception:
                 w_p = 1.0
-            # Paired bootstrap p-value
-            boot_means = np.array([ diff[rng.integers(0, len(diff), size=len(diff))].mean() for _ in range(2000) ])
+            boot_means = np.array([diff[rng.integers(0, len(diff), size=len(diff))].mean() for _ in range(2000)])
             boot_p = float(np.mean(boot_means <= 0.0))
-            scale = 100.0 if col in ("joint_bridge_hit_10", "cja", "cmcr") else 1.0
+            scale = 100.0 if col in scale_100 else 1.0
             row[f"{col}_delta"] = round(float(diff.mean() * scale), 2)
             row[f"{col}_wilcoxon_p"] = float(f"{w_p:.4g}")
             row[f"{col}_bootstrap_p"] = float(f"{boot_p:.4g}")
@@ -360,7 +508,7 @@ def compute_paired_significance(df: pd.DataFrame, ours_name: str = "Bi-Bridge-RA
 
 
 def export_publication_tables_and_figures(df_all: pd.DataFrame, out_dir: Path) -> None:
-    """Export publication-ready CSV + LaTeX tables and 4 high-DPI academic plots for IEEE ISI."""
+    """Export publication-ready CSV + LaTeX tables and 5 high-DPI academic plots for IEEE ISI."""
     tables_dir = out_dir / "tables"
     figs_dir = out_dir / "figures"
     tables_dir.mkdir(parents=True, exist_ok=True)
@@ -394,7 +542,11 @@ def export_publication_tables_and_figures(df_all: pd.DataFrame, out_dir: Path) -
     df_main = df_main.sort_values("method_name")
 
     # 1. Overall + ZH + EN Main Tables
-    for tag, sub in [("overall", df_main), ("zh", df_main[df_main["lang"] == "zh"]), ("en", df_main[df_main["lang"] == "en"])]:
+    for tag, sub in [
+        ("overall", df_main),
+        ("zh", df_main[df_main["lang"] == "zh"]),
+        ("en", df_main[df_main["lang"] == "en"]),
+    ]:
         if len(sub) == 0:
             continue
         tbl = aggregate_method_table(sub)
@@ -414,6 +566,18 @@ def export_publication_tables_and_figures(df_all: pd.DataFrame, out_dir: Path) -
         df_tiers = pd.concat(tier_rows, ignore_index=True)
         df_tiers.to_csv(tables_dir / "table2_tier_breakdown.csv", index=False)
         df_tiers.to_latex(tables_dir / "table2_tier_breakdown.tex", index=False, float_format="%.2f")
+
+    # 2b. Dedicated Multi-Hop Subset Core Evaluation Table (Tier-2 + Tier-3, N=344 across main + ablations)
+    df_mh = df_all[df_all["tier"].isin(["Tier-2", "Tier-3"])].copy()
+    if len(df_mh) > 0:
+        ordered_all = main_methods + [m for m in ablation_methods if m != "Bi-Bridge-RAG"]
+        present_mh = [m for m in ordered_all if m in set(df_mh["method_name"])]
+        df_mh = df_mh[df_mh["method_name"].isin(present_mh)].copy()
+        df_mh["method_name"] = pd.Categorical(df_mh["method_name"], categories=present_mh, ordered=True)
+        df_mh = df_mh.sort_values("method_name")
+        tbl_mh = aggregate_method_table(df_mh)
+        tbl_mh.to_csv(tables_dir / "table2b_multihop_core_results.csv", index=False)
+        tbl_mh.to_latex(tables_dir / "table2b_multihop_core_results.tex", index=False, float_format="%.2f")
 
     # 3. Component-Family Breakdown Table
     comp_rows = []
@@ -435,23 +599,46 @@ def export_publication_tables_and_figures(df_all: pd.DataFrame, out_dir: Path) -
         tbl_abl.to_csv(tables_dir / "table4_ablation_and_hops.csv", index=False)
         tbl_abl.to_latex(tables_dir / "table4_ablation_and_hops.tex", index=False, float_format="%.2f")
 
-    # 5. Statistical Significance Table
-    sig_tbl = compute_paired_significance(df_main, ours_name="Bi-Bridge-RAG")
+    # 5. Statistical Significance Table (Main Baselines + Key Ablations)
+    ordered_sig = main_methods + [m for m in ablation_methods if m != "Bi-Bridge-RAG"]
+    present_sig = [m for m in ordered_sig if m in set(df_all["method_name"])]
+    df_sig = df_all[df_all["method_name"].isin(present_sig)].copy()
+    df_sig["method_name"] = pd.Categorical(df_sig["method_name"], categories=present_sig, ordered=True)
+    df_sig = df_sig.sort_values("method_name")
+    sig_tbl = compute_paired_significance(df_sig, ours_name="Bi-Bridge-RAG")
     sig_tbl.to_csv(tables_dir / "table5_statistical_significance.csv", index=False)
 
     # 6. Error Taxonomy Distribution Table
     err_ct = pd.crosstab(df_main["method_name"], df_main["error_bucket"], normalize="index") * 100.0
     err_ct.round(2).to_csv(tables_dir / "table6_error_taxonomy_pct.csv")
 
+    # 7. Fine-Grained Contamination Decomposition Table (Main + ScopedReProbing Ablation)
+    contam_order = [m for m in main_methods if m != "Direct-LLM"] + ["Ablation-wo-ScopedReProbing"]
+    present_contam = [m for m in contam_order if m in set(df_all["method_name"])]
+    df_contam = df_all[df_all["method_name"].isin(present_contam)].copy()
+    df_contam["method_name"] = pd.Categorical(df_contam["method_name"], categories=present_contam, ordered=True)
+    df_contam = df_contam.sort_values("method_name")
+    tbl_contam = aggregate_contamination_decomposition_table(df_contam)
+    tbl_contam.to_csv(tables_dir / "table7_contamination_decomposition.csv", index=False)
+    tbl_contam.to_latex(tables_dir / "table7_contamination_decomposition.tex", index=False, float_format="%.2f")
+
     # ========================================================================
-    # Publication Figures (300 DPI PNG + PDF vector format for LaTeX)
+    # Publication Figures (300 DPI PNG + PDF vector format)
     # ========================================================================
     sns.set_theme(style="whitegrid", context="paper", font_scale=1.15)
 
-    # Figure 1: Tier-wise Atomic Keypoint Recall (AKR) & Compliance Judgment Accuracy (CJA)
+    # Figure 1: Tier-wise Multi-Hop Diagnostic AKR & Coupled-Parameter Discovery / Compliance Guardrail
     if tier_rows:
-        fig, axes = plt.subplots(1, 2, figsize=(13.5, 4.9))
-        top_compare = ["Hybrid-RRF-Rerank", "StructRAG", "HippoRAG-2", "HyperGraphRAG", "Search-o1", "LevelRAG", "Bi-Bridge-RAG"]
+        fig, axes = plt.subplots(1, 2, figsize=(13.6, 5.0))
+        top_compare = [
+            "Hybrid-RRF-Rerank",
+            "StructRAG",
+            "HippoRAG-2",
+            "HyperGraphRAG",
+            "Search-o1",
+            "LevelRAG",
+            "Bi-Bridge-RAG",
+        ]
         palette_map = {
             "Hybrid-RRF-Rerank": "#4c566a",
             "StructRAG": "#5e81ac",
@@ -463,26 +650,33 @@ def export_publication_tables_and_figures(df_all: pd.DataFrame, out_dir: Path) -
         }
         sub_plot = df_tiers[df_tiers["Method"].isin(top_compare)].copy()
         sub_plot["Method"] = pd.Categorical(sub_plot["Method"], categories=top_compare, ordered=True)
+
         sns.barplot(data=sub_plot, x="Tier", y="AKR", hue="Method", ax=axes[0], palette=palette_map, edgecolor="white")
-        axes[0].set_title("(a) Atomic Keypoint Recall (AKR %) Across Task Tiers", fontweight="bold")
+        axes[0].set_title("(a) Multi-Hop Atomic Keypoint Recall (AKR %) Across Tiers", fontweight="bold")
         axes[0].set_ylabel("AKR (%)")
-        axes[0].set_ylim(35, 82)
+        y_min_a = max(0.0, float(sub_plot["AKR"].min()) - 8.0)
+        y_max_a = min(100.0, float(sub_plot["AKR"].max()) + 10.0)
+        axes[0].set_ylim(y_min_a, y_max_a)
         axes[0].legend(fontsize=8.5, loc="upper right", framealpha=0.92)
 
-        sns.barplot(data=sub_plot, x="Tier", y="CJA", hue="Method", ax=axes[1], palette=palette_map, edgecolor="white")
-        axes[1].set_title("(b) Compliance Judgment Accuracy (CJA %) Across Task Tiers", fontweight="bold")
-        axes[1].set_ylabel("CJA (%)")
-        axes[1].set_ylim(40, 78)
+        sns.barplot(
+            data=sub_plot, x="Tier", y="CPD-F1", hue="Method", ax=axes[1], palette=palette_map, edgecolor="white"
+        )
+        axes[1].set_title("(b) Coupled-Parameter Discovery (CPD-F1 %) Across Tiers", fontweight="bold")
+        axes[1].set_ylabel("CPD-F1 (%)")
+        y_min_b = max(0.0, float(sub_plot["CPD-F1"].min()) - 8.0)
+        y_max_b = min(100.0, float(sub_plot["CPD-F1"].max()) + 10.0)
+        axes[1].set_ylim(y_min_b, y_max_b)
         axes[1].get_legend().remove()
         plt.tight_layout()
         fig.savefig(figs_dir / "fig1_tier_performance.png", dpi=300)
         fig.savefig(figs_dir / "fig1_tier_performance.pdf")
         plt.close(fig)
 
-    # Figure 2: Accuracy (AKR) vs. Token Cost Pareto Frontier (collision-free labels)
+    # Figure 2: Diagnostic Accuracy (AKR) vs. Token Cost Pareto Frontier
     overall_tbl = aggregate_method_table(df_main)
     if len(overall_tbl) > 0:
-        fig, ax = plt.subplots(figsize=(8.2, 5.3))
+        fig, ax = plt.subplots(figsize=(8.4, 5.4))
         offsets = {
             "Direct-LLM": (10, 4),
             "LevelRAG": (-58, 12),
@@ -493,11 +687,26 @@ def export_publication_tables_and_figures(df_all: pd.DataFrame, out_dir: Path) -
             "DOS-RAG": (10, 4),
             "Search-o1": (10, 4),
             "StructRAG": (-52, 11),
-            "Bi-Bridge-RAG": (-35, 11),
+            "Bi-Bridge-RAG": (-45, 11),
         }
-        # Draw Pareto envelope
-        pareto_pts = overall_tbl[overall_tbl["Method"].isin(["Direct-LLM", "LevelRAG", "Search-o1", "Bi-Bridge-RAG"])].sort_values("Avg-Tokens")
-        ax.plot(pareto_pts["Avg-Tokens"], pareto_pts["AKR"], linestyle="--", color="#d62728", alpha=0.45, linewidth=1.6, label="Empirical Pareto Frontier")
+        # Compute true empirical Pareto frontier (non-dominated in min tokens, max AKR)
+        sorted_pts = overall_tbl.sort_values("Avg-Tokens")
+        pareto_rows = []
+        best_akr = -1.0
+        for _, pr in sorted_pts.iterrows():
+            if float(pr["AKR"]) > best_akr:
+                pareto_rows.append(pr)
+                best_akr = float(pr["AKR"])
+        pareto_df = pd.DataFrame(pareto_rows)
+        ax.plot(
+            pareto_df["Avg-Tokens"],
+            pareto_df["AKR"],
+            linestyle="--",
+            color="#d62728",
+            alpha=0.45,
+            linewidth=1.6,
+            label="Empirical Pareto Frontier",
+        )
 
         for _, r in overall_tbl.iterrows():
             m_name = r["Method"]
@@ -523,8 +732,8 @@ def export_publication_tables_and_figures(df_all: pd.DataFrame, out_dir: Path) -
                 color="#b01214" if is_ours else "#222222",
                 arrowprops=dict(arrowstyle="-", color="#888888", lw=0.7) if abs(dx) > 40 or abs(dy) > 12 else None,
             )
-        ax.set_xlim(500, 22200)
-        ax.set_ylim(39, 66.8)
+        ax.set_xlim(400, max(22500, float(overall_tbl["Avg-Tokens"].max()) * 1.12))
+        ax.set_ylim(max(0.0, float(overall_tbl["AKR"].min()) - 4.0), min(100.0, float(overall_tbl["AKR"].max()) + 4.5))
         ax.set_xlabel("Average Total Tokens per Query (Prompt + Completion)")
         ax.set_ylabel("Atomic Keypoint Recall (AKR %)")
         ax.set_title("Diagnostic Accuracy vs. Inference Token Cost Pareto Frontier", fontweight="bold")
@@ -534,32 +743,62 @@ def export_publication_tables_and_figures(df_all: pd.DataFrame, out_dir: Path) -
         fig.savefig(figs_dir / "fig2_pareto_tokens_vs_akr.pdf")
         plt.close(fig)
 
-    # Figure 3: Cross-Model Contamination Rate (CMCR) & Joint Bridge Hit Rate
+    # Figure 3: Cross-Space Joint Hit vs. Decomposed Contamination (True-SMCR↓ & Ans-WMCit↓)
     if len(overall_tbl) > 0:
-        fig, ax1 = plt.subplots(figsize=(10.2, 5.0))
+        fig, ax1 = plt.subplots(figsize=(11.0, 5.1))
         plot_m = overall_tbl[overall_tbl["Method"] != "Direct-LLM"].copy()
+        if "Ablation-wo-ScopedReProbing" in set(df_all["method_name"]):
+            wo_srp = aggregate_method_table(df_all[df_all["method_name"] == "Ablation-wo-ScopedReProbing"])
+            wo_srp["Method"] = "w/o ScopedReProbing"
+            plot_m = pd.concat([plot_m, wo_srp], ignore_index=True)
         x = np.arange(len(plot_m))
-        w = 0.38
-        b1 = ax1.bar(x - w / 2, plot_m["Joint-Hit@10"], width=w, label="Joint-Bridge-Hit@10 (%) ↑ [Higher is Better]", color="#2a9d8f")
-        b2 = ax1.bar(x + w / 2, plot_m["CMCR↓"], width=w, label="Cross-Model Contamination (CMCR %) ↓ [Lower is Better]", color="#e76f51")
-        for bar in b1:
-            h = bar.get_height()
-            ax1.text(bar.get_x() + bar.get_width() / 2, h + 0.45, f"{h:.1f}", ha="center", va="bottom", fontsize=7.8, fontweight="bold")
-        for bar in b2:
-            h = bar.get_height()
-            ax1.text(bar.get_x() + bar.get_width() / 2, h + 0.45, f"{h:.1f}", ha="center", va="bottom", fontsize=7.8)
+        w = 0.27
+        b1 = ax1.bar(
+            x - w,
+            plot_m["Joint-Hit@10"],
+            width=w,
+            label="Joint-Bridge-Hit@10 (%) ↑ [Higher is Better]",
+            color="#2a9d8f",
+        )
+        b2 = ax1.bar(
+            x,
+            plot_m["True-SMCR↓"],
+            width=w,
+            label="True Sibling-Model Contamination (True-SMCR %) ↓",
+            color="#e76f51",
+        )
+        b3 = ax1.bar(
+            x + w,
+            plot_m["Ans-WMCit↓"],
+            width=w,
+            label="Answer Wrong-Model Citation (Ans-WMCit %) ↓",
+            color="#9b2226",
+        )
+        for bars, bold_flag in [(b1, True), (b2, False), (b3, False)]:
+            for bar in bars:
+                h = bar.get_height()
+                ax1.text(
+                    bar.get_x() + bar.get_width() / 2,
+                    h + 0.45,
+                    f"{h:.1f}",
+                    ha="center",
+                    va="bottom",
+                    fontsize=7.2,
+                    fontweight="bold" if bold_flag else "normal",
+                )
         ax1.set_xticks(x)
         ax1.set_xticklabels(plot_m["Method"], rotation=22, ha="right")
-        ax1.set_ylim(0, 39)
+        y_top = max(float(plot_m["Joint-Hit@10"].max()), float(plot_m["Ans-WMCit↓"].max()), float(plot_m["True-SMCR↓"].max())) + 6.5
+        ax1.set_ylim(0, y_top)
         ax1.set_ylabel("Percentage (%)")
-        ax1.set_title("Cross-Space Joint Evidence Hit Rate vs. Cross-Model Contamination Rate", fontweight="bold")
-        ax1.legend(loc="upper left", fontsize=9)
+        ax1.set_title("Dual-Space Joint Hit vs. True Wrong-Model Contamination & Wrong Citation", fontweight="bold")
+        ax1.legend(loc="upper left", fontsize=8.8)
         plt.tight_layout()
         fig.savefig(figs_dir / "fig3_joint_hit_vs_contamination.png", dpi=300)
         fig.savefig(figs_dir / "fig3_joint_hit_vs_contamination.pdf")
         plt.close(fig)
 
-    # Figure 4: Two-Panel Iteration Sensitivity Convergence Curve (T_max = 1, 2, 3, 4)
+    # Figure 4: Two-Panel Iteration Sensitivity Curve (T_max = 1, 2, 3, 4)
     hop_map = {
         "Bi-Bridge-Hops-1": 1,
         "Bi-Bridge-Hops-2": 2,
@@ -571,27 +810,43 @@ def export_publication_tables_and_figures(df_all: pd.DataFrame, out_dir: Path) -
         h_tbl = aggregate_method_table(sub_hops)
         h_tbl["MaxHops"] = h_tbl["Method"].map(hop_map)
         h_tbl = h_tbl.sort_values("MaxHops")
-        fig, axes = plt.subplots(1, 2, figsize=(11.8, 4.5))
-        axes[0].plot(h_tbl["MaxHops"], h_tbl["TEA"], marker="^", linewidth=2.3, color="#2a9d8f", label="Threshold Extraction TEA (%)")
-        axes[0].plot(h_tbl["MaxHops"], h_tbl["CJA"], marker="s", linewidth=2.3, color="#e76f51", label="Compliance Accuracy CJA (%)")
-        axes[0].plot(h_tbl["MaxHops"], h_tbl["AKR"], marker="o", linewidth=2.5, color="#1d3557", label="Atomic Keypoint Recall AKR (%)")
-        axes[0].axvline(3, linestyle=":", color="#d62728", alpha=0.7, label="Optimal Closure ($T_{\\max}=3$)")
+        fig, axes = plt.subplots(1, 2, figsize=(12.2, 4.6))
+        axes[0].plot(
+            h_tbl["MaxHops"], h_tbl["AKR"], marker="o", linewidth=2.5, color="#1d3557", label="Atomic Keypoint Recall AKR (%)"
+        )
+        axes[0].plot(
+            h_tbl["MaxHops"], h_tbl["CPD-F1"], marker="s", linewidth=2.3, color="#2a9d8f", label="Coupled-Param Discovery CPD-F1 (%)"
+        )
+        axes[0].plot(
+            h_tbl["MaxHops"], h_tbl["CJA"], marker="^", linewidth=2.1, linestyle="--", color="#e76f51", label="Stage-I Guardrail CJA (%)"
+        )
+        axes[0].axvline(3, linestyle=":", color="#d62728", alpha=0.75, label="Optimal 3-Hop Closure ($T_{\\max}=3$)")
         axes[0].set_xticks([1, 2, 3, 4])
-        axes[0].set_ylim(58, 90)
+        y0_min = max(0.0, min(float(h_tbl["AKR"].min()), float(h_tbl["CPD-F1"].min()), float(h_tbl["CJA"].min())) - 5.0)
+        y0_max = min(100.0, max(float(h_tbl["AKR"].max()), float(h_tbl["CPD-F1"].max()), float(h_tbl["CJA"].max())) + 5.0)
+        axes[0].set_ylim(y0_min, y0_max)
         axes[0].set_xlabel("Maximum Allowed Alternating Hops ($T_{\\max}$)")
-        axes[0].set_ylabel("Accuracy / Recall (%)")
-        axes[0].set_title("(a) Diagnostic & Threshold Convergence", fontweight="bold")
-        axes[0].legend(fontsize=8.3, loc="center right")
+        axes[0].set_ylabel("Diagnostic & Guardrail Score (%)")
+        axes[0].set_title("(a) Multi-Hop Diagnostic Gain with Guardrail Stability", fontweight="bold")
+        axes[0].legend(fontsize=8.2, loc="lower right")
 
-        axes[1].plot(h_tbl["MaxHops"], h_tbl["Joint-Hit@10"], marker="D", linewidth=2.4, color="#2a9d8f", label="Joint-Bridge-Hit@10 (%) ↑")
-        axes[1].plot(h_tbl["MaxHops"], h_tbl["CMCR↓"], marker="v", linewidth=2.4, color="#d62728", label="Contamination CMCR (%) ↓")
-        axes[1].axvline(3, linestyle=":", color="#d62728", alpha=0.7)
+        axes[1].plot(
+            h_tbl["MaxHops"], h_tbl["Joint-Hit@10"], marker="D", linewidth=2.4, color="#2a9d8f", label="Joint-Bridge-Hit@10 (%) ↑"
+        )
+        axes[1].plot(
+            h_tbl["MaxHops"], h_tbl["Closure@10"], marker="*", markersize=9, linewidth=2.4, color="#1d3557", label="Tier-3 3-Node Closure@10 (%) ↑"
+        )
+        axes[1].plot(
+            h_tbl["MaxHops"], h_tbl["True-SMCR↓"], marker="v", linewidth=2.3, color="#d62728", label="True-SMCR Contamination (%) ↓"
+        )
+        axes[1].axvline(3, linestyle=":", color="#d62728", alpha=0.75)
         axes[1].set_xticks([1, 2, 3, 4])
-        axes[1].set_ylim(8, 40)
+        y1_max = max(float(h_tbl["Joint-Hit@10"].max()), float(h_tbl["Closure@10"].max()), float(h_tbl["True-SMCR↓"].max())) + 6.0
+        axes[1].set_ylim(-1.5, y1_max)
         axes[1].set_xlabel("Maximum Allowed Alternating Hops ($T_{\\max}$)")
         axes[1].set_ylabel("Percentage (%)")
-        axes[1].set_title("(b) Dual-Space Bridging vs. Contamination Suppression", fontweight="bold")
-        axes[1].legend(fontsize=8.5, loc="center right")
+        axes[1].set_title("(b) Closed-Loop Triadic Hit vs. Sibling Contamination", fontweight="bold")
+        axes[1].legend(fontsize=8.3, loc="center right")
 
         plt.tight_layout()
         fig.savefig(figs_dir / "fig4_hop_convergence.png", dpi=300)
@@ -614,7 +869,7 @@ def export_publication_tables_and_figures(df_all: pd.DataFrame, out_dir: Path) -
             "Correct": "Strictly Verified Correct",
             "Cross_Space_Bridge_Break": "Cross-Space Bridge Break",
             "Table_or_Curve_Retrieval_Miss": "Table/Curve Retrieval Miss",
-            "Cross_Model_Contamination": "Cross-Model Contamination",
+            "Cross_Model_Contamination": "True Wrong-Model Contamination",
             "Arithmetic_or_Unit_Threshold_Error": "Threshold/Verdict Error",
             "Reasoning_Synthesis_Incomplete": "Synthesis Incomplete",
         }
@@ -624,10 +879,27 @@ def export_publication_tables_and_figures(df_all: pd.DataFrame, out_dir: Path) -
         y_pos = np.arange(len(err_plot))
         for c_idx, col in enumerate(present_cols):
             vals = err_plot[col].values
-            ax.barh(y_pos, vals, left=left, label=col_labels.get(col, col), color=err_colors[c_idx % len(err_colors)], edgecolor="white", height=0.68)
+            ax.barh(
+                y_pos,
+                vals,
+                left=left,
+                label=col_labels.get(col, col),
+                color=err_colors[c_idx % len(err_colors)],
+                edgecolor="white",
+                height=0.68,
+            )
             for yi, v in enumerate(vals):
                 if v >= 6.5:
-                    ax.text(left[yi] + v / 2, yi, f"{v:.1f}%", ha="center", va="center", fontsize=7.8, color="white" if c_idx in (0, 3, 4) else "#222222", fontweight="bold" if col == "Correct" else "normal")
+                    ax.text(
+                        left[yi] + v / 2,
+                        yi,
+                        f"{v:.1f}%",
+                        ha="center",
+                        va="center",
+                        fontsize=7.8,
+                        color="white" if c_idx in (0, 3, 4) else "#222222",
+                        fontweight="bold" if col == "Correct" else "normal",
+                    )
             left += vals
         ax.set_yticks(y_pos)
         ax.set_yticklabels(err_plot.index)
