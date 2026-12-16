@@ -1,0 +1,1411 @@
+{
+  "doc_id": "en_mech_017",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_Significance_of_Breakdown_Voltages_for_Quality_Assurance_of_BME_Ceramic_Capacitors.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_Significance_of_Breakdown_Voltages_for_Quality_Assurance_of_BME_Ceramic_Capacitors.pdf",
+  "total_pages": 20,
+  "num_parts": 1,
+  "size_bytes": 3996340,
+  "sha256": "5c8fef7520cf1a13a922ae1289b5e74e98acda24fa443940c8879fe026cfe80b",
+  "num_blocks": 171,
+  "num_vlm_transcribed": 8,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors",
+      "content": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors",
+      "content": "Alexander Teverovsky"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors",
+      "content": "AS&D Inc."
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors",
+      "content": "(work performed for GSFC Parts, Packaging, and Assembly Technologies Office, Code 562)"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors",
+      "content": "Alexander.A.Teverovsky@nasa.gov"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors",
+      "content": "Base-Metal-Electrode (BME)"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors",
+      "content": "NASA Electronic Parts and Packaging (NEPP) Program"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 9,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > List of Acronyms and Symbols",
+      "content": "List of Acronyms and Symbols"
+    },
+    {
+      "block_idx": 10,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > List of Acronyms and Symbols",
+      "caption": "",
+      "content": "<table><tr><td>AF</td><td>acceleration factor</td><td> $R_d$ </td><td>resistance associated with defects</td></tr><tr><td>BME</td><td>base metal electrode</td><td> $R_i$ </td><td>intrinsic resistance</td></tr><tr><td>C</td><td>capacitance</td><td>RSH</td><td>resistance to soldering heat</td></tr><tr><td>CVR</td><td>constant voltage ramp</td><td>S&amp;Q</td><td>screening and qualification</td></tr><tr><td>DCL</td><td>direct current leakage</td><td>T</td><td>temperature</td></tr><tr><td>DF</td><td>dissipation factor</td><td>Tc</td><td>Curie temperature</td></tr><tr><td>DWV</td><td>dielectric withstanding voltage</td><td>TS</td><td>thermal shock</td></tr><tr><td>HALT</td><td>highly accelerated life testing</td><td>TSD</td><td>terminal solder dip</td></tr><tr><td>HV</td><td>high voltage</td><td>TTF</td><td>time to failure</td></tr><tr><td>IR</td><td>insulation resistance</td><td>VBR</td><td>breakdown voltage</td></tr><tr><td>LV</td><td>low voltage</td><td> $VBR_{75}$ </td><td>third quartile of VBR distribution</td></tr><tr><td>MF</td><td>mechanical fracture</td><td> $V_o^{++}$ </td><td>charged oxygen vacancy</td></tr><tr><td>MLCC</td><td>multilayer ceramic capacitor</td><td>VR</td><td>rated voltage</td></tr><tr><td>PME</td><td>precious metal electrode</td><td>X-sect</td><td>cross-section</td></tr><tr><td>r</td><td>charge absorption resistance</td><td>PDA</td><td>percent defective allowable</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > List of Acronyms and Symbols",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > List of Acronyms and Symbols",
+      "content": "2"
+    },
+    {
+      "block_idx": 13,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > Outline",
+      "content": "Outline"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > Outline",
+      "content": "What limits application of BME MLCCs in hi-rel electronics?"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > Outline",
+      "content": "Drawbacks of the existing system of quality assurance for MLCCs."
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > Outline",
+      "content": "Factors affecting VBR."
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > Outline",
+      "content": "☐ Distributions of VBR and their use for quality assurance."
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > Outline",
+      "content": "☐ Modeling of life testing."
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > Outline",
+      "content": "☐ Flash testing for screening."
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > Outline",
+      "content": "Recommendations."
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > Outline",
+      "content": "Summary."
+    },
+    {
+      "block_idx": 22,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > Outline",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_017__p00/images/0794fdb17da2d0ea1145d5a338e30fe8cc8f940972c41bdc2291909a99748eb4.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph (scanning electron microscope image) showing a flashover failure on a ceramic capacitor surface, used to illustrate a specific failure mode relevant to quality assurance.\n\n2) Axes & units: Not applicable (image is a 2D micrograph, not a plot). Scale bar indicates 10 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no curves or numerical data points). The image shows a surface with a scale bar of 10 µm. EHT = 3.02 kV, WD = 15 mm, Signal A = SE2, Num = 2.70 KX, Code 562.0, A.T.E.V.\n\n4) Parameter coupling or stress constraints shown: The image shows a flashover path (a conductive track) across the surface of a ceramic capacitor, indicating a breakdown event. This is a failure mode that can be influenced by surface contamination, humidity, voltage stress, and material defects. The presence of this path suggests that the dielectric strength was exceeded, leading to a surface discharge. The EHT (Electron Beam Voltage) and WD (Working Distance) are SEM operating parameters, not stress constraints on the component."
+    },
+    {
+      "block_idx": 23,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > Outline",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_017__p00/images/2710da3bf805c436406c630c948745256848d997820f1108da0c93672fb09407.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing a dielectric breakdown site on a ceramic capacitor.  \n2) Axes & units: Not applicable (micrograph, no axes).  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data).  \n4) Parameter coupling or stress constraints shown: Dielectric failure at a localized defect site, indicating insufficient breakdown voltage margin or material flaw. The crack and melted material suggest high electric field concentration leading to thermal runaway and catastrophic failure."
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > Outline",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "The Significance of Breakdown Voltages for Quality Assurance of Low-Voltage BME Ceramic Capacitors > Outline",
+      "content": "3"
+    },
+    {
+      "block_idx": 26,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 4,
+      "breadcrumb": "What Impedes Application of BME Capacitors in Hi-Rel Systems?",
+      "content": "What Impedes Application of BME Capacitors in Hi-Rel Systems?"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "What Impedes Application of BME Capacitors in Hi-Rel Systems?",
+      "content": "☐ It is assumed that reliability is limited by high concentration of $V_{O}^{++}$ ."
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "What Impedes Application of BME Capacitors in Hi-Rel Systems?",
+      "content": "☐ The wear-out problem has been resolved by using new materials and processes. (Life testing (1000 hr, 2VR, 125 °C) is equivalent to thousands of years at 65 °C and 0.5 VR)."
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "What Impedes Application of BME Capacitors in Hi-Rel Systems?",
+      "content": "☐ Intrinsic wear-out failures caused by $V_{O}^{++}$ do not limit applications."
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "What Impedes Application of BME Capacitors in Hi-Rel Systems?",
+      "content": "□ Failures are caused by defects."
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "What Impedes Application of BME Capacitors in Hi-Rel Systems?",
+      "content": "Factors impeding applications: (1) lead-free termination finishing;"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "What Impedes Application of BME Capacitors in Hi-Rel Systems?",
+      "content": "(2) insufficient data on long-term reliability;"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "What Impedes Application of BME Capacitors in Hi-Rel Systems?",
+      "content": "(3) the presence of defects introduced either during manufacturing or assembly and handling processes."
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "What Impedes Application of BME Capacitors in Hi-Rel Systems?",
+      "content": "How effective the existing S&Q system for revealing defects in MLCCs?"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "What Impedes Application of BME Capacitors in Hi-Rel Systems?",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "What Impedes Application of BME Capacitors in Hi-Rel Systems?",
+      "content": "4"
+    },
+    {
+      "block_idx": 37,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "What is in the Toolbox for S&Q?"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "☐ Specified characteristics: C, DF, and IR."
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "■ DF and IR have only max limit (unknown margin)."
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "C, DF, IR, DWV"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "■ VR is assigned by manufacturers so that the parts meet their performance and reliability requirements."
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "■ DWV test assures that VBR exceeds 2.5VR."
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "☐ Environmental stresses during S&Q testing:"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "■ HT/HV testing (voltage conditioning and life):"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "■ Thermal testing (TS, RSH)."
+    },
+    {
+      "block_idx": 46,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_017__p00/images/776430b65299c1cc4a640ce967badf18cb1bffc948384dd18c0650e286d277ec.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is an ordering code diagram for BME ceramic capacitors, showing the key parameters used to specify the component's electrical characteristics.\n\n2) Axes & units: Not applicable (not a plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The diagram shows three parameter codes:\n- HT/HV: High Temperature / High Voltage rating (e.g., 125°C, 250V).\n- ΔT: Temperature coefficient (e.g., ±100 ppm/°C).\n- RH: Relative Humidity (e.g., 85% RH).\n\n4) Parameter coupling or stress constraints shown: The parameters are independent codes that define the capacitor's operating conditions and performance limits. The combination of these codes specifies the component's reliability under specific environmental stresses (temperature, voltage, humidity)."
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "■ Humidity testing;"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "☐ No measurements are required during the environmental testing, and PDA has no limits."
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "C, DF, IR, DWV"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "Improvements in the S&Q system can be achieved by:"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "√ increasing the level of stress as necessary;"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "√ setting PDA limits;"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "√ monitoring DCL during environmental testing;"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "√ using new, defect-sensitive, characteristics and tests."
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "What is in the Toolbox for S&Q?",
+      "content": "5"
+    },
+    {
+      "block_idx": 57,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of IR Measurements",
+      "content": "The Effectiveness of IR Measurements"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of IR Measurements",
+      "content": "IR is presented by three resistors connected in parallel: absorption (r), intrinsic ( $R_{i}$ ), and defects ( $R_{d}$ ). Limits for military MLCCs: $IR > 10^{11} \\Omega$ or $10^{3} M\\Omega - \\mu F$ at +25°C ( $\\times 0.1$ at +125°C). $IR^{-1} = [r(t, C)]^{-1} + [R_{i}(T, V)]^{-1} + R_{d}^{-1}$"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of IR Measurements",
+      "content": "√ High absorption currents at RT, and large intrinsic leakage currents at HT mask the presence of defects.\n√ The probability of revealing a defect decreases for capacitors with larger C and smaller VR."
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of IR Measurements",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of IR Measurements",
+      "content": "6"
+    },
+    {
+      "block_idx": 62,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of DWV Testing",
+      "content": "The Effectiveness of DWV Testing"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of DWV Testing",
+      "content": "27 lots of low-voltage MLCCs were tested in virgin condition, after mechanical fracture (MF) at the corner, after cross-sectioning (X-sect), and after thermal shock (TS)."
+    },
+    {
+      "block_idx": 64,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of DWV Testing",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_017__p00/images/cacf69630b80ad5886d921e3f159942a4a7f98aee5663273426c6df3fa8f43cb.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph (SEM image) showing the internal dielectric breakdown path in a BME ceramic capacitor, illustrating the physical manifestation of a dielectric failure event.\n\n2) Axes & units: The image is a 2D grayscale micrograph with a scale bar indicating 200 µm. No explicit x- and y-axes with units are labeled, but the scale bar provides spatial reference.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The image includes instrument settings: EHT = 3.02 kV, WD = 12 mm, Signal A = SE2. The scale bar indicates 200 µm. The image shows a crack or breakdown path traversing the dielectric material, but no quantitative measurements of the crack's dimensions, depth, or electrical parameters are provided.\n\n4) Parameter coupling or stress constraints shown: The image demonstrates the consequence of dielectric breakdown, which is a failure mode related to the applied voltage exceeding the material's dielectric strength. The EHT (accelerating voltage) of 3.02 kV is the electron beam energy used in the SEM, not the applied voltage during capacitor operation. The WD (working distance) of 12 mm is a microscope setting. The failure path shown is a result of electrical overstress, but no direct coupling to operational parameters like voltage, temperature, or frequency is quantified."
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of DWV Testing",
+      "content": "√ The probability of failure during DWV testing for capacitors even with rough mechanical fractures was low."
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of DWV Testing",
+      "content": "The existing screening techniques (C, DF, IR, and DWV) are capable to determine only gross defects in the parts."
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of DWV Testing",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of DWV Testing",
+      "content": "7"
+    },
+    {
+      "block_idx": 69,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of VBR Measurements",
+      "content": "The Effectiveness of VBR Measurements"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of VBR Measurements",
+      "content": "☐ Local defects do not change C, DF and IR, but affect VBR."
+    },
+    {
+      "block_idx": 71,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of VBR Measurements",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_017__p00/images/b6f7f72cf7129b6f8f9ea0a4b78014e37cc93abfaa21adb45973c2530a5c75f1.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram illustrating the intrinsic breakdown voltage (VBRᵢ) of a BME ceramic capacitor, used to explain the significance of VBR measurements for quality assurance. It contrasts the intrinsic breakdown with the measured breakdown voltage (VBR_d) and shows a micrograph of actual capacitor die.\n\n2) Axes & units: Not applicable (no graph).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The key relationship shown is VBRᵢ < VBR_d, indicating that the intrinsic breakdown voltage is less than the measured breakdown voltage. The diagram includes a red lightning bolt symbol labeled \"VBR intrinsic\" to represent the intrinsic breakdown event.\n\n4) Parameter coupling or stress constraints shown: The diagram shows that the intrinsic breakdown voltage (VBRᵢ) is a fundamental property of the dielectric material, while the measured breakdown voltage (VBR_d) is the actual voltage at which the capacitor fails under test conditions. The inequality VBRᵢ < VBR_d implies that the measured breakdown is influenced by factors beyond the intrinsic material properties, such as defects or manufacturing variations. The micrograph shows three capacitor die, likely representing different samples or conditions."
+    },
+    {
+      "block_idx": 72,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of VBR Measurements",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_017__p00/images/ac38112bda1589fcc2ee1c63d3f25cad6f6705db2d1b59b445e61983ad03c3e3.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Schematic cross-section of a ceramic capacitor illustrating the physical locations of intrinsic and defect-related voltage breakdown (VBR) events within the dielectric layer.\n\n2) Axes & units: Not applicable (no axes or units).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).\n\n4) Parameter coupling or stress constraints shown: The diagram shows two distinct failure mechanisms: \"VBR intrinsic\" (a general breakdown within the bulk dielectric) and \"VBR defect\" (a breakdown localized at a defect site, such as a void or impurity). The presence of a defect is shown to create a localized weak point where breakdown occurs at a lower voltage than in the intrinsic material. The top and bottom electrodes are shown with terminals, indicating the voltage is applied across the dielectric. The defect is depicted as a void or irregularity in the dielectric, which acts as a stress concentrator."
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of VBR Measurements",
+      "content": "If a capacitor passed DWV testing, should we care about VBR? (Designers' and QA approaches)"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of VBR Measurements",
+      "content": "√ High values of VBR (similar to IR) provide assurance that the parts have no gross defects that might cause failures."
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of VBR Measurements",
+      "content": "√ Contrary to IR, VBR can be measured accurately."
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of VBR Measurements",
+      "content": "√ The consistency of the distributions indicates stability of the manufacturing process and quality of the product."
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of VBR Measurements",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "What is in the Toolbox for S&Q? > The Effectiveness of VBR Measurements",
+      "content": "8"
+    },
+    {
+      "block_idx": 79,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Constant Voltage Ramp Technique",
+      "content": "Constant Voltage Ramp Technique"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Constant Voltage Ramp Technique",
+      "content": "Factors affecting VBR:"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Constant Voltage Ramp Technique",
+      "content": "\\- Ramp rate."
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Constant Voltage Ramp Technique",
+      "content": "■ Maximum current."
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Constant Voltage Ramp Technique",
+      "content": "Medium."
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Constant Voltage Ramp Technique",
+      "content": "√ No significant variations in VBR at ramp rates from 25 V/s to 100 V/s."
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Constant Voltage Ramp Technique",
+      "content": "√ Current limit in the range from 1 mA to 10 mA will not result in substantial variations of VBR."
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Constant Voltage Ramp Technique",
+      "content": "√ CVR failures are due to thermal breakdown."
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Constant Voltage Ramp Technique",
+      "content": "√ Testing in oil increases VBR by 10% to 50%."
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Constant Voltage Ramp Technique",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Constant Voltage Ramp Technique",
+      "content": "9"
+    },
+    {
+      "block_idx": 90,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Distributions of VBR",
+      "content": "Distributions of VBR"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Distributions of VBR",
+      "content": "☐ In most cases distributions of VBR for BME capacitors are bimodal."
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Distributions of VBR",
+      "content": "☐ The HV mode has tight distributions (STD/Mean \\~4%) indicating intrinsic breakdown."
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Distributions of VBR",
+      "content": "☐ The presence of LV subgroup is due to defects."
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Distributions of VBR",
+      "content": "√ The point of interception indicates proportion of defects in the lot.\n√ The spread of VBR towards low voltages indicates the significance of these defects."
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Distributions of VBR",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Distributions of VBR",
+      "content": "10"
+    },
+    {
+      "block_idx": 97,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Distributions of VBR, Cont'd",
+      "content": "Distributions of VBR, Cont'd"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Distributions of VBR, Cont'd",
+      "content": "Comparison of distributions for the same type of BME capacitors."
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Distributions of VBR, Cont'd",
+      "content": "√ Analysis of distributions allows for assessment of the quality of capacitors and revealing improvements."
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Distributions of VBR, Cont'd",
+      "content": "√ Automotive industry and general purpose parts might be from the same population and have similar defects."
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Distributions of VBR, Cont'd",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Distributions of VBR, Cont'd",
+      "content": "11"
+    },
+    {
+      "block_idx": 103,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Analysis of VBR Distributions for QA",
+      "content": "Analysis of VBR Distributions for QA"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Analysis of VBR Distributions for QA",
+      "content": "☐ Out of 27 types of BME capacitors 67% had bimodal distributions."
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Analysis of VBR Distributions for QA",
+      "content": "☐ The proportion of capacitors with defects was from 2.6% to 80%."
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Analysis of VBR Distributions for QA",
+      "content": "☐ The significance of the defects (the ratio of $VBR_{min}$ and $VBR_{75}$ ) varied from 0.3 to 0.95."
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Analysis of VBR Distributions for QA",
+      "content": "☐ Assuming that acceptable defects would reduce breakdown voltage less than 2 times, 5 out of 27 lots should be rejected."
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Analysis of VBR Distributions for QA",
+      "content": "√ Analysis of distributions of VBR allows for the assessment of the quality of the lot."
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Analysis of VBR Distributions for QA",
+      "content": "√ The lot is acceptable for space applications if $VBR/VBR_{75} > 0.5$ ."
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Analysis of VBR Distributions for QA",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Analysis of VBR Distributions for QA",
+      "content": "12"
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Rated and Breakdown Voltages",
+      "content": "Rated and Breakdown Voltages"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Rated and Breakdown Voltages",
+      "content": "☐ VBR exceeds VR more than 15 times."
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Rated and Breakdown Voltages",
+      "content": "☐ Breakdown voltages on average increased with the rated voltage."
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Rated and Breakdown Voltages",
+      "content": "☐ The spread of the data was large: at VR = 50 V, VBR varied from 17VR to 45VR."
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Rated and Breakdown Voltages",
+      "content": "√ Breakdown voltage is not a limiting factor in assigning VR to low-voltage capacitors."
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Rated and Breakdown Voltages",
+      "content": "√ In class II dielectrics VR is limited by the non-linearity of polarization that results in decrease of capacitance with voltage."
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Rated and Breakdown Voltages",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Rated and Breakdown Voltages",
+      "content": "13"
+    },
+    {
+      "block_idx": 120,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Soldering Stresses",
+      "content": "Effect of Soldering Stresses"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Soldering Stresses",
+      "content": "☐ 3 cycles of TSD testing at $T_{solder} = 350^{\\circ}C$ ."
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Soldering Stresses",
+      "content": "☐ Case size 1825, 0.47 $\\mu$ F, 50 V capacitors were tested after manual soldering with a soldering iron set to 350 °C."
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Soldering Stresses",
+      "content": "√ Stresses related to manual soldering can degrade VBR."
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Soldering Stresses",
+      "content": "√ VBR should be used to assess the possibility of manual soldering."
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Soldering Stresses",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Soldering Stresses",
+      "content": "14"
+    },
+    {
+      "block_idx": 127,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Simulation of Life Testing (2VR, 125°C)",
+      "content": "Simulation of Life Testing (2VR, 125°C)"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Simulation of Life Testing (2VR, 125°C)",
+      "content": "Assumptions: intrinsic degradation for a defect-free part results in failures at TTF $_0$ and the voltage AF follows Prokopowicz-Vaskas equation with $n \\sim 3$ for PME and $n$ from 4 to 9 for BME capacitors."
+    },
+    {
+      "block_idx": 129,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Simulation of Life Testing (2VR, 125°C)",
+      "caption": "",
+      "footnote": "TTFs were calculated based on VBR assuming for PME $TTF_{0}=50$ khr, and for BME $TTF_{0}=10$ khr.",
+      "img_rel_path": "parts/en_mech_017__p00/images/63ff595174fd15287cbc9dc01905525829909a9e19787c13f611a2f4870cac2c.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic illustrating the physics of dielectric breakdown in BME ceramic capacitors, specifically showing the relationship between the time-to-failure (TTF) and the voltage breakdown ratio (VBR). It is used to explain the degradation mechanism under electrical stress.\n\n2) Axes & units: Not applicable. The figure is a conceptual diagram, not a plot with axes.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The key formula is:\n   TTF = TTF₀ × (VBR_d / VBR_i)ⁿ\n   Where:\n   - TTF is the time-to-failure.\n   - TTF₀ is the time-to-failure at the intrinsic breakdown voltage.\n   - VBR_d is the defect breakdown voltage.\n   - VBR_i is the intrinsic breakdown voltage.\n   - n is an exponent representing the stress sensitivity.\n\n4) Parameter coupling or stress constraints shown: The diagram shows that the time-to-failure is exponentially dependent on the ratio of the defect breakdown voltage to the intrinsic breakdown voltage. The stress is electrical, and the failure mechanism is related to the presence of defects in the dielectric material. The left side shows intrinsic and defect breakdown, while the right side shows the accumulation of charge carriers (q⁺) under an applied electric field, leading to breakdown. The voltage stress is applied across the capacitor, and the failure is due to the degradation of the dielectric material."
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Simulation of Life Testing (2VR, 125°C)",
+      "content": "√ Similar defects are more likely to cause life test failures in BME compared to PME capacitors."
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Simulation of Life Testing (2VR, 125°C)",
+      "content": "√ The greater the voltage acceleration constant n and the lower $VBR/VBR_{75}$ , the more probable infant mortality failures are."
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Simulation of Life Testing (2VR, 125°C)",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Simulation of Life Testing (2VR, 125°C)",
+      "content": "15"
+    },
+    {
+      "block_idx": 134,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Defects in MLCCs on Reliability",
+      "content": "Effect of Defects in MLCCs on Reliability"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Defects in MLCCs on Reliability",
+      "content": "BME and PME MLCCs with introduced defects were stressed by HALT."
+    },
+    {
+      "block_idx": 136,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Defects in MLCCs on Reliability",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_017__p00/images/12f347105d689494771fb204c48746cb1c13f57aa535ec945ec6d35215d90ee5.jpg",
+      "content": "",
+      "vlm_transcription": "The image is a micrograph showing defects in a multilayer ceramic capacitor (MLCC). It is not a company logo or decorative graphic.\n\n1) **Figure type & purpose**: Failure physics micrograph showing internal defects (likely voids or cracks) in a ceramic capacitor, illustrating a potential failure mechanism that impacts reliability.\n\n2) **Axes & units**: Not applicable (no axes or units; it is a 2D cross-sectional image).\n\n3) **Exact inflection points, numerical limits, slopes, tolerances, or formulas**: Not applicable (no quantitative data or curves).\n\n4) **Parameter coupling or stress constraints shown**: The image shows physical defects (voids or cracks) in the dielectric layer, which can lead to reduced breakdown voltage and increased risk of electrical failure under operating stress. These defects are critical reliability concerns in MLCCs, especially under high voltage or thermal cycling conditions."
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Defects in MLCCs on Reliability",
+      "content": "√ Defects resulting in DCL degradation of BME capacitors might not affect PME capacitors."
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Defects in MLCCs on Reliability",
+      "content": "√ VBR for BME capacitors degrades after HALT."
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Defects in MLCCs on Reliability",
+      "content": "√ The effect is more significant for the LV subgroup of MLCCs."
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Defects in MLCCs on Reliability",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Effect of Defects in MLCCs on Reliability",
+      "content": "16"
+    },
+    {
+      "block_idx": 142,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Flash Testing",
+      "content": "Flash Testing"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Flash Testing",
+      "content": "☐ DWV testing can reveal only gross defects in low-voltage BME capacitors."
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Flash Testing",
+      "content": "□ Testing at higher voltages would be more effective."
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Flash Testing",
+      "content": "☐ Time of exposure to HV should be reduced."
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Flash Testing",
+      "content": "☐ The third quartile is close to the mean value of VBR for the HV subgroup of capacitors."
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Flash Testing",
+      "content": "√ Flash testing should be carried out at the same conditions as VBR measurements, except for it does not require oil as the medium and maximum applied voltage is limited to $0.5 \\times VBR_{75}$ \\_air."
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Flash Testing",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Flash Testing",
+      "content": "17"
+    },
+    {
+      "block_idx": 150,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Can Exposure to HV Cause Damage?",
+      "content": "Can Exposure to HV Cause Damage?"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Can Exposure to HV Cause Damage?",
+      "content": "Different types of BME MLCCs were characterized before and after stressing with 1 to 5 sec pulses at V \\~ 0.7VBR"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Can Exposure to HV Cause Damage?",
+      "content": "√ No effect on leakage current and VBR."
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Can Exposure to HV Cause Damage?",
+      "content": "√ Remnant polarization can decrease C; however, this effect decreases with time of storage and disappears after annealing at T > Tc (\\~ 120 °C)."
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Can Exposure to HV Cause Damage?",
+      "content": "No risks associated with HV exposure."
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Can Exposure to HV Cause Damage?",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Can Exposure to HV Cause Damage?",
+      "content": "18"
+    },
+    {
+      "block_idx": 157,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Recommendations",
+      "content": "Recommendations"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Recommendations",
+      "content": "☐ A lot should be characterized by a distribution of VBR based on 50 samples tested in oil (and in air for gr. C qualification testing) at maximum current of 10 mA and voltage ramp of 25 V/sec for C ≥ 1 μF and 100 V/sec for C < 1 μF. The values of VBR $_{75}$ —oil, VBR $_{75}$ —air, and VBR $_{min}$ allow for the assessment of the consistency in quality, as a baseline to determine conditions for the flash testing, and to evaluate results of the RSH test."
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Recommendations",
+      "content": "☐ Lots with $VBR_{min}<0.5\\times VBR_{75}$ oil have a higher risk of failures and should not be accepted for space applications."
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Recommendations",
+      "content": "☐ Flash testing should be used as a screening procedure at the same conditions as VBR measurements, except for it does not require oil as the medium and maximum applied voltage is limited to $0.5 \\times VBR_{75}$ air."
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Recommendations",
+      "content": "☐ VBR measurements should be used as a lot acceptance procedure after RSH testing using 30 samples minimum. The acceptance criterion: $VBR_{min} > 0.5 \\times VBR_{75}$ —oil or $VBR_{min} > 0.5 \\times VBR_{75}$ —air for the parts soldered onto a test board."
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Recommendations",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Recommendations",
+      "content": "19"
+    },
+    {
+      "block_idx": 164,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Summary",
+      "content": "Summary"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Summary",
+      "content": "☐ Reliability of BME MLCCs is limited by defects."
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Summary",
+      "content": "☐ The existing S&Q system can reveal only gross defects."
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Summary",
+      "content": "Analysis of VBR distributions allows for estimation of the proportion and severity of the defects."
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Summary",
+      "content": "☐ Recommendations for using VBR measurements for S&Q are suggested."
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Summary",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally presented by Alexander Teverovsky at the Capacitors and Resistors Technology Symposium (CARTS) conference, Santa Clara, California, April 1-3, 2014."
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "What is in the Toolbox for S&Q? > Summary",
+      "content": "20"
+    }
+  ]
+}

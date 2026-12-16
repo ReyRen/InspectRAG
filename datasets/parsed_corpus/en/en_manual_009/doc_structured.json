@@ -1,0 +1,2449 @@
+{
+  "doc_id": "en_manual_009",
+  "lang": "en",
+  "space": "normative_datasheet",
+  "subdir": "datasheets",
+  "filename": "Vishay_CWR11_MIL-PRF-55365_Solid_Tantalum_Chip_Datasheet.pdf",
+  "rel_path": "datasets/english_open/datasheets/Vishay_CWR11_MIL-PRF-55365_Solid_Tantalum_Chip_Datasheet.pdf",
+  "total_pages": 17,
+  "num_parts": 1,
+  "size_bytes": 458064,
+  "sha256": "3097c8860a1214284b59bccf521460f23a807e28cb496636a62769ec60f771aa",
+  "num_blocks": 293,
+  "num_vlm_transcribed": 8,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified",
+      "content": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified"
+    },
+    {
+      "block_idx": 1,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_009__p00/images/6595e4097f57e6709d31edff93b0ccf674fee7b03441511eb6692ffb98e34a3f.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of Vishay TANTAMOUNT™ solid tantalum surface mount chip capacitors, showing the physical packaging and marking scheme for different case sizes.\n\n2) Axes & units: Not applicable (no axes). Dimensions are in millimeters (mm) as per standard component drawings.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- The image shows four different case sizes: 106, 685, 225, and 104J.\n- The numbers represent the case size code (e.g., 106 = 1.0 mm x 0.6 mm, 685 = 0.6 mm x 0.8 mm, 225 = 0.22 mm x 0.5 mm, 104J = 1.0 mm x 0.4 mm).\n- The \"J\" marking indicates the polarity (positive terminal).\n- The \"2\" in a circle indicates the voltage rating (e.g., 25V, 20V, 15V, 10V).\n- The \"25\", \"20\", \"15\", \"10\" are the voltage ratings in volts.\n- The \"106\", \"685\", \"225\", \"104J\" are the case size codes.\n\n4) Parameter coupling or stress constraints shown:\n- The case size codes (106, 685, 225, 104J) are coupled with the voltage rating (25V, 20V, 15V, 10V) and the polarity marking (J).\n- The physical size of the capacitor is directly related to its voltage rating and capacitance value.\n- The marking scheme (e.g., 106 25) indicates the case size and voltage rating, which are critical for proper circuit design and component selection."
+    },
+    {
+      "block_idx": 2,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > PERFORMANCE / ELECTRICAL CHARACTERISTICS",
+      "content": "PERFORMANCE / ELECTRICAL CHARACTERISTICS"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > PERFORMANCE / ELECTRICAL CHARACTERISTICS",
+      "content": "www.vishay.com/doc?40211"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > PERFORMANCE / ELECTRICAL CHARACTERISTICS",
+      "content": "Operating Temperature: -55 °C to +125 °C"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > PERFORMANCE / ELECTRICAL CHARACTERISTICS",
+      "content": "(above 85 °C, voltage derating is required)"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > PERFORMANCE / ELECTRICAL CHARACTERISTICS",
+      "content": "Capacitance Range: 0.10 μF to 100 μF"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > PERFORMANCE / ELECTRICAL CHARACTERISTICS",
+      "content": "Capacitance Tolerance: ± 5 %, ± 10 %, ± 20 %"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > PERFORMANCE / ELECTRICAL CHARACTERISTICS",
+      "content": "Voltage Rating: 4 V $_{DC}$ to 50 V $_{DC}$"
+    },
+    {
+      "block_idx": 9,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > FEATURES",
+      "content": "FEATURES"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > FEATURES",
+      "content": "• Weibull failure rate codes B, C, D, and T"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > FEATURES",
+      "content": "\\- Surge current options A, B, and C"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > FEATURES",
+      "content": "\\- Termination: $H =$ solder plated, $K =$ solder fused"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > FEATURES",
+      "content": "\\- Molded case available in four case codes"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > FEATURES",
+      "content": "\\- Compatible with “high volume” automatic pick and place equipment"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > FEATURES",
+      "content": "\\- Moisture sensitivity level 1"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > FEATURES",
+      "content": "\\- The molding compound has been selected to meet the requirements of UL 94 V-0 and outgassing requirements of ASTM E-595"
+    },
+    {
+      "block_idx": 17,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > APPLICATIONS",
+      "content": "APPLICATIONS"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > APPLICATIONS",
+      "content": "\\- Military / aerospace"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > APPLICATIONS",
+      "content": "\\- General purpose"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > APPLICATIONS",
+      "content": "\\- High reliability"
+    },
+    {
+      "block_idx": 21,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > APPLICATIONS",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"8\">ORDERING INFORMATION</td></tr><tr><td>CWR11 TYPE</td><td>D VOLTAGE</td><td>H TERMINATION FINISH</td><td>155 CAPACITANCE</td><td>K CAPACITANCE TOLERANCE</td><td>B FAILURE RATE %/1000 h</td><td>A SURGE CURRENT (OPTIONAL)</td><td>/HR PACKAGING OPTION</td></tr><tr><td></td><td>C = 4 V D = 6 V F = 10 V H = 15 V J = 20 V K = 25 V M = 35 V N = 50 V</td><td>H = solder plated K = solder fused</td><td>This is expressed in picofarads. The first two digits are the significant figures. The third is the number of zeros to follow.</td><td>J = ± 5 % K = ± 10 % M = ± 20 %</td><td>M = 1.0 P = 0.1 R = 0.01 S = 0.001 B = 0.1 C = 0.01 D = 0.001 T = 0.01 (1)</td><td>Blank = no surge A = 10 cycles at +25 °C B = 10 cycles at -55 °C / +85 °C C = 10 cycles at -55 °C / +85 °C (before Weibull grading)</td><td>Blank = full reel /PR = 100 pcs reel /HR = half reel /PT = bulk, plastic tray /FA = waffle pack</td></tr></table>",
+      "footnote": "Note (1) T level requires surge current option \"C\". Capacitors are recommended for \"space applications\". Shipped in tape and reel or waffle packaging only",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 22,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "DIMENSIONS in inches [millimeters]"
+    },
+    {
+      "block_idx": 23,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_009__p00/images/49fbce4b686bcd18d1fcc256b49923c46738ff956578a0c30afc8a8fab7a0e78.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a surface mount tantalum chip capacitor, showing critical physical dimensions for the molded case.\n\n2) Axes & units: The drawing is a 2D schematic with no axes. Dimensions are labeled in inches [millimeters]. The length (L) and height (T_H MIN.) are shown with arrows indicating the measurement direction.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas: \n- L: Length of the capacitor (no specific value given, only the symbol).\n- T_H MIN.: Minimum height of the capacitor (no specific value given, only the symbol).\n- Glue Pad: Indicates the location of the adhesive pad on the bottom of the component.\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the minimum height (T_H MIN.) which is a critical mechanical dimension for ensuring proper mounting and thermal performance. The glue pad location is indicated, which is essential for adhesion and thermal management. There are no explicit stress constraints or coupling shown beyond the physical dimensions."
+    },
+    {
+      "block_idx": 24,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_009__p00/images/14facfc980b70ffc0cfa16b40c7ea7aa413c2b270fef7fe2cce4a4480b7323c6.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a molded case solid tantalum surface mount chip capacitor, showing the physical outline and height (H) of the component.\n\n2) Axes & units: The vertical dimension is labeled 'H' with arrows indicating the height of the component. The units are specified in the caption as inches [millimeters].\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The drawing shows the height dimension 'H' but does not provide a numerical value or tolerance. The shape is a rectangular block with a slightly tapered top, but no specific dimensions or tolerances are given in the image.\n\n4) Parameter coupling or stress constraints shown: No parameter coupling or stress constraints are shown in the image. The drawing is purely a geometric representation of the component's physical dimensions."
+    },
+    {
+      "block_idx": 25,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "caption": "",
+      "content": "<table><tr><td>CASE CODE</td><td>EIA SIZE</td><td>L</td><td>W</td><td>H</td><td>P</td><td> $T_W$ </td><td> $T_H$  MIN.</td></tr><tr><td>A</td><td>3216-18</td><td>0.126 ± 0.008[3.2 ± 0.20]</td><td>0.063 ± 0.008[1.6 ± 0.20]</td><td>0.063 ± 0.008[1.6 ± 0.20]</td><td>0.031 ± 0.012[0.80 ± 0.30]</td><td>0.047 ± 0.004[1.2 ± 0.10]</td><td>0.028[0.70]</td></tr><tr><td>B</td><td>3528-21</td><td>0.138 ± 0.008[3.5 ± 0.20]</td><td>0.110 ± 0.008[2.8 ± 0.20]</td><td>0.075 ± 0.008[1.9 ± 0.20]</td><td>0.031 ± 0.012[0.80 ± 0.30]</td><td>0.087 ± 0.004[2.2 ± 0.10]</td><td>0.028[0.70]</td></tr><tr><td>C</td><td>6032-28</td><td>0.236 ± 0.012[6.0 ± 0.30]</td><td>0.126 ± 0.012[3.2 ± 0.30]</td><td>0.098 ± 0.012[2.5 ± 0.30]</td><td>0.051 ± 0.012[1.3 ± 0.30]</td><td>0.087 ± 0.004[2.2 ± 0.10]</td><td>0.039[1.0]</td></tr><tr><td>D</td><td>7343-31</td><td>0.287 ± 0.012[7.3 ± 0.30]</td><td>0.170 ± 0.012[4.3 ± 0.30]</td><td>0.110 ± 0.012[2.8 ± 0.30]</td><td>0.051 ± 0.012[1.3 ± 0.30]</td><td>0.095 ± 0.004[2.4 ± 0.10]</td><td>0.039[1.0]</td></tr></table>",
+      "footnote": "Note - Glue pad (non-conductive, part of molded case) is dedicated for glue attachment (as user option)",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "CWR11"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Revision: 22-Nov-2021"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "1"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Document Number: 40011"
+    },
+    {
+      "block_idx": 34,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "caption": "B, C, D Cases",
+      "content": "<table><tr><td colspan=\"9\">RATINGS AND CASE CODES</td></tr><tr><td>μF</td><td>4 V</td><td>6 V</td><td>10 V</td><td>15 V</td><td>20 V</td><td>25 V</td><td>35 V</td><td>50 V</td></tr><tr><td>0.10</td><td></td><td></td><td></td><td></td><td></td><td></td><td>A</td><td>A</td></tr><tr><td>0.15</td><td></td><td></td><td></td><td></td><td></td><td></td><td>A</td><td>B</td></tr><tr><td>0.22</td><td></td><td></td><td></td><td></td><td></td><td></td><td>A</td><td>B</td></tr><tr><td>0.33</td><td></td><td></td><td></td><td></td><td></td><td>A</td><td>A</td><td>B</td></tr><tr><td>0.47</td><td></td><td></td><td></td><td></td><td>A</td><td>A</td><td>B</td><td>C</td></tr><tr><td>0.68</td><td></td><td></td><td></td><td>A</td><td>A</td><td>B</td><td>B</td><td>C</td></tr><tr><td>1.0</td><td></td><td></td><td>A</td><td>A</td><td>A</td><td>B</td><td>B</td><td>C</td></tr><tr><td>1.5</td><td></td><td>A</td><td>A</td><td>A</td><td>B</td><td>B</td><td>C</td><td>D</td></tr><tr><td>2.2</td><td>A</td><td>A</td><td>A</td><td>B</td><td>B</td><td>C</td><td>C</td><td>D</td></tr><tr><td>3.3</td><td></td><td>A</td><td>B</td><td>B</td><td>B</td><td>C</td><td>C</td><td>D</td></tr><tr><td>4.7</td><td>A</td><td>B</td><td>B</td><td>B</td><td>C</td><td>C</td><td>D</td><td>D</td></tr><tr><td>6.8</td><td>B</td><td>B</td><td>B</td><td></td><td>C</td><td>D</td><td>D</td><td></td></tr><tr><td>10</td><td>B</td><td>B</td><td></td><td>C</td><td></td><td>D</td><td></td><td></td></tr><tr><td>15</td><td>B</td><td>C</td><td>C</td><td></td><td>D</td><td>D</td><td></td><td></td></tr><tr><td>22</td><td></td><td>C</td><td></td><td>D</td><td>D</td><td></td><td></td><td></td></tr><tr><td>33</td><td>C</td><td></td><td>D</td><td>D</td><td></td><td></td><td></td><td></td></tr><tr><td>47</td><td></td><td>D</td><td>D</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>68</td><td>D</td><td>D</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>100</td><td>D</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 35,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_009__p00/images/792a7c633456edecc7f3dbdc97ee0cc1fa3a5b96e22c542bf1df99bb60eecb8d.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a surface-mount tantalum capacitor, showing key markings and physical features for identification and orientation.\n\n2) Axes & units: Not applicable (no axes). Dimensions are in inches [millimeters], as per the datasheet context.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:  \n- Polarity band indicates the positive terminal.  \n- \"JAN\" brand marking identifies the component as military-qualified.  \n- \"105\" is the voltage rating (10.5 V).  \n- \"35\" is the capacitance value (35 µF).  \n- \"②\" is the Vishay marking, a manufacturer-specific identifier.  \n- The \"J\" in the circle is a brand or series identifier.\n\n4) Parameter coupling or stress constraints shown:  \n- Polarity band and voltage marking indicate the component must be installed with correct polarity to avoid failure.  \n- The voltage rating (105) and capacitance (35) define the electrical operating limits.  \n- The Vishay marking (②) and JAN brand indicate compliance with military specifications, implying reliability and stress tolerance standards."
+    },
+    {
+      "block_idx": 36,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"10\">STANDARD RATINGS</td></tr><tr><td rowspan=\"2\">CAPACITANCE (μF)</td><td rowspan=\"2\">CASE CODE</td><td rowspan=\"2\">PART NUMBER</td><td colspan=\"3\">MAX. DC LEAKAGE (μA) AT</td><td colspan=\"3\">MAX. DF 120 Hz (%) AT</td><td rowspan=\"2\">MAX. ESR AT +25 °C 100 kHz (Ω)</td></tr><tr><td>+25 °C</td><td>+85 °C</td><td>+125 °C</td><td>+25 °C</td><td>+85 °C +125 °C</td><td>-55 °C</td></tr><tr><td colspan=\"10\">4 VDC AT +85 °C; 2.7 VDC AT +125 °C</td></tr><tr><td>2.2</td><td>A</td><td>CWR11C(1)225(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>9</td><td>9</td><td>8.0</td></tr><tr><td>4.7</td><td>A</td><td>CWR11C(1)475(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>9</td><td>9</td><td>8.0</td></tr><tr><td>6.8</td><td>B</td><td>CWR11C(1)685(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>9</td><td>9</td><td>5.5</td></tr><tr><td>10</td><td>B</td><td>CWR11C(1)106(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>9</td><td>9</td><td>4.0</td></tr><tr><td>15</td><td>B</td><td>CWR11C(1)156(2)(3)(4)(5)</td><td>0.6</td><td>6.0</td><td>7.2</td><td>6</td><td>9</td><td>9</td><td>3.5</td></tr><tr><td>33</td><td>C</td><td>CWR11C(1)336(2)(3)(4)(5)</td><td>1.3</td><td>13.0</td><td>15.6</td><td>6</td><td>9</td><td>9</td><td>2.2</td></tr><tr><td>68</td><td>D</td><td>CWR11C(1)686(2)(3)(4)(5)</td><td>2.7</td><td>27.0</td><td>32.4</td><td>6</td><td>9</td><td>9</td><td>1.1</td></tr><tr><td>100</td><td>D</td><td>CWR11C(1)107(2)(3)(4)(5)</td><td>4.0</td><td>40.0</td><td>48.0</td><td>8</td><td>12</td><td>12</td><td>0.9</td></tr></table>",
+      "footnote": "Note • Part number definitions: (1) Termination: H, K (2) Capacitance tolerance: J, K, M (3) Failure rate: B, C, D, M, P, R, S, T Exponential failure rate levels M, P, R, and S are inactive for new design per MIL-PRF-55365 Capacitors qualified to Weibull failure rate levels are substitutable for exponential failure rate levels (4) Surge current (optional): A, B, C (5) Packaging: blank, /HR, /PR, /PT, /FA",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "CWR11"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Revision: 22-Nov-2021"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "2"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Document Number: 40011"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "(3) Failure rate: B, C, D, M, P, R, S, T Exponential failure rate levels M, P, R, and S are inactive for new design per MIL-PRF-55365 Capacitors qualified to Weibull failure rate levels are substitutable for exponential failure rate levels"
+    },
+    {
+      "block_idx": 47,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "caption": "[Continued Table] Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "<table><tr><td colspan=\"10\">STANDARD RATINGS</td></tr><tr><td colspan=\"10\">STANDARD RATINGS</td></tr><tr><td rowspan=\"2\">CAPACITANCE(μF)</td><td rowspan=\"2\">CASECODE</td><td rowspan=\"2\">PART NUMBER</td><td colspan=\"3\">MAX. DC LEAKAGE (μA) AT</td><td colspan=\"3\">MAX. DF 120 Hz (%) AT</td><td rowspan=\"2\">MAX. ESRAT +25 °C100 kHz (Ω)</td></tr><tr><td>+25 °C</td><td>+85 °C</td><td>+125 °C</td><td>+25 °C</td><td>+85 °C+125 °C</td><td>-55 °C</td></tr><tr><td colspan=\"10\">6 VDC AT +85 °C; 4 VDC AT +125 °C</td></tr><tr><td>1.5</td><td>A</td><td>CWR11D(1)155(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>9</td><td>9</td><td>8.0</td></tr><tr><td>2.2</td><td>A</td><td>CWR11D(1)225(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>6</td><td>9</td><td>8.0</td></tr><tr><td>3.3</td><td>A</td><td>CWR11D(1)335(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>9</td><td>9</td><td>8.0</td></tr><tr><td>4.7</td><td>B</td><td>CWR11D(1)475(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>9</td><td>9</td><td>5.5</td></tr><tr><td>6.8</td><td>B</td><td>CWR11D(1)685(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>6</td><td>9</td><td>4.5</td></tr><tr><td>10</td><td>B</td><td>CWR11D(1)106(2)(3)(4)(5)</td><td>0.6</td><td>6.0</td><td>7.2</td><td>6</td><td>9</td><td>9</td><td>3.5</td></tr><tr><td>15</td><td>C</td><td>CWR11D(1)156(2)(3)(4)(5)</td><td>0.9</td><td>9.0</td><td>10.8</td><td>6</td><td>6</td><td>9</td><td>3.0</td></tr><tr><td>22</td><td>C</td><td>CWR11D(1)226(2)(3)(4)(5)</td><td>1.4</td><td>14.0</td><td>16.8</td><td>6</td><td>9</td><td>9</td><td>2.2</td></tr><tr><td>47</td><td>D</td><td>CWR11D(1)476(2)(3)(4)(5)</td><td>2.8</td><td>28.0</td><td>33.6</td><td>6</td><td>6</td><td>9</td><td>1.1</td></tr><tr><td>68</td><td>D</td><td>CWR11D(1)686(2)(3)(4)(5)</td><td>4.3</td><td>43.0</td><td>51.6</td><td>6</td><td>9</td><td>9</td><td>0.9</td></tr><tr><td colspan=\"10\">10 VDC AT +85 °C; 7 VDC AT +125 °C</td></tr><tr><td>1.0</td><td>A</td><td>CWR11F(1)105(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>10.0</td></tr><tr><td>1.5</td><td>A</td><td>CWR11F(1)155(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>6</td><td>9</td><td>8.0</td></tr><tr><td>2.2</td><td>A</td><td>CWR11F(1)225(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>9</td><td>9</td><td>8.0</td></tr><tr><td>3.3</td><td>B</td><td>CWR11F(1)335(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>9</td><td>9</td><td>5.5</td></tr><tr><td>4.7</td><td>B</td><td>CWR11F(1)475(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>9</td><td>9</td><td>4.5</td></tr><tr><td>6.8</td><td>B</td><td>CWR11F(1)685(2)(3)(4)(5)</td><td>0.7</td><td>7.0</td><td>8.4</td><td>6</td><td>9</td><td>9</td><td>3.5</td></tr><tr><td>15</td><td>C</td><td>CWR11F(1)156(2)(3)(4)(5)</td><td>1.5</td><td>15.0</td><td>18.0</td><td>6</td><td>6</td><td>9</td><td>2.5</td></tr><tr><td>33</td><td>D</td><td>CWR11F(1)336(2)(3)(4)(5)</td><td>3.3</td><td>33.0</td><td>39.6</td><td>6</td><td>9</td><td>9</td><td>1.1</td></tr><tr><td>47</td><td>D</td><td>CWR11F(1)476(2)(3)(4)(5)</td><td>4.7</td><td>47.0</td><td>56.4</td><td>6</td><td>9</td><td>9</td><td>0.9</td></tr><tr><td colspan=\"10\">15 VDC AT +85 °C; 10 VDC AT +125 °C</td></tr><tr><td>0.68</td><td>A</td><td>CWR11H(1)684(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>12.0</td></tr><tr><td>1.0</td><td>A</td><td>CWR11H(1)105(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>10.0</td></tr><tr><td>1.5</td><td>A</td><td>CWR11H(1)155(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>9</td><td>9</td><td>8.0</td></tr><tr><td>2.2</td><td>B</td><td>CWR11H(1)225(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>9</td><td>9</td><td>5.5</td></tr><tr><td>3.3</td><td>B</td><td>CWR11H(1)335(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>8</td><td>9</td><td>5.0</td></tr><tr><td>4.7</td><td>B</td><td>CWR11H(1)475(2)(3)(4)(5)</td><td>0.7</td><td>7.0</td><td>8.4</td><td>6</td><td>9</td><td>9</td><td>4.0</td></tr><tr><td>10</td><td>C</td><td>CWR11H(1)106(2)(3)(4)(5)</td><td>1.6</td><td>16.0</td><td>19.2</td><td>6</td><td>8</td><td>9</td><td>2.5</td></tr><tr><td>22</td><td>D</td><td>CWR11H(1)226(2)(3)(4)(5)</td><td>3.3</td><td>33.0</td><td>39.6</td><td>6</td><td>8</td><td>9</td><td>1.1</td></tr><tr><td>33</td><td>D</td><td>CWR11H(1)336(2)(3)(4)(5)</td><td>5.3</td><td>53.0</td><td>63.6</td><td>6</td><td>9</td><td>9</td><td>0.9</td></tr><tr><td colspan=\"10\">20 VDC AT +85 °C; 13 VDC AT +125 °C</td></tr><tr><td>0.47</td><td>A</td><td>CWR11J(1)474(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>14.0</td></tr><tr><td>0.68</td><td>A</td><td>CWR11J(1)684(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>12.0</td></tr><tr><td>1.0</td><td>A</td><td>CWR11J(1)105(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>10.0</td></tr><tr><td>1.5</td><td>B</td><td>CWR11J(1)155(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>9</td><td>9</td><td>6.0</td></tr><tr><td>2.2</td><td>B</td><td>CWR11J(1)225(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>8</td><td>9</td><td>5.0</td></tr><tr><td>3.3</td><td>B</td><td>CWR11J(1)335(2)(3)(4)(5)</td><td>0.7</td><td>7.0</td><td>8.4</td><td>6</td><td>9</td><td>9</td><td>4.0</td></tr><tr><td>4.7</td><td>C</td><td>CWR11J(1)475(2)(3)(4)(5)</td><td>1.0</td><td>10.0</td><td>12.0</td><td>6</td><td>8</td><td>9</td><td>3.0</td></tr><tr><td>6.8</td><td>C</td><td>CWR11J(1)685(2)(3)(4)(5)</td><td>1.4</td><td>14.0</td><td>16.8</td><td>6</td><td>9</td><td>9</td><td>2.4</td></tr><tr><td>15</td><td>D</td><td>CWR11J(1)156(2)(3)(4)(5)</td><td>3.0</td><td>30.0</td><td>36.0</td><td>6</td><td>8</td><td>9</td><td>1.1</td></tr><tr><td>22</td><td>D</td><td>CWR11J(1)226(2)(3)(4)(5)</td><td>4.4</td><td>44.0</td><td>52.8</td><td>6</td><td>9</td><td>9</td><td>0.9</td></tr></table>",
+      "footnote": "Note • Part number definitions: (1) Termination: H, K (2) Capacitance tolerance: J, K, M (4) Surge current (optional): A, B, C (5) Packaging: blank, /HR, /PR, /PT, /FA",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "CWR11"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Revision: 22-Nov-2021"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "3"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Document Number: 40011"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 57,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "caption": "[Continued Table] [Continued Table] Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "<table><tr><td colspan=\"10\">STANDARD RATINGS</td></tr><tr><td colspan=\"10\">STANDARD RATINGS</td></tr><tr><td rowspan=\"2\">CAPACITANCE(μF)</td><td rowspan=\"2\">CASECODE</td><td rowspan=\"2\">PART NUMBER</td><td colspan=\"3\">MAX. DC LEAKAGE (μA) AT</td><td colspan=\"3\">MAX. DF 120 Hz (%) AT</td><td rowspan=\"2\">MAX. ESRAT +25 °C100 kHz (Ω)</td></tr><tr><td>+25 °C</td><td>+85 °C</td><td>+125 °C</td><td>+25 °C</td><td>+85 °C+125 °C</td><td>-55 °C</td></tr><tr><td colspan=\"10\">25 VDC AT +85 °C; 17 VDC AT +125 °C</td></tr><tr><td>0.33</td><td>A</td><td>CWR11K(1)334(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>15.0</td></tr><tr><td>0.47</td><td>A</td><td>CWR11K(1)474(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>14.0</td></tr><tr><td>0.68</td><td>B</td><td>CWR11K(1)684(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>7.5</td></tr><tr><td>1.0</td><td>B</td><td>CWR11K(1)105(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>6.5</td></tr><tr><td>1.5</td><td>B</td><td>CWR11K(1)155(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>8</td><td>9</td><td>6.5</td></tr><tr><td>2.2</td><td>C</td><td>CWR11K(1)225(2)(3)(4)(5)</td><td>0.6</td><td>6.0</td><td>7.2</td><td>6</td><td>9</td><td>9</td><td>3.5</td></tr><tr><td>3.3</td><td>C</td><td>CWR11K(1)335(2)(3)(4)(5)</td><td>0.9</td><td>9.0</td><td>10.8</td><td>6</td><td>8</td><td>9</td><td>3.5</td></tr><tr><td>4.7</td><td>C</td><td>CWR11K(1)475(2)(3)(4)(5)</td><td>1.2</td><td>12.0</td><td>14.4</td><td>6</td><td>9</td><td>9</td><td>2.5</td></tr><tr><td>6.8</td><td>D</td><td>CWR11K(1)685(2)(3)(4)(5)</td><td>1.7</td><td>17.0</td><td>20.4</td><td>6</td><td>9</td><td>9</td><td>1.4</td></tr><tr><td>10</td><td>D</td><td>CWR11K(1)106(2)(3)(4)(5)</td><td>2.5</td><td>25.0</td><td>30.0</td><td>6</td><td>8</td><td>9</td><td>1.2</td></tr><tr><td>15</td><td>D</td><td>CWR11K(1)156(2)(3)(4)(5)</td><td>3.8</td><td>38.0</td><td>45.6</td><td>6</td><td>9</td><td>9</td><td>1.0</td></tr><tr><td colspan=\"10\">35 VDC AT +85 °C; 23 VDC AT +125 °C</td></tr><tr><td>0.10</td><td>A</td><td>CWR11M(1)104(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>24.0</td></tr><tr><td>0.15</td><td>A</td><td>CWR11M(1)154(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>21.0</td></tr><tr><td>0.22</td><td>A</td><td>CWR11M(1)224(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>18.0</td></tr><tr><td>0.33</td><td>A</td><td>CWR11M(1)334(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>15.0</td></tr><tr><td>0.47</td><td>B</td><td>CWR11M(1)474(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>10.0</td></tr><tr><td>0.68</td><td>B</td><td>CWR11M(1)684(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>8.0</td></tr><tr><td>1.0</td><td>B</td><td>CWR11M(1)105(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>6.5</td></tr><tr><td>1.5</td><td>C</td><td>CWR11M(1)155(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>6</td><td>8</td><td>9</td><td>4.5</td></tr><tr><td>2.2</td><td>C</td><td>CWR11M(1)225(2)(3)(4)(5)</td><td>0.8</td><td>8.0</td><td>9.6</td><td>6</td><td>8</td><td>9</td><td>3.5</td></tr><tr><td>3.3</td><td>C</td><td>CWR11M(1)335(2)(3)(4)(5)</td><td>1.2</td><td>12.0</td><td>14.4</td><td>6</td><td>8</td><td>9</td><td>2.5</td></tr><tr><td>4.7</td><td>D</td><td>CWR11M(1)475(2)(3)(4)(5)</td><td>1.7</td><td>17.0</td><td>20.4</td><td>6</td><td>8</td><td>9</td><td>1.5</td></tr><tr><td>6.8</td><td>D</td><td>CWR11M(1)685(2)(3)(4)(5)</td><td>2.4</td><td>24.0</td><td>28.8</td><td>6</td><td>9</td><td>9</td><td>1.3</td></tr><tr><td colspan=\"10\">50 VDC AT +85 °C; 33 VDC AT +125 °C</td></tr><tr><td>0.10</td><td>A</td><td>CWR11N(1)104(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>12.0</td><td>6</td><td>8</td><td>8</td><td>22.0</td></tr><tr><td>0.15</td><td>B</td><td>CWR11N(1)154(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>17.0</td></tr><tr><td>0.22</td><td>B</td><td>CWR11N(1)224(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>14.0</td></tr><tr><td>0.33</td><td>B</td><td>CWR11N(1)334(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>12.0</td></tr><tr><td>0.47</td><td>C</td><td>CWR11N(1)474(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>8.0</td></tr><tr><td>0.68</td><td>C</td><td>CWR11N(1)684(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>7.0</td></tr><tr><td>1.0</td><td>C</td><td>CWR11N(1)105(2)(3)(4)(5)</td><td>0.5</td><td>5.0</td><td>6.0</td><td>4</td><td>6</td><td>6</td><td>6.0</td></tr><tr><td>1.5</td><td>D</td><td>CWR11N(1)155(2)(3)(4)(5)</td><td>0.8</td><td>8.0</td><td>9.6</td><td>6</td><td>8</td><td>9</td><td>4.0</td></tr><tr><td>2.2</td><td>D</td><td>CWR11N(1)225(2)(3)(4)(5)</td><td>1.1</td><td>11.0</td><td>13.2</td><td>6</td><td>8</td><td>9</td><td>2.5</td></tr><tr><td>3.3</td><td>D</td><td>CWR11N(1)335(2)(3)(4)(5)</td><td>1.7</td><td>17.0</td><td>20.4</td><td>6</td><td>9</td><td>9</td><td>2.0</td></tr><tr><td>4.7</td><td>D</td><td>CWR11N(1)475(2)(3)(4)(5)</td><td>2.4</td><td>24.0</td><td>28.8</td><td>6</td><td>9</td><td>9</td><td>1.5</td></tr></table>",
+      "footnote": "Note • Part number definitions: (1) Termination: H, K (2) Capacitance tolerance: J, K, M (3) Failure rate: B, C, D, M, P, R, S, T (3) Failure rate: D, C, D, M, P, R, S, T Exponential failure rate levels M, P, R, and S are inactive for new design per MIL-PRF-55365. Capacitors qualified to Weibull failure rate levels are substitutable for exponential failure rate levels (4) Surge current (optional): A, B, C (5) Packaging: blank, /HR, /PR, /PT, /FA",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "CWR11"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Revision: 22-Nov-2021"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "4"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Document Number: 40011"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 67,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_009__p00/images/f3ff557b02a3b0b24da2c70d385be73ea88e846c55cf64667e51a070a27f008d.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for tape and reel packaging of solid tantalum surface mount chip capacitors, specifying critical dimensions, tolerances, and orientation for automated assembly.\n\n2) Axes & units: The drawing uses a 2D schematic layout with dimensions in inches [millimeters]. No traditional axes are present; dimensions are annotated directly on the mechanical features.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Tape width (W): 0.069 ± 0.004 in [1.75 ± 0.10 mm]\n- Embossment height: 0.030 min. [0.75 mm]\n- Deformation between embossments: 0.059 +0.004 -0.0 in [1.5 +0.10 -0.0 mm]\n- 10 pitches cumulative tolerance on tape: ±0.008 [0.200 mm]\n- Top cover tape thickness: 0.004 max. [0.10 mm]\n- Maximum cavity size: 0.079 ± 0.002 in [2.0 ± 0.05 mm]\n- Minimum component cavity size (D₁): 0.079 x 0.047 in [2.0 x 1.2 mm] and larger\n- Bending radius (R min.): 8 mm = 0.394\" [25 mm], 12 mm and 16 mm = 1.181\" [30 mm]\n- Allowable camber: 0.039/3.937 in [1/100] non-cumulative over 9.843 in [250.0 mm]\n- Maximum component rotation: 20°\n- Standard reel diameter: 7\" [178 mm]\n- Tape and reel specifications: All case sizes available on plastic embossed tape per EIA-481.\n\n4) Parameter coupling or stress constraints shown:\n- The tape and reel dimensions are designed to ensure proper feeding and alignment in automated pick-and-place equipment, with strict tolerances on embossment, tape width, and cavity size to prevent misalignment or damage.\n- The 20° maximum component rotation constraint ensures that components are properly oriented for mounting.\n- The"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "• Metric dimensions will govern. Dimensions in inches are rounded and for reference only"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "(1) $A_{0}$ , $B_{0}$ , $K_{0}$ , are determined by the maximum dimensions to the ends of the terminals extending from the component body and / or the body dimensions of the component. The clearance between the ends of the terminals or body of the component to the sides and depth of the cavity ( $A_{0}$ , $B_{0}$ , $K_{0}$ ) must be within 0.002\" (0.05 mm) minimum and 0.020\" (0.50 mm) maximum. The clearance allowed must also prevent rotation of the component within the cavity of not more than 20°"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "(2) Tape with components shall pass around radius \"R\" without damage. The minimum trailer length may require additional length to provide \"R\" minimum for 12 mm embossed tape for reels with hub diameters approaching N minimum"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "(3) This dimension is the flat area from the edge of the sprocket hole to either outward deformation of the carrier tape between the embossed cavities or to the edge of the cavity whichever is less"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "(4) This dimension is the flat area from the edge of the carrier tape opposite the sprocket holes to either the outward deformation of the carrier tape between the embossed cavity or to the edge of the cavity whichever is less"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "(5) The embossed hole location shall be measured from the sprocket hole controlling the location of the embossment. Dimensions of embossment location shall be applied independent of each other"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "(6) $B_{1}$ dimension is a reference dimension tape feeder clearance only"
+    },
+    {
+      "block_idx": 75,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "<table><tr><td colspan=\"10\">STANDARD RATINGS</td></tr><tr><td colspan=\"8\">CARRIER TAPE DIMENSIONS in inches [millimeters]</td></tr><tr><td>CASE CODE</td><td>TAPE SIZE</td><td> $B_1$  (max.)</td><td> $D_1$  (min.)</td><td>F</td><td> $P_1$ </td><td> $T_2$  (max.)</td><td>W</td></tr><tr><td>A, B</td><td>8 mm</td><td>0.165[4.2]</td><td>0.039[1.0]</td><td>0.138 ± 0.002[3.5 ± 0.05]</td><td>0.157 ± 0.004[4.0 ± 0.1]</td><td>0.094[2.4]</td><td>0.315 ± 0.012[8.0 ± 0.30]</td></tr><tr><td>C, D</td><td>12 mm</td><td>0.323[8.2]</td><td>0.059[1.5]</td><td>0.217 ± 0.002[5.5 ± 0.05]</td><td>0.315 ± 0.004[8.0 ± 1.0]</td><td>0.177[4.5]</td><td>0.472 ± 0.012[12.0 ± 0.30]</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "CWR11"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Revision: 22-Nov-2021"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "5"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "Document Number: 40011"
+    },
+    {
+      "block_idx": 84,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > PAD DIMENSIONS in inches [millimeters]",
+      "content": "PAD DIMENSIONS in inches [millimeters]"
+    },
+    {
+      "block_idx": 85,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > PAD DIMENSIONS in inches [millimeters]",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_009__p00/images/602268555b81d81e8eec46544a712729de714e457b9d562b1fd5fcd410b77ed5.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a surface mount tantalum capacitor, showing pad layout and dimensions for mounting.\n\n2) Axes & units: The drawing is a 2D plan view with dimensions labeled in inches [millimeters]. The vertical dimension is A (height), and the horizontal dimensions are B (pad width), C (pad spacing), and D (total length).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- A: Height of the capacitor body (not explicitly given in the image, but typically specified in the datasheet).\n- B: Width of each pad (not explicitly given in the image, but typically specified in the datasheet).\n- C: Center-to-center distance between the two pads (not explicitly given in the image, but typically specified in the datasheet).\n- D: Total length of the capacitor including the pads (not explicitly given in the image, but typically specified in the datasheet).\n- The dashed rectangle represents the capacitor body, and the solid rectangle represents the pad area.\n- The plus sign (+) indicates the center of the capacitor body.\n\n4) Parameter coupling or stress constraints shown:\n- The dimensions B, C, and D are interrelated and must be adhered to for proper mounting and soldering.\n- The pad dimensions and spacing are critical for ensuring reliable electrical connection and mechanical stability.\n- The capacitor body must be centered between the pads, as indicated by the dashed rectangle and the plus sign.\n- The tolerances for these dimensions are typically specified in the datasheet, but are not shown in the image."
+    },
+    {
+      "block_idx": 86,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > PAD DIMENSIONS in inches [millimeters]",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > DIMENSIONS in inches [millimeters]",
+      "content": "<table><tr><td colspan=\"10\">STANDARD RATINGS</td></tr><tr><td>CASE CODE</td><td>A (min.)</td><td>B (nom.)</td><td>C (nom.)</td><td>D (nom.)</td></tr><tr><td>A</td><td>0.071 [1.80]</td><td>0.067 [1.70]</td><td>0.053 [1.35]</td><td>0.187 [4.75]</td></tr><tr><td>B</td><td>0.118 [3.00]</td><td>0.071 [1.80]</td><td>0.065 [1.65]</td><td>0.207 [5.25]</td></tr><tr><td>C</td><td>0.118 [3.00]</td><td>0.094 [2.40]</td><td>0.118 [3.00]</td><td>0.307 [7.80]</td></tr><tr><td>D</td><td>0.157 [4.00]</td><td>0.098 [2.50]</td><td>0.150 [3.80]</td><td>0.346 [8.80]</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 87,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > PAD DIMENSIONS in inches [millimeters]",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"2\">POWER DISSIPATION</td></tr><tr><td>CASE CODE</td><td>MAXIMUM PERMISSIBLE POWER DISSIPATION AT +25 °C (W) IN FREE AIR</td></tr><tr><td>A</td><td>0.075</td></tr><tr><td>B</td><td>0.085</td></tr><tr><td>C</td><td>0.110</td></tr><tr><td>D</td><td>0.150</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 88,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > STANDARD PACKAGING QUANTITY",
+      "content": "STANDARD PACKAGING QUANTITY"
+    },
+    {
+      "block_idx": 89,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > STANDARD PACKAGING QUANTITY",
+      "caption": "",
+      "content": "<table><tr><td rowspan=\"2\">CASE CODE</td><td colspan=\"3\">UNITS PER REEL</td><td rowspan=\"2\">BULK, PLASTIC TRAY QUANTITIES</td></tr><tr><td>7&quot; REEL</td><td>HALF 7&quot; REEL (/HR)</td><td>PARTIAL 7&quot; REEL (/PR)</td></tr><tr><td>A</td><td>2000</td><td>1000</td><td>100</td><td>50</td></tr><tr><td>B</td><td>2000</td><td>1000</td><td>100</td><td>50</td></tr><tr><td>C</td><td>500</td><td>250</td><td>100</td><td>50</td></tr><tr><td>D</td><td>500</td><td>250</td><td>100</td><td>50</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 90,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > Notes",
+      "content": "Notes"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > Notes",
+      "content": "\\- Bulk capacitors are shipped in plastic trays"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > Notes",
+      "content": "\\- T level capacitors are only shipped in tape and reel / or waffle packaging\nContact factory for waffle pack quantities"
+    },
+    {
+      "block_idx": 93,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > Notes",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"2\">PRODUCT INFORMATION</td></tr><tr><td>Guide for Molded Tantalum Capacitors</td><td rowspan=\"3\">www.vishay.com/doc?40074</td></tr><tr><td>Pad Dimensions</td></tr><tr><td>Packaging Dimensions</td></tr><tr><td>Moisture Sensitivity (MSL)</td><td>www.vishay.com/doc?40135</td></tr><tr><td colspan=\"2\">SELECTOR GUIDES</td></tr><tr><td>Solid Tantalum Selector Guide</td><td>www.vishay.com/doc?49053</td></tr><tr><td>Solid Tantalum Chip Capacitors</td><td>www.vishay.com/doc?40091</td></tr><tr><td colspan=\"2\">FAQ</td></tr><tr><td>Frequently Asked Questions</td><td>www.vishay.com/doc?40110</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > Notes",
+      "content": "CWR11"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > Notes",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > Notes",
+      "content": "Revision: 22-Nov-2021"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > Notes",
+      "content": "6"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > Notes",
+      "content": "Document Number: 40011"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > Notes",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid Tantalum Surface Mount Chip Capacitors TANTAMOUNT™ Molded Case, Military MIL-PRF-55365/8 Qualified > Notes",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 103,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors",
+      "content": "Guide for Molded Tantalum Capacitors"
+    },
+    {
+      "block_idx": 104,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > INTRODUCTION",
+      "content": "INTRODUCTION"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > INTRODUCTION",
+      "content": "Tantalum electrolytic capacitors are the preferred choice in applications where volumetric efficiency, stable electrical parameters, high reliability, and long service life are primary considerations. The stability and resistance to elevated temperatures of the tantalum / tantalum oxide / manganese dioxide system make solid tantalum capacitors an appropriate choice for today's surface-mount assembly technology."
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > INTRODUCTION",
+      "content": "Vishay Sprague has been a pioneer and leader in this field, producing a large variety of tantalum capacitor types for consumer, industrial, automotive, military, and aerospace electronic applications."
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > INTRODUCTION",
+      "content": "Tantalum is not found in its pure state. Rather, it is commonly found in a number of oxide minerals, often in combination with Columbium ore. This combination is known as “tantalite” when its contents are more than one-half tantalum. Important sources of tantalite include Australia, Brazil, Canada, China, and several African countries. Synthetic tantalite concentrates produced from tin slags in Thailand, Malaysia, and Brazil are also a significant raw material for tantalum production."
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > INTRODUCTION",
+      "content": "Electronic applications, and particularly capacitors, consume the largest share of world tantalum production. Other important applications for tantalum include cutting tools (tantalum carbide), high temperature super alloys, chemical processing equipment, medical implants, and military ordnance."
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > INTRODUCTION",
+      "content": "Vishay Sprague is a major user of tantalum materials in the form of powder and wire for capacitor elements and rod and sheet for high temperature vacuum processing."
+    },
+    {
+      "block_idx": 110,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "THE BASICS OF TANTALUM CAPACITORS"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "Most metals form crystalline oxides which are non-protecting, such as rust on iron or black oxide on copper. A few metals form dense, stable, tightly adhering, electrically insulating oxides. These are the so-called \"valve\" metals and include titanium, zirconium, niobium, tantalum, hafnium, and aluminum. Only a few of these permit the accurate control of oxide thickness by electrochemical means. Of these, the most valuable for the electronics industry are aluminum and tantalum."
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "Capacitors are basic to all kinds of electrical equipment, from radios and television sets to missile controls and automobile ignitions. Their function is to store an electrical charge for later use."
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "Capacitors consist of two conducting surfaces, usually metal plates, whose function is to conduct electricity. They are separated by an insulating material or dielectric. The dielectric used in all tantalum electrolytic capacitors is tantalum pentoxide."
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "Tantalum pentoxide compound possesses high-dielectric strength and a high-dielectric constant. As capacitors are being manufactured, a film of tantalum pentoxide is applied to their electrodes by means of an electrolytic process. The film is applied in various thicknesses and at various voltages and although transparent to begin with, it takes on different colors as light refracts through it. This coloring occurs on the tantalum electrodes of all types of tantalum capacitors."
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "Rating for rating, tantalum capacitors tend to have as much as three times better capacitance / volume efficiency than aluminum electrolytic capacitors. An approximation of the capacitance / volume efficiency of other types of capacitors may be inferred from the following table, which shows the dielectric constant ranges of the various materials used in each type. Note that tantalum pentoxide has a dielectric constant of 26, some three times greater than that of aluminum oxide. This, in addition to the fact that extremely thin films can be deposited during the electrolytic process mentioned earlier, makes the tantalum capacitor extremely efficient with respect to the number of microfarads available per unit volume. The capacitance of any capacitor is determined by the surface area of the two conducting plates, the distance between the plates, and the dielectric constant of the insulating material between the plates."
+    },
+    {
+      "block_idx": 116,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "caption": "COMPARISON OF CAPACITOR DIELECTRIC CONSTANTS",
+      "content": "<table><tr><td>DIELECTRIC</td><td>e DIELECTRIC CONSTANT</td></tr><tr><td>Air or vacuum</td><td>1.0</td></tr><tr><td>Paper</td><td>2.0 to 6.0</td></tr><tr><td>Plastic</td><td>2.1 to 6.0</td></tr><tr><td>Mineral oil</td><td>2.2 to 2.3</td></tr><tr><td>Silicone oil</td><td>2.7 to 2.8</td></tr><tr><td>Quartz</td><td>3.8 to 4.4</td></tr><tr><td>Glass</td><td>4.8 to 8.0</td></tr><tr><td>Porcelain</td><td>5.1 to 5.9</td></tr><tr><td>Mica</td><td>5.4 to 8.7</td></tr><tr><td>Aluminum oxide</td><td>8.4</td></tr><tr><td>Tantalum pentoxide</td><td>26</td></tr><tr><td>Ceramic</td><td>12 to 400K</td></tr></table>",
+      "footnote": "In the tantalum electrolytic capacitor, the distance between the plates is very small since it is only the thickness of the tantalum pentoxide film. As the dielectric constant of the tantalum pentoxide is high, the capacitance of a tantalum capacitor is high if the area of the plates is large:",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 117,
+      "type": "equation",
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "$$\nC = \\frac {e A}{t}\n$$"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "where"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "C = capacitance"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "e = dielectric constant"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "A = surface area of the dielectric"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "t = thickness of the dielectric"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "Tantalum capacitors contain either liquid or solid electrolytes. In solid electrolyte capacitors, a dry material (manganese dioxide) forms the cathode plate. A tantalum lead is embedded in or welded to the pellet, which is in turn connected to a termination or lead wire. The drawings show the construction details of the surface-mount types of tantalum capacitors shown in this catalog."
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "Molded Guide"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "Revision: 08-Mar-2023"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "1"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > THE BASICS OF TANTALUM CAPACITORS",
+      "content": "Document Number: 40074"
+    },
+    {
+      "block_idx": 132,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > SOLID ELECTROLYTE TANTALUM CAPACITORS",
+      "content": "SOLID ELECTROLYTE TANTALUM CAPACITORS"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > SOLID ELECTROLYTE TANTALUM CAPACITORS",
+      "content": "Solid electrolyte capacitors contain manganese dioxide, which is formed on the tantalum pentoxide dielectric layer by impregnating the pellet with a solution of manganous nitrate. The pellet is then heated in an oven, and the manganous nitrate is converted to manganese dioxide."
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > SOLID ELECTROLYTE TANTALUM CAPACITORS",
+      "content": "The pellet is next coated with graphite, followed by a layer of metallic silver, which provides a conductive surface between the pellet and the leadframe."
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > SOLID ELECTROLYTE TANTALUM CAPACITORS",
+      "content": "Molded Chip tantalum capacitor encases the element in plastic resins, such as epoxy materials. The molding compound has been selected to meet the requirements of UL 94 V-0 and outgassing requirements of ASTM E-595. After assembly, the capacitors are tested and inspected to assure long life and reliability. It offers excellent reliability and high stability for consumer and commercial electronics with the added feature of low cost"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > SOLID ELECTROLYTE TANTALUM CAPACITORS",
+      "content": "Surface-mount designs of “solid tantalum” capacitors use lead frames or lead frameless designs as shown in the accompanying drawings."
+    },
+    {
+      "block_idx": 137,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > TANTALUM CAPACITORS FOR ALL DESIGN CONSIDERATIONS",
+      "content": "TANTALUM CAPACITORS FOR ALL DESIGN CONSIDERATIONS"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > TANTALUM CAPACITORS FOR ALL DESIGN CONSIDERATIONS",
+      "content": "Solid electrolyte designs are the least expensive for a given rating and are used in many applications where their very small size for a given unit of capacitance is of importance. They will typically withstand up to about 10 % of the rated DC working voltage in a reverse direction. Also important are their good low temperature performance characteristics and freedom from corrosive electrolytes."
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > TANTALUM CAPACITORS FOR ALL DESIGN CONSIDERATIONS",
+      "content": "Vishay Sprague patented the original solid electrolyte capacitors and was the first to market them in 1956. Vishay Sprague has the broadest line of tantalum capacitors and has continued its position of leadership in this field. Data sheets covering the various types and styles of Vishay Sprague capacitors for consumer and entertainment electronics, industry, and military applications are available where detailed performance characteristics must be specified."
+    },
+    {
+      "block_idx": 140,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > MOLDED CHIP CAPACITOR",
+      "content": "MOLDED CHIP CAPACITOR"
+    },
+    {
+      "block_idx": 141,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > MOLDED CHIP CAPACITOR",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_009__p00/images/7a5c281455dfe9d820692da4100e520811190a1964fafe44fa5442becb143c42.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a mechanical cross-section diagram of a molded chip tantalum capacitor, illustrating its internal construction and component layers for design and reliability analysis.\n\n2) Axes & units: Not applicable (no axes or units).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data, curves, or formulas).\n\n4) Parameter coupling or stress constraints shown: The diagram shows the physical arrangement of components, including the anode polarity bar, sintered tantalum, MnO₂/Carbon/Silver coating, leadframe, and solderable terminations. The epoxy encapsulation provides environmental protection, and the silver adhesive bonds the leadframe to the cathode. The solderable anode termination and cathode termination are designed for surface-mount assembly. The anode polarity bar indicates the positive terminal, which is critical for correct circuit operation and preventing reverse voltage stress. The sintered tantalum anode and the MnO₂ cathode are key to the capacitor's capacitance and ESR characteristics. The leadframe provides mechanical support and electrical connection. The diagram implies that the integrity of the epoxy encapsulation and the quality of the solderable terminations are critical for reliability under thermal and mechanical stress."
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > MOLDED CHIP CAPACITOR",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > MOLDED CHIP CAPACITOR",
+      "content": "Molded Guide"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > MOLDED CHIP CAPACITOR",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > MOLDED CHIP CAPACITOR",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > MOLDED CHIP CAPACITOR",
+      "content": "Revision: 08-Mar-2023"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > MOLDED CHIP CAPACITOR",
+      "content": "2"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > MOLDED CHIP CAPACITOR",
+      "content": "Document Number: 40074"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > MOLDED CHIP CAPACITOR",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 150,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "content": "COMMERCIAL PRODUCTS"
+    },
+    {
+      "block_idx": 151,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"7\">SOLID TANTALUM CAPACITORS - MOLDED CASE</td></tr><tr><td>SERIES</td><td>293D</td><td>793DX-CTC3-CTC4</td><td>593D</td><td>TR3</td><td>TP3</td><td>TL3</td></tr><tr><td>PRODUCT IMAGE</td><td><img src=\"images/f394fb2687c9f30942437790c5dc8e657e5bc74bd2f0947367d2608c31a0b151.jpg\"/></td><td><img src=\"images/7f359aa4df8f6f687cf382125979abcc5f3b92c372d872acfb1a031cfb02d53d.jpg\"/></td><td></td><td><img src=\"images/d0c85dc68704b5ede2b3c880f24915da2af2d1abfdf2ecedcdd0313d6f31bca8.jpg\"/></td><td><img src=\"images/cf8043b0bbdfc6c51b4ae9a4268b8077478a0ada46ec56364450e4dfcbaed036.jpg\"/></td><td><img src=\"images/baeb778ec58b4393ff0409e5a548b22b637493a75fa9d66ab4b0bd07233faf0b.jpg\"/></td></tr><tr><td>TYPE</td><td colspan=\"5\">Surface-mount TANTAMOUNTTM, molded case</td><td></td></tr><tr><td>FEATURES</td><td>Standard industrial grade</td><td>CECC approved</td><td>Low ESR</td><td>Low ESR</td><td>High performance, automotive grade</td><td>Very low DCL</td></tr><tr><td>TEMPERATURE RANGE</td><td colspan=\"6\">-55 °C to +125 °C</td></tr><tr><td>CAPACITANCE RANGE</td><td>0.1 μF to 1000 μF</td><td>0.1 μF to 100 μF</td><td>1 μF to 470 μF</td><td>0.47 μF to 1000 μF</td><td>0.1 μF to 470 μF</td><td>0.1 μF to 470 μF</td></tr><tr><td>VOLTAGE RANGE</td><td>4 V to 75 V</td><td>4 V to 50 V</td><td>4 V to 50 V</td><td>4 V to 75 V</td><td>4 V to 50 V</td><td>4 V to 50 V</td></tr><tr><td>CAPACITANCE TOLERANCE</td><td colspan=\"6\">± 10 %, ± 20 %</td></tr><tr><td>LEAKAGE CURRENT</td><td colspan=\"5\">0.01 CV or 0.5 μA, whichever is greater</td><td>0.005 CV or 0.25 μA, whichever is greater</td></tr><tr><td>DISSIPATION FACTOR</td><td>4 % to 30 %</td><td>4 % to 6 %</td><td>4 % to 15 %</td><td>4 % to 30 %</td><td>4 % to 15 %</td><td>4 % to 15 %</td></tr><tr><td>CASE CODES</td><td>A, B, C, D, E</td><td>A, B, C, D</td><td>A, B, C, D, E</td><td>A, B, C, D, E, W</td><td>A, B, C, D, E</td><td>A, B, C, D, E</td></tr><tr><td>TERMINATION</td><td colspan=\"6\">100 % matte tin standard, tin / lead available</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 152,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"5\">SOLID TANTALUM CAPACITORS - MOLDED CASE</td></tr><tr><td>SERIES</td><td>TX3</td><td>TH3</td><td>TH4</td><td>TH5</td></tr><tr><td>PRODUCT IMAGE</td><td><img src=\"images/f345f9b1da9ef1a28cb3c1cc779710cd007e8b0e257b8cdd4ebd3900164e59e0.jpg\"/></td><td><img src=\"images/1e4f69c129cbcc3e005b4eed91e4b4e37c6ecff08d11d32407289738319d0333.jpg\"/></td><td><img src=\"images/2d937a424062b195e259fab4946085b270dd1b53af0ee8d9a03c5463df496625.jpg\"/></td><td><img src=\"images/a14b4d99e331b6833b0bc94691209fdeedb4ad5c0ac636a6310e11cd36b8c6e2.jpg\"/></td></tr><tr><td>TYPE</td><td colspan=\"4\">Surface-mount TANTAMOUNTTM, molded case</td></tr><tr><td>FEATURES</td><td>E-detonators</td><td>High temperature +150 °C, automotive grade</td><td>High temperature +175 °C, automotive grade</td><td>Very high temperature +200 °C</td></tr><tr><td>TEMPERATURE RANGE</td><td>-55 °C to +125 °C</td><td>-55 °C to +150 °C</td><td>-55 °C to +175 °C</td><td>-55 °C to +200 °C</td></tr><tr><td>CAPACITANCE RANGE</td><td>10 μF to 100 μF</td><td>0.33 μF to 220 μF</td><td>10 μF to 100 μF</td><td>4.7 μF to 100 μF</td></tr><tr><td>VOLTAGE RANGE</td><td>16 V to 25 V</td><td>6.3 V to 50 V</td><td>6.3 V to 35 V</td><td>5 V to 24 V</td></tr><tr><td>CAPACITANCE TOLERANCE</td><td colspan=\"4\">± 10 %, ± 20 %</td></tr><tr><td>LEAKAGE CURRENT</td><td>0.005 CV</td><td colspan=\"3\">0.01 CV or 0.5 μA, whichever is greater</td></tr><tr><td>DISSIPATION FACTOR</td><td>6 % to 20 %</td><td>4 % to 8 %</td><td>4.5 % to 8 %</td><td>6 % to 10 %</td></tr><tr><td>CASE CODES</td><td>B, C</td><td>A, B, C, D, E</td><td>B, C, D, E</td><td>D, E</td></tr><tr><td>TERMINATION</td><td>100 % matte tin</td><td>100 % matte tin standard, tin / lead and gold plated available</td><td>100 % matte tin</td><td>Gold plated</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "content": "Molded Guide"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "content": "Revision: 08-Mar-2023"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "content": "3"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "content": "Document Number: 40074"
+    },
+    {
+      "block_idx": 162,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > HIGH RELIABILITY PRODUCTS",
+      "content": "HIGH RELIABILITY PRODUCTS"
+    },
+    {
+      "block_idx": 163,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > HIGH RELIABILITY PRODUCTS",
+      "caption": "[Continued Table] Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "content": "<table><tr><td colspan=\"5\">SOLID TANTALUM CAPACITORS - MOLDED CASE</td></tr><tr><td colspan=\"5\">SOLID TANTALUM CAPACITORS - MOLDED CASE</td></tr><tr><td>SERIES</td><td>TM3</td><td>T83</td><td>CWR11</td><td>95158</td></tr><tr><td>PRODUCT IMAGE</td><td><img src=\"images/31098b77cf1f6f24c7c32aa2292ab753e0c65d98fc6140455b2823eecd4855ea.jpg\"/></td><td><img src=\"images/fd4ae382fcda5f01f88dcec187af5ffe14d9edc40ad1dcc6cfb214703619e449.jpg\"/></td><td></td><td></td></tr><tr><td>TYPE</td><td>TANTAMOUNTTM, molded case, hi-rel.</td><td>TANTAMOUNTTM, molded case, hi-rel. COTS</td><td colspan=\"2\">TANTAMOUNTTM, molded case, DLA approved</td></tr><tr><td>FEATURES</td><td>High reliability, for medical Instruments</td><td>High reliability, standard and low ESR</td><td>MIL-PRF-55365/8 qualified</td><td>Low ESR</td></tr><tr><td>TEMPERATURE RANGE</td><td colspan=\"4\">-55 °C to +125 °C</td></tr><tr><td>CAPACITANCE RANGE</td><td>1 μF to 220 μF</td><td>0.1 μF to 470 μF</td><td>0.1 μF to 100 μF</td><td>4.7 μF to 220 μF</td></tr><tr><td>VOLTAGE RANGE</td><td>4 V to 20 V</td><td>4 V to 63 V</td><td colspan=\"2\">4 V to 50 V</td></tr><tr><td>CAPACITANCE TOLERANCE</td><td colspan=\"2\">± 10 %, ± 20 %</td><td>± 5 %, ± 10 %, ± 20 %</td><td>± 10 %, ± 20 %</td></tr><tr><td>LEAKAGE CURRENT</td><td>0.005 CV or 0.25 μA, whichever is greater</td><td colspan=\"3\">0.01 CV or 0.5 μA, whichever is greater</td></tr><tr><td>DISSIPATION FACTOR</td><td>4 % to 8 %</td><td>4 % to 15 %</td><td>4 % to 6 %</td><td>4 % to 12 %</td></tr><tr><td>CASE CODES</td><td>A, B, C, D, E</td><td>A, B, C, D, E</td><td>A, B, C, D</td><td>C, D, E</td></tr><tr><td>TERMINATION</td><td>100 % matte tin; tin / lead</td><td>100 % matte tin; tin / lead; tin / lead solder fused</td><td>Tin / lead; tin / lead solder fused</td><td>Tin / lead solder plated; gold plated</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > HIGH RELIABILITY PRODUCTS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > HIGH RELIABILITY PRODUCTS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > HIGH RELIABILITY PRODUCTS",
+      "content": "Molded Guide"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > HIGH RELIABILITY PRODUCTS",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > HIGH RELIABILITY PRODUCTS",
+      "content": "Revision: 08-Mar-2023"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > HIGH RELIABILITY PRODUCTS",
+      "content": "4"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > HIGH RELIABILITY PRODUCTS",
+      "content": "Document Number: 40074"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > HIGH RELIABILITY PRODUCTS",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > HIGH RELIABILITY PRODUCTS",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 173,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > PLASTIC TAPE AND REEL PACKAGING in inches [millimeters]",
+      "content": "PLASTIC TAPE AND REEL PACKAGING in inches [millimeters]"
+    },
+    {
+      "block_idx": 174,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > PLASTIC TAPE AND REEL PACKAGING in inches [millimeters]",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_009__p00/images/1c7629b4eea5406d73bd3f98e3d9d71d25875ad111a1847096f193fe67adc90f.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for plastic tape and reel packaging of molded tantalum capacitors, specifying critical dimensions, tolerances, and orientation for automated assembly.\n\n2) Axes & units: The drawing uses a 2D layout with dimensions in inches [millimeters]. No traditional axes are present; it is a schematic with labeled dimensions.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Tape thickness: 0.014 [0.35] MAX.\n- Top cover tape thickness: 0.004 [0.1] MAX.\n- Deformation between embossments: 0.059 + 0.004 - 0.0 [1.5 + 0.10 - 0.0]\n- 10 pitches cumulative tolerance on tape: 0.008 [0.200]\n- Embossment width (W): 0.069 ± 0.004 [1.75 ± 0.10]\n- Minimum embossment height (F): 0.030 [0.75] MIN. (Note 3)\n- Minimum tape width (D1 MIN. for components): 0.079 x 0.047 [2.0 x 1.2] and larger. (Note 5)\n- Maximum cavity size: 0.079 ± 0.002 [2.0 ± 0.05]\n- Center lines of cavity: 0.157 ± 0.004 [4.0 ± 0.10]\n- Maximum camber (top view): 0.039 [1.0] MAX. Allowable camber to be 0.039/3.937 [1/100] non-cumulative over 9.843 [250.0]\n- Maximum component rotation: 20°\n- Typical component cavity center line: B₀\n- Typical component center line: A₀\n- For tape feeder reference only including draft. Concentric around B₀ (Note 5)\n\n4) Parameter coupling or stress constraints shown:\n- The tape must be fed in the USER DIRECTION OF FEED.\n- The maximum component rotation is limited to 20°.\n- The tape thickness and top cover tape thickness are"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > PLASTIC TAPE AND REEL PACKAGING in inches [millimeters]",
+      "content": "Tape and Reel Specifications: all case sizes are available on plastic embossed tape per EIA-481. Standard reel diameter is 7\" [178 mm], 13\" [330 mm] reels are available and recommended as the most cost effective packaging method."
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > PLASTIC TAPE AND REEL PACKAGING in inches [millimeters]",
+      "content": "The most efficient packaging quantities are full reel increments on a given reel diameter. The quantities shown allow for the sealed empty pockets required to be in conformance with EIA-481. Reel size and packaging orientation must be specified in the Vishay Sprague part number."
+    },
+    {
+      "block_idx": 177,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "Notes"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "• Metric dimensions will govern. Dimensions in inches are rounded and for reference only"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "(1) $A_{0}$ , $B_{0}$ , $K_{0}$ , are determined by the maximum dimensions to the ends of the terminals extending from the component body and / or the body dimensions of the component. The clearance between the ends of the terminals or body of the component to the sides and depth of the cavity ( $A_{0}$ , $B_{0}$ , $K_{0}$ ) must be within 0.002\" (0.05 mm) minimum and 0.020\" (0.50 mm) maximum. The clearance allowed must also prevent rotation of the component within the cavity of not more than 20°"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "(2) Tape with components shall pass around radius \"R\" without damage. The minimum trailer length may require additional length to provide \"R\" minimum for 12 mm embossed tape for reels with hub diameters approaching N minimum"
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "(3) This dimension is the flat area from the edge of the sprocket hole to either outward deformation of the carrier tape between the embossed cavities or to the edge of the cavity whichever is less"
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "(4) This dimension is the flat area from the edge of the carrier tape opposite the sprocket holes to either the outward deformation of the carrier tape between the embossed cavity or to the edge of the cavity whichever is less"
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "(5) The embossed hole location shall be measured from the sprocket hole controlling the location of the embossment. Dimensions of embossment location shall be applied independent of each other"
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "(6) $B_{1}$ dimension is a reference dimension tape feeder clearance only"
+    },
+    {
+      "block_idx": 185,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "caption": "[Continued Table] [Continued Table] Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "content": "<table><tr><td colspan=\"5\">SOLID TANTALUM CAPACITORS - MOLDED CASE</td></tr><tr><td>CASE CODE</td><td>TAPE SIZE</td><td> $B_1$ (MAX.)</td><td> $D_1$ (MIN.)</td><td>F</td><td> $K_0$ (MAX.)</td><td> $P_1$ </td><td>W</td></tr><tr><td colspan=\"8\">MOLDED CHIP CAPACITORS; ALL TYPES</td></tr><tr><td>A</td><td rowspan=\"2\">8 mm</td><td rowspan=\"2\">0.165[4.2]</td><td rowspan=\"2\">0.039[1.0]</td><td rowspan=\"2\">0.138 ± 0.002[3.5 ± 0.05]</td><td rowspan=\"2\">0.094[2.4]</td><td rowspan=\"2\">0.157 ± 0.004[4.0 ± 1.0]</td><td rowspan=\"2\">0.315 ± 0.012[8.0 ± 0.30]</td></tr><tr><td>B</td></tr><tr><td>C</td><td rowspan=\"4\">12 mm</td><td rowspan=\"4\">0.32[8.2]</td><td rowspan=\"4\">0.059[1.5]</td><td rowspan=\"4\">0.217 ± 0.00[5.5 ± 0.05]</td><td rowspan=\"4\">0.177[4.5]</td><td rowspan=\"4\">0.315 ± 0.004[8.0 ± 1.0]</td><td rowspan=\"4\">0.472 ± 0.012[12.0 ± 0.30]</td></tr><tr><td>D</td></tr><tr><td>E</td></tr><tr><td>W</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "Molded Guide"
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "Revision: 08-Mar-2023"
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "5"
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "Document Number: 40074"
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 194,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] Guide for Molded Tantalum Capacitors > COMMERCIAL PRODUCTS",
+      "content": "<table><tr><td colspan=\"5\">SOLID TANTALUM CAPACITORS - MOLDED CASE</td></tr><tr><td colspan=\"3\">RECOMMENDED REFLOW PROFILES</td></tr><tr><td colspan=\"3\">Capacitors should withstand reflow profile as per J-STD-020 standard, three cycles.<img src=\"images/3decaa9abdbab769ab264c1ece5438e9cd7945920898fede826413bf9a8ecd17.jpg\"/></td></tr><tr><td>PROFILE FEATURE</td><td>SnPb EUTECTIC ASSEMBLY</td><td>LEAD (Pb)-FREE ASSEMBLY</td></tr><tr><td colspan=\"3\">Preheat / soak</td></tr><tr><td>Temperature min. ( $T_{s\\ min}$ )</td><td>100 °C</td><td>150 °C</td></tr><tr><td>Temperature max. ( $T_{s\\ max}$ )</td><td>150 °C</td><td>200 °C</td></tr><tr><td>Time ( $t_{s}$ ) from ( $T_{s\\ min.}$  to  $T_{s\\ max.}$ )</td><td>60 s to 120 s</td><td>60 s to 120 s</td></tr><tr><td colspan=\"3\">Ramp-up</td></tr><tr><td>Ramp-up rate ( $T_{L}$  to  $T_{p}$ )</td><td>3 °C/s max.</td><td>3 °C/s max.</td></tr><tr><td>Liquidus temperature ( $T_{L}$ )</td><td>183 °C</td><td>217 °C</td></tr><tr><td>Time ( $t_{L}$ ) maintained above  $T_{L}$ </td><td>60 s to 150 s</td><td>60 s to 150 s</td></tr><tr><td>Peak package body temperature ( $T_{p}$ )</td><td colspan=\"2\">Depends on case size - see table below</td></tr><tr><td>Time ( $t_{p}$ ) within 5 °C of the specified classification temperature ( $T_{C}$ )</td><td>20 s</td><td>30 s</td></tr><tr><td>Time 25 °C to peak temperature</td><td>6 min max.</td><td>8 min max.</td></tr><tr><td colspan=\"3\">Ramp-down</td></tr><tr><td>Ramp-down rate ( $T_{p}$  to  $T_{L}$ )</td><td>6 °C/s max.</td><td>6 °C/s max.</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 195,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"3\">PEAK PACKAGE BODY TEMPERATURE (Tp)</td></tr><tr><td rowspan=\"2\">CASE CODE</td><td colspan=\"2\">PEAK PACKAGE BODY TEMPERATURE (Tp)</td></tr><tr><td>SnPb EUTECTIC PROCESS</td><td>LEAD (Pb)-FREE PROCESS</td></tr><tr><td>A, B, C</td><td>235 °C</td><td>260 °C</td></tr><tr><td>D, E, W</td><td>220 °C</td><td>250 °C</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 196,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"5\">PAD DIMENSIONS in inches [millimeters]</td></tr><tr><td colspan=\"5\"><img src=\"images/df003f039ded6099217eec6c02c3f63682b8bfd7807bf77d5d1005b10d6da418.jpg\"/></td></tr><tr><td>CASE CODE</td><td>A(MIN.)</td><td>B(NOM.)</td><td>C(NOM.)</td><td>D(NOM.)</td></tr><tr><td colspan=\"5\">MOLDED CHIP CAPACITORS, ALL TYPES</td></tr><tr><td>A</td><td>0.071 [1.80]</td><td>0.067 [1.70]</td><td>0.053 [1.35]</td><td>0.187 [4.75]</td></tr><tr><td>B</td><td>0.118 [3.00]</td><td>0.071 [1.80]</td><td>0.065 [1.65]</td><td>0.207 [5.25]</td></tr><tr><td>C</td><td>0.118 [3.00]</td><td>0.094 [2.40]</td><td>0.118 [3.00]</td><td>0.307 [7.80]</td></tr><tr><td>D</td><td>0.157 [4.00]</td><td>0.098 [2.50]</td><td>0.150 [3.80]</td><td>0.346 [8.80]</td></tr><tr><td>E</td><td>0.157 [4.00]</td><td>0.098 [2.50]</td><td>0.150 [3.80]</td><td>0.346 [8.80]</td></tr><tr><td>W</td><td>0.185 [4.70]</td><td>0.098 [2.50]</td><td>0.150 [3.80]</td><td>0.346 [8.80]</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "Molded Guide"
+    },
+    {
+      "block_idx": 200,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "Revision: 08-Mar-2023"
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "6"
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "Document Number: 40074"
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > Notes",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 206,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "GUIDE TO APPLICATION"
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "1. AC Ripple Current: the maximum allowable ripple current shall be determined from the formula:"
+    },
+    {
+      "block_idx": 208,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "$$\nI _ {R M S} = \\sqrt {\\frac {P}{R _ {E S R}}}\n$$"
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "where,"
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "P = power dissipation in W at +25 °C as given in the tables in the product datasheets (Power Dissipation)."
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "$R_{ESR} = \\text{the capacitor equivalent series resistance at the specified frequency}$"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "2. AC Ripple Voltage: the maximum allowable ripple voltage shall be determined from the formula:"
+    },
+    {
+      "block_idx": 213,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "$$\nV _ {R M S} = I _ {R M S} \\times Z\n$$"
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "or, from the formula:"
+    },
+    {
+      "block_idx": 215,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "$$\nV _ {R M S} = Z \\sqrt {\\frac {P}{R _ {E S R}}}\n$$"
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "where,"
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "P = power dissipation in W at +25 °C as given in the tables in the product datasheets (Power Dissipation)."
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "$R_{ESR}$ = the capacitor equivalent series resistance at the specified frequency"
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "Z = the capacitor impedance at the specified frequency"
+    },
+    {
+      "block_idx": 220,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "2.1 The sum of the peak AC voltage plus the applied DC voltage shall not exceed the DC voltage rating of the capacitor."
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "2.2 The sum of the negative peak AC voltage plus the applied DC voltage shall not allow a voltage reversal exceeding 10 % of the DC working voltage at +25 °C."
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "3. Reverse Voltage: solid tantalum capacitors are not intended for use with reverse voltage applied. However, they have been shown to be capable of withstanding momentary reverse voltage peaks of up to 10 % of the DC rating at 25 °C and 5 % of the DC rating at +85 °C."
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "4. Temperature Derating: if these capacitors are to be operated at temperatures above +25 °C, the permissible RMS ripple current shall be calculated using the derating factors as shown:"
+    },
+    {
+      "block_idx": 224,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "caption": "[Continued Table] Guide for Molded Tantalum Capacitors > Notes",
+      "content": "<table><tr><td colspan=\"5\">PAD DIMENSIONS in inches [millimeters]</td></tr><tr><td>TEMPERATURE (°C)</td><td>DERATING FACTOR</td></tr><tr><td>+25</td><td>1.0</td></tr><tr><td>+85</td><td>0.9</td></tr><tr><td>+125</td><td>0.4</td></tr><tr><td>+150 (1)</td><td>0.3</td></tr><tr><td>+175 (1)</td><td>0.2</td></tr><tr><td>+200 (1)</td><td>0.1</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "Note"
+    },
+    {
+      "block_idx": 226,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "(1) Applicable for dedicated high temperature product series"
+    },
+    {
+      "block_idx": 227,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "5. Power Dissipation: power dissipation will be affected by the heat sinking capability of the mounting surface. Non-sinusoidal ripple current may produce heating effects which differ from those shown. It is important that the equivalent $I_{RMS}$ value be established when calculating permissible operating levels. (Power dissipation calculated using +25 °C temperature rise)."
+    },
+    {
+      "block_idx": 228,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > GUIDE TO APPLICATION",
+      "content": "6. Printed Circuit Board Materials: molded capacitors are compatible with commonly used printed circuit board materials (alumina substrates, FR4, FR5, G10, PTFE-fluorocarbon and porcelanized steel)."
+    },
+    {
+      "block_idx": 229,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "7. Attachment:"
+    },
+    {
+      "block_idx": 230,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "7.1 Solder Paste: the recommended thickness of the solder paste after application is 0.007\" ± 0.001\" [0.178 mm ± 0.025 mm]. Care should be exercised in selecting the solder paste. The metal purity should be as high as practical. The flux (in the paste) must be active enough to remove the oxides formed on the metallization prior to the exposure to soldering heat. In practice this can be aided by extending the solder preheat time at temperatures below the liquidous state of the solder."
+    },
+    {
+      "block_idx": 231,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "7.2 Soldering: capacitors can be attached by conventional soldering techniques; vapor phase, convection reflow, infrared reflow, wave soldering, and hot plate methods. The soldering profile charts show recommended time / temperature conditions for soldering. Preheating is recommended. The recommended maximum ramp rate is 3 °C per second. Attachment with a soldering iron is not recommended due to the difficulty of controlling temperature and time at temperature. The soldering iron must never come in contact with the capacitor. For details see www.vishay.com/doc?40214."
+    },
+    {
+      "block_idx": 232,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "7.2.1 Backward and Forward Compatibility: capacitors with SnPb or 100 % tin termination finishes can be soldered using SnPb or lead (Pb)-free soldering processes."
+    },
+    {
+      "block_idx": 233,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "8. Cleaning (Flux Removal) After Soldering: molded capacitors are compatible with all commonly used solvents such as TES, TMS, Prelete, Chlorethane, Terpene and aqueous cleaning media. However, CFC / ODS products are not used in the production of these devices and are not recommended. Solvents containing methylene chloride or other epoxy solvents should be avoided since these will attack the epoxy encapsulation material."
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "8.1 When using ultrasonic cleaning, the board may resonate if the output power is too high. This vibration can cause cracking or a decrease in the adherence of the termination. DO NOT EXCEED 9W/l at 40 kHz for 2 min."
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "9. Recommended Mounting Pad Geometries: proper mounting pad geometries are essential for successful solder connections. These dimensions are highly process sensitive and should be designed to minimize component rework due to unacceptable solder joints. The dimensional configurations shown are the recommended pad geometries for both wave and reflow soldering techniques. These dimensions are intended to be a starting point for circuit board designers and may be fine tuned if necessary based upon the peculiarities of the soldering process and / or circuit board design."
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 237,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "Molded Guide"
+    },
+    {
+      "block_idx": 239,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "Revision: 08-Mar-2023"
+    },
+    {
+      "block_idx": 242,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "7"
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 244,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guide for Molded Tantalum Capacitors > 7. Attachment:",
+      "content": "Document Number: 40074"
+    },
+    {
+      "block_idx": 245,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 14,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved",
+      "content": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved"
+    },
+    {
+      "block_idx": 246,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved",
+      "caption": "[Continued Table] [Continued Table] Guide for Molded Tantalum Capacitors > Notes",
+      "content": "<table><tr><td colspan=\"5\">PAD DIMENSIONS in inches [millimeters]</td></tr><tr><td colspan=\"4\">ELECTRICAL PERFORMANCE CHARACTERISTICS</td></tr><tr><td>ITEM</td><td colspan=\"3\">PERFORMANCE CHARACTERISTICS</td></tr><tr><td>Category temperature range</td><td colspan=\"3\">-55 °C to +85 °C (to +125 °C with voltage derating)</td></tr><tr><td>Capacitance tolerance</td><td colspan=\"3\">± 20 %, ± 10 %, tested via bridge method, at 25 °C, 120 Hz</td></tr><tr><td>Dissipation factor</td><td colspan=\"3\">Limit per Standard Ratings table. Tested via bridge method, at 25 °C, 120 Hz</td></tr><tr><td>ESR</td><td colspan=\"3\">Limit per Standard Ratings table. Tested via bridge method, at 25 °C, 100 kHz</td></tr><tr><td>Leakage current</td><td colspan=\"3\">After application of rated voltage applied to capacitors for 5 min using a steady source of power with 1 kΩ resistor in series with the capacitor under test, leakage current at 25 °C is not more than described in Standard Ratings table of appropriate datasheet.Note that the leakage current varies with temperature and applied voltage. See graph below for the appropriate adjustment factor.</td></tr><tr><td>Reverse voltage</td><td colspan=\"3\">Capacitors are capable of withstanding peak voltages in the reverse direction equal to:10 % of the DC rating at +25 °C5 % of the DC rating at +85 °C1 % of the DC rating at +125 °CVishay does not recommend intentional or repetitive application of reverse voltage.</td></tr><tr><td>Ripple current</td><td colspan=\"3\">For maximum ripple current values calculation (at 25 °C) refer to “Guide to Application” part of product guide which is linked with relevant datasheet. If capacitors are to be used at temperatures above +25 °C, the permissible ripple current (or voltage) shall be calculated using the derating factors:1.0 at +25 °C0.9 at +85 °C0.4 at +125 °C</td></tr><tr><td rowspan=\"10\">Maximum operating and surge voltages vs. temperature</td><td colspan=\"2\">+85 °C</td><td>+125 °C</td></tr><tr><td>RATED VOLTAGE(V)</td><td>SURGE VOLTAGE(V)</td><td>CATEGORY VOLTAGE(V)</td></tr><tr><td>4.0</td><td>5.3</td><td>2.7</td></tr><tr><td>6.3</td><td>8.0</td><td>4.0</td></tr><tr><td>10</td><td>13.3</td><td>6.7</td></tr><tr><td>15 / 16</td><td>20</td><td>10</td></tr><tr><td>20</td><td>26.7</td><td>13.3</td></tr><tr><td>25</td><td>33.3</td><td>16.7</td></tr><tr><td>35</td><td>46.7</td><td>23.3</td></tr><tr><td>50</td><td>66.7</td><td>33.3</td></tr><tr><td rowspan=\"7\">Recommended voltage derating guidelines (below 85 °C)</td><td colspan=\"2\">VOLTAGE RAIL (V)</td><td>CAPACITOR VOLTAGE RATING (V)</td></tr><tr><td colspan=\"2\">≤ 3.3</td><td>6.3</td></tr><tr><td colspan=\"2\">5</td><td>10</td></tr><tr><td colspan=\"2\">10</td><td>20</td></tr><tr><td colspan=\"2\">12</td><td>25</td></tr><tr><td colspan=\"2\">15</td><td>35</td></tr><tr><td colspan=\"2\">24</td><td>50 or series configuration</td></tr></table>",
+      "footnote": "Notes - All information presented in this document reflects typical performance characteristics - For more information about recommended voltage derating see: www.vishay.com/doc?40246",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 247,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 248,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 249,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved",
+      "content": "Typical Performance Characteristics"
+    },
+    {
+      "block_idx": 250,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 251,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved",
+      "content": "Revision: 19-Sep-2022"
+    },
+    {
+      "block_idx": 252,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved",
+      "content": "1"
+    },
+    {
+      "block_idx": 253,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 254,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved",
+      "content": "Document Number: 40211"
+    },
+    {
+      "block_idx": 255,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 256,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR"
+    },
+    {
+      "block_idx": 257,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] Guide for Molded Tantalum Capacitors > Notes",
+      "content": "<table><tr><td colspan=\"5\">PAD DIMENSIONS in inches [millimeters]</td></tr><tr><td colspan=\"3\">ENVIRONMENTAL PERFORMANCE CHARACTERISTICS</td></tr><tr><td>ITEM</td><td>CONDITION</td><td>POST TEST PERFORMANCE</td></tr><tr><td>Moisture resistance</td><td>MIL-STD-202, method 106, 20 cycles</td><td>Capacitance change Within ± 15 % of initial valueDissipation factor Shall not exceed 150 % of initial limitLeakage current Shall not exceed 200 % of initial limitVisual examination: there shall be no evidence of harmful corrosion, mechanical damage, or obliteration of marking (if applicable)</td></tr><tr><td rowspan=\"8\">Stability at low and high temperatures</td><td>MIL-PRF-55365</td><td>Delta cap limit at -55 °C is ± 10 % (20 % for CWR15) of initial valueDelta cap limit at 85 °C is ± 10 % (15 % for CWR15) of initial valueDelta cap limit at 125 °C is ± 15 % (20 % for CWR15) of initial valueDelta cap at step 3 and final step 25 °C is ± 5 % (10 % for CWR15) of initial valueDCL at 85 °C: 10 x initial specified valueDCL at 125 °C: 12 x initial specified valueDCL at 25 °C: initial specified value at rated voltageDF change: refer to performance specification sheet for applicable capacitor style</td></tr><tr><td>Step</td><td>Test Temperature (°C)</td></tr><tr><td>1</td><td>+25 ± 3</td></tr><tr><td>2</td><td>-55 + 0 / - 6</td></tr><tr><td>3</td><td>+25 ± 3</td></tr><tr><td>4</td><td>+85 + 4 / - 0</td></tr><tr><td>5</td><td>+125 + 4 / - 0</td></tr><tr><td>6</td><td>+25 ± 3</td></tr><tr><td>Surge voltage</td><td>MIL-PRF-553651000 successive test cycles at 85 °C of applicable surge voltage (as specified in the table above), in series with a 33 Ω resistor at the rate of 30 s ON, 30 s OFF</td><td>Capacitance change Within ± 5 % of initial valueDissipation factor Initial specified limitLeakage current Initial specified limit</td></tr><tr><td>Life test at +85 °C</td><td>MIL-STD-202, method 1082000 h application of rated voltage at 85 °C</td><td>Capacitance change Within ± 5 % (10 % for CWR15) of initial valueDissipation factor Initial specified limitLeakage current Shall not exceed 200 % of initial limitThere shall be no evidence of harmful corrosion or obliteration of marking (if applicable), mechanical damage, intermittent shorts, or permanent shorts or opens</td></tr><tr><td>Life test at +125 °C</td><td>MIL-STD-202, method 1082000 h application 2/3 of rated voltage at 125 °C</td><td>Capacitance change Within ± 5 % (10 % for CWR15) of initial valueDissipation factor Initial specified limitLeakage current Shall not exceed 200 % of initial limitThere shall be no evidence of harmful corrosion or obliteration of marking (if applicable), mechanical damage, intermittent shorts, or permanent shorts or opens</td></tr><tr><td colspan=\"3\">MECHANICAL PERFORMANCE CHARACTERISTICS</td></tr><tr><td>ITEM</td><td>CONDITION</td><td>POST TEST PERFORMANCE</td></tr><tr><td>Vibration</td><td>MIL-STD-202, method 204, condition D, 10 Hz to 2000 Hz, 20 g peak, in 2 directions, 4 hours in each, at rated voltage</td><td>Measurements during vibration: During the last cycle of each plane, electrical measurements shall be made to determine the intermittent open or short circuits. Intermittent contact and arcing shall also be determined.Measurements after vibration: not applicableVisual examination after test: there shall be no evidence of mechanical damage</td></tr><tr><td>Thermal shock (mounted)</td><td>MIL-STD-202, method 107-65 °C / +125 °C, for 10 cycles, 30 min at each temperature</td><td>Capacitance change Within ± 5 % of initial valueDissipation factor Initial specified limitLeakage current Initial specified limitVisual examination: there shall be no evidence of harmful corrosion, mechanical damage, or obliteration of marking (if applicable)</td></tr><tr><td>Resistance to soldering heat</td><td>MIL-STD-202, method 210, condition J (convection reflow, 235 °C ± 5 °C), one heat cycle</td><td>Capacitance change Within ± 5 % of initial valueDissipation factor Initial specified limitLeakage current Initial specified limitVisual examination: there shall be no evidence of mechanical damage</td></tr><tr><td>Solderability</td><td>MIL-STD-202, method 208, ANSI/J-STD-002, test B (dip- and look, 245 °C ± 5 °C).Preconditioning per category C (steam aging, 8 hours).Does not apply to gold terminations.</td><td>Solder coating of all capacitors shall meet specified requirements.There shall be no mechanical or visual damage to capacitors post-conditioning.</td></tr><tr><td>Resistance to solvents</td><td>MIL-STD-202, method 215</td><td>There shall be no mechanical or visual damage to capacitors post-conditioning. Body marking shall remain legible and shall not smear.</td></tr><tr><td>Flammability</td><td>Encapsulation materials meet UL 94 V-0 with an oxygen index of 32 %</td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 258,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 259,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 260,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "Typical Performance Characteristics"
+    },
+    {
+      "block_idx": 261,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 262,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 263,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "Revision: 19-Sep-2022"
+    },
+    {
+      "block_idx": 264,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "2"
+    },
+    {
+      "block_idx": 265,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 266,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "Document Number: 40211"
+    },
+    {
+      "block_idx": 267,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] Guide for Molded Tantalum Capacitors > Notes",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 268,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 269,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "Typical Performance Characteristics"
+    },
+    {
+      "block_idx": 270,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 271,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 272,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "Revision: 19-Sep-2022"
+    },
+    {
+      "block_idx": 273,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "3"
+    },
+    {
+      "block_idx": 274,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "Document Number: 40211"
+    },
+    {
+      "block_idx": 275,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Solid Tantalum Chip Capacitors MIL-PRF-55365 Qualified and DLA Approved > TYPICAL LEAKAGE CURRENT - TEMPERATURE FACTOR",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 276,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "Disclaimer"
+    },
+    {
+      "block_idx": 277,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "ALL PRODUCT, PRODUCT SPECIFICATIONS AND DATA ARE SUBJECT TO CHANGE WITHOUT NOTICE TO IMPROVE RELIABILITY, FUNCTION OR DESIGN OR OTHERWISE."
+    },
+    {
+      "block_idx": 278,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay Intertechnology, Inc., its affiliates, agents, and employees, and all persons acting on its or their behalf (collectively, \"Vishay\"), disclaim any and all liability for any errors, inaccuracies or incompleteness contained in any datasheet or in any other disclosure relating to any product."
+    },
+    {
+      "block_idx": 279,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay makes no warranty, representation or guarantee regarding the suitability of the products for any particular purpose or the continuing production of any product. To the maximum extent permitted by applicable law, Vishay disclaims (i) any and all liability arising out of the application or use of any product, (ii) any and all liability, including without limitation special, consequential or incidental damages, and (iii) any and all implied warranties, including warranties of fitness for particular purpose, non-infringement and merchantability."
+    },
+    {
+      "block_idx": 280,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "Statements regarding the suitability of products for certain types of applications are based on Vishay's knowledge of typical requirements that are often placed on Vishay products in generic applications. Such statements are not binding statements about the suitability of products for a particular application. It is the customer's responsibility to validate that a particular product with the properties described in the product specification is suitable for use in a particular application. Parameters provided in datasheets and / or specifications may vary in different applications and performance may vary over time. All operating parameters, including typical parameters, must be validated for each customer application by the customer's technical experts. Product specifications do not expand or otherwise modify Vishay's terms and conditions of purchase, including but not limited to the warranty expressed therein."
+    },
+    {
+      "block_idx": 281,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "Hyperlinks included in this datasheet may direct users to third-party websites. These links are provided as a convenience and for informational purposes only. Inclusion of these hyperlinks does not constitute an endorsement or an approval by Vishay of any of the products, services or opinions of the corporation, organization or individual associated with the third-party website. Vishay disclaims any and all liability and bears no responsibility for the accuracy, legality or content of the third-party website or for that of subsequent links."
+    },
+    {
+      "block_idx": 282,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay products are not designed for use in life-saving or life-sustaining applications or any application in which the failure of the Vishay product could result in personal injury or death unless specifically qualified in writing by Vishay. Customers using or selling Vishay products not expressly indicated for use in such applications do so at their own risk. Please contact authorized Vishay personnel to obtain written terms and conditions regarding products designed for such applications."
+    },
+    {
+      "block_idx": 283,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "No license, express or implied, by estoppel or otherwise, to any intellectual property rights is granted by this document or by any conduct of Vishay. Product names and markings noted herein may be trademarks of their respective owners."
+    },
+    {
+      "block_idx": 284,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 285,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 286,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "Legal Disclaimer Notice"
+    },
+    {
+      "block_idx": 287,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 288,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "© 2026 VISHAY INTERTECHNOLOGY, INC. ALL RIGHTS RESERVED"
+    },
+    {
+      "block_idx": 289,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "Revision: 01-Jan-2026"
+    },
+    {
+      "block_idx": 290,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "1"
+    },
+    {
+      "block_idx": 291,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "Document Number: 91000"
+    },
+    {
+      "block_idx": 292,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Disclaimer",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    }
+  ]
+}

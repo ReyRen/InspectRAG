@@ -1,0 +1,1965 @@
+{
+  "doc_id": "en_mech_008",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_Fracture_Mechanics_and_Quantitative_Accelerated_Life_Testing_of_Microelectronics.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_Fracture_Mechanics_and_Quantitative_Accelerated_Life_Testing_of_Microelectronics.pdf",
+  "total_pages": 27,
+  "num_parts": 1,
+  "size_bytes": 1083845,
+  "sha256": "7401bf4fb8030058813e1dc5f904df03cdf908f6fc08dcd48eac8abec2502307",
+  "num_blocks": 242,
+  "num_vlm_transcribed": 10,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics",
+      "content": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics",
+      "content": "John W. Evans"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics",
+      "content": "NASA HQ, Office of Safety and Mission Assurance"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics",
+      "content": "Koustav Sinha"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics",
+      "content": "CALCE Center"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics",
+      "content": "University of Maryland"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics",
+      "content": "Accelerated testing must address the failure mechanisms active within the devices undergoing tests in order to assess lifetimes in a meaningful way. The assumption of constant temperature, thermally activated lifetime, based upon the Arrhenius assumptions, does not always provide the necessary understanding to interpret accelerated tests in microelectronics. Plastic encapsulants, dielectric polymers, and underfill materials are subject to delamination and cracking with thermal cycling. Crack propagation during use environment exposure, drives the potential for failure of microelectronic devices and is therefore a necessary focal point in qualification and life testing. This paper reviews the available research in the application of fracture mechanics to this class of problems in microelectronics including relevant test data. In addition, useful acceleration factor models are derived for polymer crack propagation based on principles of linear elastic fracture mechanics. Further, a simple approach to estimating the minimum temperature cycling ranges, necessary to propagate a crack, is also presented. Finally, a methodology of applying acceleration factors to develop testing plans is shown, with an example in spaceflight for a cubesat in low Earth orbit. Overall, this is a paper that shows a useful and appropriate process for creating physics of failure based life testing for delamination and cracking failures in microelectronic polymers in a temperature cycling environment."
+    },
+    {
+      "block_idx": 7,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Introduction",
+      "content": "Introduction"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Introduction",
+      "content": "Polymers play a crucial role in enabling modern microelectronic devices, from encapsulating simple diodes to the most complex digital processors. Polymers are a mainstay of modern microelectronic packaging $[1, 2]$ . These materials perform the crucial function of providing structural enclosures that protect the active silicon element from the environment, while enabling handling and interconnection of the devices for assembly into functional circuits. The mechanical and dielectric properties of polymer materials, along with the range of economic options in processing, are what make them so important to the microelectronic industry. As shown in Figure 1, an advanced device will encompass a number of layers of materials and interfaces within the structure. Adhesion and integrity of the polymer system is critical to the reliability of these devices $[1]$ . Due to mismatches in properties and contact morphology these material interfaces are vulnerable to failure through delamination and crack growth under various loading patterns. The crack initiation and growth rate follows the theories of fracture mechanics which can be used to directly understand the durability of the system. These principles are subsequently explained along with useful applications to testing of microelectronic devices that depend on polymer packaging."
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Introduction",
+      "content": "1"
+    },
+    {
+      "block_idx": 10,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Introduction",
+      "caption": "Figure 1: Simplified schematic of over molded flip chip ball grid array. The inset shows typically layered structure on which the reliability of these devices depend.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_008__p00/images/36b38be83e89568155d8f87f09100fd419f092da3bfd8ea34b4800976819e61f.jpg",
+      "content": "Figure 1: Simplified schematic of over molded flip chip ball grid array. The inset shows typically layered structure on which the reliability of these devices depend.",
+      "vlm_transcription": "1) Figure type & purpose: Simplified schematic of an overmolded flip chip ball grid array (FCBGA) package, illustrating the layered structure and key manufacturing steps (overmolding, underfill) relevant to reliability analysis.\n\n2) Axes & units: Not applicable (no axes or units).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data or curves).\n\n4) Parameter coupling or stress constraints shown: The diagram shows the layered structure (Silicon, Polyimide, Epoxy) and the process flow (passivation, overmold, underfill). It implies that reliability depends on the interface between the silicon die and the laminate, and the mechanical stresses introduced by the overmold and underfill materials, which are critical for fracture mechanics analysis. The use of underfill suggests a focus on mitigating stress at the die-lead interface."
+    },
+    {
+      "block_idx": 11,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Function and Properties of Microelectronic Polymers",
+      "content": "Function and Properties of Microelectronic Polymers"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Function and Properties of Microelectronic Polymers",
+      "content": "The major classes of polymers used in microelectronic packaging include epoxies and polyimides. For many types of advanced devices, polyimides are applied, as a film, over the hard layers of inorganic passivation, as one of the last steps in fabrication of the wafer. This application provides for defense of the active circuits on the surface of the die, against subsequent handling. This enables packaging and allows for the assembly of the silicon device into useful products, similar to the structure shown in Figure 1. In addition, polyimide provides for a barrier against moisture during handling, packaging and service. Polyimide films also reduce stresses imparted to the surface of the circuits by the surrounding encapsulations that make up the package structure. Variations in polymer chemistry which make up this class of polymer (polyimides) will not be discussed in detail, but it is important to note specific polymer compositions may have specific responses to loading and environment, given different thermal and mechanical properties that are a result of the chemical variations in the polymeric chains $[2, 3]$ ."
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Function and Properties of Microelectronic Polymers",
+      "content": "Polyimide chemistry can be made to be photoimageable. This combined with superior dielectric properties, and thermal stability, enable high yield processing that is key to cost effective advanced devices. Polyimide is preferred for advanced packaging applications such as the addition of solder bumps for flip chip. They are also used in many other types of devices including high voltage applications, PIN diodes and microelectromechanical systems (MEMS), owing to processability, mechanical and dielectric compatibility, and thermal stability."
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Function and Properties of Microelectronic Polymers",
+      "content": "Epoxies are also highly versatile and diverse in terms of composition, properties and processing, enabling their use for structural functions and final packaging or encapsulation. Epoxy based adhesives are used for structural bonding, including die attach for conventional wirebond devices, as well as underfill for advanced flip chip devices. Figure 1 shows a typical high volume, high input-output (IO) pin count package schematic common in microelectronics. This is an example of an encapsulated device in which interface adhesion plays a critical role in the reliability of the device. There are many other devices types ranging from optocouplers to MEMS that depend on polymer integrity to ensure reliability."
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Function and Properties of Microelectronic Polymers",
+      "content": "Die bond applications for epoxy adhesives are well understood, as this has been a mainstay of packaging for many years. However, development of flip chip has driven the need for improvement in understanding of reliability considerations for epoxies used in underfill applications. In the case of adhesives, pre-formed solids or liquid applications are used. For advanced flip chip devices, underfills are often applied in liquid applications which depend on capillary action to fill the gap between the device and chip carrier $[2]$ . Filling the gap reduces the opportunity for moisture to reach the active surface of the die and provides for the structural integrity that relieves plastic strain in the solder joints."
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Function and Properties of Microelectronic Polymers",
+      "content": "2"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Function and Properties of Microelectronic Polymers",
+      "content": "The properties of epoxy adhesives and liquids are modified with fillers to provide control of thermal expansion properties. A variety of particulate fillers can be used to control thermal expansion to more closely match other components in the package structure. This is the key to providing reduction and control of stress, given differences in thermal expansion between the die and the chip carrier. For many types of devices, printed circuit board laminates are preferred for cost considerations, but ceramics are also employed for specialty applications."
+    },
+    {
+      "block_idx": 18,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Function and Properties of Microelectronic Polymers",
+      "caption": "Figure 2: Solder bump electron micrograph showing the bump and surrounding epoxy underfill. The inset shows the epoxy matrix heavily loaded with particulate fillers to control thermal expansion of the matrix. (Courtesy of J.O. Suh, NASA JPL.)",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_008__p00/images/7625f6e831aa758432a3b201a7b0f70bb03d5212798a415518021f3bc9606a36.jpg",
+      "content": "Figure 2: Solder bump electron micrograph showing the bump and surrounding epoxy underfill. The inset shows the epoxy matrix heavily loaded with particulate fillers to control thermal expansion of the matrix. (Courtesy of J.O. Suh, NASA JPL.)",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph (scanning electron microscope, SEM) showing a solder bump and surrounding epoxy underfill, with an inset highlighting the particulate-filled epoxy matrix used to control thermal expansion.\n\n2) Axes & units: Not applicable (image is a 2D micrograph, not a plot). Scale bar: 10 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative plot). Key parameters from metadata: EHT = 20.00 kV, WD = 13 mm, Mag = 1.30 K X, Date = 5 May 2010, Time = 12:10:38.\n\n4) Parameter coupling or stress constraints shown: The image illustrates the microstructure of a plastic encapsulated microelectronics assembly, showing the solder bump and the epoxy underfill loaded with particulate fillers. The fillers are used to control the coefficient of thermal expansion (CTE) of the epoxy matrix, which is critical for managing thermomechanical stresses during thermal cycling and preventing failure at the interface between the chip and the package substrate."
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Function and Properties of Microelectronic Polymers",
+      "content": "Figure 2 shows a solder bump section revealing the adjacent underfill that is heavily loaded with particulate fillers for control of thermal expansion of the epoxy matrix. Fillers may also be used to impart electrical conductivity or to enhance thermal conductivity. These fillers also affect the mechanical behavior including fracture as the crack tip interacts with the particulates."
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Function and Properties of Microelectronic Polymers",
+      "content": "Epoxy molding compounds are most often used for final packaging of advanced devices but liquid applications are also used for a variety of applications for final encapsulation (glob-top). Transfer molding is often used to facilitate rapid processing and yield. The composition of molding compounds or encapsulants can be substantially different from adhesives, but fillers are also commonly used to control their properties."
+    },
+    {
+      "block_idx": 21,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Failures in Polymer Packaging",
+      "content": "Failures in Polymer Packaging"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Failures in Polymer Packaging",
+      "content": "The system of materials in the realm of modern polymer encapsulated packages creates complex multilayer structures. The reliability and lifetime for these devices depends on the integrity of these multilayer polymer structures. However, failures and defects can and do occur in application and testing."
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Failures in Polymer Packaging",
+      "content": "3"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Failures in Polymer Packaging",
+      "content": "Delamination or failure of a bonded interface is a primary failure mechanism of packaged structures. Therefore, adhesion of the layers in structure is critical to the reliability of many classes of semiconductor devices. Delamination precedes other failure mechanisms in microelectronic devices, which activate as a result of loss of the functions that polymers provide in the devices. Delamination will generally mean a loss of the dielectric or electrical insulating function, loss of structural integrity and stress control and a loss of the moisture barrier. Hence, for flip chip devices, delamination precedes corrosion of circuit elements and fatigue of the solder bumps $[1, 4, 5]$ . An example of failure of underfill in an unencapsulated flip chip device, assembled to a ceramic substrate and employing an epoxy underfill, is shown in Figure 3. The micrograph prominently shows the fillet loss. However, the propagation of the crack along the epoxy to chip carrier interface in this device is of greater concern, as the propagation of the crack will increase the likelihood of solder bump failure with the loss of structural integrity afforded by the underfill."
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Failures in Polymer Packaging",
+      "content": "Cracking within the polymers, as well as along interfaces, is also a failure mode of concern. For example, cracking of polyimide passivation will cause a loss of the passivation protection it affords the die $[6]$ leading to electrical leakage currents and corrosion. In the case of some types of high voltage devices, this will precede a catastrophic electrical failure. Passivation cracking in a polyimide coated die stack is shown in Figure 4."
+    },
+    {
+      "block_idx": 26,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Failures in Polymer Packaging",
+      "caption": "Figure 3: Unencapsulated flip chip structure with failed underfill. (Courtesy of Scott Popelar, Cobham Semiconductor Solutions (formerly Aeroflex))",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_008__p00/images/6e8874d8b160fc7e7716f9390b944ef020f0bcb48d4a49adf5e8a9202552d88f.jpg",
+      "content": "Figure 3: Unencapsulated flip chip structure with failed underfill. (Courtesy of Scott Popelar, Cobham Semiconductor Solutions (formerly Aeroflex))",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing a cross-section of a failed unencapsulated flip chip package, illustrating underfill failure mechanisms.\n\n2) Axes & units: Not applicable (micrograph, no axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data plotted).\n\n4) Parameter coupling or stress constraints shown: The image shows a \"Lifted Fillet\" at the edge of the die, indicating delamination at the interface between the underfill and the substrate. This is a common failure mode in flip chip packages where the underfill, which is designed to relieve stress and protect the solder bumps, has failed to maintain adhesion. The \"Solder Bump\" is visible at the interface between the die and the substrate, and the \"Underfill\" is the material surrounding the solder bump. The failure of the underfill to adhere properly can lead to mechanical stress concentration and potential electrical failure. The \"Die\" is the semiconductor chip itself. The image highlights the importance of underfill adhesion and the potential for delamination under mechanical or thermal stress."
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Failures in Polymer Packaging",
+      "content": "4"
+    },
+    {
+      "block_idx": 28,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Failures in Polymer Packaging",
+      "caption": "Figure 4: Cracking in a polyimide passivation on a die stack. Cracks are decorated to enhance visualization. (Courtesy of Ahmed Amin and Henning Leidecker NASA GSFC.)",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_008__p00/images/3b3f9be277893124e6a231b4cc45bec05a8cdbdae0b2b8cd5df5dcec58306717.jpg",
+      "content": "Figure 4: Cracking in a polyimide passivation on a die stack. Cracks are decorated to enhance visualization. (Courtesy of Ahmed Amin and Henning Leidecker NASA GSFC.)",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing cracking in a polyimide passivation layer on a die stack, used to illustrate a failure mode in plastic encapsulated microelectronics.\n\n2) Axes & units: Not applicable (micrograph, no axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data plotted).\n\n4) Parameter coupling or stress constraints shown: The image highlights a crack in a polyimide passivation layer, indicating mechanical stress-induced failure in a die stack. The crack is likely due to thermal mismatch or mechanical stress during manufacturing or operation, but no specific stress values, material properties, or coupling parameters are provided."
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Failures in Polymer Packaging",
+      "content": "Thermal stresses are predominant in driving failure in polymer encapsulated electronics. Thermal stresses arise from differences in the coefficients of thermal expansion (CTE) of the materials and the changes in temperature that occur from use environments and operation of the devices. A typical portion of an underfill is depicted in Figure 5. The difference in the thermal expansion between the epoxy underfill and the silicon die can easily exceed 10 to 15 ppm/°C depending on the amount of fillers in the epoxy and the specific epoxy composition, structure and processing."
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Failures in Polymer Packaging",
+      "content": "5"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Failures in Polymer Packaging",
+      "content": "In simplest terms, the stress range developed in any particular material that is part of any stacked structure similar to Figure 5, are expressed in equation 1. They are proportional to the effective modulus of elasticity, $\\bar{E} = E / 1 - \\nu$ , where $E$ is the Young's modulus of the material and $\\nu$ is the Poisson ratio, as well as the differences in CTE, $\\Delta \\alpha$ , of the materials in the structure and the temperature changes, $\\Delta T$ , that the structure experiences."
+    },
+    {
+      "block_idx": 32,
+      "type": "equation",
+      "page": 6,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Failures in Polymer Packaging",
+      "content": "$$\n\\Delta S = \\overline {{\\mathrm{E}}} \\Delta \\alpha \\Delta T\\tag{1}\n$$"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Failures in Polymer Packaging",
+      "content": "The mechanically stiffer elements drive the forces developed in the individual materials, as determined by the modulus of elasticity and thickness. When the system is not symmetrical, bending stresses will tend to develop, introducing additional complexity. Approximate closed form solutions to stresses in a multilayer structure are given by Suhir $[35, 36]$ . The actual state of stresses in a multilayered structure may be complex and material properties can be dependent on temperature and time, as well. Detailed analysis of a microelectronic package are often best handled in carefully prepared finite element models (this topic will not be further developed and reader is referred to the references) $[6]$ ."
+    },
+    {
+      "block_idx": 34,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Elements of Fracture Mechanics for Polymers",
+      "content": "Elements of Fracture Mechanics for Polymers"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Elements of Fracture Mechanics for Polymers",
+      "content": "Linear Elastic Fracture Mechanics (LEFM) has been widely applied to polymers to describe the growth of cracks in cyclic loading of laminates $[7]$ and in studying materials that comprise microelectronics interfaces $[8, 9, 10, 11$ and 12]. Some basic elements of LEFM are explained below as necessary for understanding application to accelerated testing of microelectronic devices."
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Elements of Fracture Mechanics for Polymers",
+      "content": "In general, crack growth may occur in three specific fundamental modes. The opening mode or Mode I occurs under tensile loading in which the opposing faces of the crack are separated with application of the load, as reflected in Figure 6. In general, it takes less energy to propagate a crack in Mode I than in other modes. Mode II growth is also known as the edge sliding mode. This occurs in shear and is often associated with cracking in microelectronic type structures, under thermal cycling or vibration loads. The third mode, Mode III, also occurs in shear and is known as the tearing mode."
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Elements of Fracture Mechanics for Polymers",
+      "content": "6"
+    },
+    {
+      "block_idx": 38,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Elements of Fracture Mechanics for Polymers",
+      "caption": "Figure 6: Primary modes of crack growth.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_008__p00/images/216d1f24d3e03b909c90f332fbef4b4c8887da2a65c5b1ebaff14577dc551c1b.jpg",
+      "content": "Figure 6: Primary modes of crack growth.",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram illustrating the three primary modes of crack growth in fracture mechanics, specifically for polymers in microelectronics. Its purpose is to visually define the different ways a crack can propagate under mechanical stress.\n\n2) Axes & units: The figure has no axes or units. It is a conceptual 3D representation, not a plotted graph.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: There are no numerical data, inflection points, slopes, tolerances, or formulas presented in the image.\n\n4) Parameter coupling or stress constraints shown: The diagram shows the direction of applied stress relative to the crack plane for each mode:\n- Mode I: Tensile stress perpendicular to the crack plane (opening mode).\n- Mode II: In-plane shear stress parallel to the crack plane and perpendicular to the crack front (sliding mode).\n- Mode III: Out-of-plane shear stress parallel to the crack plane and parallel to the crack front (tearing mode)."
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Elements of Fracture Mechanics for Polymers",
+      "content": "Crack growth in polymers used in microelectronics becomes a complex process of mixed modes of loading and crack growth. While shear loading apparently dominates, structures are rarely symmetrical, which leads to mixed modes of loading and crack growth, combining shear and tensile loading. Tensile loading develops as a result of some bending that will occur in non-symmetrical stacked structures of materials with different coefficients of thermal expansion (CTE) of the type shown in Figure 5 [8]."
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Elements of Fracture Mechanics for Polymers",
+      "content": "The basics of crack development in polymers differs from metals. Even in shear dominated loading, crack tip behavior in polymers is dominated by tensile behavior and tensile fracture properties; hence, Mode I material properties are most the important in describing failure $[7, 13]$ . This is due to the formation of secondary microcracks at the forefront of the primary crack tip. In Mode II loading of polymers, these secondary cracks are near an angle of $45^{\\circ}$ to the fracture surfaces of the primary opening crack. This clearly shows the dominance of tensile behavior, as this orientation reflects the influence of the principal stresses. Ligaments form between the secondary cracks, in front of the primary crack, and subsequently rupture under continuous loading. The coalescence of rupturing ligaments forms new primary crack surfaces."
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Elements of Fracture Mechanics for Polymers",
+      "content": "At the interface between two different polymers, such as polyimide and epoxy, crack propagation occurs adjacent to or within an interfacial or interphase layer that forms as a result of bonding the two polymers $[5]$ . Failure does not necessarily occur with a clean separation of two separate materials in a properly formed bond. Snodgrass $[9]$ showed that cyclic growth of cracks in the epoxy-polyimide systems, for example, favored crack growth along the interface in the epoxy side of the bond, through formation of ligaments in the epoxy."
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Elements of Fracture Mechanics for Polymers",
+      "content": "These fundamentals of polymer mechanics are clearly not dependent upon sliding surfaces in Mode II in the classical sense of LEFM. It is the premise of this paper, therefore, that tensile properties, which are easily measured, can be used to provide for information to formulate accelerated test designs, when evaluating complex layers of polymers in microelectronic structures."
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Elements of Fracture Mechanics for Polymers",
+      "content": "7"
+    },
+    {
+      "block_idx": 44,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "Theoretical Foundations - Derivation of Fracture Parameters"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "Prediction of interfacial failure in an accurate manner is heavily dependent on appropriately determining the stress intensity factors or strain energy release rate, whichever is more appropriate for the particular case. These interfacial properties are more dependent on bonding/fabrication process conditions unlike homogeneous materials. This makes specific tests necessary to determine the interfacial fracture parameters, which are then derived through load-displacement measurements and applied to theoretical models."
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "Stresses attain their highest value at the corner edge of a multimaterial junction in electronic packages. High stresses and inherent bond weakness due to manufacturing defects can result in crack initiations at the corners. One such region of great concern is the bond between silicon die and flip chip underfill material (reinforced polymer). Sharp three dimensional corners completely embedded in polymer are locations of highest stress in the package under thermomchanical loading."
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "Fracture theories have their roots in elasticity solutions where stress singularities take the form"
+    },
+    {
+      "block_idx": 48,
+      "type": "equation",
+      "page": 8,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$$\n\\sigma_ {\\mathrm{ij}} \\propto r _ {D} ^ {- \\lambda}\\tag{2}\n$$"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "where $r_{D}$ is the radial distance from the corner to the point at which stress is measured. The power index, $\\lambda$ , independent of the loading conditions, is a complex number and can be expressed as follows [14]:"
+    },
+    {
+      "block_idx": 50,
+      "type": "equation",
+      "page": 8,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$$\n\\lambda = \\gamma + i \\eta\\tag{3}\n$$"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "where $\\gamma$ and $\\eta$ are the real and imaginary components respectively. The consequence of $\\lambda$ being a complex number is the stress state becomes oscillatory in nature. For stress state inside the nonlinear fracture process zone close to the crack tip can be solved by letting $\\alpha_{1} = +\\pi$ and $\\alpha_{2} = -\\pi$ [15] in Fig. 7 which is asymptotic in nature and can be expressed in the form"
+    },
+    {
+      "block_idx": 52,
+      "type": "equation",
+      "page": 8,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$$\n\\sigma_ {\\mathrm{ij}} = \\frac {1}{\\sqrt {2 \\pi r _ {D}}} \\left\\{\\mathrm{Re} [ \\mathrm{Kr} _ {D} ^ {i \\varepsilon} ] \\widetilde {\\sigma} _ {\\mathrm{ij}} ^ {\\mathrm{I}} (\\theta , \\varepsilon) + \\mathrm{Im} \\big [ \\mathrm{Kr} _ {D} ^ {i \\varepsilon} \\big ] \\widetilde {\\sigma} _ {\\mathrm{ij}} ^ {\\mathrm{II}} (\\theta , \\varepsilon) + \\mathrm{K} _ {\\mathrm{III}} \\widetilde {\\sigma} _ {\\mathrm{ij}} ^ {\\mathrm{III}} (\\theta , \\varepsilon) \\right.\\tag{4}\n$$"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "where $r_{\\mathrm{D}}$ and $\\theta$ are the local polar coordinates for a coordinate system in planes perpendicular to the crack front."
+    },
+    {
+      "block_idx": 54,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "caption": "Figure 7: Local coordinates $(r_{D}, \\vartheta)$ for asymptotic interface crack solutions",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_008__p00/images/644ed644e1f95777418f2be421d2840bbc55669a7f3eacce38c4abd0a5e8569c.jpg",
+      "content": "Figure 7: Local coordinates $(r_{D}, \\vartheta)$ for asymptotic interface crack solutions",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram illustrating the local coordinate system used for asymptotic solutions of an interface crack between two different materials in fracture mechanics. Its purpose is to define the geometric and material parameters for analyzing crack behavior at the interface.\n\n2) Axes & units: The diagram shows a polar coordinate system with radial distance $ r_D $ (dimensionless, likely normalized by a characteristic length) and angular coordinate $ \\vartheta $ (in degrees or radians). The origin is at the crack tip. The vertical axis is the crack face normal, and the horizontal axis is the interface plane.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, inflection points, or slopes are provided. The diagram is conceptual. The key parameters are the material properties: Material 1 has elastic modulus $ E_1 $, thermal expansion coefficient $ \\alpha_1 $, and Poisson's ratio $ \\nu_1 $; Material 2 has $ E_2 $, $ \\alpha_2 $, and $ \\nu_2 $. The angle $ \\vartheta $ is the angular position relative to the interface.\n\n4) Parameter coupling or stress constraints shown: The diagram indicates that the crack solution depends on the material properties of both materials (elastic modulus, thermal expansion, Poisson's ratio) and the geometry of the interface (defined by $ \\vartheta $). The stress field near the crack tip is influenced by the mismatch in these properties, which is critical for predicting crack propagation in composite or layered systems like microelectronics."
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "8"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "The stress in eqn (4) comes from the complex exponent of r that can be expressed as"
+    },
+    {
+      "block_idx": 57,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$$\n\\mathrm{r} ^ {\\mathrm{i} \\varepsilon} = \\cos (\\varepsilon \\mathrm{ln} r _ {D}) + \\mathrm{i} \\sin (\\varepsilon \\mathrm{ln} r _ {D})\\tag{5}\n$$"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "The stress intensity factor K has real and imaginary parts $K_{I}$ and $K_{II}$ ( $K = K_{I} + K_{II}$ ) that are similar to the conventional Mode I and Mode II stress intensity factors in homogenous materials. For interfacial problems, $K_{I}$ and $K_{II}$ are dependent on each other and only the Mode III behavior is independent. The imaginary power $r^{i\\varepsilon}$ depends on the oscillatory index $\\varepsilon$ as follows:"
+    },
+    {
+      "block_idx": 59,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$$\n\\varepsilon = \\frac {1}{2 \\pi} \\ln [ \\frac {1 - \\beta}{1 + \\beta} ]\\tag{6}\n$$"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$\\beta$ here is known as one of the two Dundur's parameters. Dundur's parameters are unitless quantities defining the elastic mismatch and can be defined by-"
+    },
+    {
+      "block_idx": 61,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$$\n\\alpha = \\frac {\\mu_ {1} (\\mathrm{k} _ {2} + 1) - \\mu_ {2} (\\mathrm{k} _ {2} + 1)}{\\mu_ {2} (\\mathrm{k} _ {1} + 1) + \\mu_ {1} (\\mathrm{k} _ {2} + 1)}\\tag{7}\n$$"
+    },
+    {
+      "block_idx": 62,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$$\n\\beta = \\frac {\\mu_ {1} (k _ {2} - 1) - \\mu_ {2} (k _ {2} - 1)}{\\mu_ {2} (k _ {1} + 1) + \\mu_ {1} (k _ {2} + 1)}\\tag{8}\n$$"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "where $\\mu$ is the shear modulus, $\\kappa = 3 - 4v$ for plane strain or $\\kappa = (3 - v) / (1 + v)$ for plane stress ( $v$ is Poisson's ratio). The subscripts 1 and 2 depict the two different materials on the two sides of the universe."
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "So let's now look at an example of a bimaterial interface of epoxy polymer and silicon interface which is a common failure site in electronic packages. Using their standard elastic properties of Silicon (E = 128.3 GPa, v = 0.28) and Epoxy (E = 12.0 GPa, v = 0.33) and incorporating them in eqns. (7), (8) and (9) we can calculate the Dundur's parameters as $\\alpha = 0.8235$ , $\\beta = 0.2044$ and a relatively large oscillatory index of $\\varepsilon = -0.066$ . At that level of $\\varepsilon$ , there is a high degree of coupling between Mode I and Mode II stress intensity factors."
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "There are several ways to calculate the complex stress intensity factor K by solving the boundary value problem of the configuration within the realms of theory of elasticity."
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "9"
+    },
+    {
+      "block_idx": 67,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "caption": "Figure 8: Bimaterial interface with an interface crack",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_008__p00/images/68a8b864f6899241c324347eeb88311b4121c9880b2eeecda22b2987192e6002.jpg",
+      "content": "Figure 8: Bimaterial interface with an interface crack",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram illustrating a bimaterial interface with an interface crack, used to model stress distribution and fracture mechanics in a composite structure (silicon-epoxy) relevant to microelectronics reliability.\n\n2) Axes & units: The diagram shows stress components at the interface. The vertical axis represents normal stress (σ) and the horizontal axis represents shear stress (τ). The angle ω is shown between the normal and the applied stress vector. No numerical units are provided.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The crack length is denoted as 2a. The stress components are shown as σ (normal stress) and τ (shear stress) acting on the interface. The angle ω is the angle between the normal stress direction and the applied stress vector. The diagram does not provide specific numerical values, slopes, or formulas.\n\n4) Parameter coupling or stress constraints shown: The diagram shows the interaction between normal stress (σ) and shear stress (τ) at the interface between silicon and epoxy. The applied stress is resolved into normal and shear components based on the angle ω. The crack length 2a is a critical parameter in fracture mechanics, indicating the size of the interface crack. The stress state at the crack tip is influenced by the material properties of silicon and epoxy, and the applied load."
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "Let's say a pre-existing crack of length 2a exists between the two semi-infinite material systems with remote tensile stress being $\\sigma$ and remote shear stress being $\\tau$ in both materials. The transverse stresses however does not affect the stress intensity factor. Near the crack, both materials are in inhomogenous state. This boundary value problem has been solved by Rice and Sih [16]-"
+    },
+    {
+      "block_idx": 69,
+      "type": "equation",
+      "page": 10,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$$\n\\mathrm{K} = (1 + 2 \\mathrm{i} \\varepsilon) \\sqrt {\\pi a} (2 a) ^ {- \\mathrm{i} \\varepsilon} (\\sigma + \\mathrm{i} \\tau)\\tag{9}\n$$"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "Now we can express the remote load (T) as a function of its magnitude ( $\\sigma$ ) and direction ( $\\omega$ ) as follows-"
+    },
+    {
+      "block_idx": 71,
+      "type": "equation",
+      "page": 10,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$$\n\\sigma + \\mathrm{i} \\tau = \\mathrm{Te} ^ {\\mathrm{i} \\omega}\\tag{10}\n$$"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "So the stress intensity factor becomes"
+    },
+    {
+      "block_idx": 73,
+      "type": "equation",
+      "page": 10,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$$\n\\mathrm{K} = (1 + 2 \\mathrm{i} \\varepsilon) \\sqrt {\\pi a} (2 a) ^ {- \\mathrm{i} \\varepsilon} \\mathrm{Te} ^ {\\mathrm{i} \\omega}\\tag{11}\n$$"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "The amplitude of the stress intensity factor is defined by"
+    },
+    {
+      "block_idx": 75,
+      "type": "equation",
+      "page": 10,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$$\n| K | = \\sqrt {K \\overline {{K}}}\\tag{12}\n$$"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "The real-valued quantity has the familiar dimension:"
+    },
+    {
+      "block_idx": 77,
+      "type": "equation",
+      "page": 10,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$$\n| \\mathrm{K} | = [ \\text { stress } ] [ \\text { length } ] ^ {1 / 2}\\tag{13}\n$$"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "10"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "Indeed, $|K|$ relates to the energy release rate G as [17]-"
+    },
+    {
+      "block_idx": 80,
+      "type": "equation",
+      "page": 11,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "$$\nG = \\frac {1}{2} (\\frac {1}{E _ {1}} + \\frac {1}{E _ {2}}) \\frac {| K | ^ {2}}{\\cosh^ {2} (\\pi \\varepsilon)}\\tag{14}\n$$"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "Using these theoretical equations, a good understanding of crack behavior can be predicted. However, for very complex and nonlinear geometries a more accurate prediction can be made through the development of a finite element model that captures the irregularities in geometries as well viscoelastic or viscoplastic material properties. [18, 19 and 20] are some novel attempts on developing a simple elastic-plastic-creep finite element analysis (FEA) model including the various surface roughness features. The trick is to perform a two-tier modeling with the global model capturing the entire structure with all its far-field loading and then the local model capturing the crack tip behavior based on the near-field stresses. The exact material layers involved maybe different but similar modeling framework can also be developed for silicon-polymer interfaces."
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "Of course there are experimental ways to compliment this as well. Sandwich specimens can be developed to measure the fracture energy of an interface between a thin film of material 1 and a substrate of material 2. One can sandwich the film between two substrates of material 1 and use a layer of adhesive, such as epoxy to glue the bare substrate to the one covered with the film. The substrates are much thicker than the film and the adhesive, so the whole specimen is easy to load. The interfacial fracture energy can be measured if the crack runs on the desired interface. Another efficient way of measuring the interfacial fracture energy would be to perform a 4 point bend test."
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Theoretical Foundations - Derivation of Fracture Parameters",
+      "content": "A combination of any of these techniques can lead to a good measurement of the fracture energy. The following sections discuss how the crack growth rate and therefore the life estimation can be deduced from the stress intensity factor (or strain energy release rate) value."
+    },
+    {
+      "block_idx": 84,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "Cyclic Environmental Conditions and Crack Growth Rates"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "As described in the previous section, the distribution of elastic stresses near the crack tip in an elastic body are described in terms of the stress intensity, K. With knowledge of this parameter, the elastic stress components can be estimated near the crack tip. However, plasticity does occur in a local region of the crack tip, as reflected in simplified diagram in Figure 9. The radius of the plastic region depends on the yield strength and may be approximated as shown in equation (15) [21]."
+    },
+    {
+      "block_idx": 86,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "caption": "Figure 9: Simplified view of plastic region near the tip of a propagating crack.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_008__p00/images/da13456cbda6e773f654c8bacc465997701c52ace8c9155f8e10d8ccc31c1a51.jpg",
+      "content": "Figure 9: Simplified view of plastic region near the tip of a propagating crack.",
+      "vlm_transcription": "1) Figure type & purpose: Simplified schematic illustrating the plastic zone size at the tip of a propagating crack in a material, relevant to fracture mechanics analysis in microelectronics reliability.\n\n2) Axes & units: Not applicable (no axes or units shown).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The figure shows a circular region labeled $r_p$, representing the radius of the plastic zone. No numerical values, slopes, or formulas are provided.\n\n4) Parameter coupling or stress constraints shown: The parameter $r_p$ (plastic zone radius) is shown as a function of the crack tip stress intensity factor, though no explicit relationship or stress constraint is given. The diagram implies that $r_p$ is a function of the applied stress and material properties, but no specific coupling or constraints are detailed."
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "11"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "Where $r_{p}$ is the radius of the plastic zone and $S_{y}$ is the yield strength."
+    },
+    {
+      "block_idx": 89,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "$$\n\\mathrm {r_ {p}} = \\frac {1}{6 \\pi} \\left[ \\frac {\\mathrm{K}}{\\mathrm {S_ {y}}} \\right] ^ {2}\\tag{15}\n$$"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "Values for K can be calculated for different loading and geometric configurations from consideration of the theory of elasticity. In general, K has the units MPa $m^{1/2}$ and takes the following form:"
+    },
+    {
+      "block_idx": 91,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "$$\n\\mathrm{K} = \\psi \\cdot S \\sqrt {\\pi a}\\tag{16}\n$$"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "where S is the nominal stress developed in the component under load and a is the crack length for an edge crack. $\\psi$ is a function of the ratio of the crack length, a, to the cross sectional width, W. W is the length that the crack must traverse to cause failure. $\\Psi$ depends on the geometry of the component. Deriving functional forms of K for complex, layered microelectronic package structures is a complex modeling task."
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "Under cycling conditions that induce stable fatigue crack growth, the stress range may defined as $\\Delta S$ where $\\Delta S = S_{max} - S_{min}$ . Correspondingly, the stress intensity range becomes"
+    },
+    {
+      "block_idx": 94,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "$$\n\\Delta \\mathrm{K} = \\alpha \\cdot \\Delta S \\sqrt {\\pi a}\\tag{17}\n$$"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "The Paris Equation describes the rate of crack growth per loading cycle, $\\frac{da}{dN}$ , over the range of $\\Delta S$ in terms of the stress intensity range, $\\Delta K$ . This takes the form of equation (18)"
+    },
+    {
+      "block_idx": 96,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "$$\n\\frac {\\mathrm{da}}{\\mathrm{dN}} = \\mathrm{A} \\cdot [ \\Delta \\mathrm{K} ] ^ {\\mathrm{m}}\\tag{18}\n$$"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "where A and m are constants and m is unique to a given material or interface."
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "It is often easier to estimate strain energy release, G, in testing basic materials or interface behavior. In this case the Paris equation takes the form:"
+    },
+    {
+      "block_idx": 99,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "$$\n\\frac {\\mathrm{da}}{\\mathrm{dN}} = \\mathbf {C} \\cdot [ \\Delta \\mathbf {G} ] ^ {\\mathrm{n}}\\tag{19}\n$$"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "G is a function of $K^{2}$ depending upon geometry and materials."
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "Figure 10 shows the general behavior of crack growth in materials for components that undergo cyclic loading. Below a threshold stress intensity, $\\Delta K_{th}$ , there is no crack growth; the crack remains quiescent. The linear Paris region is a region in which the Paris equation applies. This is a predictable and stable crack growth often termed sub-critical crack growth. Beyond this region, at the Fracture Toughness, Kc, crack growth is rapid and unstable. This behavior will be exhibited for each loading condition and crack opening mode reflected in Figure 6."
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "Given Mode I loading, with plane strain conditions, $K_{Ic}$ is known as the Mode I fracture toughness or simply fracture toughness; it is most often characterized in testing for materials used in structural applications. Applying equation (16) under the condition $K=K_{Ic}$ , allows for calculation of critical crack sizes, a, in which impending failure will occur in components under load. Predictions of life or cycles to failure require the integration of equation (18) between an initial defect size and a critical crack size at which failure occurs."
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "content": "12"
+    },
+    {
+      "block_idx": 104,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Cyclic Environmental Conditions and Crack Growth Rates",
+      "caption": "Figure 10: Behavior of crack growth in materials under cyclic loading conditions. The Paris Equation applies over the linear region between the threshold and fracture toughness and extend over several orders of magnitude in crack growth.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_008__p00/images/680c8a93beb4c1fdc5452754c0edc17ae7f7d7607e20f26fe65d781c0a2a00f2.jpg",
+      "content": "Figure 10: Behavior of crack growth in materials under cyclic loading conditions. The Paris Equation applies over the linear region between the threshold and fracture toughness and extend over several orders of magnitude in crack growth.",
+      "vlm_transcription": "1) Figure type & purpose: This is a crack growth rate curve (da/dN vs. ΔK) used to characterize the fatigue crack propagation behavior of a material under cyclic loading, specifically to define the valid range of the Paris Equation.\n\n2) Axes & units: The y-axis is the logarithm of the crack growth rate, log(da/dN), with no specified units. The x-axis is the logarithm of the stress intensity factor range, log(ΔK), with no specified units.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The curve has two distinct regions. The lower region, below the threshold, shows no crack growth. The upper region, the \"Paris region,\" is a linear segment on the log-log plot, which corresponds to the Paris Equation: da/dN = C(ΔK)^m. The curve shows a transition from the lower region to the Paris region at a stress intensity factor range of ΔK_th (threshold). The upper limit of the Paris region is at K_c (fracture toughness), where the crack propagates unstably.\n\n4) Parameter coupling or stress constraints shown: The curve shows that crack growth rate (da/dN) is a function of the stress intensity factor range (ΔK). The material exhibits a threshold (ΔK_th) below which no crack growth occurs. The Paris region represents a regime where crack growth is stable and predictable. The curve is bounded by the threshold (ΔK_th) and the fracture toughness (K_c), indicating the range of stable crack growth."
+    },
+    {
+      "block_idx": 105,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "Acceleration Factors for Delamination"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "While stress and subsequently life prediction is complex, a useful acceleration factor can be derived for crack growth and applied to thermal cycling conditions to support accelerated tests for microelectronic devices; acceleration factors deal with proportional quantities and not predictions. The Acceleration Factor, AF, in terms of the cycles, N, accumulated under test and use conditions, can be expressed as follows:"
+    },
+    {
+      "block_idx": 107,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "$$\n\\mathrm{AF} = \\frac {\\mathrm {N_ {use}}}{\\mathrm {N_ {test}}}\\tag{20}\n$$"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "Combining equations (17) and (18) and integrating for N:"
+    },
+    {
+      "block_idx": 109,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "$$\nN = \\frac {A}{\\Delta S ^ {\\mathrm{m}}} \\cdot \\frac {1}{\\sqrt {\\pi}} \\int \\frac {1}{\\alpha a ^ {1 / 2}} d a\\tag{21}\n$$"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "Since A, $\\psi$ , a and $\\pi$ are all constants, hence the following can be stated-"
+    },
+    {
+      "block_idx": 111,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "$$\nN \\propto \\frac {1}{\\Delta S ^ {\\mathrm{m}}}\\tag{22}\n$$"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "13"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "From equation (1) the nominal stress range is proportional to the temperature range of the temperature cycle when a body is undergoing temperature changes:"
+    },
+    {
+      "block_idx": 114,
+      "type": "equation",
+      "page": 14,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "$$\n\\Delta S \\propto \\Delta T\\tag{23}\n$$"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "Then it follows from equation (20) that for two different conditions, use and test:"
+    },
+    {
+      "block_idx": 116,
+      "type": "equation",
+      "page": 14,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "$$\n\\mathrm{AF} = \\frac {\\mathrm {N_ {use}}}{\\mathrm {N_ {test}}} = \\left[ \\frac {\\Delta \\mathrm {T_ {test}}}{\\Delta \\mathrm {T_ {use}}} \\right] ^ {\\mathrm{m}}\\tag{24}\n$$"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "When strain energy release rate is the primary consideration:"
+    },
+    {
+      "block_idx": 118,
+      "type": "equation",
+      "page": 14,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "$$\n\\Delta \\mathrm{G} \\propto (\\Delta \\mathrm{K}) ^ {2}\\tag{25}\n$$"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "Then, given equations (1), (19) and (25), the AF is expressed as:"
+    },
+    {
+      "block_idx": 120,
+      "type": "equation",
+      "page": 14,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "$$\n\\mathrm{AF} = \\frac {\\mathrm {N_ {use}}}{\\mathrm {N_ {test}}} = \\left[ \\frac {\\Delta \\mathrm {T_ {test}}}{\\Delta \\mathrm {T_ {use}}} \\right] ^ {2 n}\\tag{26}\n$$"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "To make these AF factors useful for thermal cycling tests of microelectronic devices, m or n must be known. These values may be extracted from controlled materials fracture tests with specialized specimen configurations that are conducted to characterize the material interfaces. A commonly used specimen is a double cantilever beam (DCB) from which the strain energy release rate and crack length during testing can readily be determined. It should be noted that these tests are normally isothermal. In addition, humidity can play a significant role in crack growth."
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "As an example of an isothermal crack growth test, Zhu et. al [22] tested a bilayer structure of a typical microelectronic polyimide film composition over SiN. The plot of the data are shown in Figure 11."
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "14"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "Applying equation (26), the acceleration factor AF is expressed as:"
+    },
+    {
+      "block_idx": 125,
+      "type": "equation",
+      "page": 15,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "$$\n\\mathrm{AF} = \\frac {\\mathrm {N_ {use}}}{\\mathrm {N_ {test}}} = \\left[ \\frac {\\Delta \\mathrm {T_ {test}}}{\\Delta \\mathrm {T_ {use}}} \\right] ^ {6. 4}\\tag{27}\n$$"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "Snodgrass et. al. [9] evaluated epoxy underfill to polyimide interfaces. Applying equation (19) resulted in a value of n = 3.9. For the materials tested, crack growth rates are apparently higher at the same energy release rate for the epoxy-polyimide interface then for the polyimide-SiN passivation layer interface. The acceleration factor for thermal cycling, derived as discussed is:"
+    },
+    {
+      "block_idx": 127,
+      "type": "equation",
+      "page": 15,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "$$\n\\mathrm{AF} = \\frac {\\mathrm {N_ {use}}}{\\mathrm {N_ {test}}} = \\left[ \\frac {\\Delta \\mathrm {T_ {test}}}{\\Delta \\mathrm {T_ {use}}} \\right] ^ {7. 8}\\tag{28}\n$$"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "The large value of the exponents indicates that life tests on actual microelectronic package elements can be conducted in a relatively short time, over temperature ranges compatible with polymers, to assure that crack propagation will not present a risk in the field. This is significant since crack propagation precedes other failure mechanisms. This also indicates some caution is warranted in selecting test temperature ranges for plastic encapsulated microelectronic devices to ensure that unrealistic over acceleration does not occur. This, in turn, may reflect the need for procedures that differ from ceramic enclosures for conducting qualification tests."
+    },
+    {
+      "block_idx": 129,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "caption": "Table 1: Epoxy material on SiN under different loading conditions. (Courtesy of Reinhold Dauskardt, Stanford University)",
+      "content": "<table><tr><td>Stress Ratio (R)</td><td>Slope (m)</td></tr><tr><td>0.5</td><td>6.8</td></tr><tr><td>0.3</td><td>7.7</td></tr><tr><td>0.1</td><td>8.1</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "Table 1 shows tests done for an epoxy material on SiN by the Dauskardt Group in Stanford University. R denotes the stress ratio for the tests [21]."
+    },
+    {
+      "block_idx": 131,
+      "type": "equation",
+      "page": 15,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "$$\nR = \\frac {S _ {\\mathrm{min}}}{S _ {\\mathrm{max}}}\\tag{29}\n$$"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "15"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "A comparison of the slopes of the curves in the Paris region indicate similar behavior across the range of loading conditions with a relatively small trend."
+    },
+    {
+      "block_idx": 134,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "caption": "Table 2: Benzocyclobutene (BCB) on SiO2 over different humidity ranges. (Courtesy of Reinhold Dauskardt, Stanford University.)",
+      "content": "<table><tr><td>Humidity Level (RH)</td><td>Estimated Threshold Strain Energy Release Rate (J/m2)</td><td>Slope (m)</td></tr><tr><td>1%</td><td>18.2</td><td>0.69</td></tr><tr><td>30%</td><td>23.2</td><td>0.34</td></tr><tr><td>40%</td><td>26.7</td><td>0.22</td></tr><tr><td>60%</td><td>34.3</td><td>0.21</td></tr><tr><td>90%</td><td>45.3</td><td>0.24</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "Table 2 shows tests conducted on Benzocyclobutene (BCB) -SiO $_{2}$ , also by Dauskardt Group, over a range of humidity levels. It is clear that increasing humidity levels significantly shifts the threshold for which crack propagation is necessary for this system of materials. Further inspection also showed as the humidity levels increase above 40%, the slope of Paris region of these tests reflect very little change."
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factors for Delamination",
+      "content": "The strength and fracture properties of a bond depend upon the interphase layer thickness $[5]$ and can be affected by aging and humidity depending on the hydrophilicity of the materials in the system $[4]$ . The behaviors, reflected in Table 1 and 2, indicate that acceleration factors derived from DCB materials tests may have wide applicability over loading and environmental conditions due to relatively small changes in the slope m over a wide range of loading and environmental conditions."
+    },
+    {
+      "block_idx": 137,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factor for Polyimide Cracking",
+      "content": "Acceleration Factor for Polyimide Cracking"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factor for Polyimide Cracking",
+      "content": "Notomi et. al. [23] also explored cracking of polyimide using a specialized type of small compact specimen and applying conventional crack propagation measurement methods. Compact specimen designs are often used for evaluating fracture behavior of bulk materials. Applying the Paris equation, they reported values for m for polyimide materials of varying molecular weight. They reported values of 3.3 < m < 5.2 and indicated crack growth rates decreased with increasing molecular weight."
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factor for Polyimide Cracking",
+      "content": "Amagai [6] developed a model for life prediction of polyimide passivation coatings under specific conditions of an impinging plastic strain field on the polyimide coating due to the presence of a propagating delamination under temperature cycling. This model was developed for a specific type of plastic package known as Small Outline J-Lead with Lead on Chip (LOC). The Amagai model was developed for a range of polyimide properties using simulation and Statistical Experimental Design."
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factor for Polyimide Cracking",
+      "content": "16"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factor for Polyimide Cracking",
+      "content": "The Amagai model, can be used to predict the number of cycles to produce a failing crack in a polyimide film, N. It is expressed in terms of the nominal stress range developed in the polyimide, $\\Delta S$ , in temperature cycling, the estimated radius of the plastic zone, $r_{p}$ , at the delaminating crack tip, polyimide thickness, t, and polyimide film tensile toughness, $\\Omega$ . Amagai applied finite element models for stress prediction."
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factor for Polyimide Cracking",
+      "content": "The Amagai model is expressed as follows for the specific polyimide tested:"
+    },
+    {
+      "block_idx": 143,
+      "type": "equation",
+      "page": 17,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factor for Polyimide Cracking",
+      "content": "$$\n(\\Delta S \\cdot r _ {p}) ^ {1. 0 9 8 5} \\cdot N ^ {0. 4 4 9 7} = t \\cdot \\Omega\\tag{30}\n$$"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factor for Polyimide Cracking",
+      "content": "While the model is derived for specific conditions, it yields a more general acceleration factor for cracking of polyimide film."
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factor for Polyimide Cracking",
+      "content": "Given equation (20) and (30):"
+    },
+    {
+      "block_idx": 146,
+      "type": "equation",
+      "page": 17,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factor for Polyimide Cracking",
+      "content": "$$\n\\mathrm{N} ^ {0. 4 4 9 7} \\propto \\frac {1}{\\Delta S ^ {1 . 0 9 5}}\n$$"
+    },
+    {
+      "block_idx": 147,
+      "type": "equation",
+      "page": 17,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factor for Polyimide Cracking",
+      "content": "$$\n\\mathrm{N} \\propto \\Delta S ^ {- 0. 2 1 1 2}\\tag{31}\n$$"
+    },
+    {
+      "block_idx": 148,
+      "type": "equation",
+      "page": 17,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factor for Polyimide Cracking",
+      "content": "$$\n\\mathrm{AF} = \\left(\\frac {\\Delta \\mathrm{T} _ {\\mathrm{Test}}}{\\Delta \\mathrm{T} _ {\\mathrm{Use}}}\\right) ^ {4. 7}\n$$"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acceleration Factor for Polyimide Cracking",
+      "content": "The exponent derived for the acceleration factor based on the Amagai model for cracking of polyimide passivation in thermal cycling is within the range of values reported for isothermal fracture tests reported by Notomi et. al. [23]"
+    },
+    {
+      "block_idx": 150,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Threshold Limits"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "The threshold temperature range at which crack propagation will occur is of considerable interest when designing accelerated tests to evaluate risks of defects contributing to failure. An estimate can be derived from simple considerations providing for a lower bound of concern for the threshold temperature range. As shown in Figure 8, crack propagation does not occur below a threshold stress intensity $\\Delta K_{th}$ . Felck et. al [24] reported the lower bound of the Mode I threshold stress intensity for engineering polymers is approximately $\\Delta K_{th} \\geq 0.1$ MPa m $^{1/2}$ . Fleck et. al [24] provided several plots of various materials to bound cyclic properties for design purposes; $\\Delta$ K $_{th}$ =0.1 becomes a useful basis for estimating a threshold temperature range."
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "In evaluating a lower bound, a model for stress intensity is needed. For purposes of analysis of threshold limits herein, a block like structure under Mode II loading served as a closed form example for evaluating a lower bound of interest on the temperature range; the model for compact shear specimens was used for this purpose. The stress intensity for a compact shear specimen was explored in detail by Jones and Chisholm [25] and Hoyniak [26]. A symmetrical compact specimen with a driving stress, S, to deform the specimen and induce Mode II loading, has a closed form stress intensity shown in equations (32):"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "17"
+    },
+    {
+      "block_idx": 154,
+      "type": "equation",
+      "page": 18,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "$$\n\\mathrm{K} = 1. 1 \\mathrm{S} \\sqrt {\\pi a}\\tag{32}\n$$"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Considering thermal stresses as a driver, where delamination may occur between epoxy and a passivated silicon surface under cyclic loading, equation (1) can be applied as a first order approximation. Combining equation (1) and (32) yields the following:"
+    },
+    {
+      "block_idx": 156,
+      "type": "equation",
+      "page": 18,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "$$\n\\Delta \\mathrm{K} = 1. 1 \\cdot \\overline {{\\mathrm{E}}} \\Delta \\alpha \\Delta \\mathrm{T} \\cdot \\sqrt {\\pi a}\\tag{33}\n$$"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Considering a polymer in which the properties under mixed mode crack propagation are dominated by tensile behavior of the materials, and allowing $\\Delta K = \\Delta K_{th}$ , the threshold $\\Delta T$ for given crack sizes, a, can be estimated from equation (33)."
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "As an example, polyimide passivated silicon die stack encapsulated in non-reinforced epoxy, with a potential for delamination between the polyimide and epoxy, is shown in Figure 12."
+    },
+    {
+      "block_idx": 159,
+      "type": "figure",
+      "page": 18,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_008__p00/images/dcf0b0d5541f3a7d03a3bbbc43be8800d88643b0107852cd1380a645384853c3.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a failure physics micrograph (cross-sectional SEM image) showing the interface between an epoxy encapsulant and a polyimide-coated active silicon structure in a microelectronic package. Its purpose is to illustrate the physical structure and potential failure site (interface delamination) relevant to fracture mechanics and accelerated life testing.\n\n2) Axes & units: The image is a 2D grayscale micrograph with no explicit axes or units. The scale is implied by the context of microelectronics packaging.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The image includes a schematic overlay with labeled dimensions: 'W' (width of the structure) and 'a' (depth of a feature, likely a crack or defect). No numerical values are provided for W or a. The image shows a clear interface between the epoxy and the polyimide-coated Si structure, with a potential delamination or crack at the interface.\n\n4) Parameter coupling or stress constraints shown: The image highlights the critical interface between the epoxy and the polyimide-coated silicon, which is a known stress concentration point. The presence of a crack or delamination at this interface suggests that mechanical stresses (e.g., from thermal cycling or mechanical shock) can lead to failure. The dimensions W and a are likely used in fracture mechanics models to calculate stress intensity factors or predict crack propagation."
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Figure 12: Polymide passivated die stack encapsulated in non-reinforced epoxy. Delamination of length, a, can be detected by radiographic inspection. (Radiography courtesy of Ahmed Amin, NASA GSFC.)"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Considering that the stiffer elements drive stresses, the following approximations are made: $\\Delta\\alpha = \\alpha_{epoxy} - \\alpha_{Si}$ and $\\overline{E} = E_{epoxy}$ ; the threshold $\\Delta T$ can then be evaluated for a delamination of length a, given $\\Delta K_{th} = 0.1 MPa m^{1/2}$ . Threshold $\\Delta T$ values are plotted against various crack sizes for the structure in Figure 13, under the assumptions stated."
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Figure 13 reflects for the simple structure that the threshold values of $\\Delta T$ necessary to propagate a delamination at $\\Delta K_{th} = 0.1 MPa m^{1/2}$ is relatively small and within the range of many typical thermal environments to which electronic products might be exposed. This lower bound estimate for the temperature range is also well below most test and screening environments."
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Test Plans for Risk Informed Systems Qualification (RISQ)"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "19"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Reliable and cost effective implementation of advanced packaging schemes is needed for most systems applications. This requires adequate testing and qualification strategies that can assure acceptable risks. Testing and qualification must be completed within schedule constraints to provide the necessary added value during development. The aforementioned acceleration factors can be used to facilitate this."
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Risk Informed Systems Qualification (RISQ) can provide a cost effective approach to maximizing the information obtained from testing system packaging designs, and for qualification, as well as addressing potential risks from defects that might arise in a given assembly process. The approach for RISQ Analysis is outlined in Figure 14."
+    },
+    {
+      "block_idx": 167,
+      "type": "figure",
+      "page": 20,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "caption": "Figure 14: Risk Informed System Qualification (RISQ) Analysis process for developing accelerated testing for packaging.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_008__p00/images/a7e378a405c95237c60b4031c1135edb184af301c8c581bc11cc9c733f41a847.jpg",
+      "content": "Figure 14: Risk Informed System Qualification (RISQ) Analysis process for developing accelerated testing for packaging.",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "System environments and selected architectures are inputs to the analysis. The environment encountered by the application will govern the appropriate selection of test conditions and models needed to develop acceleration factors $[27, 28]$ appropriate to the failure mechanism and test design. The architectures selected are important, as materials systems and potential defect types are also important considerations in testing and test condition selection."
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "The conditions in which an assembly will be used depend upon several design factors of the system, as well as the external environment. Under the hood automotive environment may be substantially different from the cabin environment and for spacecraft, relevant system factors may include the position in which the assembly is located on an orbiting vehicle, the size of the spacecraft, or the potential use of thermal controls."
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "20"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Qualification testing often cannot be run in a reasonable time frame to demonstrate actual desired reliabilities of devices. However, tests may be run to a set of risk preferences for a given project. Risk preferences for a given system design are held by the decision maker. However, these may be influenced by standardized organizational risk preferences. An example of risk likelihood classification is shown in Table 3 for unmanned spacecraft. As comparison, in automotive applications, the preferred test may be to demonstrate a probability of failure, p, less than or equal to 0.1 at a confidence level, CL, equal to 95%."
+    },
+    {
+      "block_idx": 172,
+      "type": "table",
+      "page": 21,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "caption": "Table 3: Risk Likelihood Classifications Used in GSFC-STD-0002 [29]. Prescribed probabilities of failure for classification of safety events and technical or performance risks are shown.",
+      "content": "<table><tr><td>Likelihood</td><td>Safety(Estimated likelihood of safety event occurrence)</td><td>Technical(Estimated likelihood of not meeting performance requirements)</td></tr><tr><td>5 Very High</td><td> $(P_{SE} > 10^{-1})$ </td><td> $(P_{T} > 50\\%)$ </td></tr><tr><td>4 High</td><td> $(10^{-2} < P_{SE} \\leq 10^{-1})$ </td><td> $(25\\% < P_{T} \\leq 50\\%)$ </td></tr><tr><td>3 Moderate</td><td> $(10^{-3} < P_{SE} \\leq 10^{-2})$ </td><td> $(15\\% < P_{T} \\leq 25\\%)$ </td></tr><tr><td>2 Low</td><td> $(10^{-6} < P_{SE} \\leq 10^{-3})$ </td><td> $(2\\% < P_{T} \\leq 15\\%)$ </td></tr><tr><td>1 Very Low</td><td> $(P_{SE} \\leq 10^{-6})$ </td><td> $(0.1\\% < P_{T} \\leq 2\\%)$ </td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Using standardized risk preferences for qualification test design quickly informs projects concerning the impact of using new and advanced packaging technologies. In Table 3, $p_{SE}$ denotes probability of failure for safety event and $p_{T}$ denotes probability of failure for precipitating loss of performance."
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Test scenarios can be developed using the well-known Binomial-Parametric Test design recommended by Kececioglu [30]. For this type of design, the desired component reliability to be demonstrated may be estimated from the Weibull distribution. The probability of passing the test at a given confidence is estimated from the Binomial Distribution. Hence, for a given sample size, z, the following model may be used:"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "21"
+    },
+    {
+      "block_idx": 176,
+      "type": "equation",
+      "page": 22,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "$$\n\\begin{array}{r l r} & & {1 - \\mathrm{CL} =  \\sum_ {\\mathrm{k=0}} ^ {\\mathrm{r}} \\binom {\\mathrm{z}} {\\mathrm{k}} \\left[ 1 - \\mathrm{e} ^ {\\left(\\mathrm{N} _ {\\mathrm{R}} / \\eta\\right) ^ {\\beta}} \\right] ^ {\\mathrm{k}} \\left[ \\mathrm{e} ^ {\\left(\\mathrm{N} _ {\\mathrm{R}} / \\eta\\right) ^ {\\beta}} \\right] ^ {\\mathrm{z-k}}} \\\\ & & {\\mathrm{where} \\eta = \\frac {\\mathrm{N} _ {\\mathrm{Use}}}{(- \\ln \\mathrm{R(N)} _ {\\mathrm{Demo}}) ^ {\\frac {1}{\\beta}}}} \\end{array}\\tag{34}\n$$"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "In the above model, CL is the confidence limit, z is the number of samples, r is the allowable number of failures, $N_{R}$ is the calculated number of cycles to be executed in test, without acceleration, to meet the required risk preference. $\\beta$ is the Weibull shape factor and $N_{use}$ is the required field life. $R(N)_{Demo}$ is the reliability to be demonstrated in the test as determined from the risk preferences for the organization or project where:"
+    },
+    {
+      "block_idx": 178,
+      "type": "equation",
+      "page": 22,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "$$\n\\mathrm{R} (\\mathrm{N}) _ {\\mathrm{Demo}} = 1 - \\mathrm{p}\\tag{35}\n$$"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "where p is the risk preference or tolerable likelihood of occurrence of an undesirable event."
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "The AF can be redefined in terms of our RISQ process model as:"
+    },
+    {
+      "block_idx": 181,
+      "type": "equation",
+      "page": 22,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "$$\n\\mathrm{AF} = \\frac {\\mathrm {N_ {R}}}{\\mathrm {N_ {Test}}} = \\left\\lceil \\frac {\\Delta \\mathrm {T_ {test}}}{\\Delta \\mathrm {T_ {use}}} \\right\\rceil^ {\\mathrm{m}}\\tag{36}\n$$"
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Using Equations (34), (35) and (36), the CL, z, and $N_{Test}$ can be traded off against each other for a fixed set of targets, $N_{Use}$ and $R(N)_{Demo}$ , given a value for m. The value of m represents the failure mechanism the test is designed against. Finally, unless the test population is very large r=0."
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "It is very useful to present an example in applying the RISQ process. In this case, an example of a cubesat application for low cost spaceflight is shown. Cubesats will normally employ plastic encapsulated microcircuits given cubesat cost, power, mass and performance requirements. Considering a low Earth orbit (LEO), the expected temperature variation for an internal printed wiring assembly in a small cubesat structure may be as significant as $-20^{\\circ}C$ to $+30^{\\circ}C$ or, $\\Delta T=50^{\\circ}C$ , with each orbit [31]. However, this will ultimately depend on the thermal design. While many cubesats are designed for short life, the expectation is to expand their capability, mission and lifetime. A 3-year mission life in LEO will require 17,520 cycles."
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "In order to apply the RISQ process model for developing qualification schemes for the plastic packages for the cubesat example, the Weibull slope for failure due to crack growth in the polymers is needed. Rusanen and Lenkkeri $[32]$ determined that the Weibull shape parameter for fracture of epoxy polymer flip chip bumps was $1.4 \\leq \\beta \\leq 2.5$ . This range values may be similar to the expected Weibull shape parameter for fracture and crack propagation in polymer packages where failure is defined to be a crack of sufficient size to result in activating another failure mechanism or precipitating the expected failure mode."
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Selection of test conditions should be judiciously made in view of the principles of fracture mechanics of polymers. Unless sophisticated analytical modeling techniques are employed to interpret the test results, the maximum test temperature should not exceed the glass transition temperature. The CTE and modulus of the polymers will dramatically change at this temperature, as the polymer undergoes a phase change. For application in which moisture and humidity is an operational consideration, the maximum temperature change can be kept below $100^{\\circ}$ C. This will afford the ability to control humidity levels during the test. In addition, elevated humidity may favor crack propagation and lower threshold stress intensities, $K_{th}$ . For the cubesat example, the operational and test conditions selected are shown in Table 4."
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "22"
+    },
+    {
+      "block_idx": 187,
+      "type": "table",
+      "page": 23,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "caption": "for Delamination and Cracking in Polymers Table 4: Operational and Test Conditions for a Cubesat Application Table 5: Test Options for Cubesat Microelectronic Qualification",
+      "content": "<table><tr><td>Operational and Test Parameters</td><td>Range or Value</td></tr><tr><td>Maximum Orbital Temp Range (°C)</td><td>-40 to +80</td></tr><tr><td>Device Max Operating Limits (°C)</td><td>-40 to +100</td></tr><tr><td>Payload Operating Range (°C)</td><td>-10 to +40</td></tr><tr><td>Operational Cycle (mins)</td><td>90</td></tr><tr><td>Payload Design Life (years)</td><td>3</td></tr><tr><td>Payload Design Life (cycles)</td><td>17520</td></tr><tr><td>Life Test Temp Range (°C)</td><td>-40 to +80</td></tr><tr><td>Half Cycle Hold Time (mins)</td><td>15</td></tr><tr><td>Humidity Control (%RH)</td><td>None</td></tr><tr><td>Delamination Acceleration Factor (m=7.8)</td><td>923</td></tr><tr><td>Polyimide Cracking Acceleration Factor (m=4.7)</td><td>61</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 188,
+      "type": "table",
+      "page": 23,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "caption": "Thermocycling -40°C to +80°C for 3 Year Mission Life",
+      "content": "<table><tr><td>Sample Size, z</td><td>5</td><td>10</td><td>15</td></tr><tr><td>Allowed Failures, r</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Weibull Shape Parameter, β</td><td>1.4</td><td>1.4</td><td>1.4</td></tr><tr><td>Confidence Level, CL</td><td>90%</td><td>90%</td><td>90%</td></tr><tr><td>Demonstrated Reliability, R(N)Demo</td><td>0.98</td><td>0.98</td><td>0.98</td></tr><tr><td>Life at Reliability Level, NField (cycles)</td><td>17520</td><td>17520</td><td>17520</td></tr><tr><td>Required Failure Free Test Time, NR (cycles)</td><td>163462</td><td>99631</td><td>74579</td></tr><tr><td>Delamination Epoxy-Polyimide Interface, Ntest (cycles)</td><td>177</td><td>108</td><td>81</td></tr><tr><td>Polyimide Passivation Cracking, Ntest (cycles)</td><td>2680</td><td>1633</td><td>1223</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "23"
+    },
+    {
+      "block_idx": 190,
+      "type": "table",
+      "page": 24,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "caption": "[Continued Table] Thermocycling -40°C to +80°C for 3 Year Mission Life",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Options for a RISQ based life test qualification plan for plastic microcircuits are reflected in Table 5 for a risk preference of p=2%, which is the maximum allowable accepted likelihood for a failure event, in which safety is not the prime consideration, to remain in a very low risk regime."
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Table 5 reflects the large acceleration factors for delamination of the epoxy-polyimide interfaces for the qualification test design. This does not infer that the plastics are not capable of meeting the application requirement. It reflects the sensitivity of a propagating crack or delamination to the cyclic load. It can be expected, given this sensitivity, that defects would rapidly manifest themselves as growing cracks during thermal cycling. However, from experience, some satisfactorily processed plastic encapsulated devices can survive and provide electrical performance after severe thermal shock from $-55^{\\circ}\\mathrm{C}$ to $+125^{\\circ}\\mathrm{C}$ [33]. However, such tests are not necessarily quantitative. Testing, if not appropriately applied, may limit the range of packaging technologies that can successfully meet requirements of the application."
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "In applying acceleration factors, it is important not to extend the test conditions beyond the model's limits to explain the materials behavior. In general, for polymers subject to cyclic loading, it is best to select test designs in which the applied stresses are such that $N_{\\text{Test}} \\geq 10^2$ cycles and $N_{\\text{use}} \\leq 10^6$ cycles. Acceleration factors which project significantly outside this range may not be accurate. Fatigue behavior should not be expected to be linear outside these bounds [34]."
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Threshold Limits",
+      "content": "Since polymer failure is precursor to electrical failure, the devices under test must be inspected following the test. Qualification or life test runs should include periodic electrical functional tests, radiography, scanning acoustic microscopy, or destructive analysis to evaluate the devices as test cycles are accumulated."
+    },
+    {
+      "block_idx": 195,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Conclusions",
+      "content": "Conclusions"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Conclusions",
+      "content": "The reliability of plastic encapsulated microelectronics depends upon the integrity of the polymers, primarily epoxies and polyimides, which enclose and protect the devices. Effective quantitative accelerated life testing must include consideration of the failure of these polymer constituents and their respective interfaces. This is achieved through consideration of the failure mechanism, crack propagation and growth, that dominate these materials and precedes electrical failures and other mechanical fatigue processes. The principles of Linear Elastic Fracture Mechanics (LEFM) have been shown to effectively describe these processes in polymers."
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Conclusions",
+      "content": "The application of fracture mechanics, including the Paris Equation, yields quantitative, yet simple, acceleration factors of familiar form that can be used to bound appropriate quantitative accelerated life tests for microelectronic parts. These tests can demonstrate effective risk reduction to real systems where the parts are employed. The parameters of these factors can be extracted from fracture tests that directly characterize the materials used in the encapsulation of microelectronics. Furthermore, application of"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Conclusions",
+      "content": "24"
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Conclusions",
+      "content": "LEFM reveals the sensitivity of crack growth in polymers to stresses, which can be capitalized on to build appropriate and reasonable quantitative testing schemes."
+    },
+    {
+      "block_idx": 200,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acknowledgement",
+      "content": "Acknowledgement"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > Acknowledgement",
+      "content": "The author wish to acknowledge the support of NASA for completion of this work."
+    },
+    {
+      "block_idx": 202,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "References"
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[1] Puttlitz, K.J. and Totta, P. A., edts, Area Array Interconnection Handbook, Springer, (2001)."
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[2] Benson, R.C., Farrar, D., and Miragliotta, J., Polymer Adhesives and Encapsulants for Microelectronic Applications, Johns Hopkins APL Technical Digest, Volume 28, Number 1 (2008), pp 58-71."
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[3] Evans J., and Evans, J., Electronic Materials and Properties, Electronic Packaging Handbook, Marcel Dekker, (1991)."
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[4] Luo, Shijian and Wong, C.P., Influence of Temperature and Humidity on Adhesion of Underfills for Flip Chip Packaging, IEEE Transactions on Components and Packaging Technologies, Vol. 28, No. 1, (2005), pp 88-94."
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[5] Hoontrakul, P., Sperling, L.H., Pearson, R.H., Understanding the Strength of Epoxy-Polyimide Interfaces for Flip-Chip Packages, IEEE Transactions on Device and Materials Reliability, Vol. 3, No. 4. Dec. (2003), pp 159-166."
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[6] Amagai, M., Polyimide Fatigue Induced Chip Surface Damage in DRAM Lead on Chip (LOC) Packages, Proceedings of International Reliability Physics Symposium, IEEE, April (1995), Las Vegas, NV, pp 97-106."
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[7] Matsubara, G., Ono, H., Tanaka, K., Mode II fatigue crack growth from delamination in unidirectional tape and satin-woven fabric laminates of high strength GFRP, International Journal of Fatigue 28 (2006), pp 1177-1186."
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[8] Zhang, Y.L., Shi, D.X.Q., Zhou, W., Reliability study of underfill/chip interface under accelerated temperature cycling (ATC) loading, Microelectronics Reliability, 24, (2006), pp 409-420."
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[9] Snodgrass, J.M., Pantelidis, D., Bravman, J.C. and Dauskardt, R.H., The Effects of Environment and Fatigue on the Adhesion and Subcritical Debonding of Dielectric Polymers, Proc. of the MRS, Janurary, (1999), pp 123-128."
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[10] Kook, S.Y. and Dauskardt, R.H, Moisture-assisted subcritical debonding of a polymer-metal interface, Journal OF Applied Physics, Vol. 91, No. 31, Feb, (2002), pp 1293-1302."
+    },
+    {
+      "block_idx": 213,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[11] Giachino, M., Dubois, G. and Dauskardt, R. H., Molecular Design for Moisture Insensitivity of Compositionally Graded Hybrid Films, ACS Appl. Mater. Interfaces, Vol. 7, Issue 12, March, (2015), pp 6812-6818."
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "25"
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[12] Sharratt, B.M., Wang, L.C., Dauskardt, R.H, “Anomalous debonding behavior of a polymer/inorganic interface, Acta Materialia, Vol. 55, 2007, pp 3601–3609."
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[13] O'Brien, T. K, Composite Interlaminar Shear Fracture Toughness $G_{llc}$ : Shear Measurement or Sheer Myth, NASA Technical Memorandum, NASA TM 110280, February, (1997)."
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[14] V. L. Hein and F. Erdogan, “Stress singularities in a two-material wedge”, International Journal of Fracture Mechanics, Vol. 7, (1971), pp. 317-330."
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[15] M. L. Williams, “The stresses around a fault or crack in dissimilar media”, Bull. Seismological Soc. Amer., Vol. 49, (1959), pp. 199-204."
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[16] J. R. Rice and G. C. Sih, “Plane problems of cracks in dissimilar media”, Journal of Applied Mechanics, Vol. 32, (1965), pp. 418-423."
+    },
+    {
+      "block_idx": 220,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[17] B. M. Malyshev and R. L. Salganik, “The strength of adhesive joints using the theory of crack”, International Journal of Fracture Mechanics, Vol. 1, (1965), pp. 114-128."
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[18] K. Sinha, J. Varghese and A. Dasgupta, Effect of geometric complexities and nonlinear material properties on interfacial crack behavior in electronic devices, Microelectronics Reliability, Vol. 54, Issue 3, (2014), pp. 610-618."
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[19] K. Sinha, “Mechanics of Nonplanar Interfaces in Flip-Chip Interconnects”, PhD Thesis, University of Maryland, College Park, Maryland, (2012)."
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[20] K. Sinha, D. Farley, T. Kahnert, S. D. Solares, A. Dasgupta, J.F.J. Caers and X. J. Zhao, Influence of fabrication parameters on bond strength of adhesively bonded flip-chip interconnects, Vol. 28, Issue 12, (2014), pp. 1167-1191."
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[21] Fuchs, H.O. and Stevens, R. I., Metal Fatigue in Engineering, John Wiley and Sons, (1980)."
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[22] Zhu, S.W., Shih, C.P., Chiu, T.C., Shen, G.S., Delamination Fracture Characteristics for Polyimide Related Interfaces under Fatigue Loading, 5th International Microsystems Packaging Assembly and Circuits Technology Conference (IMPACT), October (2010), Taipei, Taiwan, pp 1-4."
+    },
+    {
+      "block_idx": 226,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[23] Notomi, M., Kishimoto, K., Shibuya T., Inaba, H. and Morita, A., Discontinuous Crack Growth of Polyimide Resin, Effect of Molecular Weight, Tran. Jap. Soc. Mech. Engineers, A, Vol. 65, No. 629, (1999), pp 67-71."
+    },
+    {
+      "block_idx": 227,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[24] Fleck, N. A.; Kang, K. J.; Ashby, M. F., Overview No. 112: The cyclic properties of engineering materials, Acta metal. Mater. Vol. 42, No. 2, pp 365-381, (1994)."
+    },
+    {
+      "block_idx": 228,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[25] Jones, D.L. and Chisholm, D.E., An Investigation of the edge sliding mode in fracture mechanics, Engineering Fracture Mechanics, Vol. 7, (1975), pp 261-270."
+    },
+    {
+      "block_idx": 229,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "26"
+    },
+    {
+      "block_idx": 230,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[26] Hoyniak, D., Parametric Study of a Compact Shear Fracture Specimen by Finite Element Techniques, Naval Sea Systems Command, TM -76-196, August, (1976)."
+    },
+    {
+      "block_idx": 231,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[27] S. Ganesan, V. Eveloy, D. Das, M. Pecht, Identification and utilization of failure mechanisms to enhance FMEA and FMECA, Proc. IEEE Workshop Accel. Stress Test. Reliab. (ASTR), Austin, TX, Oct 3-5 (2005)."
+    },
+    {
+      "block_idx": 232,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[28] J. Hu, D. Barke, A. Dasgupta, A. Arora, Role of failure-mechanism identification in accelerated testing, J. IES, 36(4) (1993), pp. 39-45."
+    },
+    {
+      "block_idx": 233,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[29] GSFC-STD-0002, Risk Management Reporting, (2009)."
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[30] Kececioglu, D. K., Reliability and Life Testing handbook, Vol. 1, Prentice-Hall, (1993)."
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[31] Reiss, P., Hager, P., Macdonald, M., and Lucking, C., New Methodologies for the Thermal Modelling of CUBESATS, 26th Annual AIAA/USU Conference on Small Satellites, Aug, (2012)."
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[32] Rusanen, O., and Lenkkeri, J., Thermal Stress Induced Failures in Adhesive Flip Chip Joints, The International Journal of Microcircuits and Electronic Packaging, Volume 22, Number 4, Fourth Quarter, (1999), pp 363-369."
+    },
+    {
+      "block_idx": 237,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[33] Thompson, P., Koehler, C., Petras, M., Solis, C., Flip-Chip BGA Assembly Process and Reliability Improvements, Proc. of International Electronics Manufacturing Technology Symposium, IEEE, Oct (1996), Austin, TX, pp 84-90."
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[34] Meyers, M. A. and Chawla, K.K., Mechanical Behavior of Materials, 2nd Edition, Cambridge University Press, (2009)."
+    },
+    {
+      "block_idx": 239,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[35] Suhir, E., Flip-Chip Assembly: Is the Bi-Material Model Acceptable?, J Mater Sci: Mater Electron (2017). https://doi.org/10.1007/s10854-017-7471-8"
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "[36] Suhir, E., An Approximate Analysis of Stresses in Multilayered Elastic Films, Transactions of the ASME Journal of Applied Mechanics, Volume 55, No. 143, March (1988)"
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Applications of Fracture Mechanics to Quantitative Accelerated Life Testing of Plastic Encapsulated Microelectronics > References",
+      "content": "27"
+    }
+  ]
+}

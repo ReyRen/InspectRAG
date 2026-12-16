@@ -1,0 +1,4191 @@
+{
+  "doc_id": "zh_spec_002",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "(G) CT4502LX5R50V337KT_福建火炬电子科技股份有限公司_详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/(G) CT4502LX5R50V337KT_福建火炬电子科技股份有限公司_详细规范.pdf",
+  "total_pages": 26,
+  "num_parts": 1,
+  "size_bytes": 8266420,
+  "sha256": "7f503f0642cd15ef500e4cb35fbe12c58583d25befdd53d10dbe59f3c620ddd2",
+  "num_blocks": 514,
+  "num_vlm_transcribed": 4,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "福建火炬电子科技股份有限公司企业军用标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "FL 5910"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "Q/HJ 20024. 2-2013"
+    },
+    {
+      "block_idx": 3,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_002__p00/images/68db5ed11a10c5c05c71091484fbc5062dfcd001b392f117df8b88a6b3edca29.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 4,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CT4502 型（X5R 特性）模压表贴多芯组 瓷介固定电容器详细规范",
+      "content": "中国航天科工防御技术研究院专用 (G) CT4502 型（X5R 特性）模压表贴多芯组 瓷介固定电容器详细规范"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CT4502 型（X5R 特性）模压表贴多芯组 瓷介固定电容器详细规范",
+      "content": "2013-12-01 发布"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CT4502 型（X5R 特性）模压表贴多芯组 瓷介固定电容器详细规范",
+      "content": "2013-12-10 实施"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CT4502 型（X5R 特性）模压表贴多芯组 瓷介固定电容器详细规范",
+      "content": "Q/HJ"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CT4502 型（X5R 特性）模压表贴多芯组 瓷介固定电容器详细规范",
+      "content": "福建火炬电子科技股份有限公司 批准"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CT4502 型（X5R 特性）模压表贴多芯组 瓷介固定电容器详细规范",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 10,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 2,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范",
+      "content": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范"
+    },
+    {
+      "block_idx": 11,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 2,
+      "breadcrumb": "发布批准页",
+      "content": "发布批准页"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "发布批准页",
+      "content": "起草人：王巧姗 2013.12.1"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "发布批准页",
+      "content": "审核： 浩83 2013.12.01"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "发布批准页",
+      "content": "标准化专职人员：蒋建波 2013.12.01"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "发布批准页",
+      "content": "(证书编号：2012ZZ006)"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "发布批准页",
+      "content": "标准化责任人：张玉 2013.12.01"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "发布批准页",
+      "content": "(证书编号：2012ZR050)"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "发布批准页",
+      "content": "会签：蔡涛烯 2013/12/1"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "发布批准页",
+      "content": "倪晖 2013.12.01"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "发布批准页",
+      "content": "向前端 2013.12.01."
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "发布批准页",
+      "content": "批准："
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "发布批准页",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "发布批准页",
+      "content": "I"
+    },
+    {
+      "block_idx": 24,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "发布批准页 > 目次",
+      "content": "目次"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "发布批准页 > 目次",
+      "content": "目次....II\n前言....IV\n1 范围....1\n2 引用文件....1\n3 要求....1\n3.1 总则....1\n3.2 设计结构和外观尺寸....1\n3.3 额定温度范围....3\n3.4 特性....3\n3.5 质量水平....3\n3.6 标称电容量及其允许偏差....3\n3.7 额定电压....3\n3.8 损耗角正切（DF）....3\n3.9 绝缘电阻（IR）....3\n3.10 介质耐电压....3\n3.11 温度冲击和电压处理....3\n3.12 可焊性....3\n3.13 耐焊接热....3\n3.14 浸渍（浸泡）....4\n3.15 温度特性....4\n3.16 低气压....4\n3.17 高频振动....4\n3.18 冲击（规定脉冲）....4\n3.19 耐湿....4\n3.20 稳态湿热（低电压）....4\n3.21 寿命....4\n3.22 低温贮存....4\n3.23 常温受潮....4\n3.24 超声波检查....4\n3.25 标志....4\n3.26 加工质量....5\n4 质量保证规定....5\n4.1 检验责任....5\n4.2 检验分类....5\n4.3 检验条件和方法....5\n4.4 鉴定检验....5\n4.5 过程检验....6\n4.6 质量一致性检验....6\n4.7 交收试验....8\n4.8 检验方法....9\n4.9 用户监制....13\n4.10 用户验收....13\n4.11 用户破坏性物理分析（DPA）....13\n4.12 失效处理....13\n5 交货准备....13"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "发布批准页 > 目次",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "发布批准页 > 目次",
+      "content": "II"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "发布批准页 > 目次",
+      "content": "5.1 包装 ..... 13  \n5.2 装箱 ..... 13  \n5.3 贮存 ..... 13  \n5.4 运输 ..... 13  \n5.5 包装标志 ..... 13  \n5.6 合格证书 ..... 14  \n6 说明事项 ..... 14  \n6.1 预定用途 ..... 14  \n6.2 型号规格的组成形式 ..... 14  \n6.3 订货文件内容 ..... 14  \n附录 A 用户监制 ..... 15  \n附录 B 用户验收 ..... 16  \n附录 C 用户破坏性物理分析（DPA） ..... 17  \n附录 D 失效处理 ..... 18  \n附录 E 超声波检查 ..... 19"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "发布批准页 > 目次",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "发布批准页 > 目次",
+      "content": "III"
+    },
+    {
+      "block_idx": 31,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "发布批准页 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "发布批准页 > 前言",
+      "content": "本规范是参照QZJ 840624《瓷介电容器“七专”技术条件》及GJB 6788-2009《含宇航级的多芯组瓷介固定电容器通用规范》制定的详细规范。"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "发布批准页 > 前言",
+      "content": "本规范的附录A、附录B、附录C、附录D、附录E是规范性附录。"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "发布批准页 > 前言",
+      "content": "本规范起草单位：福建火炬电子科技股份有限公司。"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "发布批准页 > 前言",
+      "content": "本规范主要起草人：王巧姗、张子山。"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "发布批准页 > 前言",
+      "content": "本规范标准化审查：蒋建波。"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "发布批准页 > 前言",
+      "content": "本规范批准人：蔡明通。"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "发布批准页 > 前言",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "发布批准页 > 前言",
+      "content": "IV"
+    },
+    {
+      "block_idx": 40,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范",
+      "content": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范"
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 1 范围",
+      "content": "本规范规定了中国航天科工防御技术研究院专用(G)CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器（以下简称电容器）的详细要求。"
+    },
+    {
+      "block_idx": 43,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 2 引用文件",
+      "content": "下列文件中的有关条款通过引用而成为本规范的条款。凡注日期或版次的引用文件，其后的任何修改单（不包含勘误的内容）或修订版本都不适用于本规范，但提倡使用本规范的各方探讨使用其最新版本的可能性。凡不注日期或版次的引用文件，其最新版本适用于本规范。"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 2 引用文件",
+      "content": "GB 191 包装储运图示标志\nGB/T 2471 电阻器和电容器优先数系\nGB/T 2691 电阻器和电容器标志代号\nGB/T 2828.1 计数抽样检验程序 第一部分：按接收质量限（AQL）检索的逐批检验抽样计划\nGJB 360B-2009 电子及电气元件试验方法\nGJB 841-1990 故障报告、分析和纠正措施系统\nGJB 4027A-2006 军用电子元器件破坏性物理分析方法\nGJB 6788-2009 含宇航级的多芯组瓷介固定电容器通用规范\nSJ 20394 电容器包装规范\nQZJ 840624 瓷介电容器“七专”技术条件"
+    },
+    {
+      "block_idx": 46,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 47,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.1 总则",
+      "content": "3.1 总则"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.1 总则",
+      "content": "电容器的各项要求应符合本规范的规定。"
+    },
+    {
+      "block_idx": 49,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.2 设计结构和外观尺寸",
+      "content": "3.2 设计结构和外观尺寸"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.2 设计结构和外观尺寸",
+      "content": "电容器采用环氧树脂模压封装，类型代码为 02。引线框架采用 4J42 铁镍合金，外镀层采用含铅量不低于 3% 的锡铅合金。引线框架与电容器芯片焊接时，焊料的最低液化温度为 $260^{\\circ}$ C。"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.2 设计结构和外观尺寸",
+      "content": "外形尺寸代码为 E、N、M、T、L。外形尺寸见图 1 和表 1。"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.2 设计结构和外观尺寸",
+      "content": "介质参数：对于本规范的电容器，介质最小厚度、最大介电常数不要求。"
+    },
+    {
+      "block_idx": 53,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.2 设计结构和外观尺寸",
+      "caption": "图1 电容器结构图",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_002__p00/images/f3d571aa4b9012e8970da285401b25022708c4558cd952e33c501c69ae92a311.jpg",
+      "content": "图1 电容器结构图",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，展示模压表贴多芯组瓷介固定电容器的三维结构尺寸。  \n2) 坐标轴名称与单位：无坐标轴，尺寸标注单位为毫米（mm）。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - L：电容器总长度，标注为L。  \n   - W：电容器主体宽度，标注为W。  \n   - H：电容器总高度，标注为H。  \n   - W1：电容器底部安装面宽度，标注为W1。  \n   - A：电容器两端引脚伸出长度，标注为A。  \n4) 体现的参数耦合或应力限制关系：  \n   - 电容器的安装尺寸（W1）与主体尺寸（W）存在几何约束，W1 ≤ W。  \n   - 引脚伸出长度A影响焊接可靠性，需满足焊接工艺要求。  \n   - 高度H与长度L、宽度W共同决定电容器的体积和安装空间。"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.2 设计结构和外观尺寸",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.2 设计结构和外观尺寸",
+      "content": "1"
+    },
+    {
+      "block_idx": 56,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.2 设计结构和外观尺寸",
+      "caption": "表1 电容器外形尺寸",
+      "content": "<table><tr><td rowspan=\"2\">外形尺寸代码</td><td colspan=\"5\">外形尺寸(mm)</td></tr><tr><td>L</td><td>W</td><td>H</td><td>W1</td><td>A</td></tr><tr><td>E</td><td>7.30±0.20</td><td>4.30±0.20</td><td>4.10±0.30</td><td>2.40±0.20</td><td>1.20±0.30</td></tr><tr><td>N</td><td>12.70±0.50</td><td>4.70±0.20</td><td>4.10±0.25</td><td>3.00±0.20</td><td>1.50±0.30</td></tr><tr><td>M</td><td>12.70±0.50</td><td>8.40±0.20</td><td>7.60±0.25</td><td>5.20±0.20</td><td>2.00±0.30</td></tr><tr><td>T</td><td>20.50±0.50</td><td>8.40±0.20</td><td>7.60±0.25</td><td>5.20±0.20</td><td>2.00±0.30</td></tr><tr><td>L</td><td>30.50±0.50</td><td>9.90±0.20</td><td>8.50±0.25</td><td>6.60±0.20</td><td>3.00±0.30</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 57,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.2 设计结构和外观尺寸",
+      "caption": "表2 标称电容量、额定电压及电容量允许偏差",
+      "content": "<table><tr><td>外形尺寸代码</td><td>最小容量值μF</td><td>最大容量值μF</td><td>允许偏差(代码)</td><td>额定电压V</td><td>损耗角正切最大值%</td></tr><tr><td rowspan=\"6\">E</td><td>100</td><td>220</td><td>M</td><td>6</td><td>10.0</td></tr><tr><td>100</td><td>220</td><td>M</td><td>10</td><td>10.0</td></tr><tr><td>47</td><td>100</td><td>M</td><td>16</td><td>10.0</td></tr><tr><td>22</td><td>47</td><td>M</td><td>25</td><td>10.0</td></tr><tr><td>10</td><td>47</td><td>M</td><td>35</td><td>10.0</td></tr><tr><td>10</td><td>22</td><td>M</td><td>50</td><td>10.0</td></tr><tr><td rowspan=\"6\">N</td><td>100</td><td>330</td><td>K、M</td><td>6</td><td>10.0</td></tr><tr><td>100</td><td>330</td><td>K、M</td><td>10</td><td>10.0</td></tr><tr><td>47</td><td>150</td><td>K、M</td><td>16</td><td>10.0</td></tr><tr><td>10</td><td>68</td><td>K、M</td><td>25</td><td>10.0</td></tr><tr><td>10</td><td>68</td><td>K、M</td><td>35</td><td>10.0</td></tr><tr><td>4.7</td><td>33</td><td>K、M</td><td>50</td><td>10.0</td></tr><tr><td rowspan=\"6\">M</td><td>100</td><td>1000</td><td>K、M</td><td>6</td><td>10.0</td></tr><tr><td>100</td><td>1000</td><td>K、M</td><td>10</td><td>10.0</td></tr><tr><td>100</td><td>470</td><td>K、M</td><td>16</td><td>10.0</td></tr><tr><td>47</td><td>220</td><td>K、M</td><td>25</td><td>10.0</td></tr><tr><td>47</td><td>220</td><td>K、M</td><td>35</td><td>10.0</td></tr><tr><td>22</td><td>100</td><td>K、M</td><td>50</td><td>10.0</td></tr><tr><td rowspan=\"5\">T</td><td>1000</td><td>2200</td><td>K、M</td><td>6</td><td>10.0</td></tr><tr><td>1000</td><td>2200</td><td>K、M</td><td>10</td><td>10.0</td></tr><tr><td>470</td><td>1000</td><td>K、M</td><td>16</td><td>10.0</td></tr><tr><td>220</td><td>470</td><td>K、M</td><td>25</td><td>10.0</td></tr><tr><td>100</td><td>220</td><td>K、M</td><td>50</td><td>10.0</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.2 设计结构和外观尺寸",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.2 设计结构和外观尺寸",
+      "content": "2"
+    },
+    {
+      "block_idx": 60,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.2 设计结构和外观尺寸",
+      "caption": "续表 2",
+      "content": "<table><tr><td>外形尺寸代码</td><td>最小容量值μF</td><td>最大容量值μF</td><td>允许偏差(代码)</td><td>额定电压V</td><td>损耗角正切最大值%</td></tr><tr><td rowspan=\"5\">L</td><td>2200</td><td>3300</td><td>K、M</td><td>6</td><td>10.0</td></tr><tr><td>2200</td><td>3300</td><td>K、M</td><td>10</td><td>10.0</td></tr><tr><td>1000</td><td>1500</td><td>K、M</td><td>16</td><td>10.0</td></tr><tr><td>470</td><td>680</td><td>K、M</td><td>25</td><td>10.0</td></tr><tr><td>220</td><td>330</td><td>K、M</td><td>50</td><td>10.0</td></tr></table>",
+      "footnote": "注：标称电容量值应符合 GB/T 2471 中 E12 系列。",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 61,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.3 额定温度范围",
+      "content": "3.3 额定温度范围"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.3 额定温度范围",
+      "content": "$-55^{\\circ}C \\sim +85^{\\circ}C$ 。"
+    },
+    {
+      "block_idx": 63,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.4 特性",
+      "content": "3.4 特性"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.4 特性",
+      "content": "X5R。"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.4 特性",
+      "content": "工作温度范围内任一温度下的电容量相对于 $25^{\\circ}$ C 时的电容量变化应不超过 $\\pm15\\%$ ."
+    },
+    {
+      "block_idx": 66,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.5 质量水平",
+      "content": "3.5 质量水平"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.5 质量水平",
+      "content": "军用 “七专”，代码（G）。"
+    },
+    {
+      "block_idx": 68,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.6 标称电容量及其允许偏差",
+      "content": "3.6 标称电容量及其允许偏差"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.6 标称电容量及其允许偏差",
+      "content": "标称电容量及其允许偏差见表 2。标称电容量允许偏差代码中，K 表示±10%、M 表示±20%、U 表示+10%、N 表示+0%。"
+    },
+    {
+      "block_idx": 70,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.7 额定电压",
+      "content": "3.7 额定电压"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.7 额定电压",
+      "content": "见表 2。"
+    },
+    {
+      "block_idx": 72,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.8 损耗角正切（DF）",
+      "content": "3.8 损耗角正切（DF）"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.8 损耗角正切（DF）",
+      "content": "应小于表 2 规定值。"
+    },
+    {
+      "block_idx": 74,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.9 绝缘电阻（IR）",
+      "content": "3.9 绝缘电阻（IR）"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.9 绝缘电阻（IR）",
+      "content": "绝缘电阻应符合下列规定："
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.9 绝缘电阻（IR）",
+      "content": "a) 在 $25^{\\circ} \\mathrm{C}$ 下应不低于 $200 \\mathrm{M} \\Omega \\cdot \\mu \\mathrm{F}$ ;"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.9 绝缘电阻（IR）",
+      "content": "b) 在 $85^{\\circ} \\mathrm{C}$ 下应不低于 $20 \\mathrm{M} \\Omega \\cdot \\mu \\mathrm{F}$ 。"
+    },
+    {
+      "block_idx": 78,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.10 介质耐电压",
+      "content": "3.10 介质耐电压"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.10 介质耐电压",
+      "content": "按 4.8.5 的规定进行试验时，电容器应无击穿、可见损伤或飞弧。"
+    },
+    {
+      "block_idx": 80,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.11 温度冲击和电压处理",
+      "content": "3.11 温度冲击和电压处理"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.11 温度冲击和电压处理",
+      "content": "按 4.8.6 的规定进行试验时，电容器应能承受最高、最低温度冲击后无可见损伤，并符合下列要求："
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.11 温度冲击和电压处理",
+      "content": "a）介质耐电压：按3.10规定；"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.11 温度冲击和电压处理",
+      "content": "b) 绝缘电阻（25℃）：按 3.9 规定；"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.11 温度冲击和电压处理",
+      "content": "c）损耗角正切：按3.8规定；"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.11 温度冲击和电压处理",
+      "content": "d）电容量：应在本规范3.6规定的允许偏差范围内。"
+    },
+    {
+      "block_idx": 86,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.12 可焊性",
+      "content": "3.12 可焊性"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.12 可焊性",
+      "content": "按 4.8.7 的规定进行试验时，引出端浸焊表面至少有 85% 覆盖新的光滑焊料层。其余 15% 表面只能有小孔或粗糙点，且不得集中在一个区域。基层金属外露就表明可焊性不合格，若发生争议时，应实测这些孔洞的面积除以总面积，确定其百分比。距本体 0.8mm 以内及引脚靠本体内侧不考虑引出端的可焊性。"
+    },
+    {
+      "block_idx": 88,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.13 耐焊接热",
+      "content": "3.13 耐焊接热"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.13 耐焊接热",
+      "content": "按 4.8.8 的规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.13 耐焊接热",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.13 耐焊接热",
+      "content": "3"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.13 耐焊接热",
+      "content": "a）介质耐电压：按3.10规定；"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.13 耐焊接热",
+      "content": "b）绝缘电阻（25℃）：按3.9规定；"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.13 耐焊接热",
+      "content": "c) 电容量变化: 不超过初始测量值的 $-5\\% \\sim 15\\%$ ;"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.13 耐焊接热",
+      "content": "d) 损耗角正切：按 3.8 规定。"
+    },
+    {
+      "block_idx": 96,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.14 浸渍（浸泡）",
+      "content": "3.14 浸渍（浸泡）"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.14 浸渍（浸泡）",
+      "content": "按 4.8.9 的规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.14 浸渍（浸泡）",
+      "content": "a）外观检查：无可见损伤，标志清晰；"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.14 浸渍（浸泡）",
+      "content": "b) 介质耐电压：按 3.10 规定；"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.14 浸渍（浸泡）",
+      "content": "c) 绝缘电阻（25℃）：不小于3.9要求值的50%;"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.14 浸渍（浸泡）",
+      "content": "d) 电容量变化: 不超过初始测量值的±10%;"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.14 浸渍（浸泡）",
+      "content": "e）损耗角正切：按3.8规定。"
+    },
+    {
+      "block_idx": 103,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3. 15 温度特性",
+      "content": "3. 15 温度特性"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3. 15 温度特性",
+      "content": "按 4.8.10 的规定进行试验时，电容量的变化应不超过本规范 3.4 的规定。应将表 9 的第 C 步测得的电容量值作为基准值。"
+    },
+    {
+      "block_idx": 105,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.16 低气压",
+      "content": "3.16 低气压"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.16 低气压",
+      "content": "按 4.8.11 的规定进行试验时，电容器应无飞弧或可见损伤。"
+    },
+    {
+      "block_idx": 107,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.17 高频振动",
+      "content": "3.17 高频振动"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.17 高频振动",
+      "content": "按 4.8.12 的规定进行试验时，应不出现大于或等于 0.5ms 的接触中断、开路或断路，且无机械损伤。"
+    },
+    {
+      "block_idx": 109,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.18 冲击（规定脉冲）",
+      "content": "3.18 冲击（规定脉冲）"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.18 冲击（规定脉冲）",
+      "content": "按 4.8.13 的规定进行试验时，应不出现大于或等于 0.5ms 的接触中断、开路或断路，且无击穿、飞弧和机械损伤。"
+    },
+    {
+      "block_idx": 111,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3. 19 耐湿",
+      "content": "3. 19 耐湿"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3. 19 耐湿",
+      "content": "按 4.8.14 的规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3. 19 耐湿",
+      "content": "a）外观检查：无可见损伤，标志清晰；"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3. 19 耐湿",
+      "content": "b) 介质耐电压：按 3.10 规定；"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3. 19 耐湿",
+      "content": "c）绝缘电阻（25℃）：不小于3.9要求值的10%；"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3. 19 耐湿",
+      "content": "d) 电容量变化: 不超过初始测量值的±15%;"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3. 19 耐湿",
+      "content": "e）损耗角正切：按3.8规定。"
+    },
+    {
+      "block_idx": 118,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.20 稳态湿热（低电压）",
+      "content": "3.20 稳态湿热（低电压）"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.20 稳态湿热（低电压）",
+      "content": "按 4.8.15 的规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.20 稳态湿热（低电压）",
+      "content": "a）外观检查：无可见损伤，标志清晰；"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.20 稳态湿热（低电压）",
+      "content": "b) 绝缘电阻（25℃）：按3.9规定；"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.20 稳态湿热（低电压）",
+      "content": "c) 电容量变化: 不超过初始测量值的±10%。"
+    },
+    {
+      "block_idx": 123,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.21 寿命",
+      "content": "3.21 寿命"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.21 寿命",
+      "content": "按 4.8.16 的规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.21 寿命",
+      "content": "a）外观检查：应无机械损伤，标志应清晰；"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.21 寿命",
+      "content": "b) 绝缘电阻（25℃）：按3.9规定；"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.21 寿命",
+      "content": "c）电容量变化：不超过初始测量值的±20%;"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.21 寿命",
+      "content": "d) 损耗角正切：按 3.8 规定。"
+    },
+    {
+      "block_idx": 129,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.22 低温贮存",
+      "content": "3.22 低温贮存"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.22 低温贮存",
+      "content": "按 4.8.17 的规定进行试验时，电容器能承受规定的低温贮存，试验后应无机械损伤。"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.23 常温受潮",
+      "content": "3.23 常温受潮"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.23 常温受潮",
+      "content": "按 4.8.18 的规定进行试验，试验后应无可见损伤。"
+    },
+    {
+      "block_idx": 133,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.24 超声波检查",
+      "content": "3.24 超声波检查"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.24 超声波检查",
+      "content": "按本规范第 4.8.19 的规定进行检查时，电容器应符合附录 E 的规定。"
+    },
+    {
+      "block_idx": 135,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.25 标志",
+      "content": "3.25 标志"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.25 标志",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.25 标志",
+      "content": "4"
+    },
+    {
+      "block_idx": 138,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.25.1 概述",
+      "content": "3.25.1 概述"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.25.1 概述",
+      "content": "电容器应按本规范的规定标志，不得使用纸标签。每个电容器的标志应清晰并能承受本规范规定的所有环境试验。采用激光标志应保持试验后的标志清晰。"
+    },
+    {
+      "block_idx": 140,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.25.2 标志清晰（仅适用激光标志）",
+      "content": "3.25.2 标志清晰（仅适用激光标志）"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.25.2 标志清晰（仅适用激光标志）",
+      "content": "按 4.8.1 的规定进行试验时，标志应保持清晰。"
+    },
+    {
+      "block_idx": 142,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.25.3 电容器标志",
+      "content": "3.25.3 电容器标志"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.25.3 电容器标志",
+      "content": "电容器应标志出承制方商标或标志、标称电容量和电容量允许偏差代码、额定电压、特性代号。标称电容量采用三位数字表示，以皮法拉（pF）为单位，第1和第2位数字表示有效数字，第3位数字表示随后零的个数。"
+    },
+    {
+      "block_idx": 144,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.25.4 包装标志",
+      "content": "3.25.4 包装标志"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.25.4 包装标志",
+      "content": "装有电容器的包装件上应标出型号、特性、额定电压、标称电容量、电容量允许偏差、批号或日期代码、承制方的名称和商标。"
+    },
+    {
+      "block_idx": 146,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.26 加工质量",
+      "content": "3.26 加工质量"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 3.26 加工质量",
+      "content": "应用 2～4 倍的放大镜检查电容器的外观。引出端不能有断脚、切口或者超过引出端长度 10% 的刮痕。引出端末端允许出现基层金属，但其余部分不允许可见基层金属。"
+    },
+    {
+      "block_idx": 148,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 149,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.1 检验责任",
+      "content": "4.1 检验责任"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.1 检验责任",
+      "content": "除非合同或订单中另有规定，承制方应负责完成本规范规定的所有检验。"
+    },
+    {
+      "block_idx": 151,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.2 检验分类",
+      "content": "4.2 检验分类"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.2 检验分类",
+      "content": "a）鉴定检验（见4.4）；"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.2 检验分类",
+      "content": "b) 过程检验（见 4.5）;"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.2 检验分类",
+      "content": "c）质量一致性检验（见4.6）；"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.2 检验分类",
+      "content": "d) 交收试验（见4.7）。"
+    },
+    {
+      "block_idx": 156,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.3 检验条件和方法",
+      "content": "4.3 检验条件和方法"
+    },
+    {
+      "block_idx": 157,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.3.1 检验条件",
+      "content": "4.3.1 检验条件"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.3.1 检验条件",
+      "content": "除非另有规定，所有检验均应在 GJB 360B-2009 规定的试验条件下进行。但相对湿度不得超过 75%。所有试验电压的测量准确度应在规定电压的 ±2.0% 以内。"
+    },
+    {
+      "block_idx": 159,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.3.2 方法",
+      "content": "4.3.2 方法"
+    },
+    {
+      "block_idx": 160,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.3.2.1 基准测量",
+      "content": "4.3.2.1 基准测量"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.3.2.1 基准测量",
+      "content": "如果要求是依据试验前后的测量值进行比较时，应以试验前进行的最后一次 $25^{\\circ}C \\pm 3^{\\circ}C$ 的测量为基准测量值，除非在开始试验之前的 7d 内已做过基准测量，否则试验前都要再次进行基准测量。"
+    },
+    {
+      "block_idx": 162,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.3.2.2 电源",
+      "content": "4.3.2.2 电源"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.3.2.2 电源",
+      "content": "寿命试验所用的电源，其电压稳定度应不大于规定试验电压的±2%。"
+    },
+    {
+      "block_idx": 164,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.4 鉴定检验",
+      "content": "4.4 鉴定检验"
+    },
+    {
+      "block_idx": 165,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.4.1 概述",
+      "content": "4.4.1 概述"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.4.1 概述",
+      "content": "鉴定检验应在具备检测能力的实验室进行,试验的样品应是用正常生产的设备和工艺生产的并通过逐批检验的产品。"
+    },
+    {
+      "block_idx": 167,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.4.2 样本大小",
+      "content": "4.4.2 样本大小"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.4.2 样本大小",
+      "content": "提交鉴定检验的样本见表 3。每种尺寸代码最大电容量的电容器应分别进行鉴定。"
+    },
+    {
+      "block_idx": 169,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.4.3 检验程序",
+      "content": "4.4.3 检验程序"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.4.3 检验程序",
+      "content": "样品应经受表 3 规定的检验，并按所示顺序进行。所有样品应进行 1 组和 2 组的检验，然后再将这些样品按表 3 所示分到 3 组至 7 组，进行各组的检验。"
+    },
+    {
+      "block_idx": 171,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.4.4 不合格品数",
+      "content": "4.4.4 不合格品数"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.4.4 不合格品数",
+      "content": "不合格品数超过表 3 规定的允许不合格品数时，鉴定检验不合格。"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.4.4 不合格品数",
+      "content": "Q/HJ 2002 4.2-2013"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.4.4 不合格品数",
+      "content": "5"
+    },
+    {
+      "block_idx": 175,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.4.4 不合格品数",
+      "caption": "表3 鉴定检验",
+      "content": "<table><tr><td>检验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>试验样品数</td><td>允许不合格品数a</td></tr><tr><td>1组温度冲击和电压处理</td><td>3.11</td><td>4.8.6</td><td> $60+2^b$ </td><td>1</td></tr><tr><td>2组c外观和机械检查:材料外观和尺寸要求标志加工质量</td><td>3.23.23.253.26</td><td>4.8.1</td><td> $60+2^b$ </td><td>1</td></tr><tr><td>3组低温贮存低气压</td><td>3.223.16</td><td>4.8.174.8.11</td><td>6</td><td>1</td></tr><tr><td>4组温度特性高频振动浸渍(浸泡)</td><td>3.153.173.14</td><td>4.8.104.8.124.8.9</td><td>12</td><td>1</td></tr><tr><td>5组冲击(规定脉冲)耐焊接热耐湿</td><td>3.183.133.19</td><td>4.8.134.8.84.8.14</td><td>12</td><td>1</td></tr><tr><td>6组稳态湿热(低电压)</td><td>3.20</td><td>4.8.15</td><td>6</td><td>0</td></tr><tr><td>7组寿命</td><td>3.21</td><td>4.8.16</td><td>24</td><td>1</td></tr><tr><td colspan=\"5\">a一个样品有多个缺陷只计为一个不合格品。b基于1组和2组允许失效数,应包括60只样品之外的2只备份样品。c非破坏性检查和试验。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 176,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.5 过程检验",
+      "content": "4.5 过程检验"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.5 过程检验",
+      "content": "电容器的每个生产批应按表 4 的规定进行 100% 检验，剔除不合格品。"
+    },
+    {
+      "block_idx": 178,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.5 过程检验",
+      "caption": "表4 过程检验",
+      "content": "<table><tr><td>检验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>试验样品数</td></tr><tr><td>超声波检查</td><td>3.24</td><td>4.8.19</td><td>100%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 179,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6 质量一致性检验",
+      "content": "4.6 质量一致性检验"
+    },
+    {
+      "block_idx": 180,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.1 概述",
+      "content": "4.6.1 概述"
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.1 概述",
+      "content": "质量一致性检验包括以下类型:"
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.1 概述",
+      "content": "a）A组检验（逐批检验）；"
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.1 概述",
+      "content": "b) B 组检验（逐批检验）;"
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.1 概述",
+      "content": "c）C组检验（周期检验）。"
+    },
+    {
+      "block_idx": 185,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.2 检验批和生产批",
+      "content": "4.6.2 检验批和生产批"
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.2 检验批和生产批",
+      "content": "4.6.2.1 检验批"
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.2 检验批和生产批",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.2 检验批和生产批",
+      "content": "6"
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.2 检验批和生产批",
+      "content": "检验批应由相同型号、标称电容量、额定电压、温度特性、质量等级和相同介质材料，作为一个批在同一设备上进行加工的所有电容器组成，并在同一周内提交检验。"
+    },
+    {
+      "block_idx": 190,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.2.2 生产批",
+      "content": "4.6.2.2 生产批"
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.2.2 生产批",
+      "content": "生产批应由相同型号、标称电容量、额定电压、温度特性和相同端接处理的电容器组成，并在生产开始、过程和装配作为同一批。整个生产过程应有批号标识。"
+    },
+    {
+      "block_idx": 192,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.3 A组检验（逐批检验）",
+      "content": "4.6.3 A组检验（逐批检验）"
+    },
+    {
+      "block_idx": 193,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.3.1 检验程序",
+      "content": "4.6.3.1 检验程序"
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.3.1 检验程序",
+      "content": "A 组检验（逐批检验）按表 5 规定的项目和顺序进行。"
+    },
+    {
+      "block_idx": 195,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.3.2 A1、A2、A3 分组合格判据",
+      "content": "4.6.3.2 A1、A2、A3 分组合格判据"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.3.2 A1、A2、A3 分组合格判据",
+      "content": "不合格品率（PDA）不大于 3% 或 1 只（取其较大者）时，判批次合格。"
+    },
+    {
+      "block_idx": 197,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.3.2 A1、A2、A3 分组合格判据",
+      "caption": "表5 A组检验（逐批检验）",
+      "content": "<table><tr><td>检验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>抽样方案</td></tr><tr><td>A1分组温度冲击和电压处理</td><td>3.11</td><td>4.8.6</td><td>100%检验</td></tr><tr><td>A2分组常温受潮</td><td>3.23</td><td>4.8.18</td><td>100%检验</td></tr><tr><td>A3分组介质耐电压绝缘电阻电容量损耗角正切外观检查</td><td>3.103.93.63.83.2</td><td>4.8.5.14.8.44.8.24.8.34.8.1</td><td>100%检验</td></tr><tr><td>A4分组外观和机械检查:材料外观和尺寸要求标志 $^a$ 加工质量</td><td>3.23.23.263.27</td><td>4.8.1</td><td>13只样品,0失效</td></tr><tr><td colspan=\"4\"> $^a$ 标志失效仅基于外观检查,任何同时出现的电性能失效不作为标志失效的依据。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 198,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.4 B组检验（逐批检验）",
+      "content": "4.6.4 B组检验（逐批检验）"
+    },
+    {
+      "block_idx": 199,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.4.1 检验程序",
+      "content": "4.6.4.1 检验程序"
+    },
+    {
+      "block_idx": 200,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.4.1 检验程序",
+      "content": "B 组检验由表 6 项目组成，并按所示顺序进行。应从已经受过 A 组检验并检验合格的批中抽取样品进行。"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.4.1 检验程序",
+      "content": "B1 分组可采用以下两种样品作为可焊性试验的全部或部分样品:"
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.4.1 检验程序",
+      "content": "a）内部无电容器芯片、但生产流程、除电容器芯片外的其余原材料与该检验批电容器相同并同时生产、且与该检验批电容器同时经受A组检验；"
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.4.1 检验程序",
+      "content": "b）A3 分组检验的电气不合格品。"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.4.1 检验程序",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.4.1 检验程序",
+      "content": "7"
+    },
+    {
+      "block_idx": 206,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.4.1 检验程序",
+      "caption": "表6 B组检验（逐批检验）",
+      "content": "<table><tr><td>检验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>抽样方案</td><td>合格判据</td></tr><tr><td>B1 分组可焊性</td><td>3.12</td><td>4.8.7</td><td rowspan=\"2\">5</td><td>0</td></tr><tr><td>B2 分组耐焊接热</td><td>3.13</td><td>4.8.8</td><td rowspan=\"2\">1</td></tr><tr><td>B3 分组浸渍</td><td>3.14</td><td>4.8.9</td><td>5</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 207,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.4.2 样品处置",
+      "content": "4.6.4.2 样品处置"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.4.2 样品处置",
+      "content": "经受过 B 组检验的样品不得按合同或订单交货。"
+    },
+    {
+      "block_idx": 209,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.5 C组检验（周期检验）",
+      "content": "4.6.5 C组检验（周期检验）"
+    },
+    {
+      "block_idx": 210,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.5.1 概述",
+      "content": "4.6.5.1 概述"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.5.1 概述",
+      "content": "C 组检验由表 7 所示项目组成，并应从已经受过 A 组检验并检验合格的批中抽取样品进行。已经通过 A 组检验的电容器不必等待 C 组检验的结果而延期发货。"
+    },
+    {
+      "block_idx": 212,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.5.2 抽样方案",
+      "content": "4.6.5.2 抽样方案"
+    },
+    {
+      "block_idx": 213,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.5.2 抽样方案",
+      "content": "初次鉴定通过后，每 12 个月内必须按表 7 规定抽取样品数。"
+    },
+    {
+      "block_idx": 214,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.5.3 样品处置",
+      "content": "4.6.5.3 样品处置"
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.5.3 样品处置",
+      "content": "经受过 C 组检验的样品不得按合同或订单交货。"
+    },
+    {
+      "block_idx": 216,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.6.5.3 样品处置",
+      "caption": "表7 C组检验（周期检验）",
+      "content": "<table><tr><td>检验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>抽样方案</td><td colspan=\"2\">合格判据a</td></tr><tr><td>C1分组温度特性浸渍</td><td>3.153.14</td><td>4.8.10.34.8.9</td><td>12</td><td>1</td><td rowspan=\"3\">1</td></tr><tr><td>C2分组耐焊接热耐湿</td><td>3.133.19</td><td>4.8.84.8.14</td><td>12</td><td>1</td></tr><tr><td>C3分组标志清晰(仅适用激光标志)</td><td>3.25.2</td><td>4.8.1.2</td><td>6</td><td>1</td></tr><tr><td>C4分组稳态湿热(低电压)</td><td>3.20</td><td>4.8.15</td><td>6</td><td colspan=\"2\">0</td></tr><tr><td>C5分组寿命</td><td>3.21</td><td>4.8.16</td><td>12</td><td colspan=\"2\">1</td></tr><tr><td colspan=\"6\">a1只样品有多个缺陷只计为1个不合格品。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 217,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.7 交收试验",
+      "content": "4.7 交收试验"
+    },
+    {
+      "block_idx": 218,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.7.1 交收试验方式",
+      "content": "4.7.1 交收试验方式"
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.7.1 交收试验方式",
+      "content": "交收试验按下列方式之一进行："
+    },
+    {
+      "block_idx": 220,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.7.1 交收试验方式",
+      "content": "a）在供方试验中心进行试验，双方派员参加；"
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.7.1 交收试验方式",
+      "content": "b) 需方委托供方全权进行检验;"
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.7.1 交收试验方式",
+      "content": "c) 需方收到电容器一个月内进行复验。"
+    },
+    {
+      "block_idx": 223,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.7.2 交收试验原则",
+      "content": "4.7.2 交收试验原则"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.7.2 交收试验原则",
+      "content": "提交验收的电容器实行一次性通过原则或由双方技术部门商定后，对此条款进行补充说明。"
+    },
+    {
+      "block_idx": 225,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.7.3 交收试验程序",
+      "content": "4.7.3 交收试验程序"
+    },
+    {
+      "block_idx": 226,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.7.3 交收试验程序",
+      "content": "交收试验由表 8 组成并按顺序进行试验。"
+    },
+    {
+      "block_idx": 227,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.7.3 交收试验程序",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 228,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.7.3 交收试验程序",
+      "content": "8"
+    },
+    {
+      "block_idx": 229,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.7.3 交收试验程序",
+      "caption": "表8 交收试验",
+      "content": "<table><tr><td>组别</td><td>试验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>IL</td><td>AQL</td></tr><tr><td>1组</td><td>外观和机械检查</td><td>3.2、3.15</td><td>4.8.1</td><td>S-4</td><td>2.5</td></tr><tr><td rowspan=\"4\">2组</td><td>标称电容量及允许偏差</td><td>3.6</td><td>4.8.2</td><td rowspan=\"4\">II</td><td rowspan=\"4\">1.0</td></tr><tr><td>损耗角正切</td><td>3.8</td><td>4.8.3</td></tr><tr><td>绝缘电阻(25°C)</td><td>3.9</td><td>4.8.4</td></tr><tr><td>介质耐电压</td><td>3.10</td><td>4.8.5.1</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 230,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8 检验方法",
+      "content": "4.8 检验方法"
+    },
+    {
+      "block_idx": 231,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.1 外观和机械检查",
+      "content": "4.8.1 外观和机械检查"
+    },
+    {
+      "block_idx": 232,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.1.1 外观和机械检查要求",
+      "content": "4.8.1.1 外观和机械检查要求"
+    },
+    {
+      "block_idx": 233,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.1.1 外观和机械检查要求",
+      "content": "所有电容器应采用 10 倍的放大镜进行外观检查，材料、设计、结构、尺寸和标志应符合 3.1, 3.2 和 3.25 规定要求。并采用 2～4 倍的放大镜按 3.26 要求进行加工质量检查。"
+    },
+    {
+      "block_idx": 234,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.1.2 标志清晰（仅适用激光标志）",
+      "content": "4.8.1.2 标志清晰（仅适用激光标志）"
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.1.2 标志清晰（仅适用激光标志）",
+      "content": "激光标志只允许应用在包封层厚度至少为 0.13 mm 的电容器上；激光标志应在生产车间正常光线下检查是否清晰可见。"
+    },
+    {
+      "block_idx": 236,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.2 电容量",
+      "content": "4.8.2 电容量"
+    },
+    {
+      "block_idx": 237,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.2 电容量",
+      "content": "电容器应按 GJB 360B-2009 方法 305 的规定进行试验并应采用下列细则:"
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.2 电容量",
+      "content": "a) $C_{R} \\leqslant 10\\mu F$ 时，采用测试频率为 $1kHz \\pm 10\\%$ ; 测试电压为 $1V \\pm 0.2V$ (有效值);"
+    },
+    {
+      "block_idx": 239,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.2 电容量",
+      "content": "b) $10 \\mu \\mathrm{F} < \\mathrm{C}_{\\mathrm{R}} < 470 \\mu \\mathrm{F}$ 时, 采用测试频率为 $120 \\mathrm{~Hz} \\pm 10 \\%$ ；测试电压为 $0.5 \\mathrm{~V} \\pm 0.2 \\mathrm{~V}$ (有效值)。"
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.2 电容量",
+      "content": "c) $470 \\mu \\mathrm{F} \\leqslant C_{\\mathrm{R}} < 1000 \\mu \\mathrm{F}$ 时, 采用测试频率为 $50 \\mathrm{~Hz} \\pm 10 \\%$ ；测试电压为 $0.5 \\mathrm{~V} \\pm 0.1 \\mathrm{~V}$ (有效值)。"
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.2 电容量",
+      "content": "d) $1000 \\mu \\mathrm{F} \\leqslant C_{\\mathrm{R}} < 2000 \\mu \\mathrm{F}$ 时, 采用测试频率为 $50 \\mathrm{~Hz} \\pm 10 \\%$ ；测试电压为 $0.25 \\mathrm{~V} \\pm 0.1 \\mathrm{~V}$ (有效值)。"
+    },
+    {
+      "block_idx": 242,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.2 电容量",
+      "content": "e) $2000 \\mu \\mathrm{F} \\leqslant C_{\\mathrm{R}} < 4700 \\mu \\mathrm{F}$ 时, 采用测试频率为 $25 \\mathrm{~Hz} \\pm 10 \\%$ ；测试电压为 $0.25 \\mathrm{~V} \\pm 0.1 \\mathrm{~V}$ (有效值)。"
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.2 电容量",
+      "content": "注：在介质耐电压或绝缘电阻测量之后，应恢复 24h 以后再进行电容量的测量。"
+    },
+    {
+      "block_idx": 244,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.3 损耗角正切",
+      "content": "4.8.3 损耗角正切"
+    },
+    {
+      "block_idx": 245,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.3 损耗角正切",
+      "content": "损耗角正切应采用电容电桥或其他等效方法测量，测试频率和电压按4.8.2的规定，测量的固有准确度为±2%（读数）+0.1%（损耗角正切绝对值）。应采用合适的测量方法，以使测量仪器和电容器之间接线引起的误差减到最小。"
+    },
+    {
+      "block_idx": 246,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.4 绝缘电阻",
+      "content": "4.8.4 绝缘电阻"
+    },
+    {
+      "block_idx": 247,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.4 绝缘电阻",
+      "content": "电容器应按 GJB 360B-2009 方法 302 的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 248,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.4 绝缘电阻",
+      "content": "a）测试电压：额定电压；"
+    },
+    {
+      "block_idx": 249,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.4 绝缘电阻",
+      "content": "b) 试验温度: $25^{\\circ} \\mathrm{C}$ ;"
+    },
+    {
+      "block_idx": 250,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.4 绝缘电阻",
+      "content": "c) 特殊条件: 若在相对湿度大于 $50 \\%$ 时测试失效, 可在相对湿度小于 $50 \\%$ 时再次进行测量;"
+    },
+    {
+      "block_idx": 251,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.4 绝缘电阻",
+      "content": "d) 测量点: 各相互绝缘的引出端之间。"
+    },
+    {
+      "block_idx": 252,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5 介质耐电压",
+      "content": "4.8.5 介质耐电压"
+    },
+    {
+      "block_idx": 253,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.1 介质",
+      "content": "4.8.5.1 介质"
+    },
+    {
+      "block_idx": 254,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.1 介质",
+      "content": "电容器应按 GJB 360B-2009 方法 301 的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 255,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.1 介质",
+      "content": "a）试验电压性质和幅值：250%的额定直流电压；"
+    },
+    {
+      "block_idx": 256,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.1 介质",
+      "content": "b) 试验电压施加时间: $5 \\mathrm{~s} \\pm 1 \\mathrm{~s}$ , 试验电压升到规定值后开始计时;"
+    },
+    {
+      "block_idx": 257,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.1 介质",
+      "content": "c) 试验电压施加点: 电容器的引出端之间;"
+    },
+    {
+      "block_idx": 258,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.1 介质",
+      "content": "d) 浪涌电流极限值：应限制在 $30 \\mathrm{~mA} \\sim 50 \\mathrm{~mA}$ ;"
+    },
+    {
+      "block_idx": 259,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.1 介质",
+      "content": "e）试验后检查：应检查电容器是否损坏或击穿。"
+    },
+    {
+      "block_idx": 260,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.2 外壳绝缘（仅鉴定检验）",
+      "content": "4.8.5.2 外壳绝缘（仅鉴定检验）"
+    },
+    {
+      "block_idx": 261,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.2 外壳绝缘（仅鉴定检验）",
+      "content": "电容器应按 4.8.5.1 的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 262,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.2 外壳绝缘（仅鉴定检验）",
+      "content": "a）电容器的外壳应紧包裹一块导电材料，此导电材料距离引出端不小于1.6mm，不大于3.2mm；"
+    },
+    {
+      "block_idx": 263,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.2 外壳绝缘（仅鉴定检验）",
+      "content": "b) 试验电压的施加点: $1300 \\mathrm{~V}$ 的直流电压应施加在连接在一起的所有引出端与金属带或箔之间,"
+    },
+    {
+      "block_idx": 264,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.2 外壳绝缘（仅鉴定检验）",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 265,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.2 外壳绝缘（仅鉴定检验）",
+      "content": "9"
+    },
+    {
+      "block_idx": 266,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.2 外壳绝缘（仅鉴定检验）",
+      "content": "时间为 $5s \\pm 1s$ ;"
+    },
+    {
+      "block_idx": 267,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.5.2 外壳绝缘（仅鉴定检验）",
+      "content": "c) 试验电流应使浪涌电流不超过 $50 \\mathrm{~mA}$ 。"
+    },
+    {
+      "block_idx": 268,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6 温度冲击和电压处理",
+      "content": "4.8.6 温度冲击和电压处理"
+    },
+    {
+      "block_idx": 269,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.1 温度冲击",
+      "content": "4.8.6.1 温度冲击"
+    },
+    {
+      "block_idx": 270,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.1 温度冲击",
+      "content": "电容器应按 GJB 6788-2009 中第 4.5.5.1 的 S 级电容器要求及 GJB 360B-2009 方法 107 的规定，并采用下列细则进行试验："
+    },
+    {
+      "block_idx": 271,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.1 温度冲击",
+      "content": "a）试验条件 A，但步骤 3 试验温度为 $125_{-0}^{+4}$ ℃；"
+    },
+    {
+      "block_idx": 272,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.1 温度冲击",
+      "content": "b) 循环次数: 20 次;"
+    },
+    {
+      "block_idx": 273,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.1 温度冲击",
+      "content": "c) 各极限温度下试验时间：15min;"
+    },
+    {
+      "block_idx": 274,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.1 温度冲击",
+      "content": "d) 转换时间： $\\leqslant$ 1min。"
+    },
+    {
+      "block_idx": 275,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.2 电压处理",
+      "content": "4.8.6.2 电压处理"
+    },
+    {
+      "block_idx": 276,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.2 电压处理",
+      "content": "电容器应按 GJB 6788-2009 中第 4.5.5.2 的 K 级电容器要求及 GJB 360B-2009 方法 108 的规定，并采用下列细则进行试验："
+    },
+    {
+      "block_idx": 277,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.2 电压处理",
+      "content": "a）试验温度： $85_{-0}^{+4}$ ℃。"
+    },
+    {
+      "block_idx": 278,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.2 电压处理",
+      "content": "b）施加电压：1.5倍额定电压。"
+    },
+    {
+      "block_idx": 279,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.2 电压处理",
+      "content": "c）试验时间：120h。"
+    },
+    {
+      "block_idx": 280,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.2 电压处理",
+      "content": "d）图 2 为推荐采用试验电路。采用替代的试验电路应符合图 2 备注说明。"
+    },
+    {
+      "block_idx": 281,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.2 电压处理",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_002__p00/images/0acd3e7525b4f9a5dae9ddac39971b38f470321c3baf992339bc4bec76832453.jpg",
+      "content": "",
+      "vlm_transcription": "该图仅为无技术信息的公司Logo或纯装饰背景，请仅回复 `SKIP`"
+    },
+    {
+      "block_idx": 282,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.2 电压处理",
+      "content": "注1 供应电源应满足试验电压要求。"
+    },
+    {
+      "block_idx": 283,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.2 电压处理",
+      "content": "注2 限流装置为电阻器或熔断器，电流应限制在不小于 30mA, 不大于 10A。"
+    },
+    {
+      "block_idx": 284,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.2 电压处理",
+      "content": "注3 应采用电压监控，当试验电压下降或升高超过 5% 时中断试验。电压监控器的阻抗至少应是试验元件等效串联电阻的 10 倍。"
+    },
+    {
+      "block_idx": 285,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.2 电压处理",
+      "content": "注4 每个试验样品均应串联电阻器或熔断器。其阻值应不影响电源提供满足规定的试验电压（±5%）。"
+    },
+    {
+      "block_idx": 286,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.2 电压处理",
+      "content": "图2 推荐试验电路"
+    },
+    {
+      "block_idx": 287,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.3 试验后测量",
+      "content": "4.8.6.3 试验后测量"
+    },
+    {
+      "block_idx": 288,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.3 试验后测量",
+      "content": "试验完成后，电容器应进行去老化处理，去老化处理条件是：样品在温度为 $150_{0}^{+4}$ ℃ 下，不施加电压放置 1h 后，在 $25^{\\circ}C$ 下恢复 $24h \\pm 4h$ 。然后按 4.8.5.1、4.8.4、4.8.2 和 4.8.3 要求分别进行介质耐电压、绝缘电阻、电容量、损耗角正切的测量。"
+    },
+    {
+      "block_idx": 289,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.6.3 试验后测量",
+      "content": "对于 A1 分组、A2 分组检验，去老化处理结束后可以不必进行最后测量，继续进行其它项目检验后，在 A3 分组中进行最后的测量。"
+    },
+    {
+      "block_idx": 290,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.7 可焊性",
+      "content": "4.8.7 可焊性"
+    },
+    {
+      "block_idx": 291,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.7 可焊性",
+      "content": "电容器应按 GJB 360B-2009 方法 208 的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 292,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.7 可焊性",
+      "content": "a）老化条件 1a: 1h 蒸汽老化；"
+    },
+    {
+      "block_idx": 293,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.7 可焊性",
+      "content": "b) 电容器应预热。升温速率不超过 $4^{\\circ} \\mathrm{C} / \\mathrm{s}$ , 最高预热温度与焊槽温度差应小于 $50^{\\circ} \\mathrm{C}$ ;"
+    },
+    {
+      "block_idx": 294,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.7 可焊性",
+      "content": "c）受试引出端：所有引出端；"
+    },
+    {
+      "block_idx": 295,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.7 可焊性",
+      "content": "d）试验后检查：电容器应符合3.12的要求。"
+    },
+    {
+      "block_idx": 296,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.8 耐焊接热",
+      "content": "4.8.8 耐焊接热"
+    },
+    {
+      "block_idx": 297,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.8 耐焊接热",
+      "content": "电容器应按 GJB 360B-2009 方法 210 的规定进行试验并应采用下列细则："
+    },
+    {
+      "block_idx": 298,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.8 耐焊接热",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 299,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.8 耐焊接热",
+      "content": "10"
+    },
+    {
+      "block_idx": 300,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.8 耐焊接热",
+      "content": "a) 试验之前, 电容器应进行去老化处理, 去老化处理条件是: 样品在温度为 $150_{0}^{+4} \\mathrm{C}$ 下, 不施加电压放置 $1 \\mathrm{~h}$ 后, 在 $25^{\\circ} \\mathrm{C}$ 下恢复 $24 \\mathrm{~h} \\pm 4 \\mathrm{~h}$ 。"
+    },
+    {
+      "block_idx": 301,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.8 耐焊接热",
+      "content": "b) 电容器应预热。升温速率不超过 $4^{\\circ} \\mathrm{C} / \\mathrm{s}$ , 最高预热温度与焊槽温度差应小于 $50^{\\circ} \\mathrm{C}$ ;"
+    },
+    {
+      "block_idx": 302,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.8 耐焊接热",
+      "content": "c) 在引出端浸入之前应迅速撇去焊料表面氧化物和渣滓以确保热流通过引出端；"
+    },
+    {
+      "block_idx": 303,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.8 耐焊接热",
+      "content": "d) 试验条件 B;"
+    },
+    {
+      "block_idx": 304,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.8 耐焊接热",
+      "content": "e) 试验后测量: 电容器应按 4.8.5.1、4.8.4、4.8.2 和 4.8.3 的规定分别测量介质耐电压、绝缘电阻 (25℃)、电容量和损耗角正切, 应符合 3.13 的要求;"
+    },
+    {
+      "block_idx": 305,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.8 耐焊接热",
+      "content": "f）试验后内部检查：不要求。"
+    },
+    {
+      "block_idx": 306,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.9 浸渍（浸泡）",
+      "content": "4.8.9 浸渍（浸泡）"
+    },
+    {
+      "block_idx": 307,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.9 浸渍（浸泡）",
+      "content": "电容器应按 GJB 360B-2009 方法 104 的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 308,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.9 浸渍（浸泡）",
+      "content": "a）试验条件：B；"
+    },
+    {
+      "block_idx": 309,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.9 浸渍（浸泡）",
+      "content": "b) 最后循环后的检查和测量: 目视检查电容器应无机械损伤和标志模糊, 介质耐电压、绝缘电阻 (25°C)、电容量和损耗角正切按 4.8.5.1、4.8.4、4.8.2 和 4.8.3 规定测量, 应符合 3.14 的要求。"
+    },
+    {
+      "block_idx": 310,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.10 温度特性",
+      "content": "4.8.10 温度特性"
+    },
+    {
+      "block_idx": 311,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.10.1 去老化处理",
+      "content": "4.8.10.1 去老化处理"
+    },
+    {
+      "block_idx": 312,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.10.1 去老化处理",
+      "content": "试验之前，电容器应进行去老化处理，去老化处理条件是：样品在温度为 $150_{0}^{+4}$ ℃ 下，不施加电压放置 1h 后，在 $25^{\\circ}C$ 下恢复 $24h \\pm 4h$ 。"
+    },
+    {
+      "block_idx": 313,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.10.2 鉴定检验",
+      "content": "4.8.10.2 鉴定检验"
+    },
+    {
+      "block_idx": 314,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.10.2 鉴定检验",
+      "content": "电容器应按表 9 的规定进行每一温度点的试验，应在 4.8.2 规定的频率和电压下测量电容量。表 9 规定的每一步和 B 到 E 步中间应有足够多的温度点测量电容量，以建立真实的特性曲线，每个温度下的电容量测量应每隔 5min 测量一次，直到两个连续读数相差不超过 1%，则停止测量并读数。"
+    },
+    {
+      "block_idx": 315,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.10.3 质量一致性检验",
+      "content": "4.8.10.3 质量一致性检验"
+    },
+    {
+      "block_idx": 316,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.10.3 质量一致性检验",
+      "content": "电容器应按 4.8.10.2 的规定测量电容量，但只在表 9 的 B、C 和 D 步骤进行测量。"
+    },
+    {
+      "block_idx": 317,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.10.3 质量一致性检验",
+      "caption": "表9 温度特性",
+      "content": "<table><tr><td>步骤</td><td>直流电压</td><td>温度(°C)</td></tr><tr><td>A</td><td rowspan=\"5\">无</td><td>+25±2</td></tr><tr><td>B</td><td>-55±2</td></tr><tr><td> $C^a$ </td><td>+25±2</td></tr><tr><td>D</td><td>+85±2</td></tr><tr><td>E</td><td>+25±2</td></tr><tr><td colspan=\"3\"> $^a$ 基准点。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 318,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.11 低气压",
+      "content": "4.8.11 低气压"
+    },
+    {
+      "block_idx": 319,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.11 低气压",
+      "content": "电容器应按 GJB 360B-2009 方法 105 的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 320,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.11 低气压",
+      "content": "a）安装方法：应按正常安装方式安装固定牢固；"
+    },
+    {
+      "block_idx": 321,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.11 低气压",
+      "content": "b) 试验条件：C(4.39kPa);"
+    },
+    {
+      "block_idx": 322,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.11 低气压",
+      "content": "c) 低气压期间试验: $100 \\%$ 额定直流电压; 试验电压施加时间 $5 \\mathrm{~s} \\pm 1 \\mathrm{~s}$ ;"
+    },
+    {
+      "block_idx": 323,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.11 低气压",
+      "content": "d) 试验电压施加点: 相互绝缘的引出端之间;"
+    },
+    {
+      "block_idx": 324,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.11 低气压",
+      "content": "e）浪涌电流极限值：应限制 $50 \\mathrm{~mA}$ 以内；"
+    },
+    {
+      "block_idx": 325,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.11 低气压",
+      "content": "f）试验后检查：电容器应符合3.16的要求。"
+    },
+    {
+      "block_idx": 326,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.12 高频振动",
+      "content": "4.8.12 高频振动"
+    },
+    {
+      "block_idx": 327,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.12 高频振动",
+      "content": "电容器应按 GJB 360A-1996 方法 204 的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 328,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.12 高频振动",
+      "content": "a) 安装：将电容器本体刚性固定在试验支架上，导体到引出端也应采用刚性固定，以免电容器在振动试验期间受到损坏（如采用外接引线）。固定引出端时应保证在试验频率范围内不会发生谐振。应在振动设备上检查安装支架，若发现谐振，应采取适当的方法来阻尼谐振；"
+    },
+    {
+      "block_idx": 329,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.12 高频振动",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 330,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.12 高频振动",
+      "content": "11"
+    },
+    {
+      "block_idx": 331,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.12 高频振动",
+      "content": "b）电负载条件：试验期间应在被试电容器引出端间施加额定直流电压；"
+    },
+    {
+      "block_idx": 332,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.12 高频振动",
+      "content": "c) 试验条件 D;"
+    },
+    {
+      "block_idx": 333,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.12 高频振动",
+      "content": "d）试验时间和方向：在相互垂直的3个方向各振动3小时；"
+    },
+    {
+      "block_idx": 334,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.12 高频振动",
+      "content": "e) 振动期间的测量: 在每个方向的最后一次循环, 应进行电气测量以确定是否存在时间大于 $0.5 \\mathrm{~ms}$ 的开路或短路;"
+    },
+    {
+      "block_idx": 335,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.12 高频振动",
+      "content": "f）振动后的检查：目视检查电容器应无机械损伤。"
+    },
+    {
+      "block_idx": 336,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.13 冲击（规定脉冲）",
+      "content": "4.8.13 冲击（规定脉冲）"
+    },
+    {
+      "block_idx": 337,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.13 冲击（规定脉冲）",
+      "content": "电容器应按 GJB 360B-2009 方法 213 的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 338,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.13 冲击（规定脉冲）",
+      "content": "a）安装：将电容器本体刚性固定在试验支架上；"
+    },
+    {
+      "block_idx": 339,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.13 冲击（规定脉冲）",
+      "content": "b) 试验条件 I;"
+    },
+    {
+      "block_idx": 340,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.13 冲击（规定脉冲）",
+      "content": "c) 冲击过程测量: 在每一方向的最后冲击期间, 应进行电气测量以确定是否存在时间大于 $0.5 \\mathrm{~ms}$ 的开路或短路;"
+    },
+    {
+      "block_idx": 341,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.13 冲击（规定脉冲）",
+      "content": "d) 冲击后检查和测量: 目视检查电容器应符合 3.18 的要求。"
+    },
+    {
+      "block_idx": 342,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.14 耐湿",
+      "content": "4.8.14 耐湿"
+    },
+    {
+      "block_idx": 343,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.14 耐湿",
+      "content": "电容器应按 GJB 360B-2009 方法 106 的规定进行试验并应采用下列细则:"
+    },
+    {
+      "block_idx": 344,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.14 耐湿",
+      "content": "a) 试验之前, 电容器应进行去老化处理, 去老化处理条件是: 样品在温度为 $150_{0}^{+4} \\mathrm{C}$ 下, 不施加电压放置 $1 \\mathrm{~h}$ 后, 在 $25^{\\circ} \\mathrm{C}$ 下恢复 $24 \\mathrm{~h} \\pm 4 \\mathrm{~h}$ 。"
+    },
+    {
+      "block_idx": 345,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.14 耐湿",
+      "content": "b) 初始测量：按 4.8.2 规定测量电容量；"
+    },
+    {
+      "block_idx": 346,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.14 耐湿",
+      "content": "c）试验循环次数：20次连续循环；"
+    },
+    {
+      "block_idx": 347,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.14 耐湿",
+      "content": "d) 7b 步骤：不适用；"
+    },
+    {
+      "block_idx": 348,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.14 耐湿",
+      "content": "e) 电负载条件: 只在前 10 次循环期间, 在电容器引出端施加 $100 \\mathrm{~V}$ 或额定直流电压 (取较小者)。并应采用电压监控, 当试验电压下降或上升超过 $5 \\%$ 时中断试验。电压监控器的阻抗应至少是试验元件等效串联电阻的 10 倍;"
+    },
+    {
+      "block_idx": 349,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.14 耐湿",
+      "content": "f) 最终检测: 完成最后一次循环的第 6 步后, 电容器应在 $25^{\\circ} \\mathrm{C} \\pm 5^{\\circ} \\mathrm{C}$ 和最大相对湿度 $55 \\%$ 的环境下放置 $18 \\mathrm{~h}$ 至 $24 \\mathrm{~h}$ , 期间目视检查电容器外观有无机械损伤和标志模糊, 然后按 4.8.5.1、4.8.4、4.8.2 和 4.8.3 的规定分别测量介质耐电压、绝缘电阻 ( $25^{\\circ} \\mathrm{C}$ )、电容量和损耗角正切, 并应符合 3.19 的要求。"
+    },
+    {
+      "block_idx": 350,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.15 稳态湿热(低电压)",
+      "content": "4.8.15 稳态湿热(低电压)"
+    },
+    {
+      "block_idx": 351,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.15 稳态湿热(低电压)",
+      "content": "电容器应按 GJB 360B-2009 方法 103 条件 A 的规定进行试验并应采用下列细则。注意：试验期间，施加于电容器的电压不能大于 1.55V。"
+    },
+    {
+      "block_idx": 352,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.15 稳态湿热(低电压)",
+      "content": "a) 试验之前, 电容器应进行去老化处理, 去老化处理条件是: 样品在温度为 $150_{0}^{+4} \\mathrm{C}$ 下, 不施加电压放置 $1 \\mathrm{~h}$ 后, 在 $25^{\\circ} \\mathrm{C}$ 下恢复 $24 \\mathrm{~h} \\pm 4 \\mathrm{~h}$ 。"
+    },
+    {
+      "block_idx": 353,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.15 稳态湿热(低电压)",
+      "content": "b) 初始测量：按 4.8.2 规定测量电容量；"
+    },
+    {
+      "block_idx": 354,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.15 稳态湿热(低电压)",
+      "content": "c) 试验: 电容器应承受 $85^{\\circ} \\mathrm{C}$ 和相对湿度 $85 \\%$ 的环境不低于 $240 \\mathrm{~h}$ , 不进行循环, 应通过 $100 \\mathrm{k} \\Omega$ 的电阻器对被试电容器持续施加 $1.3 \\pm 0.25 \\mathrm{~V}$ 的直流电压;"
+    },
+    {
+      "block_idx": 355,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.15 稳态湿热(低电压)",
+      "content": "d) 最后检测: 试验结束后, 从试验箱取出电容器, 进行测量之前应在 $+25^{\\circ} \\mathrm{C}$ 下干燥和稳定 $3.5 \\mathrm{~h} \\pm 0.5 \\mathrm{~h}$ 。然后分别按 4.8.4 和 4.8.2 的规定测量绝缘电阻 (通过 $100 \\mathrm{k} \\Omega$ 的电阻器施加 $1.3 \\pm 0.25 \\mathrm{~V}$ 的直流电压) 和电容量。最后检查电容器外观应符合 3.20 的要求。"
+    },
+    {
+      "block_idx": 356,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.16 寿命",
+      "content": "4.8.16 寿命"
+    },
+    {
+      "block_idx": 357,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.16 寿命",
+      "content": "电容器应按 GJB 360B-2009 方法 108 的规定进行试验并应采用下列细则："
+    },
+    {
+      "block_idx": 358,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.16 寿命",
+      "content": "a）试验之前，电容器应进行去老化处理，去老化处理条件是：样品在温度为 $150_{0}^{+4}$ ℃ 下，不施加电压放置 1h 后，在 $25^{\\circ}C$ 下恢复 $24h \\pm 4h$ 。"
+    },
+    {
+      "block_idx": 359,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.16 寿命",
+      "content": "b) 温度测量点与样品之间的距离：不适用；"
+    },
+    {
+      "block_idx": 360,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.16 寿命",
+      "content": "c) 试验条件: 在 $85_{0}^{+4} \\mathrm{C}$ (X5R) 下对电容器施加最小 1.5 倍额定电压。施加电压应在 $2 \\mathrm{~min}$ 内达到最大值。试验电路按 4.8.2.2 电压处理的规定要求;"
+    },
+    {
+      "block_idx": 361,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.16 寿命",
+      "content": "d) 试验时间：1000h;"
+    },
+    {
+      "block_idx": 362,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.16 寿命",
+      "content": "e) 试验后的测量: 电容器应进行去老化处理, 去老化处理条件是: 样品在温度为 $150_{0}^{+4} \\mathrm{C}$ 下, 不施加电压放置 1h 后，在 $25^{\\circ}$ C 下恢复 24h。电容器在 4.2 规定的检验条件下，目视检查电容器外观，并分别按 4.8.4、4.8.2 和 4.8.3 的规定分别测量绝缘电阻、电容量和损耗角正切，应符合 3.21 的要求。"
+    },
+    {
+      "block_idx": 363,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.16 寿命",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 364,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.16 寿命",
+      "content": "12"
+    },
+    {
+      "block_idx": 365,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.17 低温贮存",
+      "content": "4.8.17 低温贮存"
+    },
+    {
+      "block_idx": 366,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.17 低温贮存",
+      "content": "电容器在 $-65_{-3}^{0}$ ℃下至少保持8h，应符合3.22的要求。"
+    },
+    {
+      "block_idx": 367,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.18 常温受潮",
+      "content": "4.8.18 常温受潮"
+    },
+    {
+      "block_idx": 368,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.18 常温受潮",
+      "content": "电容器采用以下细则进行试验，应符合 3.24 的要求："
+    },
+    {
+      "block_idx": 369,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.18 常温受潮",
+      "content": "a）试验温度： $25 \\pm 5^{\\circ}C$ ;"
+    },
+    {
+      "block_idx": 370,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.18 常温受潮",
+      "content": "b) 相对湿度： $93 \\pm 3\\%$ ;"
+    },
+    {
+      "block_idx": 371,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.18 常温受潮",
+      "content": "c）试验时间：48 小时。"
+    },
+    {
+      "block_idx": 372,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.19 超声波检查",
+      "content": "4.8.19 超声波检查"
+    },
+    {
+      "block_idx": 373,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.19 超声波检查",
+      "content": "电容器应按附录E的规定进行超声波检查，并应符合下列要求："
+    },
+    {
+      "block_idx": 374,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.19 超声波检查",
+      "content": "a）采用水作为超声波检查时的介质。"
+    },
+    {
+      "block_idx": 375,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.8.19 超声波检查",
+      "content": "b) 采用频率为 $75 \\mathrm{MHz} \\pm 25 \\mathrm{MHz}$ 的探头进行扫描检查。"
+    },
+    {
+      "block_idx": 376,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.9 用户监制",
+      "content": "4.9 用户监制"
+    },
+    {
+      "block_idx": 377,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.9 用户监制",
+      "content": "用户监制按附录 A 规定。"
+    },
+    {
+      "block_idx": 378,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.10 用户验收",
+      "content": "4.10 用户验收"
+    },
+    {
+      "block_idx": 379,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.10 用户验收",
+      "content": "用户验收按附录 B 规定。"
+    },
+    {
+      "block_idx": 380,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.11 用户破坏性物理分析（DPA）",
+      "content": "4.11 用户破坏性物理分析（DPA）"
+    },
+    {
+      "block_idx": 381,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.11 用户破坏性物理分析（DPA）",
+      "content": "用户破坏性物理分析（DPA）按附录 C 规定。"
+    },
+    {
+      "block_idx": 382,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.12 失效处理",
+      "content": "4.12 失效处理"
+    },
+    {
+      "block_idx": 383,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 4.12 失效处理",
+      "content": "失效处理按附录 D 规定。"
+    },
+    {
+      "block_idx": 384,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5 交货准备",
+      "content": "5 交货准备"
+    },
+    {
+      "block_idx": 385,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.1 包装",
+      "content": "5.1 包装"
+    },
+    {
+      "block_idx": 386,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.1.1 包装要求",
+      "content": "5.1.1 包装要求"
+    },
+    {
+      "block_idx": 387,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.1.1 包装要求",
+      "content": "按 SJ 20394 的要求。"
+    },
+    {
+      "block_idx": 388,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.1.2 包装形式",
+      "content": "5.1.2 包装形式"
+    },
+    {
+      "block_idx": 389,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.1.2 包装形式",
+      "content": "T: 表示防静电袋散包装"
+    },
+    {
+      "block_idx": 390,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.1.2 包装形式",
+      "content": "E: 表示 7\" 盘塑料带卷装"
+    },
+    {
+      "block_idx": 391,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.1.2 包装形式",
+      "content": "F: 表示华夫式包装"
+    },
+    {
+      "block_idx": 392,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.1.2 包装形式",
+      "content": "注：如无特别说明，出厂前以防静电袋散包装。"
+    },
+    {
+      "block_idx": 393,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.2 装箱",
+      "content": "5.2 装箱"
+    },
+    {
+      "block_idx": 394,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.2 装箱",
+      "content": "装有电容器的包装盒在运输时应装入包装箱中，箱内空隙处应填塞，箱盖下面应放有装箱单，其上应标明："
+    },
+    {
+      "block_idx": 395,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.2 装箱",
+      "content": "a）制造厂名称或商标；"
+    },
+    {
+      "block_idx": 396,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.2 装箱",
+      "content": "b）电容器型号、规格、合同号、电容器数量；"
+    },
+    {
+      "block_idx": 397,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.2 装箱",
+      "content": "c）详细规范编号和/或认证标志；"
+    },
+    {
+      "block_idx": 398,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.2 装箱",
+      "content": "d) 装箱人姓名或代号。"
+    },
+    {
+      "block_idx": 399,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.3 贮存",
+      "content": "5.3 贮存"
+    },
+    {
+      "block_idx": 400,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.3 贮存",
+      "content": "电容器应贮存在环境温度为 $-10^{\\circ}\\mathrm{C} \\sim 40^{\\circ}\\mathrm{C}$ 、相对湿度不大于 $80\\%$ 、周围环境不应有酸性、碱性或其它有害气体的库房中。"
+    },
+    {
+      "block_idx": 401,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.4 运输",
+      "content": "5.4 运输"
+    },
+    {
+      "block_idx": 402,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.4 运输",
+      "content": "运输中应避免雨、雪的直接或间接淋袭及机械碰撞。"
+    },
+    {
+      "block_idx": 403,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.5 包装标志",
+      "content": "5.5 包装标志"
+    },
+    {
+      "block_idx": 404,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.5 包装标志",
+      "content": "包装箱上应标明：“防潮”、“小心轻放”等字样或图案。箱上应写明收件人姓名、详细地址、制造"
+    },
+    {
+      "block_idx": 405,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.5 包装标志",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 406,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.5 包装标志",
+      "content": "13"
+    },
+    {
+      "block_idx": 407,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.5 包装标志",
+      "content": "厂名称及商标、详细地址；必要时用透明胶粘带覆盖。"
+    },
+    {
+      "block_idx": 408,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "5.6 合格证书"
+    },
+    {
+      "block_idx": 409,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "每批交付电容器应出具合格证书，证书包括以下内容："
+    },
+    {
+      "block_idx": 410,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "a）承制方名称；"
+    },
+    {
+      "block_idx": 411,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "b）电容器型号和尺寸代码；"
+    },
+    {
+      "block_idx": 412,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "c）标称电容量和允许偏差；"
+    },
+    {
+      "block_idx": 413,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "d) 额定电压;"
+    },
+    {
+      "block_idx": 414,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "e) 温度特性;"
+    },
+    {
+      "block_idx": 415,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "f）电容器数量；"
+    },
+    {
+      "block_idx": 416,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "g）产品生产批号；"
+    },
+    {
+      "block_idx": 417,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "h）本详细规范代号；"
+    },
+    {
+      "block_idx": 418,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "i）加盖承制方质量检验专用章。"
+    },
+    {
+      "block_idx": 419,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 6 说明事项",
+      "content": "6 说明事项"
+    },
+    {
+      "block_idx": 420,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 6.1 预定用途",
+      "content": "6.1 预定用途"
+    },
+    {
+      "block_idx": 421,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 6.1 预定用途",
+      "content": "军用通讯、雷达、炮弹引信、舰上及航天、航空等军用地面电子设备及民用高端设备。"
+    },
+    {
+      "block_idx": 422,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 6.2 型号规格的组成形式",
+      "content": "6.2 型号规格的组成形式"
+    },
+    {
+      "block_idx": 423,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 6.2 型号规格的组成形式",
+      "content": "(G) CT45 02 E X5R 25V 476 M T\n质量 型号 类型 外形尺 特性 额定电压 标称 标称电容量 包装形式\n等级 寸代码 电容量 允许偏差"
+    },
+    {
+      "block_idx": 424,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 6.3 订货文件内容",
+      "content": "6.3 订货文件内容"
+    },
+    {
+      "block_idx": 425,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 6.3 订货文件内容",
+      "content": "定货时应正确填写订货合同, 订货合同应明确(1)质量等级(2)型号(3)类型(4)外形尺寸(5)特性(6)额定电压(7)标称电容量(8)允许偏差(9)包装形式。"
+    },
+    {
+      "block_idx": 426,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 订货示例:",
+      "content": "订货示例:"
+    },
+    {
+      "block_idx": 427,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 订货示例:",
+      "content": "(G) CT45 02 E X5R 25V 476 M T"
+    },
+    {
+      "block_idx": 428,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 订货示例:",
+      "content": "(1) (2) (3) (4) (5) (6) (7) (8) (9)"
+    },
+    {
+      "block_idx": 429,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 订货示例:",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 430,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 订货示例:",
+      "content": "14"
+    },
+    {
+      "block_idx": 431,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 A",
+      "content": "附录 A"
+    },
+    {
+      "block_idx": 432,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > (规范性附录)",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 433,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > (规范性附录)",
+      "content": "用户监制"
+    },
+    {
+      "block_idx": 434,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > (规范性附录)",
+      "content": "除另有协议外，用户监制按下列规定进行："
+    },
+    {
+      "block_idx": 435,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > (规范性附录)",
+      "content": "A. 1 用户或其委托单位可以对承制方的质量保证体系、产品设计与结构、原材料、外购件、制造工艺等进行监督检查，并对与产品技术、质量及可靠性要求有关的任何试验和检验进行检查，但产品的最终质量由承制方负责。"
+    },
+    {
+      "block_idx": 436,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > (规范性附录)",
+      "content": "A. 2 用户监制可以结合产品验收进行。"
+    },
+    {
+      "block_idx": 437,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > (规范性附录)",
+      "content": "A. 3 监制工作的重点是失效产品的分析、纠正措施及质量控制的有效性。"
+    },
+    {
+      "block_idx": 438,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > (规范性附录)",
+      "content": "A. 4 如果用户未按双方约定时间派人复检，则视为自动放弃。"
+    },
+    {
+      "block_idx": 439,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > (规范性附录)",
+      "content": "Q/HJ 2002 4.2-2013"
+    },
+    {
+      "block_idx": 440,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > (规范性附录)",
+      "content": "15"
+    },
+    {
+      "block_idx": 441,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 B",
+      "content": "附录 B"
+    },
+    {
+      "block_idx": 442,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 B",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 443,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 B",
+      "content": "用户验收"
+    },
+    {
+      "block_idx": 444,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 B",
+      "content": "除另有协议外，用户验收按下列规定进行："
+    },
+    {
+      "block_idx": 445,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 B",
+      "content": "B. 1 用户或其委托单位到承制方按照规范要求进行试验（检验）、文件与数据审查等工作，并决定是否接受产品。验收时承制方提供的文件包括质量一致性检验报告、逐批检验报告、DPA报告、交收试验报告、失效分析报告（适用时）、产品合格证等。"
+    },
+    {
+      "block_idx": 446,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 B",
+      "content": "B. 2 除另有规定外，用户验收按 $100 \\%$ 进行检验，除个别外观轻缺陷允许剔除，其余 $\\mathrm{Ac} = 0$ 。"
+    },
+    {
+      "block_idx": 447,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 B",
+      "content": "B. 3 DPA按附录C的规定进行。"
+    },
+    {
+      "block_idx": 448,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 B",
+      "content": "B. 4 交货前储存期要求：除另有规定外，产品交货前的储存期不得少于1个月，但不得多于18个月。"
+    },
+    {
+      "block_idx": 449,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 B",
+      "content": "B. 5 用户验收试验项目按下表B-1执行。"
+    },
+    {
+      "block_idx": 450,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 B",
+      "content": "B. 6 用户验收结束时签署验收报告。"
+    },
+    {
+      "block_idx": 451,
+      "type": "table",
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 B",
+      "caption": "表 B-1 验收试验项目及要求",
+      "content": "<table><tr><td>试验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>样品数</td><td>允许不合格品数</td></tr><tr><td>外观和机械检查</td><td>无可见损伤和缺陷</td><td>目检</td><td rowspan=\"5\">100%</td><td rowspan=\"5\">0(个别外观轻缺陷允许剔除)</td></tr><tr><td>标称电容量及允许偏差</td><td>3.6</td><td>4.8.2</td></tr><tr><td>损耗角正切</td><td>3.8</td><td>4.8.3</td></tr><tr><td>绝缘电阻(25°C)</td><td>3.9</td><td>4.8.4</td></tr><tr><td>介质耐电压</td><td>3.10</td><td>4.8.5.1</td></tr><tr><td colspan=\"5\">a)表中章条号均引自本规范。b)在耐电压或绝缘电阻测试后,电容量的测量可以推迟到24h之后进行。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 452,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 B",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 453,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用（G）CT4502型（X5R特性）模压表贴多芯组瓷介固定电容器详细规范 > 附录 B",
+      "content": "16"
+    },
+    {
+      "block_idx": 454,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 22,
+      "breadcrumb": "附录 C",
+      "content": "附录 C"
+    },
+    {
+      "block_idx": 455,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "附录 C > （规范性附录）用户破坏性物理分析（DPA）",
+      "content": "（规范性附录）用户破坏性物理分析（DPA）"
+    },
+    {
+      "block_idx": 456,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录 C > （规范性附录）用户破坏性物理分析（DPA）",
+      "content": "除另有协议外，破坏性物理分析（DPA）按下列规定进行："
+    },
+    {
+      "block_idx": 457,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录 C > （规范性附录）用户破坏性物理分析（DPA）",
+      "content": "C. 1 DPA 按 GJB 4027A-2006 工作项目 0202 的规定进行。抽样方案按 GJB 4027A-2006 中 4.1 的规定，每批 5 只。"
+    },
+    {
+      "block_idx": 458,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录 C > （规范性附录）用户破坏性物理分析（DPA）",
+      "content": "C. 2 破坏性物理分析（DPA）应在用户认可的试验室进行。当需要在承制方进行时，用户可指定人员在场参加并监督试验或委托承制方进行。当需要在第三方进行时，试验费用由用户负责。"
+    },
+    {
+      "block_idx": 459,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录 C > （规范性附录）用户破坏性物理分析（DPA）",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 460,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录 C > （规范性附录）用户破坏性物理分析（DPA）",
+      "content": "17"
+    },
+    {
+      "block_idx": 461,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 23,
+      "breadcrumb": "附录 D",
+      "content": "附录 D"
+    },
+    {
+      "block_idx": 462,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 23,
+      "breadcrumb": "(规范性附录)",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 463,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 23,
+      "breadcrumb": "失效处理",
+      "content": "失效处理"
+    },
+    {
+      "block_idx": 464,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "失效处理",
+      "content": "除另有协议外，失效处理按下列规定进行："
+    },
+    {
+      "block_idx": 465,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "失效处理 > D. 1 严重失效",
+      "content": "D. 1 严重失效"
+    },
+    {
+      "block_idx": 466,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "失效处理 > D. 1 严重失效",
+      "content": "a）当出现严重锈蚀，短、断路，接触不良等功能异常视为严重失效。"
+    },
+    {
+      "block_idx": 467,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "失效处理 > D. 1 严重失效",
+      "content": "b）对于严重失效，要进行失效分析，并提供失效分析报告。分析结果若与批次有关，则该批不得交货。"
+    },
+    {
+      "block_idx": 468,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "失效处理 > D. 2 异常数据处理",
+      "content": "D. 2 异常数据处理"
+    },
+    {
+      "block_idx": 469,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "失效处理 > D. 2 异常数据处理",
+      "content": "对于抽样检验，要对检验结果的数据进行统计分析，当数据分布出现异常时，应按GJB 6788-2009的有关规定采取有效措施妥善处理。"
+    },
+    {
+      "block_idx": 470,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "失效处理 > D. 3 归零要求",
+      "content": "D. 3 归零要求"
+    },
+    {
+      "block_idx": 471,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "失效处理 > D. 3 归零要求",
+      "content": "应按GJB 841-1990规定，确立失效报告、失效分析和纠正措施系统；对于元件在验收检验及使用过程中出现的本质失效，承制方应按“定位准确、机理清楚、问题复现、措施有效、举一反三”的要求进行归零，并提供报告。"
+    },
+    {
+      "block_idx": 472,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "失效处理 > D. 3 归零要求",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 473,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "失效处理 > D. 3 归零要求",
+      "content": "18"
+    },
+    {
+      "block_idx": 474,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 24,
+      "breadcrumb": "附录 E",
+      "content": "附录 E"
+    },
+    {
+      "block_idx": 475,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 24,
+      "breadcrumb": "(规范性附录)",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 476,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 24,
+      "breadcrumb": "超声波检查",
+      "content": "超声波检查"
+    },
+    {
+      "block_idx": 477,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 1 范围",
+      "content": "E. 1 范围"
+    },
+    {
+      "block_idx": 478,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 1 范围",
+      "content": "本附录规定了电容器超声波检查的程序、方法和判据。"
+    },
+    {
+      "block_idx": 479,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 2 引用文件",
+      "content": "E. 2 引用文件"
+    },
+    {
+      "block_idx": 480,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 2 引用文件",
+      "content": "本章无内容。"
+    },
+    {
+      "block_idx": 481,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 3 设备",
+      "content": "E. 3 设备"
+    },
+    {
+      "block_idx": 482,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 3 设备",
+      "content": "超声波无损检测的原理是利用超声波的穿透与反射的特性来检测物体中的缺陷。超声波检测仪可选用A-Scan、C-Scan、Q-Ban、T-Scan、3V等扫描方式，将电容器芯片内部空洞、分层、裂纹等缺陷，以波形信号和黑白明暗反差的图像将扫描结果显示出来（图像显示选用对称的黑白颜色图）。通过黑白颜色的渐变和反差，结合波形信号和扫描图像，来判定和测量缺陷。"
+    },
+    {
+      "block_idx": 483,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 4 检查方法",
+      "content": "E. 4 检查方法"
+    },
+    {
+      "block_idx": 484,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 4.1 备扫阶段",
+      "content": "E. 4.1 备扫阶段"
+    },
+    {
+      "block_idx": 485,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 4.1 备扫阶段",
+      "content": "将电容器样品整齐有序地水平排布在环树脂玻璃层压板或玻璃平板等载板上, 然后将排布好的载板放入超声波检测仪水槽中, 用吹瓶驱除电容器表面或边缘气泡。耦合流体应是去离子水或纯净水。选择75MHz的探头, 安装到超声波检测仪上。"
+    },
+    {
+      "block_idx": 486,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 4.2 扫描阶段",
+      "content": "E. 4.2 扫描阶段"
+    },
+    {
+      "block_idx": 487,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 4.2 扫描阶段",
+      "content": "将探头降至水中，移到样品的上方，初步扫描确认样品位置。"
+    },
+    {
+      "block_idx": 488,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 4.2 扫描阶段",
+      "content": "将光标点击在样品上，先聚焦产品上表面的TOF $_{上}$ 值，把“绿色门线”移到上表面波形处，上、下调节探头高度（同时调节能量大小），直到找出上表面正波最大值的TOF $_{上}$ 值。此时扫描能得到样品表面超声图像。"
+    },
+    {
+      "block_idx": 489,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 4.2 扫描阶段",
+      "content": "聚焦产品下表面的TOF下值，把“绿色门线”移到下表面波形处(上表面正波后面出现的第一个负波)，调节能量大小并上、下调节探头高度，直到找出下表面负波绝对值最大的TOF下值。"
+    },
+    {
+      "block_idx": 490,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 4.2 扫描阶段",
+      "content": "若向下聚焦一直不能找出负波绝对值的最大值，说明产品较厚不能穿透，需要更换穿透能力更强的探头或对产品正、反两面分别聚焦扫描。"
+    },
+    {
+      "block_idx": 491,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 4.2 扫描阶段",
+      "content": "计算TOF= $\\left(\\mathrm{TOF}_{\\text{上}}+\\mathrm{TOF}_{\\text{下}}\\right)/2$ ，将探头调到TOF值处，把“绿色门线”移到产品上、下表面之间的整个内部区域，然后设置扫描面积、扫描中心点、速度等参数，最后开始扫描。"
+    },
+    {
+      "block_idx": 492,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 4.3 观察判定",
+      "content": "E. 4.3 观察判定"
+    },
+    {
+      "block_idx": 493,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 4.3 观察判定",
+      "content": "依据E.5 超声波检查判据，对扫描得出的图像进行判定，剔除载板上的不良品。"
+    },
+    {
+      "block_idx": 494,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 4.4 样品处理",
+      "content": "E. 4.4 样品处理"
+    },
+    {
+      "block_idx": 495,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 4.4 样品处理",
+      "content": "超声波检测结束后，合格品用酒精进行清洗，然后置于85℃的烘箱中烘干1小时。"
+    },
+    {
+      "block_idx": 496,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "content": "E. 5 超声波检查判据"
+    },
+    {
+      "block_idx": 497,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "content": "扫描图像选用对称的黑白颜色图显示，见图E.1、E.2所示。图E.1、E.2均为合格品。空洞为扫描图像中，不规则的灰白亮点。空洞的任一直径长度不得大于50μm。内部空洞缺陷，见图E.3所示。"
+    },
+    {
+      "block_idx": 498,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "content": "分层指扫描图像中，不规则的灰白区域。分层缺陷，见图E.4所示。"
+    },
+    {
+      "block_idx": 499,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 500,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "content": "19"
+    },
+    {
+      "block_idx": 501,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "content": "裂纹为扫描图像中，细长且有方向性的黑色或灰色或白色线条。裂纹缺陷，见图E.5所示。缺损为扫描图像中，样品边缘出现的异常凹坑。缺损缺陷，见图E.6所示。"
+    },
+    {
+      "block_idx": 502,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "content": "异常杂质为扫描图像中，样品内部灰色或白色的无方向性线条或呈现特殊图案的区域。内部异常杂质，见图E.7所示。"
+    },
+    {
+      "block_idx": 503,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_002__p00/images/d16a67646024fbdde6e2c4c69223981ca43ff066192dc9b16a31b9a1620f4243.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 504,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "caption": "图 E.1 底面回声消失扫描（Loss of Back Echo）",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_002__p00/images/16c7c577a5086d635db771887add9e5b2f9176e611f27695f0f0d731be2c1fcc.jpg",
+      "content": "图 E.1 底面回声消失扫描（Loss of Back Echo）",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 505,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "caption": "图 E. 2 实体扫描（Bluk Scan） 图 E. 3 空洞",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_002__p00/images/c628121bfefd221a00d310791e9d9e75f0573d9ae8eb17a2bd2b1000fc284140.jpg",
+      "content": "图 E. 2 实体扫描（Bluk Scan） 图 E. 3 空洞",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 506,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 507,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "content": "20"
+    },
+    {
+      "block_idx": 508,
+      "type": "figure",
+      "page": 26,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_002__p00/images/9732a82f1079cf950703cfaca13a70ab8c92991a091a7ba9cfcd878e67181bd4.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 509,
+      "type": "figure",
+      "page": 26,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "caption": "图 E. 4 分层",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_002__p00/images/a0d8c0bcfb96b2a2e8c9a1c3862e7562b17eb6e83f5e3f9fd664877f3ef275d0.jpg",
+      "content": "图 E. 4 分层",
+      "vlm_transcription": "图 E.4 分层\n\n1) 图表类型与物理含义：  \n超声波检测图像，显示电容器内部存在分层缺陷。该图像为超声波扫描结果，用于评估陶瓷电容器内部结构完整性，分层表现为内部空隙或界面分离。\n\n2) 坐标轴名称与单位：  \n无明确坐标轴，为二维灰度成像，横纵坐标未标注单位，反映超声波信号强度分布。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n- 图像中出现两个明亮的垂直条状区域，位于中央偏上位置，对应电容器内部的异常反射区。  \n- 两个亮区呈对称分布，亮度高，边缘模糊，表明存在较大面积的分层缺陷。  \n- 亮区底部延伸至图像下部，形成类似“U”形的亮带，可能表示分层从顶部延伸至底部。  \n- 无明确数值刻度，但亮区强度显著高于背景，表明缺陷区域反射信号强，符合分层特征。\n\n4) 体现的参数耦合或应力限制关系：  \n- 超声波信号强度与材料内部缺陷（如分层）的尺寸和位置相关，亮区越大、越集中，缺陷越严重。  \n- 分层可能导致电容器在高电压或高温下发生击穿或失效，因此该图像用于判定产品是否符合可靠性标准。  \n- 该图像用于判定是否超出“分层”缺陷的可接受阈值，若亮区超过规定尺寸或位置，则判定为不合格。"
+    },
+    {
+      "block_idx": 510,
+      "type": "figure",
+      "page": 26,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "caption": "图 E. 5 裂纹",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_002__p00/images/8a987519b20d056dbaec698486d8382d7c5a0c2f69df27e44c1439b84ca6cd80.jpg",
+      "content": "图 E. 5 裂纹",
+      "vlm_transcription": "图 E. 5 裂纹  \n1) 图表类型与物理含义：超声波检查中发现的裂纹缺陷的示意图，用于识别陶瓷电容器内部或表面的裂纹。  \n2) 坐标轴名称与单位：无坐标轴。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：无具体数值或参数。  \n4) 体现的参数耦合或应力限制关系：无。"
+    },
+    {
+      "block_idx": 511,
+      "type": "figure",
+      "page": 26,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "caption": "图 E. 6 缺损 图 E. 7 内部异常杂质",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_002__p00/images/b6642105484d070b954b515c5a06bb9510346367e310d60580d9413712ba9df0.jpg",
+      "content": "图 E. 6 缺损 图 E. 7 内部异常杂质",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 512,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "content": "Q/HJ 20024.2-2013"
+    },
+    {
+      "block_idx": 513,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "超声波检查 > E. 5 超声波检查判据",
+      "content": "21"
+    }
+  ]
+}

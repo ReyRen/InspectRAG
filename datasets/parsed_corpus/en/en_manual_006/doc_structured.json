@@ -1,0 +1,2164 @@
+{
+  "doc_id": "en_manual_006",
+  "lang": "en",
+  "space": "normative_datasheet",
+  "subdir": "datasheets",
+  "filename": "Vishay_CDR_MIL-PRF-55681_MLCC_Datasheet.pdf",
+  "rel_path": "datasets/english_open/datasheets/Vishay_CDR_MIL-PRF-55681_MLCC_Datasheet.pdf",
+  "total_pages": 19,
+  "num_parts": 1,
+  "size_bytes": 168315,
+  "sha256": "9e74af340e786af8ee8f3a8e048e5725971486638535be4954683dc6958898b1",
+  "num_blocks": 258,
+  "num_vlm_transcribed": 2,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR",
+      "content": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR"
+    },
+    {
+      "block_idx": 1,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_006__p00/images/db65944d45f6890265eea1b9ec479edcbeb432545260ccb20a14f3a2881b3bf6.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 2,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > ELECTRICAL SPECIFICATIONS",
+      "content": "ELECTRICAL SPECIFICATIONS"
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Note",
+      "content": "Note"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Note",
+      "content": "• Electrical characteristics at +25 °C unless otherwise specified"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Note",
+      "content": "Operating Temperature: -55 °C to +125 °C"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Note",
+      "content": "Capacitance Range: 1.0 pF to 470 nF"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Note",
+      "content": "Voltage Range: 6.3 V $_{DC}$ to 100 V $_{DC}$"
+    },
+    {
+      "block_idx": 8,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Temperature Coefficient of Capacitance (TCC):",
+      "content": "Temperature Coefficient of Capacitance (TCC):"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Temperature Coefficient of Capacitance (TCC):",
+      "content": "BP: 0 ppm/°C ± 30 ppm/°C from -55 °C to +125 °C, with 0 V $_{DC}$ applied\n0 ppm/°C ± 30 ppm/°C from -55 °C to +125 °C, with 100 % rated V $_{DC}$ applied"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Temperature Coefficient of Capacitance (TCC):",
+      "content": "BX: ± 15 % from -55 °C to +125 °C, with 0 V $_{DC}$ applied"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Temperature Coefficient of Capacitance (TCC):",
+      "content": "BX: +15 %, -25 % from -55 °C to +125 °C, with 100 % rated V $_{DC}$ applied"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Temperature Coefficient of Capacitance (TCC):",
+      "content": "BR: ± 15 % from -55 °C to +125 °C, with 0 V $_{DC}$ applied\n+15 %, -40 % -55 °C to +125 °C, with 100 % rated V $_{DC}$ applied"
+    },
+    {
+      "block_idx": 13,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Temperature Coefficient of Capacitance (TCC):",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_006__p00/images/48343c1f04600a4e67af6c3b7e3abd2fcc8d8fe79c81df93a64aae0eafab570b.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 14,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > FEATURES",
+      "content": "FEATURES"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > FEATURES",
+      "content": "• Military qualified products"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > FEATURES",
+      "content": "\\- Federal stock control number, CAGE CODE 2770A"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > FEATURES",
+      "content": "• High reliability tested per MIL-PRF-55681"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > FEATURES",
+      "content": "RoHS\\* Available HALOGEN FREE"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > FEATURES",
+      "content": "\\- Tin / lead termination codes “W”, “Z”, and “U”"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > FEATURES",
+      "content": "\\- Lead (Pb)-free termination codes \"Y\" and \"M\""
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > FEATURES",
+      "content": "\\- Wet build process"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > FEATURES",
+      "content": "\\- Reliable Noble Metal Electrode (NME) system"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > FEATURES",
+      "content": "\\- Material categorization: for definitions of compliance please see www.vishay.com/doc?99912"
+    },
+    {
+      "block_idx": 24,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Note",
+      "content": "Note"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Note",
+      "content": "\\* This datasheet provides information about parts that are RoHS-compliant and / or parts that are non RoHS-compliant. For example, parts with lead (Pb) terminations are not RoHS-compliant. Please see the information / tables in this datasheet for details"
+    },
+    {
+      "block_idx": 26,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > APPLICATIONS",
+      "content": "APPLICATIONS"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > APPLICATIONS",
+      "content": "\\- Avionic systems"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > APPLICATIONS",
+      "content": "\\- Sonar systems"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > APPLICATIONS",
+      "content": "\\- Satellite systems"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > APPLICATIONS",
+      "content": "\\- Missiles applications"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > APPLICATIONS",
+      "content": "\\- Geographical information systems"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > APPLICATIONS",
+      "content": "\\- Global positioning systems"
+    },
+    {
+      "block_idx": 33,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dissipation Factor (DF):",
+      "content": "Dissipation Factor (DF):"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dissipation Factor (DF):",
+      "content": "BP: 0.15 % maximum\nBX: 2.50 % maximum\nBR: ≤ 25 V: 3.5 % maximum\n> 25 V: 2.5 % maximum\nTest frequency:\n1 MHz ± 50 kHz for BP capacitors ≤ 1000 pF and for BX capacitors < 100 pF\nAll other BP, BX, and BR at 1 kHz ± 50 Hz"
+    },
+    {
+      "block_idx": 35,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Aging Rate:",
+      "content": "Aging Rate:"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Aging Rate:",
+      "content": "BP: 0 % maximum per decade\nBX, BR: 1 % maximum per decade"
+    },
+    {
+      "block_idx": 37,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Insulation Resistance (IR):",
+      "content": "Insulation Resistance (IR):"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Insulation Resistance (IR):",
+      "content": "at +25 °C and rated voltage 100 000 MΩ minimum or 1000 ΩF, whichever is less"
+    },
+    {
+      "block_idx": 39,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Dielectric Strength Test:"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "performed per method 103 of EIA-198-2-E. Applied test voltages: $\\leq 100\\mathrm{V_{DC}}$ -rated: $250\\%$ of rated voltage"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "1"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "For technical questions, contact: mlcc@vishay.com"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 50,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "caption": "",
+      "content": "<table><tr><td rowspan=\"2\">DIELECTRIC</td><td rowspan=\"2\">STYLE (CASE)</td><td rowspan=\"2\">MAXIMUM VOLTAGE (V)</td><td colspan=\"2\">CAPACITANCE</td></tr><tr><td>MINIMUM</td><td>MAXIMUM</td></tr><tr><td>BP</td><td>CDR01 (0805)</td><td>100</td><td>10 pF</td><td>180 pF</td></tr><tr><td>BX</td><td>CDR01 (0805)</td><td>100</td><td>120 pF</td><td>4.7 nF</td></tr><tr><td>BP</td><td>CDR02 (1805)</td><td>100</td><td>220 pF</td><td>270 pF</td></tr><tr><td>BX</td><td>CDR02 (1805)</td><td>100</td><td>3.9 nF</td><td>22 nF</td></tr><tr><td>BP</td><td>CDR03 (1808)</td><td>100</td><td>330 pF</td><td>1.0 nF</td></tr><tr><td>BX</td><td>CDR03 (1808)</td><td>100</td><td>12 nF</td><td>68 nF</td></tr><tr><td>BP</td><td>CDR04 (1812)</td><td>100</td><td>1.2 nF</td><td>3.3 nF</td></tr><tr><td>BX</td><td>CDR04 (1812)</td><td>100</td><td>39 nF</td><td>180 nF</td></tr><tr><td>BX</td><td>CDR06 (2225)</td><td>50</td><td>390 nF</td><td>470 nF</td></tr><tr><td>BP</td><td>CDR31 (0805)</td><td>100</td><td>1.0 pF</td><td>680 pF</td></tr><tr><td>BX</td><td>CDR31 (0805)</td><td>100</td><td>470 pF</td><td>18 nF</td></tr><tr><td>BP</td><td>CDR32 (1206)</td><td>100</td><td>1.0 pF</td><td>2.2 nF</td></tr><tr><td>BX</td><td>CDR32 (1206)</td><td>100</td><td>4.7 nF</td><td>39 nF</td></tr><tr><td>BP</td><td>CDR33 (1210)</td><td>100</td><td>1.0 nF</td><td>3.3 nF</td></tr><tr><td>BX</td><td>CDR33 (1210)</td><td>100</td><td>15 nF</td><td>100 nF</td></tr><tr><td>BP</td><td>CDR34 (1812)</td><td>100</td><td>2.2 nF</td><td>10 nF</td></tr><tr><td>BX</td><td>CDR34 (1812)</td><td>100</td><td>27 nF</td><td>180 nF</td></tr><tr><td>BP</td><td>CDR35 (1825)</td><td>100</td><td>4.7 nF</td><td>22 nF</td></tr><tr><td>BX</td><td>CDR35 (1825)</td><td>100</td><td>56 nF</td><td>470 nF</td></tr><tr><td>BP</td><td>CDR36 (0603)</td><td>100</td><td>51 pF</td><td>1000 pF</td></tr><tr><td>BX</td><td>CDR36 (0603)</td><td>100</td><td>100 pF</td><td>56 nF</td></tr><tr><td>BR</td><td>CDR36 (0603)</td><td>100</td><td>100 pF</td><td>100 nF</td></tr><tr><td>BP</td><td>CDR37 (0402)</td><td>100</td><td>22 pF</td><td>150 pF</td></tr><tr><td>BX</td><td>CDR37 (0402)</td><td>50</td><td>100 pF</td><td>8.2 nF</td></tr><tr><td>BR</td><td>CDR37 (0402)</td><td>50</td><td>100 pF</td><td>10 nF</td></tr></table>",
+      "footnote": "Note • Detail ratings see \"Selection Chart\"",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 51,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"10\">ORDERING INFORMATION - MILITARY</td></tr><tr><td>CDR31</td><td>BX</td><td>102</td><td>A</td><td>K</td><td>Y</td><td>S</td><td>A</td><td>T</td><td></td></tr><tr><td>MILITARY STYLE</td><td></td><td>DIELECTRIC</td><td>CAPACITANCE NOMINAL CODE</td><td>DC VOLTAGE RATING (1)</td><td>CAPACITANCE TOLERANCE (2)</td><td>TERMINATION</td><td>FAILURE RATE</td><td>MARKING</td><td>PACKAGING</td></tr><tr><td>CDR01</td><td rowspan=\"12\">BP</td><td rowspan=\"12\" colspan=\"2\">Expressed in picofarads (pF). The first two digits are significant, the third is a multiplier. Examples: 102 = 1000 pF 1R8 = 1.8 pF</td><td rowspan=\"12\">W = 6.3 V X = 10 V Y = 16 V Z = 25 V A = 50 V B = 100 V</td><td rowspan=\"12\">C = ± 0.25 pF D = ± 0.5 pF F = ± 1 % G = ± 2 % J = ± 5 % K = ± 10 % M = ± 20 %</td><td rowspan=\"12\">M = silver palladium (3) Y = Ni barrier with 100 % tin W, Z = Ni barrier with tin / lead plate min. 4 % lead U = Ni barrier solder coated (min. of 4 % lead)</td><td rowspan=\"12\">M = 1.0 % P = 0.1 % R = 0.01 % S = 0.001 % Consult factory for failure rate status</td><td rowspan=\"12\">A = unmarked</td><td rowspan=\"12\"></td></tr><tr><td>CDR02</td></tr><tr><td>CDR03</td></tr><tr><td>CDR04</td></tr><tr><td>CDR06</td></tr><tr><td>CDR31</td></tr><tr><td>CDR32</td></tr><tr><td>CDR33</td></tr><tr><td>CDR34</td></tr><tr><td>CDR35</td></tr><tr><td>CDR36</td></tr><tr><td>CDR37</td></tr></table>",
+      "footnote": "Notes (1) DC voltage rating should not be exceeded in application. Other application factors may affect the MLCC performance. Consult for questions: mlcc@vishay.com (2) Available tolerances please see rating chart (3) M termination not available for CDR36 and CDR37 parts",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "2"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "For technical questions, contact: mlcc@vishay.com"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 61,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "caption": "DIMENSIONS in inches (millimeters)",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_006__p00/images/2c3a571973df447083645b8327505121d25274d8c6a8644f5111875e382b6636.jpg",
+      "content": "DIMENSIONS in inches (millimeters)",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a surface mount multilayer ceramic chip capacitor (MLCC), specifying its physical dimensions.\n\n2) Axes & units: The drawing shows three orthogonal dimensions labeled L (length), W (width), and T (thickness). The caption indicates units are inches (millimeters).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas: The drawing labels the dimensions as L, W, and T MAX. The label \"T MAX.\" indicates that T represents the maximum thickness. No specific numerical values, tolerances, or formulas are provided in the drawing itself.\n\n4) Parameter coupling or stress constraints shown: The drawing shows the physical dimensions of the capacitor, which are critical for mechanical fit and assembly. The \"T MAX.\" label implies a constraint on the maximum allowable thickness, which could affect mechanical stress and reliability in the application."
+    },
+    {
+      "block_idx": 62,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "caption": "[Continued Table] Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "<table><tr><td colspan=\"10\">ORDERING INFORMATION - MILITARY</td></tr><tr><td rowspan=\"2\">MIL-PRF-55681</td><td rowspan=\"2\">STYLE</td><td rowspan=\"2\">LENGTH (L)</td><td rowspan=\"2\">WIDTH (W)</td><td rowspan=\"2\">MAXIMUM THICKNESS (T)</td><td colspan=\"2\">TERM. (P)</td></tr><tr><td>MINIMUM</td><td>MAXIMUM</td></tr><tr><td rowspan=\"4\">/1</td><td>CDR01</td><td> $0.080 \\pm 0.015$  ( $2.03 \\pm 0.38$ )</td><td> $0.050 \\pm 0.015$  ( $1.27 \\pm 0.38$ )</td><td> $0.055$  ( $1.40$ )</td><td> $0.010$  ( $0.25$ )</td><td> $0.030$  ( $0.75$ )</td></tr><tr><td>CDR02</td><td> $0.180 \\pm 0.015$  ( $4.57 \\pm 0.38$ )</td><td> $0.050 \\pm 0.015$  ( $1.27 \\pm 0.38$ )</td><td> $0.055$  ( $1.40$ )</td><td> $0.010$  ( $0.25$ )</td><td> $0.030$  ( $0.75$ </td></tr><tr><td>CDR03</td><td> $0.180 \\pm 0.015$  ( $4.57 \\pm 0.38$ )</td><td> $0.080 \\pm 0.015$  ( $2.03 \\pm 0.38$ )</td><td> $0.080$  ( $2.03$ )</td><td> $0.010$  ( $0.25$ )</td><td> $0.030$  ( $0.75$ )</td></tr><tr><td>CDR04</td><td> $0.180 \\pm 0.015$  ( $4.57 \\pm 0.38$ )</td><td> $0.125 \\pm 0.015$  ( $3.20 \\pm 0.38$ )</td><td> $0.080$  ( $2.03$ )</td><td> $0.010$  ( $0.25$ )</td><td> $0.030$  ( $0.75$ )</td></tr><tr><td>/3</td><td>CDR06</td><td> $0.225 \\pm 0.020$  ( $5.72 \\pm 0.51$ )</td><td> $0.250 \\pm 0.020$  ( $6.35 \\pm 0.51$ )</td><td> $0.080$  ( $2.03$ )</td><td> $0.010$  ( $0.25$ )</td><td> $0.030$  ( $0.75$ )</td></tr><tr><td>/7</td><td>CDR31</td><td> $0.078 \\pm 0.008$  ( $2.00 \\pm 0.20$ )</td><td> $0.049 \\pm 0.008$  ( $1.25 \\pm 0.20$ )</td><td> $0.051$  ( $1.30$ )</td><td> $0.012$  ( $0.30$ )</td><td> $0.028$  ( $0.70$ )</td></tr><tr><td>/8</td><td>CDR32</td><td> $0.125 \\pm 0.008$  ( $3.20 \\pm 0.20$ )</td><td> $0.062 \\pm 0.008$  ( $1.60 \\pm 0.20$ )</td><td> $0.051$  ( $1.30$ )</td><td> $0.012$  ( $0.30$ )</td><td> $0.028$  ( $0.70$ )</td></tr><tr><td>/9</td><td>CDR33</td><td> $0.125 \\pm 0.010$  ( $3.20 \\pm 0.25$ )</td><td> $0.098 \\pm 0.010$  ( $2.50 \\pm 0.25$ )</td><td> $0.049$  ( $1.25$ )</td><td> $0.010$  ( $0.25$ )</td><td> $0.030$  ( $0.75$ )</td></tr><tr><td>/10</td><td>CDR34</td><td> $0.176 \\pm 0.010$  ( $4.50 \\pm 0.25$ )</td><td> $0.125 \\pm 0.010$  ( $3.20 \\pm 0.25$ )</td><td> $0.059$  ( $1.50$ )</td><td> $0.010$  ( $0.25$ )</td><td> $0.030$  ( $0.75$ )</td></tr><tr><td>/11</td><td>CDR35</td><td> $0.176 \\pm 0.012$  ( $4.50 \\pm 0.30$ )</td><td> $0.250 \\pm 0.012$  ( $6.40 \\pm 0.30$ )</td><td> $0.059$  ( $1.50$ )</td><td> $0.008$  ( $0.20$ )</td><td> $0.032$  ( $0.80$ )</td></tr><tr><td>/12</td><td>CDR36</td><td> $0.063 \\pm 0.006$  ( $1.60 \\pm 0.15$ )</td><td> $0.032 \\pm 0.006$  ( $0.81 \\pm 0.15$ )</td><td> $0.036$  ( $0.91$ )</td><td> $0.008$  ( $0.20$ )</td><td> $0.020$  ( $0.51$ )</td></tr><tr><td>/13</td><td>CDR37</td><td> $0.040 \\pm 0.004$  ( $1.02 \\pm 0.10$ )</td><td> $0.020 \\pm 0.004$  ( $0.51 \\pm 0.10$ )</td><td> $0.024$  ( $0.61$ )</td><td> $0.004$  ( $0.10$ )</td><td> $0.016$  ( $0.41$ )</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 63,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"7\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"5\">BP</td></tr><tr><td colspan=\"2\">STYLE</td><td colspan=\"5\">CDR37</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td colspan=\"5\">/13</td></tr><tr><td colspan=\"2\">CASE CODE</td><td colspan=\"5\">0402</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>10</td><td>16</td><td>25</td><td>50</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>X</td><td>Y</td><td>Z</td><td>A</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>220</td><td>22</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>240</td><td>24</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>270</td><td>27</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>300</td><td>30</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>330</td><td>33</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>360</td><td>36</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>390</td><td>39</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>430</td><td>43</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>470</td><td>47</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>510</td><td>51</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>560</td><td>56</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>620</td><td>62</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>680</td><td>68</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>750</td><td>75</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>820</td><td>82</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>910</td><td>91</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>101</td><td>100</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>121</td><td>120</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>151</td><td>150</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "3"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "For technical questions, contact: mlcc@vishay.com"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 73,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "caption": "[Continued Table] Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "<table><tr><td colspan=\"7\">SELECTION CHART</td></tr><tr><td colspan=\"12\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"5\">BR</td><td colspan=\"5\">BX</td></tr><tr><td colspan=\"2\">STYLE</td><td colspan=\"5\">CDR37</td><td colspan=\"5\">CDR37</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td colspan=\"5\">/13</td><td colspan=\"5\">/13</td></tr><tr><td colspan=\"2\">CASE CODE</td><td colspan=\"5\">0402</td><td colspan=\"5\">0402</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>6.3</td><td>10</td><td>16</td><td>25</td><td>50</td><td>6.3</td><td>10</td><td>16</td><td>25</td><td>50</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>W</td><td>X</td><td>Y</td><td>Z</td><td>A</td><td>W</td><td>X</td><td>Y</td><td>Z</td><td>A</td></tr><tr><td>CAP.CODE</td><td>CAP.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>101</td><td>100</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>121</td><td>120</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>151</td><td>150</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>181</td><td>180</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>221</td><td>220</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>271</td><td>270</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>331</td><td>330</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>391</td><td>390</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>471</td><td>470</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>561</td><td>560</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>681</td><td>680</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>821</td><td>820</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>102</td><td>1000</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>122</td><td>1200</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>152</td><td>1500</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td></tr><tr><td>182</td><td>1800</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td></tr><tr><td>222</td><td>2200</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td></tr><tr><td>272</td><td>2700</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td></tr><tr><td>332</td><td>3300</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td></tr><tr><td>392</td><td>3900</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td></tr><tr><td>472</td><td>4700</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td><td></td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td><td></td></tr><tr><td>562</td><td>5600</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td><td></td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td><td></td></tr><tr><td>682</td><td>6800</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td><td></td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td><td></td></tr><tr><td>822</td><td>8200</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td><td></td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td><td></td></tr><tr><td>103</td><td>10 000</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td>• (J, K, M)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "4"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "For technical questions, contact: mlcc@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 82,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "caption": "[Continued Table] [Continued Table] Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "<table><tr><td colspan=\"7\">SELECTION CHART</td></tr><tr><td colspan=\"7\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"5\">BP</td></tr><tr><td colspan=\"2\">STYLE</td><td colspan=\"5\">CDR36</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td colspan=\"5\">/12</td></tr><tr><td colspan=\"2\">CASE CODE</td><td colspan=\"5\">0603</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>10</td><td>16</td><td>25</td><td>50</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>X</td><td>Y</td><td>Z</td><td>A</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>510</td><td>51</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>560</td><td>56</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>620</td><td>62</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>680</td><td>68</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>750</td><td>75</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>820</td><td>82</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>910</td><td>91</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>101</td><td>100</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>121</td><td>120</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>151</td><td>150</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>181</td><td>180</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>221</td><td>220</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>271</td><td>270</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>331</td><td>330</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td></tr><tr><td>391</td><td>390</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td></td></tr><tr><td>471</td><td>470</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td></td></tr><tr><td>561</td><td>560</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td></td></tr><tr><td>681</td><td>680</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td></td></tr><tr><td>821</td><td>820</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td></td><td></td></tr><tr><td>102</td><td>1000</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td>• (F, G, J)</td><td></td><td></td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "5"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "For technical questions, contact: mlcc@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 91,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "<table><tr><td colspan=\"7\">SELECTION CHART</td></tr><tr><td colspan=\"14\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"6\">BR</td><td colspan=\"6\">BX</td></tr><tr><td colspan=\"2\">STYLE</td><td colspan=\"6\">CDR36</td><td colspan=\"6\">CDR36</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td colspan=\"6\">/12</td><td colspan=\"6\">/12</td></tr><tr><td colspan=\"2\">CASE CODE</td><td colspan=\"6\">0603</td><td colspan=\"6\">0603</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>6.3</td><td>10</td><td>16</td><td>25</td><td>50</td><td>100</td><td>6.3</td><td>10</td><td>16</td><td>25</td><td>50</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>W</td><td>X</td><td>Y</td><td>Z</td><td>A</td><td>B</td><td>W</td><td>X</td><td>Y</td><td>Z</td><td>A</td><td>B</td></tr><tr><td>CAP.CODE</td><td>CAP.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>101</td><td>100</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>121</td><td>120</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>151</td><td>150</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>181</td><td>180</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>221</td><td>220</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>271</td><td>270</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>331</td><td>330</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>391</td><td>390</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>471</td><td>470</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>561</td><td>560</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>681</td><td>680</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>821</td><td>820</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>102</td><td>1000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>122</td><td>1200</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>152</td><td>1500</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>182</td><td>1800</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>222</td><td>2200</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>272</td><td>2700</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td></tr><tr><td>332</td><td>3300</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td></tr><tr><td>392</td><td>3900</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td></tr><tr><td>472</td><td>4700</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td></tr><tr><td>562</td><td>5600</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td></tr><tr><td>682</td><td>6800</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td></tr><tr><td>822</td><td>8200</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td></tr><tr><td>103</td><td>10 000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td></tr><tr><td>123</td><td>12 000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td></tr><tr><td>153</td><td>15 000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td></tr><tr><td>183</td><td>18 000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td></tr><tr><td>223</td><td>22 000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td></tr><tr><td>273</td><td>27 000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td></tr><tr><td>333</td><td>33 000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td><td></td></tr><tr><td>393</td><td>39 000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td><td></td></tr><tr><td>473</td><td>47 000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td><td></td></tr><tr><td>563</td><td>56 000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td><td></td></tr><tr><td>683</td><td>68 000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>823</td><td>82 000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>104</td><td>100 000</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td>●(J,K,M)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "6"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "For technical questions, contact: mlcc@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 100,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "<table><tr><td colspan=\"7\">SELECTION CHART</td></tr><tr><td colspan=\"5\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"3\">BP</td></tr><tr><td colspan=\"2\">STYLE</td><td>CDR31</td><td>CDR01</td><td>CDR31</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td>/7</td><td>/1</td><td>/7</td></tr><tr><td colspan=\"2\">CASE CODE</td><td>0805</td><td>0805</td><td>0805</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>50</td><td>100</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>A</td><td>B</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td><td></td></tr><tr><td>1R0</td><td>1</td><td></td><td></td><td>• (C)</td></tr><tr><td>1R1</td><td>1.1</td><td></td><td></td><td>• (C)</td></tr><tr><td>1R2</td><td>1.2</td><td></td><td></td><td>• (C)</td></tr><tr><td>1R3</td><td>1.3</td><td></td><td></td><td>• (C)</td></tr><tr><td>1R5</td><td>1.5</td><td></td><td></td><td>• (C)</td></tr><tr><td>1R6</td><td>1.6</td><td></td><td></td><td>• (C)</td></tr><tr><td>1R8</td><td>1.8</td><td></td><td></td><td>• (C)</td></tr><tr><td>2R0</td><td>2</td><td></td><td></td><td>• (C)</td></tr><tr><td>2R2</td><td>2.2</td><td></td><td></td><td>• (C)</td></tr><tr><td>2R4</td><td>2.4</td><td></td><td></td><td>• (C)</td></tr><tr><td>2R7</td><td>2.7</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>3R0</td><td>3</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>3R3</td><td>3.3</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>3R6</td><td>3.6</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>3R9</td><td>3.9</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>4R3</td><td>4.3</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>4R7</td><td>4.7</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>5R1</td><td>5.1</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>5R6</td><td>5.6</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>6R2</td><td>6.2</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>6R8</td><td>6.8</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>7R5</td><td>7.5</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>8R2</td><td>8.2</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>9R1</td><td>9.1</td><td></td><td></td><td>• (C, D)</td></tr><tr><td>100</td><td>10</td><td></td><td>• (J, K)</td><td>• (F, J, K)</td></tr><tr><td>110</td><td>11</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>120</td><td>12</td><td></td><td>• (J)</td><td>• (F, J, K)</td></tr><tr><td>130</td><td>13</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>150</td><td>15</td><td></td><td>• (J, K)</td><td>• (F, J, K)</td></tr><tr><td>160</td><td>16</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>180</td><td>18</td><td></td><td>• (J)</td><td>• (F, J, K)</td></tr><tr><td>200</td><td>20</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>220</td><td>22</td><td></td><td>• (J, K)</td><td>• (F, J, K)</td></tr><tr><td>240</td><td>24</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>270</td><td>27</td><td></td><td>• (J)</td><td>• (F, J, K)</td></tr><tr><td>300</td><td>30</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>330</td><td>33</td><td></td><td>• (J, K)</td><td>• (F, J, K)</td></tr><tr><td>360</td><td>36</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>390</td><td>39</td><td></td><td>• (J)</td><td>• (F, J, K)</td></tr><tr><td>430</td><td>43</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>470</td><td>47</td><td></td><td>• (J, K)</td><td>• (F, J, K)</td></tr><tr><td>510</td><td>51</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>560</td><td>56</td><td></td><td>• (J)</td><td>• (F, J, K)</td></tr><tr><td>620</td><td>62</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>680</td><td>68</td><td></td><td>• (J, K)</td><td>• (F, J, K)</td></tr><tr><td>750</td><td>75</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>820</td><td>82</td><td></td><td>• (J)</td><td>• (F, J, K)</td></tr><tr><td>910</td><td>91</td><td></td><td></td><td>• (F, J, K)</td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\" Not RoHS-compliant",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "7"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "For technical questions, contact: mlcc@vishay.com"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 110,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "<table><tr><td colspan=\"7\">SELECTION CHART</td></tr><tr><td colspan=\"5\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"3\">BP</td></tr><tr><td colspan=\"2\">STYLE</td><td>CDR31</td><td>CDR01</td><td>CDR31</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td>/7</td><td>/1</td><td>/7</td></tr><tr><td colspan=\"2\">CASE CODE</td><td>0805</td><td>0805</td><td>0805</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>50</td><td>100</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>A</td><td>B</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td><td></td></tr><tr><td>101</td><td>100</td><td></td><td>• (J, K)</td><td>• (F, J, K)</td></tr><tr><td>111</td><td>110</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>121</td><td>120</td><td></td><td>• (J, K)</td><td>• (F, J, K)</td></tr><tr><td>131</td><td>130</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>151</td><td>150</td><td></td><td>• (J, K)</td><td>• (F, J, K)</td></tr><tr><td>161</td><td>160</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>181</td><td>180</td><td></td><td>• (J, K)</td><td>• (F, J, K)</td></tr><tr><td>201</td><td>200</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>221</td><td>220</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>241</td><td>240</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>271</td><td>270</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>301</td><td>300</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>331</td><td>330</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>361</td><td>360</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>391</td><td>390</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>431</td><td>430</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>471</td><td>470</td><td></td><td></td><td>• (F, J, K)</td></tr><tr><td>511</td><td>510</td><td>• (F, J, K)</td><td></td><td></td></tr><tr><td>561</td><td>560</td><td>• (F, J, K)</td><td></td><td></td></tr><tr><td>621</td><td>620</td><td>• (F, J, K)</td><td></td><td></td></tr><tr><td>681</td><td>680</td><td>• (F, J, K)</td><td></td><td></td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 111,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"6\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"4\">BX</td></tr><tr><td colspan=\"2\">STYLE</td><td>CDR01</td><td>CDR31</td><td>CDR01</td><td>CDR31</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td>/1</td><td>/7</td><td>/1</td><td>/7</td></tr><tr><td colspan=\"2\">CASE CODE</td><td>0805</td><td>0805</td><td>0805</td><td>0805</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>50</td><td>50</td><td>100</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>A</td><td>A</td><td>B</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td><td></td><td></td></tr><tr><td>121</td><td>120</td><td></td><td></td><td>• (J, K)</td><td></td></tr><tr><td>151</td><td>150</td><td></td><td></td><td>• (J, K)</td><td></td></tr><tr><td>181</td><td>180</td><td></td><td></td><td>• (J, K)</td><td></td></tr><tr><td>221</td><td>220</td><td></td><td></td><td>• (K, M)</td><td></td></tr><tr><td>271</td><td>270</td><td></td><td></td><td>• (K)</td><td></td></tr><tr><td>331</td><td>330</td><td></td><td></td><td>• (K, M)</td><td></td></tr><tr><td>391</td><td>390</td><td></td><td></td><td>• (K)</td><td></td></tr><tr><td>471</td><td>470</td><td></td><td></td><td>• (K, M)</td><td>• (K, M)</td></tr><tr><td>561</td><td>560</td><td></td><td></td><td>• (K)</td><td>• (K, M)</td></tr><tr><td>681</td><td>680</td><td></td><td></td><td>• (K, M)</td><td>• (K, M)</td></tr><tr><td>821</td><td>820</td><td></td><td></td><td>• (K)</td><td>• (K, M)</td></tr><tr><td>102</td><td>1000</td><td></td><td></td><td>• (K, M)</td><td>• (K, M)</td></tr><tr><td>122</td><td>1200</td><td></td><td></td><td>• (K)</td><td>• (K, M)</td></tr><tr><td>152</td><td>1500</td><td></td><td></td><td>• (K, M)</td><td>• (K, M)</td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "8"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "For technical questions, contact: mlcc@vishay.com"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 121,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Notes"
+    },
+    {
+      "block_idx": 122,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "caption": "[Continued Table] Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Dielectric Strength Test:",
+      "content": "<table><tr><td colspan=\"6\">SELECTION CHART</td></tr><tr><td colspan=\"6\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"4\">BX</td></tr><tr><td colspan=\"2\">STYLE</td><td>CDR01</td><td>CDR31</td><td>CDR01</td><td>CDR31</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td>/1</td><td>/7</td><td>/1</td><td>/7</td></tr><tr><td colspan=\"2\">CASE CODE</td><td>0805</td><td>0805</td><td>0805</td><td>0805</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>50</td><td>50</td><td>100</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>A</td><td>A</td><td>B</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td><td></td><td></td></tr><tr><td>182</td><td>1800</td><td></td><td></td><td>• (K)</td><td>• (K, M)</td></tr><tr><td>222</td><td>2200</td><td></td><td></td><td>• (K, M)</td><td>• (K, M)</td></tr><tr><td>272</td><td>2700</td><td></td><td></td><td>• (K)</td><td>• (K, M)</td></tr><tr><td>332</td><td>3300</td><td></td><td></td><td>• (K, M)</td><td>• (K, M)</td></tr><tr><td>392</td><td>3900</td><td>• (K)</td><td></td><td></td><td>• (K, M)</td></tr><tr><td>472</td><td>4700</td><td>• (K, M)</td><td></td><td></td><td>• (K, M)</td></tr><tr><td>562</td><td>5600</td><td></td><td>• (K, M)</td><td></td><td></td></tr><tr><td>682</td><td>6800</td><td></td><td>• (K, M)</td><td></td><td></td></tr><tr><td>822</td><td>8200</td><td></td><td>• (K, M)</td><td></td><td></td></tr><tr><td>103</td><td>10 000</td><td></td><td>• (K, M)</td><td></td><td></td></tr><tr><td>123</td><td>12 000</td><td></td><td>• (K, M)</td><td></td><td></td></tr><tr><td>153</td><td>15 000</td><td></td><td>• (K, M)</td><td></td><td></td></tr><tr><td>183</td><td>18 000</td><td></td><td>• (K, M)</td><td></td><td></td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 123,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"4\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"2\">BP</td></tr><tr><td colspan=\"2\">STYLE</td><td colspan=\"2\">CDR32</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td colspan=\"2\">/8</td></tr><tr><td colspan=\"2\">CASE CODE</td><td colspan=\"2\">1206</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>50</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>A</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td></tr><tr><td>1R0</td><td>1</td><td></td><td>• (C)</td></tr><tr><td>1R1</td><td>1.1</td><td></td><td>• (C)</td></tr><tr><td>1R2</td><td>1.2</td><td></td><td>• (C)</td></tr><tr><td>1R3</td><td>1.3</td><td></td><td>• (C)</td></tr><tr><td>1R5</td><td>1.5</td><td></td><td>• (C)</td></tr><tr><td>1R6</td><td>1.6</td><td></td><td>• (C)</td></tr><tr><td>1R8</td><td>1.8</td><td></td><td>• (C)</td></tr><tr><td>2R0</td><td>2</td><td></td><td>• (C)</td></tr><tr><td>2R2</td><td>2.2</td><td></td><td>• (C)</td></tr><tr><td>2R4</td><td>2.4</td><td></td><td>• (C)</td></tr><tr><td>2R7</td><td>2.7</td><td></td><td>• (C, D)</td></tr><tr><td>3R0</td><td>3</td><td></td><td>• (C, D)</td></tr><tr><td>3R3</td><td>3.3</td><td></td><td>• (C, D)</td></tr><tr><td>3R6</td><td>3.6</td><td></td><td>• (C, D)</td></tr><tr><td>3R9</td><td>3.9</td><td></td><td>• (C, D)</td></tr><tr><td>4R3</td><td>4.3</td><td></td><td>• (C, D)</td></tr><tr><td>4R7</td><td>4.7</td><td></td><td>• (C, D)</td></tr><tr><td>5R1</td><td>5.1</td><td></td><td>• (C, D)</td></tr><tr><td>5R6</td><td>5.6</td><td></td><td>• (C, D)</td></tr><tr><td>6R2</td><td>6.2</td><td></td><td>• (C, D)</td></tr><tr><td>6R8</td><td>6.8</td><td></td><td>• (C, D)</td></tr><tr><td>7R5</td><td>7.5</td><td></td><td>• (C, D)</td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "9"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "For technical questions, contact: mlcc@vishay.com"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 133,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "caption": "[Continued Table] Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "<table><tr><td colspan=\"4\">SELECTION CHART</td></tr><tr><td colspan=\"4\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"2\">BP</td></tr><tr><td colspan=\"2\">STYLE</td><td colspan=\"2\">CDR32</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td colspan=\"2\">/8</td></tr><tr><td colspan=\"2\">CASE CODE</td><td colspan=\"2\">1206</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>50</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>A</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td></tr><tr><td>8R2</td><td>8.2</td><td></td><td>• (C, D)</td></tr><tr><td>9R1</td><td>9.1</td><td></td><td>• (C, D)</td></tr><tr><td>100</td><td>10</td><td></td><td>• (F, J, K)</td></tr><tr><td>110</td><td>11</td><td></td><td>• (F, J, K)</td></tr><tr><td>120</td><td>12</td><td></td><td>• (F, J, K)</td></tr><tr><td>150</td><td>15</td><td></td><td>• (F, J, K)</td></tr><tr><td>160</td><td>16</td><td></td><td>• (F, J, K)</td></tr><tr><td>180</td><td>18</td><td></td><td>• (F, J, K)</td></tr><tr><td>200</td><td>20</td><td></td><td>• (F, J, K)</td></tr><tr><td>220</td><td>22</td><td></td><td>• (F, J, K)</td></tr><tr><td>240</td><td>24</td><td></td><td>• (F, J, K)</td></tr><tr><td>270</td><td>27</td><td></td><td>• (F, J, K)</td></tr><tr><td>300</td><td>30</td><td></td><td>• (F, J, K)</td></tr><tr><td>330</td><td>33</td><td></td><td>• (F, J, K)</td></tr><tr><td>360</td><td>36</td><td></td><td>• (F, J, K)</td></tr><tr><td>390</td><td>39</td><td></td><td>• (F, J, K)</td></tr><tr><td>430</td><td>43</td><td></td><td>• (F, J, K)</td></tr><tr><td>470</td><td>47</td><td></td><td>• (F, J, K)</td></tr><tr><td>510</td><td>51</td><td></td><td>• (F, J, K)</td></tr><tr><td>560</td><td>56</td><td></td><td>• (F, J, K)</td></tr><tr><td>620</td><td>62</td><td></td><td>• (F, J, K)</td></tr><tr><td>680</td><td>68</td><td></td><td>• (F, J, K)</td></tr><tr><td>750</td><td>75</td><td></td><td>• (F, J, K)</td></tr><tr><td>820</td><td>82</td><td></td><td>• (F, J, K)</td></tr><tr><td>910</td><td>91</td><td></td><td>• (F, J, K)</td></tr><tr><td>101</td><td>100</td><td></td><td>• (F, J, K)</td></tr><tr><td>111</td><td>110</td><td></td><td>• (F, J, K)</td></tr><tr><td>121</td><td>120</td><td></td><td>• (F, J, K)</td></tr><tr><td>131</td><td>130</td><td></td><td>• (F, J, K)</td></tr><tr><td>151</td><td>150</td><td></td><td>• (F, J, K)</td></tr><tr><td>161</td><td>160</td><td></td><td>• (F, J, K)</td></tr><tr><td>181</td><td>180</td><td></td><td>• (F, J, K)</td></tr><tr><td>201</td><td>200</td><td></td><td>• (F, J, K)</td></tr><tr><td>221</td><td>220</td><td></td><td>• (F, J, K)</td></tr><tr><td>241</td><td>240</td><td></td><td>• (F, J, K)</td></tr><tr><td>271</td><td>270</td><td></td><td>• (F, J, K)</td></tr><tr><td>301</td><td>300</td><td></td><td>• (F, J, K)</td></tr><tr><td>331</td><td>330</td><td></td><td>• (F, J, K)</td></tr><tr><td>361</td><td>360</td><td></td><td>• (F, J, K)</td></tr><tr><td>391</td><td>390</td><td></td><td>• (F, J, K)</td></tr><tr><td>431</td><td>430</td><td></td><td>• (F, J, K)</td></tr><tr><td>471</td><td>470</td><td></td><td>• (F, J, K)</td></tr><tr><td>511</td><td>510</td><td></td><td>• (F, J, K)</td></tr><tr><td>561</td><td>560</td><td></td><td>• (F, J, K)</td></tr><tr><td>621</td><td>620</td><td></td><td>• (F, J, K)</td></tr><tr><td>681</td><td>680</td><td></td><td>• (F, J, K)</td></tr><tr><td>751</td><td>750</td><td></td><td>• (F, J, K)</td></tr><tr><td>821</td><td>820</td><td></td><td>• (F, J, K)</td></tr><tr><td>911</td><td>910</td><td></td><td>• (F, J, K)</td></tr><tr><td>102</td><td>1000</td><td></td><td>• (F, J, K)</td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "10"
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "For technical questions, contact: mlcc@vishay.com"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 143,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "caption": "[Continued Table] [Continued Table] Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "<table><tr><td colspan=\"4\">SELECTION CHART</td></tr><tr><td colspan=\"4\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"2\">BP</td></tr><tr><td colspan=\"2\">STYLE</td><td colspan=\"2\">CDR32</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td colspan=\"2\">/8</td></tr><tr><td colspan=\"2\">CASE CODE</td><td colspan=\"2\">1206</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>50</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>A</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td></tr><tr><td>112</td><td>1100</td><td>• (F, J, K)</td><td></td></tr><tr><td>122</td><td>1200</td><td>• (F, J, K)</td><td></td></tr><tr><td>132</td><td>1300</td><td>• (F, J, K)</td><td></td></tr><tr><td>152</td><td>1500</td><td>• (F, J, K)</td><td></td></tr><tr><td>162</td><td>1600</td><td>• (F, J, K)</td><td></td></tr><tr><td>182</td><td>1800</td><td>• (F, J, K)</td><td></td></tr><tr><td>202</td><td>2000</td><td>• (F, J, K)</td><td></td></tr><tr><td>222</td><td>2200</td><td>• (F, J, K)</td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 144,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Notes"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant"
+    },
+    {
+      "block_idx": 146,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"4\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"2\">BX</td></tr><tr><td colspan=\"2\">STYLE</td><td colspan=\"2\">CDR32</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td colspan=\"2\">/8</td></tr><tr><td colspan=\"2\">CASE CODE</td><td colspan=\"2\">1206</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>50</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>A</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td></tr><tr><td>472</td><td>4700</td><td></td><td>• (K, M)</td></tr><tr><td>562</td><td>5600</td><td></td><td>• (K, M)</td></tr><tr><td>682</td><td>6800</td><td></td><td>• (K, M)</td></tr><tr><td>822</td><td>8200</td><td></td><td>• (K, M)</td></tr><tr><td>103</td><td>10 000</td><td></td><td>• (K, M)</td></tr><tr><td>123</td><td>12 000</td><td></td><td>• (K, M)</td></tr><tr><td>153</td><td>15 000</td><td></td><td>• (K, M)</td></tr><tr><td>183</td><td>18 000</td><td>• (K, M)</td><td></td></tr><tr><td>223</td><td>22 000</td><td>• (K, M)</td><td></td></tr><tr><td>273</td><td>27 000</td><td>• (K, M)</td><td></td></tr><tr><td>333</td><td>33 000</td><td>• (K, M)</td><td></td></tr><tr><td>393</td><td>39 000</td><td>• (K, M)</td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 147,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Notes"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "11"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "For technical questions, contact: mlcc@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 157,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "caption": "[Continued Table] Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "<table><tr><td colspan=\"4\">SELECTION CHART</td></tr><tr><td colspan=\"4\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"2\">BP</td></tr><tr><td colspan=\"2\">STYLE</td><td colspan=\"2\">CDR33</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td colspan=\"2\">/9</td></tr><tr><td colspan=\"2\">CASE CODE</td><td colspan=\"2\">1210</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>50</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>A</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td></tr><tr><td>102</td><td>1000</td><td></td><td>• (F, J, K)</td></tr><tr><td>112</td><td>1100</td><td></td><td>• (F, J, K)</td></tr><tr><td>122</td><td>1200</td><td></td><td>• (F, J, K)</td></tr><tr><td>132</td><td>1300</td><td></td><td>• (F, J, K)</td></tr><tr><td>152</td><td>1500</td><td></td><td>• (F, J, K)</td></tr><tr><td>162</td><td>1600</td><td></td><td>• (F, J, K)</td></tr><tr><td>182</td><td>1800</td><td></td><td>• (F, J, K)</td></tr><tr><td>202</td><td>2000</td><td></td><td>• (F, J, K)</td></tr><tr><td>222</td><td>2200</td><td></td><td>• (F, J, K)</td></tr><tr><td>242</td><td>2400</td><td>• (F, J, K)</td><td></td></tr><tr><td>272</td><td>2700</td><td>• (F, J, K)</td><td></td></tr><tr><td>302</td><td>3000</td><td>• (F, J, K)</td><td></td></tr><tr><td>332</td><td>3300</td><td>• (F, J, K)</td><td></td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 158,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"4\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"2\">BX</td></tr><tr><td colspan=\"2\">STYLE</td><td colspan=\"2\">CDR33</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td colspan=\"2\">/9</td></tr><tr><td colspan=\"2\">CASE CODE</td><td colspan=\"2\">1210</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>50</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>A</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td></tr><tr><td>153</td><td>15 000</td><td></td><td>• (K, M)</td></tr><tr><td>183</td><td>18 000</td><td></td><td>• (K, M)</td></tr><tr><td>223</td><td>22 000</td><td></td><td>• (K, M)</td></tr><tr><td>273</td><td>27 000</td><td></td><td>• (K, M)</td></tr><tr><td>333</td><td>33 000</td><td></td><td></td></tr><tr><td>393</td><td>39 000</td><td>• (K, M)</td><td></td></tr><tr><td>473</td><td>47 000</td><td>• (K, M)</td><td></td></tr><tr><td>563</td><td>56 000</td><td>• (K, M)</td><td></td></tr><tr><td>683</td><td>68 000</td><td>• (K, M)</td><td></td></tr><tr><td>823</td><td>82 000</td><td>• (K, M)</td><td></td></tr><tr><td>104</td><td>100 000</td><td>• (K, M)</td><td></td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "12"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "For technical questions, contact: mlcc@vishay.com"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "For technical questions, contact: mlcc@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 168,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "caption": "[Continued Table] Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "<table><tr><td colspan=\"4\">SELECTION CHART</td></tr><tr><td colspan=\"9\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"3\">BP</td><td colspan=\"4\">BX</td></tr><tr><td colspan=\"2\">STYLE</td><td>CDR34</td><td>CDR04</td><td>CDR34</td><td>CDR04</td><td>CDR34</td><td>CDR04</td><td>CDR34</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td>/10</td><td>/1</td><td>/10</td><td>/1</td><td>/10</td><td>/1</td><td>/10</td></tr><tr><td colspan=\"2\">CASE CODE</td><td>1812</td><td>1812</td><td>1812</td><td>1812</td><td>1812</td><td>1812</td><td>1812</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>50</td><td>100</td><td>100</td><td>50</td><td>50</td><td>100</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>A</td><td>B</td><td>B</td><td>A</td><td>A</td><td>B</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>122</td><td>1200</td><td></td><td>• (J)</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>152</td><td>1500</td><td></td><td>• (J, K)</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>182</td><td>1800</td><td></td><td>• (J)</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>222</td><td>2200</td><td></td><td>• (J, K)</td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td></tr><tr><td>242</td><td>2400</td><td></td><td></td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td></tr><tr><td>272</td><td>2700</td><td></td><td>• (J)</td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td></tr><tr><td>302</td><td>3000</td><td></td><td></td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td></tr><tr><td>332</td><td>3300</td><td></td><td>• (J, K)</td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td></tr><tr><td>362</td><td>3600</td><td></td><td></td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td></tr><tr><td>392</td><td>3900</td><td></td><td></td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td></tr><tr><td>432</td><td>4300</td><td></td><td></td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td></tr><tr><td>472</td><td>4700</td><td></td><td></td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td></tr><tr><td>512</td><td>5100</td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>562</td><td>5600</td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>622</td><td>6200</td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>682</td><td>6800</td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>752</td><td>7500</td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>822</td><td>8200</td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>912</td><td>9100</td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>103</td><td>10 000</td><td>• (F, J, K)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>113</td><td>11 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>123</td><td>12 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>133</td><td>13 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>153</td><td>15 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>163</td><td>16 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>183</td><td>18 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>203</td><td>20 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>223</td><td>22 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>273</td><td>27 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td>• (K, M)</td></tr><tr><td>333</td><td>33 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td>• (K, M)</td></tr><tr><td>393</td><td>39 000</td><td></td><td></td><td></td><td></td><td></td><td>• (K)</td><td>• (K, M)</td></tr><tr><td>473</td><td>47 000</td><td></td><td></td><td></td><td></td><td></td><td>• (K, M)</td><td>• (K, M)</td></tr><tr><td>563</td><td>56 000</td><td></td><td></td><td></td><td></td><td></td><td>• (K)</td><td>• (K, M)</td></tr><tr><td>683</td><td>68 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>823</td><td>82 000</td><td></td><td></td><td></td><td>• (K)</td><td></td><td></td><td></td></tr><tr><td>104</td><td>100 000</td><td></td><td></td><td></td><td>• (K, M)</td><td>• (K, M)</td><td></td><td></td></tr><tr><td>124</td><td>120 000</td><td></td><td></td><td></td><td>• (K)</td><td>• (K, M)</td><td></td><td></td></tr><tr><td>154</td><td>150 000</td><td></td><td></td><td></td><td>• (K, M)</td><td>• (K, M)</td><td></td><td></td></tr><tr><td>184</td><td>180 000</td><td></td><td></td><td></td><td>• (K)</td><td>• (K, M)</td><td></td><td></td></tr><tr><td>224</td><td>220 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>274</td><td>270 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>334</td><td>330 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>394</td><td>390 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>474</td><td>470 000</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "13"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "For technical questions, contact: mlcc@vishay.com"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 178,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "caption": "[Continued Table] [Continued Table] Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "<table><tr><td colspan=\"4\">SELECTION CHART</td></tr><tr><td colspan=\"6\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td colspan=\"2\">BP</td><td colspan=\"2\">BX</td></tr><tr><td colspan=\"2\">STYLE</td><td colspan=\"2\">CDR35</td><td colspan=\"2\">CDR35</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td colspan=\"2\">/11</td><td colspan=\"2\">/11</td></tr><tr><td colspan=\"2\">CASE CODE</td><td colspan=\"2\">1825</td><td colspan=\"2\">1825</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>50</td><td>100</td><td>50</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>A</td><td>B</td><td>A</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td><td></td><td></td></tr><tr><td>472</td><td>4700</td><td></td><td>• (F, J, K)</td><td></td><td></td></tr><tr><td>512</td><td>5100</td><td></td><td>• (F, J, K)</td><td></td><td></td></tr><tr><td>562</td><td>5600</td><td></td><td>• (F, J, K)</td><td></td><td></td></tr><tr><td>622</td><td>6200</td><td></td><td>• (F, J, K)</td><td></td><td></td></tr><tr><td>682</td><td>6800</td><td></td><td>• (F, J, K)</td><td></td><td></td></tr><tr><td>752</td><td>7500</td><td></td><td>• (F, J, K)</td><td></td><td></td></tr><tr><td>822</td><td>8200</td><td></td><td>• (F, J, K)</td><td></td><td></td></tr><tr><td>912</td><td>9100</td><td></td><td>• (F, J, K)</td><td></td><td></td></tr><tr><td>103</td><td>10 000</td><td></td><td>• (F, J, K)</td><td></td><td></td></tr><tr><td>113</td><td>11 000</td><td>• (F, J, K)</td><td></td><td></td><td></td></tr><tr><td>123</td><td>12 000</td><td>• (F, J, K)</td><td></td><td></td><td></td></tr><tr><td>133</td><td>13 000</td><td>• (F, J, K)</td><td></td><td></td><td></td></tr><tr><td>153</td><td>15 000</td><td>• (F, J, K)</td><td></td><td></td><td></td></tr><tr><td>163</td><td>16 000</td><td>• (F, J, K)</td><td></td><td></td><td></td></tr><tr><td>183</td><td>18 000</td><td>• (F, J, K)</td><td></td><td></td><td></td></tr><tr><td>203</td><td>20 000</td><td>• (F, J, K)</td><td></td><td></td><td></td></tr><tr><td>223</td><td>22 000</td><td>• (F, J, K)</td><td></td><td></td><td></td></tr><tr><td>273</td><td>27 000</td><td></td><td></td><td></td><td></td></tr><tr><td>333</td><td>33 000</td><td></td><td></td><td></td><td></td></tr><tr><td>393</td><td>39 000</td><td></td><td></td><td></td><td></td></tr><tr><td>473</td><td>47 000</td><td></td><td></td><td></td><td></td></tr><tr><td>563</td><td>56 000</td><td></td><td></td><td></td><td>• (K, M)</td></tr><tr><td>683</td><td>68 000</td><td></td><td></td><td></td><td>• (K, M)</td></tr><tr><td>823</td><td>82 000</td><td></td><td></td><td></td><td>• (K, M)</td></tr><tr><td>104</td><td>100 000</td><td></td><td></td><td></td><td>• (K, M)</td></tr><tr><td>124</td><td>120 000</td><td></td><td></td><td></td><td>• (K, M)</td></tr><tr><td>154</td><td>150 000</td><td></td><td></td><td></td><td>• (K, M)</td></tr><tr><td>184</td><td>180 000</td><td></td><td></td><td>• (K, M)</td><td></td></tr><tr><td>224</td><td>220 000</td><td></td><td></td><td>• (K, M)</td><td></td></tr><tr><td>274</td><td>270 000</td><td></td><td></td><td>• (K, M)</td><td></td></tr><tr><td>334</td><td>330 000</td><td></td><td></td><td>• (K, M)</td><td></td></tr><tr><td>394</td><td>390 000</td><td></td><td></td><td>• (K, M)</td><td></td></tr><tr><td>474</td><td>470 000</td><td></td><td></td><td>• (K, M)</td><td></td></tr></table>",
+      "footnote": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "14"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "For technical questions, contact: mlcc@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Notes"
+    },
+    {
+      "block_idx": 188,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "caption": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\"\nNot RoHS-compliant",
+      "content": "<table><tr><td colspan=\"5\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td>BP</td><td colspan=\"2\">BX</td></tr><tr><td colspan=\"2\">STYLE</td><td>CDR02</td><td colspan=\"2\">CDR02</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td>/1</td><td colspan=\"2\">/1</td></tr><tr><td colspan=\"2\">CASE CODE</td><td>1805</td><td colspan=\"2\">1805</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>100</td><td>50</td><td>100</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>B</td><td>A</td><td>B</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td><td></td></tr><tr><td>221</td><td>220</td><td>• (J, K)</td><td></td><td></td></tr><tr><td>271</td><td>270</td><td>• (J)</td><td></td><td></td></tr><tr><td>392</td><td>3900</td><td></td><td></td><td>• (K)</td></tr><tr><td>472</td><td>4700</td><td></td><td></td><td>• (K, M)</td></tr><tr><td>562</td><td>5600</td><td></td><td></td><td>• (K)</td></tr><tr><td>682</td><td>6800</td><td></td><td></td><td>• (K, M)</td></tr><tr><td>822</td><td>8200</td><td></td><td></td><td>• (K)</td></tr><tr><td>103</td><td>10 000</td><td></td><td></td><td>• (K, M)</td></tr><tr><td>123</td><td>12 000</td><td></td><td>• (K)</td><td></td></tr><tr><td>153</td><td>15 000</td><td></td><td>• (K, M)</td><td></td></tr><tr><td>183</td><td>18 000</td><td></td><td>• (K)</td><td></td></tr><tr><td>223</td><td>22 000</td><td></td><td>• (K, M)</td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 189,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "caption": "RoHS-compliant except when supplied with lead (Pb)-containing terminations, codes \"W\", \"Z\", and \"U\" Not RoHS-compliant",
+      "content": "<table><tr><td colspan=\"6\">SELECTION CHART</td></tr><tr><td colspan=\"2\">DIELECTRIC</td><td>BP</td><td colspan=\"3\">BX</td></tr><tr><td colspan=\"2\">STYLE</td><td>CDR03</td><td colspan=\"2\">CDR03</td><td>CDR06</td></tr><tr><td colspan=\"2\">SLASH SHEET</td><td>/1</td><td colspan=\"2\">/1</td><td>/3</td></tr><tr><td colspan=\"2\">CASE CODE</td><td>1808</td><td colspan=\"2\">1808</td><td>2225</td></tr><tr><td colspan=\"2\">VOLTAGE (VDC)</td><td>100</td><td>50</td><td>100</td><td>50</td></tr><tr><td colspan=\"2\">VOLTAGE CODE</td><td>B</td><td>A</td><td>B</td><td>A</td></tr><tr><td>CAP. CODE</td><td>CAPACITANCE</td><td></td><td></td><td></td><td></td></tr><tr><td>331</td><td>330</td><td>• (J, K)</td><td></td><td></td><td></td></tr><tr><td>391</td><td>390</td><td>• (J)</td><td></td><td></td><td></td></tr><tr><td>471</td><td>470</td><td>• (J, K)</td><td></td><td></td><td></td></tr><tr><td>561</td><td>560</td><td>• (J)</td><td></td><td></td><td></td></tr><tr><td>681</td><td>680</td><td>• (J, K)</td><td></td><td></td><td></td></tr><tr><td>821</td><td>820</td><td>• (J)</td><td></td><td></td><td></td></tr><tr><td>102</td><td>1000</td><td>• (J, K)</td><td></td><td></td><td></td></tr><tr><td>123</td><td>12 000</td><td></td><td></td><td>• (K)</td><td></td></tr><tr><td>153</td><td>15 000</td><td></td><td></td><td>• (K, M)</td><td></td></tr><tr><td>183</td><td>18 000</td><td></td><td></td><td>• (K)</td><td></td></tr><tr><td>223</td><td>22 000</td><td></td><td></td><td>• (K, M)</td><td></td></tr><tr><td>273</td><td>27 000</td><td></td><td></td><td>• (K)</td><td></td></tr><tr><td>333</td><td>33 000</td><td></td><td></td><td>• (K, M)</td><td></td></tr><tr><td>393</td><td>39 000</td><td></td><td>• (K)</td><td></td><td></td></tr><tr><td>473</td><td>47 000</td><td></td><td>• (K, M)</td><td></td><td></td></tr><tr><td>563</td><td>56 000</td><td></td><td>• (K)</td><td></td><td></td></tr><tr><td>683</td><td>68 000</td><td></td><td>• (K, M)</td><td></td><td></td></tr><tr><td>394</td><td>390 000</td><td></td><td></td><td></td><td>• (K)</td></tr><tr><td>474</td><td>470 000</td><td></td><td></td><td></td><td>• (K, M)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "15"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "For technical questions, contact: mlcc@vishay.com"
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 199,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "caption": "TAPE AND REEL QUANTITIES (1)(2)(3)",
+      "content": "<table><tr><td rowspan=\"3\">STYLES</td><td rowspan=\"3\">BODY SIZE</td><td rowspan=\"3\">TAPE SIZE</td><td colspan=\"3\">7&quot; REEL QUANTITIES</td><td colspan=\"2\">11 1/4&quot; AND 13&quot; REEL QUANTITIES</td><td rowspan=\"2\">BULK</td></tr><tr><td colspan=\"3\">PACKAGING CODE</td><td colspan=\"2\">PACKAGING CODE</td></tr><tr><td>“C”</td><td>“T”</td><td>“J”</td><td>“P”</td><td>“R”</td><td>“B”</td></tr><tr><td>CDR37</td><td>0402</td><td>8 mm</td><td>5000</td><td>n/a</td><td>1000</td><td>10 000</td><td>n/a</td><td>100</td></tr><tr><td>CDR36</td><td>0603</td><td>8 mm</td><td>4000</td><td>n/a</td><td>1000</td><td>10 000</td><td>n/a</td><td>100</td></tr><tr><td>CDR01, CDR31</td><td>0805</td><td>8 mm</td><td>3000</td><td>3000</td><td>1000</td><td>10 000</td><td>10 000</td><td>100</td></tr><tr><td>CDR32</td><td>1206</td><td>8 mm</td><td>n/a</td><td>3000</td><td>1000</td><td>n/a</td><td>10 000</td><td>100</td></tr><tr><td>CDR33</td><td>1210</td><td>8 mm</td><td>n/a</td><td>3000</td><td>1000</td><td>n/a</td><td>10 000</td><td>100</td></tr><tr><td>CDR02</td><td>1805</td><td>12 mm</td><td>n/a</td><td>2000</td><td>500</td><td>n/a</td><td>10 000</td><td>100</td></tr><tr><td>CDR03</td><td>1808</td><td>12 mm</td><td>n/a</td><td>2000</td><td>500</td><td>n/a</td><td>10 000</td><td>100</td></tr><tr><td>CDR04, CDR34</td><td>1812</td><td>12 mm</td><td>n/a</td><td>1000</td><td>500</td><td>n/a</td><td>4000</td><td>100</td></tr><tr><td>CDR35</td><td>1825</td><td>12 mm</td><td>n/a</td><td>500</td><td>250</td><td>n/a</td><td>4000</td><td>100</td></tr><tr><td>CDR06</td><td>2225</td><td>12 mm</td><td>n/a</td><td>500</td><td>250</td><td>n/a</td><td>4000</td><td>100</td></tr></table>",
+      "footnote": "Notes (1) Vishay Vitramon uses embossed plastic carrier tape and punched paper carrier tape (2) Paper tape is not available for case sizes > 1206 or for component thickness > 0.035\" (0.89 mm) (3) DC voltage rating should not be exceeded in application",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 200,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "caption": "",
+      "content": "<table><tr><td>STORAGE AND HANDLING CONDITIONS</td></tr><tr><td>(1) Store the components at 5 °C to +40 °C ambient temperature and ≤ 70 % related humidity conditions(2) The product is recommended to be used within a time-frame of 2 years after shipment.Check solderability in case extended shelf life beyond the expiry date is neededPrecautions:a. Do not store products in an environment containing corrosive elements, especially where chloride gas, sulfide gas, acid, alkali, salt or the like are present. This may cause corrosion or oxidization of the terminations, which can easily lead to poor solderingb. Store products on the shelf and avoid exposure to moisture or dustc. Do not expose products to excessive shock, vibration, direct sunlight and so on</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "CDR-MIL-PRF-55681"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Revision: 16-May-2024"
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "16"
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "Document Number: 45026"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "For technical questions, contact: mlcc@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 209,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors",
+      "content": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors"
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors",
+      "content": "DIMENSIONS in millimeters"
+    },
+    {
+      "block_idx": 211,
+      "type": "figure",
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_006__p00/images/1aabf9b0ffb03cd4b223581086ba5ac2c5da350667995969474b1e5170c1290c.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for solder pad layout of Vishay surface-mount multilayer ceramic chip capacitors (MLCCs), specifying recommended pad dimensions for reliable solder joint formation.\n\n2) Axes & units: The diagram shows a 2D top-down view with no explicit axes. Dimensions are labeled with letters A, B, C, and R, representing linear distances in millimeters (mm), as standard for such datasheet drawings.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- A: Width of the solder pad (measured from the edge of the pad to the edge of the pad). The value of A is not specified in the image but is typically defined in the datasheet for each capacitor size.\n- B: Length of the solder pad (measured from the edge of the pad to the edge of the pad). The value of B is not specified in the image but is typically defined in the datasheet for each capacitor size.\n- C: Distance between the centers of the two solder pads (center-to-center spacing). The value of C is not specified in the image but is typically defined in the datasheet for each capacitor size.\n- R: Radius of the corner of the solder pad (fillet radius). The value of R is not specified in the image but is typically defined in the datasheet for each capacitor size.\n- The capacitor body is shown with a striped pattern, indicating the dielectric material and electrode layers.\n\n4) Parameter coupling or stress constraints shown:\n- The diagram shows the relationship between the capacitor body and the solder pads, indicating that the capacitor is placed between the two pads.\n- The dimensions A, B, C, and R are interdependent and must be designed to ensure proper alignment and solder joint formation.\n- The capacitor body is shown with a striped pattern, indicating the dielectric material and electrode layers.\n- The diagram does not show any stress constraints or failure physics, but it is implied that proper pad dimensions are necessary to avoid mechanical stress on the capacitor during soldering and operation."
+    },
+    {
+      "block_idx": 212,
+      "type": "table",
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors",
+      "caption": "[Continued Table] Surface Mount Multilayer Ceramic Chip Capacitors MIL Qualified, Type CDR > Notes",
+      "content": "<table><tr><td>STORAGE AND HANDLING CONDITIONS</td></tr><tr><td>CASE CODE</td><td>A</td><td>B</td><td>C</td></tr><tr><td>0402</td><td>0.50</td><td>0.50</td><td>0.40</td></tr><tr><td>0505</td><td>1.35</td><td>1.00</td><td>0.60</td></tr><tr><td>0603</td><td>0.90</td><td>1.00</td><td> $1.00^{(3)}$ </td></tr><tr><td>0805</td><td>1.30</td><td>1.20</td><td>1.00</td></tr><tr><td>1111</td><td>2.90</td><td>1.30</td><td>1.75</td></tr><tr><td>1206</td><td>1.80</td><td>1.20</td><td>2.10</td></tr><tr><td>1210</td><td>2.80</td><td>1.30</td><td>1.90</td></tr><tr><td>1808</td><td>2.40</td><td>1.50</td><td>3.00</td></tr><tr><td>1812</td><td>3.60</td><td>1.50</td><td>3.00</td></tr><tr><td>1825</td><td>6.50</td><td>1.50</td><td>3.00</td></tr><tr><td>2008</td><td>2.70</td><td>1.50</td><td>4.08</td></tr><tr><td>2220</td><td> $5.50^{(4)}$ </td><td>1.50</td><td>4.20</td></tr><tr><td>2225</td><td>6.50</td><td>1.50</td><td>4.20</td></tr><tr><td>2525</td><td>6.60</td><td>1.50</td><td>4.50</td></tr><tr><td>2720</td><td>8.00</td><td>1.75</td><td>5.20</td></tr><tr><td>3040</td><td>10.80</td><td>2.00</td><td>5.50</td></tr><tr><td>3640</td><td>10.80</td><td>2.00</td><td>7.00</td></tr><tr><td>3838</td><td>10.20</td><td>2.00</td><td>7.50</td></tr><tr><td>4044</td><td>12.30</td><td>2.00</td><td>8.00</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 213,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > Notes",
+      "content": "Notes"
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > Notes",
+      "content": "(1) For safety capacitors and voltages above 3000 V, corner rounding (R) of 0.5 mm is recommended to suppress arcing"
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > Notes",
+      "content": "(2) Add a 1 mm slot in PCB between pads to allow cleaning and coating under MLCC"
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > Notes",
+      "content": "(3) For VJ HiFREQ Series, this dimension is 0.6 mm"
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > Notes",
+      "content": "(4) For safety capacitors, the A dimension should be 5.80 mm"
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > Notes",
+      "content": "Guidelines for MLCC Solder Pads and PCBs"
+    },
+    {
+      "block_idx": 220,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > Notes",
+      "content": "Vishay Vitramon"
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > Notes",
+      "content": "Revision: 09-Oct-2026"
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > Notes",
+      "content": "1"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > Notes",
+      "content": "Document Number: 45268"
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > Notes",
+      "content": "For technical questions, contact: mlcc@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 226,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > PRINTED CIRCUIT BOARD PCB DESIGN CONSIDERATIONS FOR HIGH VOLTAGE SURFACE-MOUNT MLCCS",
+      "content": "PRINTED CIRCUIT BOARD PCB DESIGN CONSIDERATIONS FOR HIGH VOLTAGE SURFACE-MOUNT MLCCS"
+    },
+    {
+      "block_idx": 227,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > PRINTED CIRCUIT BOARD PCB DESIGN CONSIDERATIONS FOR HIGH VOLTAGE SURFACE-MOUNT MLCCS",
+      "content": "Special assembly process and design considerations should be employed for today's high voltage rating MLCCs. As case sizes remain the same and voltage ratings increase, MLCC manufacturers must design, evaluate, and qualify their capacitors using methods that reduce the occurrence of corona discharge and arcover events. To meet similar capability in high voltage applications, users should employ similar cautionary design and assembly methods."
+    },
+    {
+      "block_idx": 228,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > MLCC PAD LAYOUT",
+      "content": "MLCC PAD LAYOUT"
+    },
+    {
+      "block_idx": 229,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > MLCC PAD LAYOUT",
+      "content": "A capacitor's arcover inception point can degrade due to factors such as the MLCC termination, PCB pad design, PCB cleanliness, solder flux residue, surface contamination / deposits and environmental conditions. PCB pads and their design affect the air gap distance between the opposing polarities of the MLCC termination. For voltage rating greater than $1500\\mathrm{V_{DC}}$ add a corner radius to the inward facing edge of the MLCC pads and as large a gap as possible between the pads. Too small of a pad gap distance will reduce the capacitor's own arcover inception voltage level. Refer to the Figure and Table Figure 1.0, MLCC Pad Layout and Table 1.0, Vishay MLCC Solder Pad Dimensions for the recommended MLCC solder pad dimensions."
+    },
+    {
+      "block_idx": 230,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > SLOT OR TRENCH BETWEEN PADS",
+      "content": "SLOT OR TRENCH BETWEEN PADS"
+    },
+    {
+      "block_idx": 231,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > SLOT OR TRENCH BETWEEN PADS",
+      "content": "PCB assembly can deposit dust, trap solder balls, or flux residue underneath the capacitors. These contaminants will reduce conductive clearances and the arcover inception level. Assembly methods must include a final PCB cleaning process. A slot or trench can be cut into the PCB in between the pads to allow cleaners to penetrate underneath the MLCC. The slot will also allow conformal or epoxy coatings to flow underneath the MLCC and build an insulative barrier between pads. Refer to Figure 1.0 MLCC Pad Layout for slot reference location."
+    },
+    {
+      "block_idx": 232,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > COATING PRINTED CIRCUIT BOARD",
+      "content": "COATING PRINTED CIRCUIT BOARD"
+    },
+    {
+      "block_idx": 233,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > COATING PRINTED CIRCUIT BOARD",
+      "content": "Coating a printed circuit board with materials such as acrylic, silicone and urethane resins provide a protective dielectric barrier that is non-conductive and will enhance the resistance to arcing. Various processes exist which include dipping, brushing, and spaying. Optimal performance will come from coating the MLCC on all sides, top and bottom. The PCB slot in between the pads should extend slightly beyond the width of the MLCC. Refer to Figure 1.0 MLCC Pad Layout for slot reference location."
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > COATING PRINTED CIRCUIT BOARD",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > COATING PRINTED CIRCUIT BOARD",
+      "content": "Guidelines for MLCC Solder Pads and PCBs"
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > COATING PRINTED CIRCUIT BOARD",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 237,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > COATING PRINTED CIRCUIT BOARD",
+      "content": "Revision: 09-Oct-2026"
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > COATING PRINTED CIRCUIT BOARD",
+      "content": "2"
+    },
+    {
+      "block_idx": 239,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > COATING PRINTED CIRCUIT BOARD",
+      "content": "Document Number: 45268"
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Solder Pad Dimensions for Vishay Surface-Mount Multilayer Ceramic Chip Capacitors > COATING PRINTED CIRCUIT BOARD",
+      "content": "For technical questions, contact: mlcc@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 241,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "Disclaimer"
+    },
+    {
+      "block_idx": 242,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "ALL PRODUCT, PRODUCT SPECIFICATIONS AND DATA ARE SUBJECT TO CHANGE WITHOUT NOTICE TO IMPROVE RELIABILITY, FUNCTION OR DESIGN OR OTHERWISE."
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay Intertechnology, Inc., its affiliates, agents, and employees, and all persons acting on its or their behalf (collectively, \"Vishay\"), disclaim any and all liability for any errors, inaccuracies or incompleteness contained in any datasheet or in any other disclosure relating to any product."
+    },
+    {
+      "block_idx": 244,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay makes no warranty, representation or guarantee regarding the suitability of the products for any particular purpose or the continuing production of any product. To the maximum extent permitted by applicable law, Vishay disclaims (i) any and all liability arising out of the application or use of any product, (ii) any and all liability, including without limitation special, consequential or incidental damages, and (iii) any and all implied warranties, including warranties of fitness for particular purpose, non-infringement and merchantability."
+    },
+    {
+      "block_idx": 245,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "Statements regarding the suitability of products for certain types of applications are based on Vishay's knowledge of typical requirements that are often placed on Vishay products in generic applications. Such statements are not binding statements about the suitability of products for a particular application. It is the customer's responsibility to validate that a particular product with the properties described in the product specification is suitable for use in a particular application. Parameters provided in datasheets and / or specifications may vary in different applications and performance may vary over time. All operating parameters, including typical parameters, must be validated for each customer application by the customer's technical experts. Product specifications do not expand or otherwise modify Vishay's terms and conditions of purchase, including but not limited to the warranty expressed therein."
+    },
+    {
+      "block_idx": 246,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "Hyperlinks included in this datasheet may direct users to third-party websites. These links are provided as a convenience and for informational purposes only. Inclusion of these hyperlinks does not constitute an endorsement or an approval by Vishay of any of the products, services or opinions of the corporation, organization or individual associated with the third-party website. Vishay disclaims any and all liability and bears no responsibility for the accuracy, legality or content of the third-party website or for that of subsequent links."
+    },
+    {
+      "block_idx": 247,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay products are not designed for use in life-saving or life-sustaining applications or any application in which the failure of the Vishay product could result in personal injury or death unless specifically qualified in writing by Vishay. Customers using or selling Vishay products not expressly indicated for use in such applications do so at their own risk. Please contact authorized Vishay personnel to obtain written terms and conditions regarding products designed for such applications."
+    },
+    {
+      "block_idx": 248,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "No license, express or implied, by estoppel or otherwise, to any intellectual property rights is granted by this document or by any conduct of Vishay. Product names and markings noted herein may be trademarks of their respective owners."
+    },
+    {
+      "block_idx": 249,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 250,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 251,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "Legal Disclaimer Notice"
+    },
+    {
+      "block_idx": 252,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 253,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "© 2026 VISHAY INTERTECHNOLOGY, INC. ALL RIGHTS RESERVED"
+    },
+    {
+      "block_idx": 254,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "Revision: 01-Jan-2026"
+    },
+    {
+      "block_idx": 255,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "1"
+    },
+    {
+      "block_idx": 256,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "Document Number: 91000"
+    },
+    {
+      "block_idx": 257,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Disclaimer",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    }
+  ]
+}

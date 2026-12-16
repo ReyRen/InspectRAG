@@ -1,0 +1,1544 @@
+{
+  "doc_id": "zh_spec_025",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "G+SMA-BJ200A-KF2-西安艾力特-详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/G+SMA-BJ200A-KF2-西安艾力特-详细规范.pdf",
+  "total_pages": 14,
+  "num_parts": 1,
+  "size_bytes": 3328454,
+  "sha256": "bc908b6ea882e9be168afab84fee281c12f9099fc86543b94bd3d9d7df286318",
+  "num_blocks": 188,
+  "num_vlm_transcribed": 2,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "西安艾力特电子实业有限公司 企业军用标准",
+      "content": "西安艾力特电子实业有限公司 企业军用标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "西安艾力特电子实业有限公司 企业军用标准",
+      "content": "Q/EL25038G-2012"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "西安艾力特电子实业有限公司 企业军用标准",
+      "content": "GSMA/BJ200A-KF"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "西安艾力特电子实业有限公司 企业军用标准",
+      "content": "GSMA/BJ200A-KF2"
+    },
+    {
+      "block_idx": 4,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "型同轴波导转换器详细规范",
+      "content": "型同轴波导转换器详细规范"
+    },
+    {
+      "block_idx": 5,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "型同轴波导转换器详细规范",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_025__p00/images/0d90a9adf1268fcb997cdc46bb433631bbea0cabb6ee5813f2f63d486a281271.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "型同轴波导转换器详细规范",
+      "content": "2012-06-28 发布"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "型同轴波导转换器详细规范",
+      "content": "2012-07-15 实施"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "型同轴波导转换器详细规范",
+      "content": "西安艾力特电子实业有限公司 批准"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "型同轴波导转换器详细规范",
+      "content": "Q/EL"
+    },
+    {
+      "block_idx": 10,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "型同轴波导转换器详细规范 > 目次",
+      "content": "目次"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "型同轴波导转换器详细规范 > 目次",
+      "content": "目次....I\n签字页....III\n前言....IV\n1 范围....1\n2 引用文件....1\n3 要求....1\n3.1 总则....1\n3.2 材料....1\n3.3 设计和结构....1\n3.3.1 外形尺寸....1\n3.3.2 外观检查....1\n3.3.3 同轴端口....1\n3.3.4 波导法兰盘....2\n3.3.5 波导口....2\n3.3.6 额定值....2\n3.4 性能....2\n3.4.1 电压驻波比....2\n3.4.2 插入损耗....2\n3.4.3 密封性....2\n3.4.4 冲击（规定脉冲）....2\n3.4.5 随机振动....2\n3.4.6 介质耐电压（同轴端）....2\n3.4.7 规测检验....2\n3.4.8 功率容量（随整机验证）....3\n3.4.9 耐湿....3\n3.4.10 温度冲击....3\n3.5 标志....3\n3.6 加工质量....3\n4 质量保证规定....3\n4.1 检验的分类....3\n4.2 检验条件....3\n4.3 鉴定检验....3\n4.4 质量一致性检验....4\n4.4.1 逐批检验....4\n4.4.2 周期检验....5\n5 交货准备....6\n5.1 包装....6"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "型同轴波导转换器详细规范 > 目次",
+      "content": "Q/EL25038G-2012"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "型同轴波导转换器详细规范 > 目次",
+      "content": "I"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "型同轴波导转换器详细规范 > 目次",
+      "content": "5.2 运输和贮存....6\n附表....7\n附图....7"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "型同轴波导转换器详细规范 > 目次",
+      "content": "Q/EL25038G-2012"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "型同轴波导转换器详细规范 > 目次",
+      "content": "II"
+    },
+    {
+      "block_idx": 17,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "型同轴波导转换器详细规范 > 签字页",
+      "content": "签字页"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "型同轴波导转换器详细规范 > 签字页",
+      "content": "本规范由西安艾力特电子实业有限公司起草，是 GJB977-90《同轴波导转换器总规范》的相关详细规范。"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "型同轴波导转换器详细规范 > 签字页",
+      "content": "本规范主要起草人：张翠"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "型同轴波导转换器详细规范 > 签字页",
+      "content": "本规范主要审核人：马英"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "型同轴波导转换器详细规范 > 签字页",
+      "content": "本规范质量会签:"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "型同轴波导转换器详细规范 > 签字页",
+      "content": "本规范标准化专职人：谢锦"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "型同轴波导转换器详细规范 > 签字页",
+      "content": "本规范标准化责任人："
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "型同轴波导转换器详细规范 > 签字页",
+      "content": "本规范批准人：郑志军"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "型同轴波导转换器详细规范 > 签字页",
+      "content": "Q/EL25038G-2012"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "型同轴波导转换器详细规范 > 签字页",
+      "content": "III"
+    },
+    {
+      "block_idx": 27,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "型同轴波导转换器详细规范 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "型同轴波导转换器详细规范 > 前言",
+      "content": "本规范由西安艾力特电子实业有限公司起草，是 GJB977-90《同轴波导转换器总规范》的相关详细规范。"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "型同轴波导转换器详细规范 > 前言",
+      "content": "本规范主要起草人：张翠"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "型同轴波导转换器详细规范 > 前言",
+      "content": "本规范主要审核人：马英"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "型同轴波导转换器详细规范 > 前言",
+      "content": "本规范质量会签： 王双"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "型同轴波导转换器详细规范 > 前言",
+      "content": "本规范标准化专职人：谢锦"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "型同轴波导转换器详细规范 > 前言",
+      "content": "本规范标准化责任人：任晓军"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "型同轴波导转换器详细规范 > 前言",
+      "content": "本规范批准人： 郑志军"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "型同轴波导转换器详细规范 > 前言",
+      "content": "Q/EL25038G-2012"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "型同轴波导转换器详细规范 > 前言",
+      "content": "IV"
+    },
+    {
+      "block_idx": 37,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准",
+      "content": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准"
+    },
+    {
+      "block_idx": 38,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 1 范围",
+      "content": "本规范规定了 GSMA/BJ200A-KF、GSMA/BJ200A-KF2 型同轴波导转换器的详细技术要求。"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 1 范围",
+      "content": "本规范适用于 GSMA/BJ200A-KF、GSMA/BJ200A-KF2 型同轴波导转换器。"
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2 引用文件",
+      "content": "下列文件中的有关条款通过引用而成为本标准的条款。凡注日期或版次的引用文件其后的任何修改单（不包括勘误的内容）或修订版本都不适用本规范，但提倡使用本规范的各方探讨使用其最新版本的可能性。凡未注日期或版本的引用文件，其最新版本适用于本规范。"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2 引用文件",
+      "content": "GB191 包装储运图示标志"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2 引用文件",
+      "content": "GJB360B-2009 电子及电气元件试验方法"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2 引用文件",
+      "content": "GJB977-90 同轴波导转换器总规范"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2 引用文件",
+      "content": "GB/T1031-1995 表面粗糙度参数及其数值"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2 引用文件",
+      "content": "GB3131 合金焊料 铅锡合金和铅合金"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2 引用文件",
+      "content": "GJB1215A-2005 射频电缆组件通用规范"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2 引用文件",
+      "content": "GJB5246-2004 射频连接器界面"
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 51,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.1 总则",
+      "content": "3.1 总则"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.1 总则",
+      "content": "GSMA/BJ200A-KF、GSMA/BJ200A-KF2型同轴波导转换器应符合本规范与GJB977-90的要求，当本规范的规定与GJB977-90通用规范不一致时，以本规范为准。"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.1 总则",
+      "content": "按本规范提交用户的同轴波导转换器应是经鉴定合格的产品。"
+    },
+    {
+      "block_idx": 54,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.2 材料",
+      "content": "3.2 材料"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.2 材料",
+      "content": "材料的选用应能使产品符合本规范的要求。"
+    },
+    {
+      "block_idx": 56,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3 设计和结构",
+      "content": "3.3 设计和结构"
+    },
+    {
+      "block_idx": 57,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.1 外形尺寸",
+      "content": "3.3.1 外形尺寸"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.1 外形尺寸",
+      "content": "外形尺寸见附图。"
+    },
+    {
+      "block_idx": 59,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.2 外观检查",
+      "content": "3.3.2 外观检查"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.2 外观检查",
+      "content": "同轴波导转换器的表面应清洁，同轴波导转换器的表面不得有锈蚀、裂纹或其他机械损伤。"
+    },
+    {
+      "block_idx": 61,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.3 同轴端口",
+      "content": "3.3.3 同轴端口"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.3 同轴端口",
+      "content": "同轴端口界面应符合 SMA 型连接器界面要求，其材料、设计和结构应符合 GJB5246-2004"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.3 同轴端口",
+      "content": "1"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.3 同轴端口",
+      "content": "Q/EL25038G-2012"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.3 同轴端口",
+      "content": "的规定要求。"
+    },
+    {
+      "block_idx": 66,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.4 波导法兰盘",
+      "content": "3.3.4 波导法兰盘"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.4 波导法兰盘",
+      "content": "同轴波导转换器所用的波导法兰盘符合附图要求。"
+    },
+    {
+      "block_idx": 68,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.5 波导口",
+      "content": "3.3.5 波导口"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.5 波导口",
+      "content": "同轴波导转换器所用的波导口尺寸符合附图要求。"
+    },
+    {
+      "block_idx": 70,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.6 额定值",
+      "content": "3.3.6 额定值"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.6 额定值",
+      "content": "温度范围： $-40^{\\circ} \\mathrm{C} \\sim +85^{\\circ} \\mathrm{C}$"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.3.6 额定值",
+      "content": "频率范围：见附表"
+    },
+    {
+      "block_idx": 73,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4 性能",
+      "content": "3.4 性能"
+    },
+    {
+      "block_idx": 74,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.1 电压驻波比",
+      "content": "3.4.1 电压驻波比"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.1 电压驻波比",
+      "content": "电压驻波比要求见附表。"
+    },
+    {
+      "block_idx": 76,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.2 插入损耗",
+      "content": "3.4.2 插入损耗"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.2 插入损耗",
+      "content": "插入损耗要求见附表。"
+    },
+    {
+      "block_idx": 78,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.3 密封性",
+      "content": "3.4.3 密封性"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.3 密封性",
+      "content": "不适用。"
+    },
+    {
+      "block_idx": 80,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.4 冲击（规定脉冲）",
+      "content": "3.4.4 冲击（规定脉冲）"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.4 冲击（规定脉冲）",
+      "content": "同轴波导转换器应按 GJB360B-2009 规定的方法 213 中的试验条件 C 进行试验，试验后电压驻波比和插入损耗应满足 3.4.1 和 3.4.2 的要求。"
+    },
+    {
+      "block_idx": 82,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.5 随机振动",
+      "content": "3.4.5 随机振动"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.5 随机振动",
+      "content": "同轴波导转换器按照规定进行试验，试验后应无外观或机械损伤现象，电压驻波比和插入损耗应符合3.4.1及3.4.2的规定。"
+    },
+    {
+      "block_idx": 84,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.5.1 筛选项目要求",
+      "content": "3.4.5.1 筛选项目要求"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.5.1 筛选项目要求",
+      "content": "波导电缆组件应按 GJB360B 规定的方法 214-I 中的试验条件 C 进行试验, 试验时间 15min(三个方向每向各 5min)。"
+    },
+    {
+      "block_idx": 86,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.5.2 鉴定试验和周期试验项目要求",
+      "content": "3.4.5.2 鉴定试验和周期试验项目要求"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.5.2 鉴定试验和周期试验项目要求",
+      "content": "波导电缆组件应按 GJB360B 规定的方法 214-I 中的试验条件 E 进行试验, 试验时间 15min(三个方向每向各 5min)。"
+    },
+    {
+      "block_idx": 88,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.6 介质耐电压（同轴端）",
+      "content": "3.4.6 介质耐电压（同轴端）"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.6 介质耐电压（同轴端）",
+      "content": "不适用。"
+    },
+    {
+      "block_idx": 90,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.7 规测检验",
+      "content": "3.4.7 规测检验"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.7 规测检验",
+      "content": "不适用。"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.7 规测检验",
+      "content": "Q/EL25038G-2012"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.7 规测检验",
+      "content": "2"
+    },
+    {
+      "block_idx": 94,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.8 功率容量（随整机验证）",
+      "content": "3.4.8 功率容量（随整机验证）"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.8 功率容量（随整机验证）",
+      "content": "同轴波导转换器应能持续承受峰值功率 800W，占空比 18.75%，平均功率 150W，持续时间 3 分钟。"
+    },
+    {
+      "block_idx": 96,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.9 耐湿",
+      "content": "3.4.9 耐湿"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.9 耐湿",
+      "content": "同轴波导转换器应按 GJB1215A-2005 中 4.5.3 的规定进行试验, 试验后应无目力可见的损伤, 电压驻波比和插入损耗应符合 3.4.1 及 3.4.2 的规定。试验时, 两端波导口应连接同轴波导转换器。"
+    },
+    {
+      "block_idx": 98,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.10 温度冲击",
+      "content": "3.4.10 温度冲击"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.10 温度冲击",
+      "content": "同轴波导转换器按照规定进行试验，试验后，应无目力可见的损伤；电压驻波比和插入损耗应分别符合3.4.1及3.4.2的规定。"
+    },
+    {
+      "block_idx": 100,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.10.1 筛选项目要求",
+      "content": "3.4.10.1 筛选项目要求"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.10.1 筛选项目要求",
+      "content": "同轴波导转换器按 GJB360B-2009 方法 107 进行试验, $-40^{\\circ}C \\sim +85^{\\circ}C$ ，极限温度下保持时间为 30 分钟，温度转换时间小于 5min，10 个循环。"
+    },
+    {
+      "block_idx": 102,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.10.2 鉴定试验和周期试验项目要求",
+      "content": "3.4.10.2 鉴定试验和周期试验项目要求"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.4.10.2 鉴定试验和周期试验项目要求",
+      "content": "同轴波导转换器按 GJB360B-2009 方法 107 进行试验, $-55^{\\circ}C \\sim +85^{\\circ}C$ ，极限温度下保持时间为 30 分钟，温度转换时间小于 5min, 5 个循环。"
+    },
+    {
+      "block_idx": 104,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.5 标志",
+      "content": "3.5 标志"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.5 标志",
+      "content": "同轴波导转换器应有牢固且清晰的标志，每个同轴波导转换器上均应标上制造厂厂名或商标、顺序号、批次号、长度等。"
+    },
+    {
+      "block_idx": 106,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.6 加工质量",
+      "content": "3.6 加工质量"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 3.6 加工质量",
+      "content": "同轴波导转换器应采用能保证质量一致性的方法进行加工，且不应有影响寿命、使用性或外观的缺陷。界面应无锐边、毛刺、损伤和污染物质，电缆组件的外表面应无影响组件的切口、凹痕裂痕和磨损点或毛口。"
+    },
+    {
+      "block_idx": 108,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 109,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.1 检验的分类",
+      "content": "4.1 检验的分类"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.1 检验的分类",
+      "content": "a. 鉴定检验"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.1 检验的分类",
+      "content": "b. 质量一致性检验"
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.2 检验条件",
+      "content": "4.2 检验条件"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.2 检验条件",
+      "content": "除本规范另有规定，所有检验项目应按 GJB360B-2009 的一般要求中规定的试验的标准大气条件下进行。"
+    },
+    {
+      "block_idx": 114,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.3 鉴定检验",
+      "content": "4.3 鉴定检验"
+    },
+    {
+      "block_idx": 115,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.3.1 样本大小",
+      "content": "4.3.1 样本大小"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.3.1 样本大小",
+      "content": "Q/EL25038G-2012"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.3.1 样本大小",
+      "content": "3"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.3.1 样本大小",
+      "content": "用于鉴定检验的同轴波导转换器样品应是在生产中通常使用的设备和工艺所生产的产品。应抽取3个样本单位进行鉴定检验。"
+    },
+    {
+      "block_idx": 119,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.3.2 检验程序",
+      "content": "4.3.2 检验程序"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.3.2 检验程序",
+      "content": "鉴定检验的样本应按表 1 所示的检验项目和顺序进行检验。"
+    },
+    {
+      "block_idx": 121,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.3.2 检验程序",
+      "caption": "表 1 鉴定检验",
+      "content": "<table><tr><td>检查或试验</td><td>本标准要求条款</td><td>试验方法(GJB977-90)</td></tr><tr><td>外观和机械检查</td><td>3.2 3.3 3.5 3.6</td><td>4.6.1</td></tr><tr><td>电压驻波比</td><td>3.4.1</td><td>4.6.2</td></tr><tr><td>插入损耗(规定时)</td><td>3.4.2</td><td>4.6.3</td></tr><tr><td>耐湿</td><td>3.4.9</td><td>3.4.9(本规范)</td></tr><tr><td>温度冲击</td><td>3.4.10.2</td><td>3.4.10.2(本规范)</td></tr><tr><td>随机振动</td><td>3.4.5.2</td><td>3.4.5.2(本规范)</td></tr><tr><td>冲击(规定脉冲)</td><td>3.4.4</td><td>3.4.4(本规范)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 122,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.3.3 失效",
+      "content": "4.3.3 失效"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.3.3 失效",
+      "content": "出现一个或多个失效，应拒绝给予鉴定批准。"
+    },
+    {
+      "block_idx": 124,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4 质量一致性检验",
+      "content": "4.4 质量一致性检验"
+    },
+    {
+      "block_idx": 125,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1 逐批检验",
+      "content": "4.4.1 逐批检验"
+    },
+    {
+      "block_idx": 126,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.1 组成",
+      "content": "4.4.1.1 组成"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.1 组成",
+      "content": "产品的逐批检验由 A 组检验组成。逐批检验即为产品的交货检验。"
+    },
+    {
+      "block_idx": 128,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.2 检验批",
+      "content": "4.4.1.2 检验批"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.2 检验批",
+      "content": "一个检验批应由包含相同零件的、在基本相同的条件下生产出来的、并同时提交检验的全部同轴波导转换器组成。"
+    },
+    {
+      "block_idx": 130,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.3 A组检验",
+      "content": "4.4.1.3 A组检验"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.3.1 检验项目和顺序",
+      "content": "4.4.1.3.1 检验项目和顺序"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.3.1 检验项目和顺序",
+      "content": "A 组检验应按表 2 所规定的检验项目和顺序进行。"
+    },
+    {
+      "block_idx": 133,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.3.2 抽样方案",
+      "content": "4.4.1.3.2 抽样方案"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.3.2 抽样方案",
+      "content": "应逐批进行表 2 规定的试验。样品按 100% 抽取。如果发现一个或多个失效，则对该产品就此特定缺陷进行筛选，剔选不合格品。新的样本仍按 100% 抽取样品，并重新进行所有 A 组试验，PDA 应不超过 3%，否则该批产品应拒收。"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.3.2 抽样方案",
+      "content": "Q/EL25038G-2012"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.3.2 抽样方案",
+      "content": "4"
+    },
+    {
+      "block_idx": 137,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.3.2 抽样方案",
+      "caption": "表 2 A 组检验",
+      "content": "<table><tr><td>检查或试验</td><td>本标准要求条款</td><td>试验方法(GJB977-90)</td></tr><tr><td>外观和机械检查</td><td>3.2 3.3 3.5 3.6</td><td>4.6.1</td></tr><tr><td>插入损耗</td><td>3.4.1</td><td>4.6.2</td></tr><tr><td>电压驻波比</td><td>3.4.2</td><td>4.6.3</td></tr><tr><td>温度冲击</td><td>3.4.10.1</td><td>3.4.10.1(本规范)</td></tr><tr><td>随机振动</td><td>3.4.5.1</td><td>3.4.5.1(本规范)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 138,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.3.3 样本单位的处理",
+      "content": "4.4.1.3.3 样本单位的处理"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.1.3.3 样本单位的处理",
+      "content": "如果该检验批被接收，则已通过全部 A 组检验的样本单位可以按合同或订单交货，但在试验过程中已经破坏或有损伤的同轴波导转换器不应按合同或订单交货。"
+    },
+    {
+      "block_idx": 140,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2 周期检验",
+      "content": "4.4.2 周期检验"
+    },
+    {
+      "block_idx": 141,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2.1 检验项目和顺序",
+      "content": "4.4.2.1 检验项目和顺序"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2.1 检验项目和顺序",
+      "content": "周期检验由 C 组检验组成，C 组检验应由表 3 所规定的检验项目和顺序进行；C 组检验应采用已经通过 A 组检验的检验批中所选取的样本单位进行试验。C 组检验合格后，方可进行交货，若需提前交货需办理紧急放行手续。"
+    },
+    {
+      "block_idx": 143,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2.1 检验项目和顺序",
+      "caption": "表 3 C 组检验",
+      "content": "<table><tr><td>检查或试验</td><td>本标准要求条款</td><td>试验方法(本规范)</td></tr><tr><td>耐湿</td><td>3.4.9</td><td>3.4.9</td></tr><tr><td>温度冲击</td><td>3.4.10.2</td><td>3.4.11.2</td></tr><tr><td>随机振动</td><td>3.4.5.2</td><td>3.4.5.2</td></tr><tr><td>冲击(规定脉冲)</td><td>3.4.4</td><td>3.4.4</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 144,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2.2 抽样方案",
+      "content": "4.4.2.2 抽样方案"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2.2 抽样方案",
+      "content": "C 组检验应在鉴定合格后生产的每批产品中抽取相同规格的 3 个样本单位进行表 3 规定的检验。"
+    },
+    {
+      "block_idx": 146,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2.3 失效",
+      "content": "4.4.2.3 失效"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2.3 失效",
+      "content": "若有一个或多个样本单位未能通过 C 组检验，则认为该样本已失效。"
+    },
+    {
+      "block_idx": 148,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2.4 样本单位的处理",
+      "content": "4.4.2.4 样本单位的处理"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2.4 样本单位的处理",
+      "content": "已经受过 C 组检验的样本单位不应按合同或订单交货。"
+    },
+    {
+      "block_idx": 150,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2.5 不合格",
+      "content": "4.4.2.5 不合格"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2.5 不合格",
+      "content": "如果样本未能通过 C 组检验，承制方应根据不合格的原因对材料或工艺或对两者采取纠正措施，而且认为适当时，对用基本相同的材料、工艺制造的、认为是相同失效机理的、可以修复的全部产品采取纠正措施。在没有采取纠正措施之前，应暂停产品验收和发货。在采取了纠正措施后，应对追加的样本单位重复 C 组检验。可以重新开始进行 A 组检验，但在 C 组复验表明纠正措施是有效的之前，不得进行最后的验收和发货。"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2.5 不合格",
+      "content": "Q/EL25038G-2012"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 4.4.2.5 不合格",
+      "content": "5"
+    },
+    {
+      "block_idx": 154,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5 交货准备",
+      "content": "5 交货准备"
+    },
+    {
+      "block_idx": 155,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.1 包装",
+      "content": "5.1 包装"
+    },
+    {
+      "block_idx": 156,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.1.1 包装要求",
+      "content": "5.1.1 包装要求"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.1.1 包装要求",
+      "content": "同轴波导转换器应按详细规范的规定进行包装, 包装材料和包装箱必须保持干燥、整洁、无腐蚀作用及其它有害影响, 垫料的大小应以能恰好将箱子填紧、产品不晃动为准, 箱内应放有装箱单。"
+    },
+    {
+      "block_idx": 158,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.1.2 装箱单和包装箱上应标明：",
+      "content": "5.1.2 装箱单和包装箱上应标明："
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.1.2 装箱单和包装箱上应标明：",
+      "content": "a. 生产单位或其代号；"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.1.2 装箱单和包装箱上应标明：",
+      "content": "b. 制造日期: 年 月;"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.1.2 装箱单和包装箱上应标明：",
+      "content": "c. 检验员印章。"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.1.2 装箱单和包装箱上应标明：",
+      "content": "包装箱上应标明组件的数量、箱重及外形尺寸并应有符合 GB191 中规定的相应的运输要求标志。"
+    },
+    {
+      "block_idx": 163,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.2 运输和贮存",
+      "content": "5.2 运输和贮存"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.2 运输和贮存",
+      "content": "同轴波导转换器在运输、贮存中应注意下列事项："
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.2 运输和贮存",
+      "content": "a. 防止水分、潮气侵入;"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.2 运输和贮存",
+      "content": "b. 防止高温、避免火星接近；"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.2 运输和贮存",
+      "content": "c. 防止挤压变形;"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.2 运输和贮存",
+      "content": "d. 防止任何机械损伤；"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.2 运输和贮存",
+      "content": "e. 贮存温度： $-20^{\\circ}C \\sim +50^{\\circ}C$ 。"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.2 运输和贮存",
+      "content": "Q/EL25038G-2012"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 5.2 运输和贮存",
+      "content": "6"
+    },
+    {
+      "block_idx": 172,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 附表",
+      "content": "附表"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 附表",
+      "content": "GSMA/BJ200A-KF、GSMA/BJ200A-KF2 同轴波导转换器的电性能要求"
+    },
+    {
+      "block_idx": 174,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 附表",
+      "caption": "",
+      "content": "<table><tr><td>产品型号</td><td>工作频率(GHz)</td><td>电压驻波比</td><td>插入损耗(dB)</td></tr><tr><td>GSMA/BJ200A-KF</td><td rowspan=\"2\">17~18</td><td rowspan=\"2\">VSWR≤1.2</td><td rowspan=\"2\">IL≤0.2</td></tr><tr><td>GSMA/BJ200A-KF2</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 175,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 附图",
+      "content": "附图"
+    },
+    {
+      "block_idx": 176,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 1. GSMA/BJ200A-KF 同轴波导转换器外形图",
+      "content": "1. GSMA/BJ200A-KF 同轴波导转换器外形图"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 1. GSMA/BJ200A-KF 同轴波导转换器外形图",
+      "content": "主要壳体材料: 铝合金"
+    },
+    {
+      "block_idx": 178,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 1. GSMA/BJ200A-KF 同轴波导转换器外形图",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_025__p00/images/45dc9f1f34c52030ac4441a06860b7a282dd99dd0b3914bde0df52fa2dff639e.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n该图为GSMA/BJ200A-KF型同轴波导转换器的外形尺寸图，用于精确描述该电子元器件的几何外形、关键安装尺寸及公差要求，确保其在系统中的机械兼容性与装配精度。\n\n2) 坐标轴名称与单位：  \n无传统坐标轴，为二维工程制图，所有尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n- 总高度：26±0.2 mm  \n- 安装孔中心距：20±0.1 mm  \n- 安装孔直径：4-Φ2.6 mm  \n- 安装孔中心到边缘距离：11.9±0.04 mm  \n- 侧面安装孔中心距：5±0.04 mm  \n- 底部安装孔中心到边缘距离：6±0.1 mm  \n- 顶部安装孔中心到边缘距离：13±0.2 mm  \n- 顶部安装孔中心到边缘距离（另一方向）：3.5 mm  \n- 顶部安装孔中心到边缘距离（另一方向）：16.5 mm  \n- 顶部安装孔中心到边缘距离（另一方向）：23 mm  \n- 顶部安装孔中心到边缘距离（另一方向）：15.5 mm  \n- 顶部安装孔中心到边缘距离（另一方向）：3 mm  \n- 螺纹接口：1/4-36UNS-2A  \n\n4) 体现的参数耦合或应力限制关系：  \n- 尺寸公差严格控制（如±0.04 mm、±0.1 mm），确保高精度装配，避免因尺寸偏差导致的机械应力集中或连接松动。  \n- 安装孔位置与尺寸（如4-Φ2.6 mm）与整体外形尺寸（如20±0.1 mm）存在几何耦合关系，需保证孔位与设备安装面的对齐精度。  \n- 螺纹接口（1/4-36UNS-2A）的尺寸与位置需与外部连接件匹配，确保连接可靠性，避免因尺寸不匹配导致的机械应力或信号泄漏。  \n- 各尺寸公差"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 1. GSMA/BJ200A-KF 同轴波导转换器外形图",
+      "content": "Q/EL25038G-2012"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 1. GSMA/BJ200A-KF 同轴波导转换器外形图",
+      "content": "7"
+    },
+    {
+      "block_idx": 181,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2. GSMA/BJ200A-KF2 同轴波导转换器外形图",
+      "content": "2. GSMA/BJ200A-KF2 同轴波导转换器外形图"
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2. GSMA/BJ200A-KF2 同轴波导转换器外形图",
+      "content": "主要壳体材料: 铝合金"
+    },
+    {
+      "block_idx": 183,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2. GSMA/BJ200A-KF2 同轴波导转换器外形图",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_025__p00/images/d867a14e5b77da0a1719fbf16cabb9e528ce65116e1bf736b6779db341c4b6ad.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸公差图，展示GSMA/BJ200A-KF2型同轴波导转换器的二维工程图，包含正面视图和俯视图，用于定义其机械尺寸、公差及关键特征位置。\n\n2) 坐标轴名称与单位：无传统坐标轴，尺寸标注以毫米（mm）为单位。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n   - 正面视图：\n     - 总高度：23 mm\n     - 主体高度：16.5 mm\n     - 底座厚度：2.5 mm\n     - 顶部宽度：15.5 mm\n     - 螺纹接口：1/4-36UNS-2A\n   - 俯视图：\n     - 总长度：31.0 mm（公差 0/-0.2 mm）\n     - 总宽度：25.2 mm（公差 ±0.1 mm）\n     - 中心矩形区域宽度：12.0 mm（公差 ±0.04 mm）\n     - 中心矩形区域高度：5.0 mm（公差 ±0.04 mm）\n     - 安装孔：4个，直径 φ2.6 mm\n     - 安装孔中心距：7.0 mm（公差 ±0.1 mm）\n     - 安装孔到边缘距离：4.5 mm\n     - 螺纹接口中心到边缘距离：14.5 mm（公差 0/-0.2 mm）\n\n4) 体现的参数耦合或应力限制关系：\n   - 尺寸公差严格控制，如总长度31.0 mm（0/-0.2 mm）和中心矩形高度5.0 mm（±0.04 mm），确保与其他部件的装配兼容性。\n   - 安装孔位置和尺寸（4-φ2.6 mm，7.0±0.1 mm）保证了机械固定和对中精度。\n   - 螺纹接口尺寸（1/4-36UNS-2A）和位置（14.5-0.2 mm）确保电气连接的可靠性和机械强度。\n   - 各尺寸间的公差配合"
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2. GSMA/BJ200A-KF2 同轴波导转换器外形图",
+      "content": "Q/EL25038G-2012"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 2. GSMA/BJ200A-KF2 同轴波导转换器外形图",
+      "content": "8"
+    },
+    {
+      "block_idx": 186,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 企业军用标准用户评价意见表",
+      "content": "企业军用标准用户评价意见表"
+    },
+    {
+      "block_idx": 187,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "GSMA/BJ200A-KF GSMA/BJ200A-KF2 型同轴波导转换器企业标准 > 企业军用标准用户评价意见表",
+      "caption": "",
+      "content": "<table><tr><td>用户单位:25所企业军用标准编号和名称:Q/EL25038G-2012《GSMA/BJ200A-KF、GSMA/BJ200A-KF2型同轴波导转换器详细规范》所主要参考的通用规范编号和名称:GJB977-90《同轴波导转换器总规范》补充说明:<img src=\"images/55a76bb293ded6a1eeacd3a79932101707c4f0119a3756f27116aac7f73df411.jpg\"/>月日</td></tr><tr><td>以下由用户单位填写评价意见□符合要求□有修改意见☑同意修改意见和理由:评价人:(签名)吕瑛技术负责人:(签名)<img src=\"images/52d859802db1cddf24d607ebcfb059c99f88b2a524225b1a33b43d01ab3a5ed1.jpg\"/>2012</td></tr></table>",
+      "footnote": "注：评价时候只需在相应的框里面划“√”即可有修改意见时应填意见和理由，幅面不够请另附纸，并加盖使用单位公章。\n协议书之外的要求应另行补充协议处理。\n必须加盖研制单位公章和用户单位公章。",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    }
+  ]
+}

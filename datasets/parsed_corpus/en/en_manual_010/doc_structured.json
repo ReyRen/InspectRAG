@@ -1,0 +1,704 @@
+{
+  "doc_id": "en_manual_010",
+  "lang": "en",
+  "space": "normative_datasheet",
+  "subdir": "datasheets",
+  "filename": "Vishay_ERC_RNC_RNR_MIL-PRF-55182_Metal_Film_Resistor_Datasheet.pdf",
+  "rel_path": "datasets/english_open/datasheets/Vishay_ERC_RNC_RNR_MIL-PRF-55182_Metal_Film_Resistor_Datasheet.pdf",
+  "total_pages": 4,
+  "num_parts": 1,
+  "size_bytes": 143415,
+  "sha256": "a91c9a6fedd6e67ee79a697fbded6e7cde4bfdb9082475da88f4392ae3da1ec2",
+  "num_blocks": 83,
+  "num_vlm_transcribed": 2,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris",
+      "content": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteristics J, H, K"
+    },
+    {
+      "block_idx": 1,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "content": "FEATURES"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "content": "• Meets requirements of MIL-PRF-55182"
+    },
+    {
+      "block_idx": 3,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_010__p00/images/bfaf321340dab7b5d92b76f547f7e4c9dcec60b413aaa5b17a6dcf8384bb27dd.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "content": "• Very low noise (-40 dB)"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "content": "\\- Verified failure rate (contact factory for current level)"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "content": "\\- 100 % stabilization and screening tests. Group A testing, if desired, to customer requirements"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "content": "\\- Controlled temperature coefficient"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "content": "\\- Epoxy coating provides superior moisture protection"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "content": "\\- Standard lead on RNC product is solderable and weldable"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "content": "\\- Traceability of materials and processing"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "content": "• Monthly acceptance testing"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "content": "\\- Vishay Dale has complete capability to develop specific reliability programs designed to customer requirements"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "content": "\\- Extensive stocking program at distributors and factory on RNC50, RNC55, RNC60, and RNC65"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "content": "\\- For MIL-PRF-55182 characteristics E and C product, see Vishay Angstrohm's HDN (Military RNR/RNN) datasheet (www.vishay.com/doc?66001)"
+    },
+    {
+      "block_idx": 15,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > FEATURES",
+      "caption": "STANDARD ELECTRICAL SPECIFICATIONS",
+      "content": "<table><tr><td>GLOBAL MODEL</td><td>MIL-PRF-55182 STYLE</td><td>MIL SPEC. SHEET</td><td>POWER RATING  $P_{70}{}^{\\circ}\\text{C}$  W</td><td>POWER RATING  $P_{125}{}^{\\circ}\\text{C}$  W</td><td>TOLERANCE (4) ± %</td><td>MAXIMUM WORKING VOLTAGE (2) V</td><td>RESISTANCE RANGE Ω</td><td>TEMPERATURE COEFFICIENT ± ppm/°C</td><td>LIFE FAILURE RATE (1)</td></tr><tr><td>ERC50, ERC50..31 (3)</td><td>RNC50, RNR50</td><td>07</td><td>0.10</td><td>0.05</td><td>0.1, 0.5, 1</td><td>200</td><td>10 to 796K</td><td>100 (K), 50 (H), 25 (J)</td><td>M, P, R, S</td></tr><tr><td>ERC55, ERC55..65 (3)</td><td>RNC55, RNR55</td><td>01</td><td>0.125</td><td>0.10</td><td>0.1, 0.5, 1</td><td>200</td><td>10 to 2M</td><td>100 (K), 50 (H), 25 (J)</td><td>M, P, R</td></tr><tr><td rowspan=\"2\">ERC55..200, ERC55..201 (3)</td><td rowspan=\"2\">RNC60, RNR60</td><td rowspan=\"2\">03</td><td rowspan=\"2\">0.25</td><td rowspan=\"2\">0.125</td><td rowspan=\"2\">0.1, 0.5, 1</td><td rowspan=\"2\">250</td><td>10 to 2M</td><td>100 (K), 50 (H), 25 (J)</td><td>M, P, R</td></tr><tr><td>2.01M to 3.01M</td><td>100 (K), 50 (H), 25 (J)</td><td>M</td></tr><tr><td>ERC65, ERC65..65 (3)</td><td>RNC65, RNR65</td><td>05</td><td>0.50</td><td>0.25</td><td>0.1, 0.5, 1</td><td>300</td><td>10 to 3.01M</td><td>100 (K), 50 (H), 25 (J)</td><td>M, P, R</td></tr><tr><td>ERC70 ERC70..4 (3)</td><td>RNC70, RNR70</td><td>06</td><td>0.75</td><td>0.50</td><td>0.1, 0.5, 1</td><td>350</td><td>10 to 3.01M</td><td>100 (K), 50 (H), 25 (J)</td><td>M, P, R</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 16,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "Notes"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "(1) Consult factory for current QPL failure rates"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "(2) Continuous working voltage shall be $\\sqrt{P \\times R}$ or maximum working voltage, whichever is less"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "(3) Hot solder dipped leads"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "(4) Tolerance of $\\pm$ 0.1 % is not applicable to characteristics K"
+    },
+    {
+      "block_idx": 21,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"3\">TECHNICAL SPECIFICATIONS</td></tr><tr><td>PARAMETER</td><td>UNIT</td><td>CONDITION</td></tr><tr><td>Voltage Coefficient, max.</td><td>ppm/V</td><td>5/V when measured between 10 % and full rated voltage</td></tr><tr><td>Dielectric Strength</td><td> $V_{AC}$ </td><td>RNC50, RNC55 and RNC60 = 450; RNC65 and RNC70 = 900</td></tr><tr><td>Insulations Resistance</td><td>Ω</td><td> $\\geq 10^{11}$  dry;  $\\geq 10^{9}$  after moisture test</td></tr><tr><td>Operating Temperature Range</td><td>°C</td><td>-65 to +175</td></tr><tr><td>Terminal Strength</td><td>lb</td><td>2 lb pull test on RNC50, RNC55, RNC60 and RNC65; 4.5 lb pull test on RNC70</td></tr><tr><td>Solderability</td><td></td><td>Continuous satisfactory coverage when tested in accordance with MIL-STD-202, method 208</td></tr><tr><td>Weight</td><td>g</td><td>RNC50 = 0.11; RNC55 = 0.35; RNC60 = 0.35; RNC65 = 0.84; RNC70 = 1.06</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "ERC (Military RNC/RNR)"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "Vishay Dale"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "Revision: 04-Sep-2025"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "1"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "Document Number: 31025"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "For technical questions, contact: ff2aresistors@vishay.com"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 31,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "caption": "",
+      "footnote": "Note",
+      "img_rel_path": "parts/en_manual_010__p00/images/b273fe87c206bd29158f10e450df31546ff92434c8f8d1f5f28ca1eb06fec797.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is an ordering code diagram for Vishay's RNC and RNR series metal film resistors, defining the structure of the global part number according to MIL-PRF-55182. Its purpose is to standardize part numbering to convey key characteristics like resistance, tolerance, packaging, and failure rate.\n\n2) Axes & units: Not applicable (this is a table/structure diagram, not a plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- **MIL STYLE**: RNC = solderable/weldable; RNR = solderable only.\n- **CHARACTERISTICS**: J = ±25 ppm, H = ±50 ppm, K = ±100 ppm.\n- **RESISTANCE VALUE**: 3-digit significant figure followed by a multiplier. Use \"R\" for values < 100 Ω. Examples: 10R0 = 10.0 Ω, 2152 = 21.5 kΩ, 3014 = 3.01 MΩ.\n- **TOLERANCE CODE**: B = ±0.1%, D = ±0.5%, F = ±1%.\n- **FAILURE RATE**: M = 1.0% / 1000 h, P = 0.1% / 1000 h, R = 0.01% / 1000 h, S = 0.001% / 1000 h.\n- **PACKAGING**: B14 = tin/lead, bulk; BSL = tin/lead, bulk, single lot date code; R36 = tin/lead, T/R (full; 50, 55, 60); R64 = tin/lead, T/R (full; 65, 70); RE6 = tin/lead, T/R (1000 pieces); RSL = tin/lead, T/R, single lot date code.\n- **SPECIAL**: Blank = standard (Dash number) (Up to 3 digits). From 1 to 999 as applicable. 4 = hot solder dip (70's), 31 = hot solder dip (50's), 65 = hot solder dip (55's, 65's), 201 ="
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "\\- For additional information on packaging, refer to the Through Hole Resistor Packaging document (www.vishay.com/doc?31544)"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "content": "DIMENSIONS in inches (millimeters)"
+    },
+    {
+      "block_idx": 34,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Notes",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_010__p00/images/50caa2a5b2e15b3bdeb9ecedd06a811990098cb055418d077c3b5a6c92d7cb6a.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a Vishay RNC/RNR metal film resistor, specifying critical physical dimensions for compliance with MIL-PRF-55182.\n\n2) Axes & units: Not applicable (dimensional drawing, no axes). Dimensions are in inches (implied by MIL-PRF-55182 standard).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- A: Length of the cylindrical body (exact value not specified in image, but is a defined dimension in the datasheet).\n- B: Diameter of the cylindrical body (exact value not specified in image, but is a defined dimension in the datasheet).\n- C: Maximum length of the cylindrical body (Max.), with a specified maximum value in the datasheet (e.g., 0.125 in for certain ratings).\n- D: Diameter of the lead wire (exact value not specified in image, but is a defined dimension in the datasheet).\n- E (1): Length of the lead wire protruding from the body (exact value not specified in image, but is a defined dimension in the datasheet).\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical constraints for the resistor's body and lead dimensions, which are critical for mechanical reliability, soldering, and mounting. The \"Max.\" label on dimension C indicates a tolerance limit to ensure the component fits within specified mechanical envelopes and maintains electrical performance under thermal and mechanical stress."
+    },
+    {
+      "block_idx": 35,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Note",
+      "content": "Note"
+    },
+    {
+      "block_idx": 36,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Note",
+      "caption": "(1) Lead length for product in bulk pack. For product supplied in tape and reel, the actual lead length would be based on the body size, tape spacing, and lead trim",
+      "content": "<table><tr><td>VISHAY DALE MODEL</td><td>MIL-PRF-55182 STYLE</td><td>A</td><td>B</td><td>C (MAX.)</td><td>D</td><td>E</td></tr><tr><td>ERC50</td><td>RNC50, RNR50</td><td>0.150 ± 0.020(3.81 ± 0.51)</td><td>0.070 ± 0.010(1.78 ± 0.25)</td><td>0.187(4.75)</td><td>0.016 ± 0.002(0.41 ± 0.05)</td><td>1.25 ± 0.266(31.75 ± 6.76)</td></tr><tr><td>ERC55</td><td>RNC55, RNR55</td><td>0.250 + 0.031 - 0.046(6.35 + 0.79 - 1.17)</td><td>0.094 ± 0.012(2.39 ± 0.30)</td><td>0.379(9.62)</td><td>0.025 ± 0.002(0.64 ± 0.05)</td><td>1.50 ± 0.125(38.1 ± 3.18)</td></tr><tr><td>ERC55..200</td><td>RNC60, RNR60</td><td>0.280 ± 0.020(7.11 ± 0.51)</td><td>0.097 ± 0.012(2.46 ± 0.30)</td><td>0.350(8.89)</td><td>0.025 ± 0.002(0.64 ± 0.05)</td><td>1.50 ± 0.125(38.1 ± 3.18)</td></tr><tr><td>ERC65</td><td>RNC65, RNR65</td><td>0.562 ± 0.031(14.27 ± 0.79)</td><td>0.180 ± 0.015(4.57 ± 0.38)</td><td>0.687(17.45)</td><td>0.025 ± 0.002(0.64 ± 0.05)</td><td>1.50 ± 0.125(38.1 ± 3.18)</td></tr><tr><td>ERC70</td><td>RNC70, RNR70</td><td>0.562 ± 0.031(14.27 ± 0.79)</td><td>0.180 ± 0.015(4.57 ± 0.38)</td><td>0.687(17.45)</td><td>0.032 ± 0.002(0.81 ± 0.05)</td><td>1.50 ± 0.125(38.1 ± 3.18)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 37,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Note",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"2\">MATERIAL SPECIFICATIONS</td></tr><tr><td>Element</td><td>Vacuum-deposited nickel-chrome alloy</td></tr><tr><td>Core</td><td>Fire-cleaned high purity ceramic</td></tr><tr><td>Encapsulation</td><td>Specially formulated epoxy compound</td></tr><tr><td>Termination</td><td>Standard lead material is solder-coated copper. Solderable and weldable per MIL-STD-1276, type C</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 38,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > POWER RATING",
+      "content": "POWER RATING"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > POWER RATING",
+      "content": "Power ratings are based on the following two conditions: 1. ± 2.0 % maximum $\\Delta R$ in 10 000 h load life  \n2. +175 °C maximum operating temperature"
+    },
+    {
+      "block_idx": 40,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > APPLICABLE MIL-SPECIFICATIONS",
+      "content": "APPLICABLE MIL-SPECIFICATIONS"
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > MIL-PRF-55182:",
+      "content": "MIL-PRF-55182:"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > MIL-PRF-55182:",
+      "content": "The ERC series meets the electrical, environmental and dimensional requirements of MIL-PRF-55182."
+    },
+    {
+      "block_idx": 43,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > MIL-R-10509:",
+      "content": "MIL-R-10509:"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > MIL-R-10509:",
+      "content": "MIL-PRF-55182 supersedes MIL-R-10509 on new designs. The ERC series meets or exceeds MIL-R-10509 requirements."
+    },
+    {
+      "block_idx": 45,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > DOCUMENTATION:",
+      "content": "DOCUMENTATION:"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > DOCUMENTATION:",
+      "content": "Qualification and failure rate verification test data is maintained by Vishay Dale and is available upon request. Lot traceability and identification data is maintained by Vishay Dale for five years."
+    },
+    {
+      "block_idx": 47,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "CAGE CODE: 91637"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "ERC (Military RNC/RNR)"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "Vishay Dale"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "Revision: 04-Sep-2025"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "2"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "For technical questions, contact: ff2aresistors@vishay.com"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "Document Number: 31025"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 57,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "caption": "[Continued Table] Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > Note",
+      "content": "<table><tr><td colspan=\"2\">MATERIAL SPECIFICATIONS</td></tr><tr><td colspan=\"4\">MARKING (per MIL-PRF-55182)</td></tr><tr><td colspan=\"2\"></td><td colspan=\"2\">Characteristics: K = 100 ppm, H = 50 ppm, J = 25 ppmTolerance: F = 1 %, D = 0.5 %, B = 0.1 %Value = three significant figures and multiplierJ = JAN (Joint Army - Navy) brand</td></tr><tr><td colspan=\"2\">RNC/RNR50, 55 (4 lines)</td><td colspan=\"2\">RNC/RNR60, 65, 70 (5 lines)</td></tr><tr><td>D</td><td>Manufacturer&#x27;s code</td><td>91637</td><td>CAGE code</td></tr><tr><td>210H</td><td>3 digit date code and characteristic</td><td>1213J</td><td>4 digit date code and JAN</td></tr><tr><td>1003</td><td>Value</td><td>RNC60J</td><td>Style and characteristic</td></tr><tr><td rowspan=\"2\">FSCJ</td><td rowspan=\"2\">Tolerance, failure rate, lead material and JAN</td><td>1211FS</td><td>Value, tolerance, and failure rate</td></tr><tr><td>1209A</td><td>Production lot code</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "ERC (Military RNC/RNR)"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "Vishay Dale"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "Revision: 04-Sep-2025"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "3"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "Document Number: 31025"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, Military/Established Reliability, MIL-PRF-55182 Qualified, Precision, Type RNC, Characteris > CAGE CODE: 91637",
+      "content": "For technical questions, contact: ff2aresistors@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 66,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Disclaimer"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "ALL PRODUCT, PRODUCT SPECIFICATIONS AND DATA ARE SUBJECT TO CHANGE WITHOUT NOTICE TO IMPROVE RELIABILITY, FUNCTION OR DESIGN OR OTHERWISE."
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay Intertechnology, Inc., its affiliates, agents, and employees, and all persons acting on its or their behalf (collectively, \"Vishay\"), disclaim any and all liability for any errors, inaccuracies or incompleteness contained in any datasheet or in any other disclosure relating to any product."
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay makes no warranty, representation or guarantee regarding the suitability of the products for any particular purpose or the continuing production of any product. To the maximum extent permitted by applicable law, Vishay disclaims (i) any and all liability arising out of the application or use of any product, (ii) any and all liability, including without limitation special, consequential or incidental damages, and (iii) any and all implied warranties, including warranties of fitness for particular purpose, non-infringement and merchantability."
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Statements regarding the suitability of products for certain types of applications are based on Vishay's knowledge of typical requirements that are often placed on Vishay products in generic applications. Such statements are not binding statements about the suitability of products for a particular application. It is the customer's responsibility to validate that a particular product with the properties described in the product specification is suitable for use in a particular application. Parameters provided in datasheets and / or specifications may vary in different applications and performance may vary over time. All operating parameters, including typical parameters, must be validated for each customer application by the customer's technical experts. Product specifications do not expand or otherwise modify Vishay's terms and conditions of purchase, including but not limited to the warranty expressed therein."
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Hyperlinks included in this datasheet may direct users to third-party websites. These links are provided as a convenience and for informational purposes only. Inclusion of these hyperlinks does not constitute an endorsement or an approval by Vishay of any of the products, services or opinions of the corporation, organization or individual associated with the third-party website. Vishay disclaims any and all liability and bears no responsibility for the accuracy, legality or content of the third-party website or for that of subsequent links."
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay products are not designed for use in life-saving or life-sustaining applications or any application in which the failure of the Vishay product could result in personal injury or death unless specifically qualified in writing by Vishay. Customers using or selling Vishay products not expressly indicated for use in such applications do so at their own risk. Please contact authorized Vishay personnel to obtain written terms and conditions regarding products designed for such applications."
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "No license, express or implied, by estoppel or otherwise, to any intellectual property rights is granted by this document or by any conduct of Vishay. Product names and markings noted herein may be trademarks of their respective owners."
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Legal Disclaimer Notice"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "© 2026 VISHAY INTERTECHNOLOGY, INC. ALL RIGHTS RESERVED"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Revision: 01-Jan-2026"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "1"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Document Number: 91000"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    }
+  ]
+}

@@ -1,0 +1,828 @@
+{
+  "doc_id": "en_mech_004",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_COTS_Ceramic_Chip_Capacitors_Evaluation_and_Assurance_Methodologies.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_COTS_Ceramic_Chip_Capacitors_Evaluation_and_Assurance_Methodologies.pdf",
+  "total_pages": 13,
+  "num_parts": 1,
+  "size_bytes": 10228371,
+  "sha256": "58ffacef747ab1a9547f653a0846bd032ee0134cb90e5810a9fc18f849c673a4",
+  "num_blocks": 97,
+  "num_vlm_transcribed": 4,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies",
+      "content": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies",
+      "content": "Jay A. Brusse\nQSS Group, Incorporated\nNASA Goddard Space Flight Center\nGreenbelt, MD 20771\nPhone: 301-286-2019\nFax: 301-286-9778\nJay.A.Brusse.1@gsfc.nasa.gov"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies",
+      "content": "Michael J. Sampson\nNASA Goddard Space Flight Center\nGreenbelt, MD 20771\nPhone: 301-286-3335\nFax: 301-286-1667\nMichael.J.Sampson@nasa.gov"
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Abstract",
+      "content": "Abstract"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Abstract",
+      "content": "Commercial-Off-The-Shelf (COTS) multilayer ceramic chip capacitors (MLCCs) are continually evolving to reduce physical size and increase volumetric efficiency. Designers of high reliability aerospace and military systems are attracted to these attributes of COTS MLCCs and would like to take advantage of them while maintaining the high standards for long-term reliable operation they are accustomed to when selecting military qualified established reliability (MIL-ER) MLCCs (e.g., MILPRF-55681). However, MIL-ER MLCCs are not available in the full range of small chip sizes with high capacitance as found in today's COTS MLCCs."
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Abstract",
+      "content": "Results of this analysis indicate that the long-term life performance of COTS MLCCs is variable -- some lots perform well, some lots perform poorly. DPA and HALT were found to be promising lot characterization tests to identify substandard COTS MLCC lots prior to conducting more expensive screening and"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Abstract",
+      "content": "The objectives for this evaluation were to assess the long-term performance of small case size COTS MLCCs and to identify effective, lower-cost product assurance methodologies. Fifteen (15) lots of COTS X7R dielectric MLCCs from four (4) different manufacturers and two (2) MIL-ER BX dielectric MLCCs from two (2) of the same manufacturers were evaluated. Both 0805 and 0402 chip sizes were included. Several voltage ratings were tested ranging from a high of 50 volts to a low of 6.3 volts. The evaluation consisted of a comprehensive screening and qualification test program based upon MIL-PRF-55681 (i.e., voltage conditioning, thermal shock, moisture resistance, 2000-hour life test, etc.). In addition, several lot characterization tests were performed including Destructive Physical Analysis (DPA), Highly Accelerated Life Test (HALT) and Dielectric Voltage Breakdown Strength. The data analysis included a comparison of the 2000-hour life test results (used as a metric for long-term performance) relative to the screening and characterization test results."
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Abstract",
+      "content": "qualification tests. The results indicate that lot-specific screening and qualification are still recommended for high reliability applications. One significant and concerning observation is that MIL-type voltage conditioning (100 hours at twice rated voltage, 125°C) was not an effective screen in removing infant mortality parts for the particular lots of COTS MLCCs evaluated."
+    },
+    {
+      "block_idx": 8,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Introduction",
+      "content": "Introduction"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Introduction",
+      "content": "Multilayer ceramic chip capacitors (MLCCs) are found in essentially every class of electronic product application, including consumer, industrial, telecommunication and automotive. Historically, designers of high reliability aerospace and military electronic systems have selected military established reliability (MIL-ER) MLCCs from MIL-PRF-55681 or MIL-PRF-123 because of their stable construction, rigorous performance test requirements and quantified reliability. As in other industries, hi-rel MIL/Aerospace designers are striving to reduce the size, weight and cost of the electronic assemblies with little or no sacrifice to the long-term performance of the electronic components."
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Introduction",
+      "content": "Since their introduction, Commercial-Off-The-Shelf (COTS) MLCCs have continually evolved to reduce physical size and increase volumetric efficiency (capacitance per volume). Today, COTS MLCCs are readily available as small as 0402 (i.e., 40 mils by 20 mils) and 0201 chip sizes with 01005 (10 mils by 5 mils) chips now finding their way to market $^{1}$ . To accommodate low voltage applications, COTS MLCCs are also available with voltage ratings as low as 6.3 volts."
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Introduction",
+      "content": "One way COTS MLCC suppliers have increased volumetric efficiency is by reducing the dielectric thickness, which in turn provides space for additional dielectric layers/electrodes. With the increase in electrode count, the cost of the electrode materials becomes a more significant factor in the overall cost of the MLCCs. To remain cost competitive, many COTS suppliers have switched to lower cost Base Metal"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Introduction",
+      "content": "Electrode (BME) constructions (e.g., Nickel electrodes) as opposed to the traditional Precious Metal Electrode (PME) constructions (e.g., Palladium or Palladium/Silver electrodes). $^{2}$"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Introduction",
+      "content": "In contrast, MIL-ER MLCCs are only available with PME constructions, have been limited to the 0805 case size for the smallest footprint for many years and the lowest voltage rating available is 50 volts. There are no indications that BME constructions, smaller sizes and/or lower voltage ratings will become MIL-qualified in the foreseeable future. As such, consideration and/or incorporation of COTS MLCCs are becoming more prevalent in hi-rel designs that call for smaller, lighter, or lower voltage rating capacitors."
+    },
+    {
+      "block_idx": 14,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Attributes of COTS vs. MIL-ER MLCCs",
+      "content": "Attributes of COTS vs. MIL-ER MLCCs"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Attributes of COTS vs. MIL-ER MLCCs",
+      "content": "Table 1 compares attributes of COTS vs. MIL-ER MLCCs highlighting those attributes for which COTS are more attractive. In addition to their availability in smaller sizes with higher capacitance per volume, COTS MLCCs offer shorter delivery times and lower procurement costs. However, it is important to note that these last two attributes, can increase substantially if the end-user requires the COTS MLCCs to be subjected to MIL-type screening and qualification tests. In fact, this added testing can quickly raise the overall \"cost of ownership\" for COTS to levels higher than buying MIL-ER parts $^{3}$ ."
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Attributes of COTS vs. MIL-ER MLCCs",
+      "content": "Table 2 lists some attributes of COTS vs. MIL-ER MLCCs, highlighting why selection of COTS MLCCs for high-reliability applications can pose a challenge. In order to achieve higher volumetric efficiency, the construction attributes of COTS MLCCs tend to follow more aggressive design rules (e.g., thinner dielectrics, narrower end margins) compared to MILER MLCCs. The methods used by manufacturers to qualify their COTS MLCCs and assess long-term reliability are non-standardized and may vary substantially from supplier to supplier or even from lot to lot within a single supplier's product portfolio. Finally, published failure rate levels and the details of qualification protocols are often not available for external review and may be subject to change without notice to the end-user."
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Attributes of COTS vs. MIL-ER MLCCs",
+      "content": "MIL-ER MLCCs, on the other hand, have a long-standing history of stable and conservative product designs/voltage ratings with qualification based upon rigorous and routine test and inspection. Material and process changes for MIL-ER MLCCs are reviewed by the military qualifying activity who then, in conjunction with the supplier, assesses what appropriate re-qualification measures are necessary before allowing the changes to be introduced for fielded products. Hi-rel users are generally afforded the opportunity to participate in audits, qualification reviews and specification revisions. Furthermore, product reliability levels of MIL-ER products are established, published and maintained through routine submissions of product to long-term life testing (2000 hours)."
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Attributes of COTS vs. MIL-ER MLCCs",
+      "content": "From this overview it can be seen that COTS MLCCs offer both advantages and challenges to designers of hi-rel systems."
+    },
+    {
+      "block_idx": 19,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Attributes of COTS vs. MIL-ER MLCCs",
+      "caption": "Table 1: Typical Benefits of COTS vs. MIL-ER MLCCs",
+      "content": "<table><tr><td>Attributes</td><td>COTS</td><td>MIL-ER (e.g., MIL-PRF-55681)</td></tr><tr><td>Capacitance per Volume</td><td>Higher</td><td>Lower</td></tr><tr><td>Smallest Chip Sizes</td><td>0201, 0402 (Common)01005 (New to Market)</td><td>0805 (Smallest Available)</td></tr><tr><td>Lowest Voltage Ratings</td><td>6.3 Volts</td><td>50 Volts</td></tr><tr><td># of Sources</td><td>Numerous</td><td>Few</td></tr><tr><td>Delivery-Time</td><td>Days to Weeks**</td><td>Weeks to Months</td></tr><tr><td>Procurement Costs</td><td>Pennies/Part**</td><td>Dollars/Part</td></tr></table>",
+      "footnote": "\\*\\*Note: Delivery-Time and Procurement Costs for COTS May Increase Substantially if End User Requires MIL-Type Screening and Qualification",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 20,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Attributes of COTS vs. MIL-ER MLCCs",
+      "caption": "Table 2: Challenges of COTS vs. MIL-ER MLCCs",
+      "content": "<table><tr><td>Attributes</td><td>COTS</td><td>MIL-ER (e.g., MIL-PRF-55681)</td></tr><tr><td>Vendor Design Rules</td><td>Variable → Aggressive</td><td>Stable → Conservative</td></tr><tr><td>Qualification Basis</td><td>Non-Standardized / Varies by Vendor &amp; Product</td><td>Standardized /User Involvement through audits and specification changes &amp; coordination</td></tr><tr><td>Process / Material Change</td><td>More Frequent / Without Notice to User</td><td>Less Frequent /Requires Re-Qualification /User Notification</td></tr><tr><td>Reliability</td><td>???</td><td>Published Failure Rates /Established Reliability (ER) as low as 0.001%/1000 Hrs</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 21,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Purpose of Evaluation",
+      "content": "Purpose of Evaluation"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Purpose of Evaluation",
+      "content": "A comprehensive evaluation has been performed to better understand COTS MLCCs and methodologies for their assurance. The primary objectives of this evaluation were to:"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Purpose of Evaluation",
+      "content": "1. Assess the long-term performance of COTS MLCCs intended for high reliability Military and Aerospace applications"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Purpose of Evaluation",
+      "content": "2. Identify effective, lower-cost product assurance methodologies for COTS MLCCs capable of providing equivalent confidence as MIL-ER parts"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Purpose of Evaluation",
+      "content": "In addition, COTS MLCCs with BME and PME designs were included in this investigation to explore potential differences between these two technologies in terms of long-term performance and effectiveness of assurance methodologies."
+    },
+    {
+      "block_idx": 26,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Experimental Procedure",
+      "content": "Experimental Procedure"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Experimental Procedure",
+      "content": "The basic concept used in this evaluation is shown in Figure 1. First, a total of 17 MLCC lots (15 COTS and 2 MIL-ER) were procured through authorized distributors. Samples from each lot were screened via 100-hours of voltage conditioning with survivors subjected to 2000-hours of life test as a formal measure of long-term performance. Test conditions for voltage conditioning and life test were in accordance with the requirements of MIL-PRF-55681 (i.e., twice rated voltage @ 125°C). Life test performance was chosen as the primary reliability \"metric\" for this evaluation not only because of its use in MIL-PRF-55681, but also because three suppliers interviewed in detail confirmed its use for evaluating many of their COTS products."
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Experimental Procedure",
+      "content": "Other samples from each lot were subjected to a complete array of qualification tests also based upon the requirements of MIL-PRF-55681 (e.g., thermal shock, moisture resistance, resistance to solder heat, low voltage 85/85). Finally, samples were subjected to various \"lot characterization\" tests (not required by MIL-PRF-55681) including Highly Accelerated Life Test (HALT), Destructive Physical Analysis and Ultimate Voltage Breakdown Strength (UVBS). The results of all tests were analyzed and compared to the results of the 2000-hour life test. This comparison was done to judge whether any of these tests could be used as effective, lower-cost reliability \"indicators\" in lieu of performing the more costly, time-consuming life test."
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Experimental Procedure",
+      "content": "At the time of writing of this report, data from the voltage conditioning, life test, HALT, DPA and UVBS tests have been analyzed and are presented herein. Data from other MIL-PRF-55681 based qualification tests will be analyzed and reported in future technical reports."
+    },
+    {
+      "block_idx": 30,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Experimental Procedure",
+      "caption": "Figure 1. MLCC Evaluation Approach",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_004__p00/images/2a3266b9997d5d600d5616a8fffc27f650e10cf2d07b710b628cb4f180f12864.jpg",
+      "content": "Figure 1. MLCC Evaluation Approach",
+      "vlm_transcription": "1) Figure type & purpose: This is a flowchart illustrating the MLCC (Multilayer Ceramic Chip Capacitor) evaluation approach, specifically detailing the sequence of reliability tests and metrics used to assess the performance and longevity of COTS (Commercial Off-The-Shelf) components.\n\n2) Axes & units: Not applicable. This is a flowchart, not a graph, so there are no axes or units.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. The flowchart does not contain numerical data, inflection points, slopes, or formulas.\n\n4) Parameter coupling or stress constraints shown: The flowchart shows a sequence of tests and metrics. The tests include Voltage Conditioning (\"Burn-In\"), Highly Accelerated Life Test (HALT), Destructive Physical Analysis (DPA), Ultimate Voltage Breakdown Strength, and M55681 Qual Tests (e.g., T-Shock, Moisture, Low Volt 85/85). The reliability metric is the 2000 Hour Life Test. The results of these tests are compared to assess the reliability of the MLCCs. The flowchart indicates that the procurement of MLCCs is the starting point, followed by a series of reliability tests, and then the results are compared. The M55681 Qual Tests are noted as having analysis pending."
+    },
+    {
+      "block_idx": 31,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Description of MLCCs Chosen for Evaluation",
+      "content": "Description of MLCCs Chosen for Evaluation"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Description of MLCCs Chosen for Evaluation",
+      "content": "Table 3 provides a description of the MLCCs evaluated. Fifteen (15) lots of X7R dielectric COTS MLCCs were procured from four different manufacturers. X7R dielectric was chosen because its temperature characteristic is suited for a wide range of military and aerospace environments (-55°C to 125°C) and general-purpose applications. All lots were procured from authorized distributors using vendor catalog part numbers defining standard commercial products (i.e., strictly COTS with no additional testing beyond the manufacturer's standard practices for COTS). For comparison purposes, two lots of BX dielectric MIL-ER MLCCs were procured from two Military qualified manufacturers (who are also represented among the four COTS suppliers)."
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Description of MLCCs Chosen for Evaluation",
+      "content": "Two MLCC chip sizes, 0805 (80 mils by 50 mils) and 0402 (40 mils by 20 mils), were included from each supplier. Also, two voltage ratings (50 volts and the lowest available from each supplier) were chosen for each chip size. In all cases (COTS and MIL), the MLCCs were representative of the maximum capacitance available from each supplier for the chosen chip size/voltage rating. Lots having the above attributes were selected because they likely represent the most difficult construction designs; thus presenting a worst-case assessment. At the same time, such lots are also among the most attractive to designers because they maximize volumetric efficiency."
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Description of MLCCs Chosen for Evaluation",
+      "content": "All lots procured were manufactured in 2001 or 2002 except for one lot that was made in 1999."
+    },
+    {
+      "block_idx": 35,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Description of MLCCs Chosen for Evaluation",
+      "caption": "Table 3. Description of MLCCs Chosen for Evaluation",
+      "content": "<table><tr><td></td><td>Mfr</td><td>Lot #</td><td>Cap (uF)</td><td>Rated Voltage (V)</td><td>Size</td><td>Dielectric Type</td></tr><tr><td rowspan=\"15\">COTS</td><td rowspan=\"4\">A</td><td>1</td><td>0.0039</td><td>50</td><td>0402</td><td rowspan=\"4\">X7R</td></tr><tr><td>2</td><td>0.1000</td><td>50</td><td>0805</td></tr><tr><td>3</td><td>0.0220</td><td>16</td><td>0402</td></tr><tr><td>4</td><td>0.4700</td><td>16</td><td>0805</td></tr><tr><td rowspan=\"3\">B</td><td>5</td><td>0.0056</td><td>16</td><td>0402</td><td rowspan=\"3\">X7R</td></tr><tr><td>6</td><td>0.0039</td><td>50</td><td>0402</td></tr><tr><td>7</td><td>0.1000</td><td>50</td><td>0805</td></tr><tr><td rowspan=\"4\">C</td><td>8</td><td>0.0390</td><td>6.3</td><td>0402</td><td rowspan=\"4\">X7R</td></tr><tr><td>9</td><td>0.0047</td><td>50</td><td>0402</td></tr><tr><td>10</td><td>1.0000</td><td>10</td><td>0805</td></tr><tr><td>11</td><td>0.1200</td><td>50</td><td>0805</td></tr><tr><td rowspan=\"4\">D</td><td>12</td><td>0.0100</td><td>6.3</td><td>0402</td><td rowspan=\"4\">X7R</td></tr><tr><td>13</td><td>0.0015</td><td>50</td><td>0402</td></tr><tr><td>14</td><td>1.0000</td><td>6.3</td><td>0805</td></tr><tr><td>15</td><td>0.1000</td><td>50</td><td>0805</td></tr><tr><td rowspan=\"2\">MIL</td><td>E</td><td>16</td><td>0.0180</td><td>50</td><td>0805</td><td rowspan=\"2\">BX</td></tr><tr><td>F</td><td>17</td><td>0.0180</td><td>50</td><td>0805</td></tr></table>",
+      "footnote": "\\*Note: Only three lots were tested from manufacturer B due to a distributor error in supplying the incorrect part for the fourth lot.",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Description of Test Methods",
+      "content": "Description of Test Methods"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Description of Test Methods",
+      "content": "The evaluation test program was based upon the complete screening and qualification requirements of MIL-PRF-55681, as well as several non-standard lot characterization tests. Of the screening and qualification tests, Voltage Conditioning and Life Test have been analyzed and are discussed herein. For these two tests, parametric measurements of capacitance, dissipation factor (DF) and insulation resistance (IR) at room temperature were used to assess pass or fail. Limits for capacitance and DF were selected in accordance with the limits and tolerances per the manufacturer data sheets. Limits for IR were standardized across all manufacturers to the limits of MIL-PRF-55681 (e.g., 100 Gohms or 1 Gohm–uF, whichever is less). In all cases, the parts were inspected for capacitance, DF and IR to ensure they were within the manufacturer's specified limits prior to screening or qualification testing."
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Description of Test Methods",
+      "content": "Destructive Physical Analysis (DPA), Highly Accelerated Life Test (HALT) and Ultimate Voltage Breakdown Strength (UVBS) were performed as lot characterization tests. Each of these tests is destructive in nature and should not be used for 100% screening. A survey of the manufacturers found that the conditions for HALT and UVBS shown in Table 4 were commonly used. In particular, for HALT, a test temperature of $140^{\\circ}$ C in conjunction with either 6x rated voltage (parts rated <50V) or 8x rated voltage (parts rated at 50V) applied. Parts were monitored during test and the time to catastrophic short circuit failure was recorded as indicated by the interruption of a low amperage rated fuse in series with each part."
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Description of Test Methods",
+      "content": "Mounting of parts for voltage conditioning, life test and HALT was accomplished using a common commercial assembly practice. Test boards were constructed of 0.125-inch thick polyimide with EIA recommended pads for 0805 and 0402 chip sizes. Eutectic tin-lead solder paste (Sn63Pb37) with water-soluble flux was screened onto the boards using a 4-mil stencil. MLCCs were picked and placed onto the test boards directly from the manufacturer's original tape and reel. The solder reflow process was accomplished using an inline convection oven with 220°C pre-heat zones and a 310°C peak reflow zone. The parts and boards were cleaned with a deionized water washer to complete the process."
+    },
+    {
+      "block_idx": 40,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Description of Test Methods",
+      "caption": "Table 4: Test Methods/Conditions Used in Evaluation",
+      "content": "<table><tr><td>Test Name</td><td>Conditions</td><td>Acceptance Criteria**</td></tr><tr><td colspan=\"3\">Screening and Qualification Tests (per MIL-PRF-55681)</td></tr><tr><td>Voltage Conditioning</td><td>Voltage:  $2x V_{Rated}$ Temp:  $125^{\\circ}C$ Time: 100 HoursSample Size: 162 parts</td><td>Capacitance ToleranceDissipation FactorIR at Room Temp(100 Gohms or 1 Gohm – uF)</td></tr><tr><td>Life Test</td><td>Voltage:  $2x V_{Rated}$ ,Temp:  $125^{\\circ}C$ Time: 2000 HoursSample Size: 90 parts</td><td>Delta CapacitanceDissipation Factor30% of Initial IR at Room Temp</td></tr><tr><td colspan=\"3\">Lot Characterization Tests (per manufacturer guidance)</td></tr><tr><td>Highly Accelerated Life Test (HALT)</td><td>Voltage:  $6x V_{Rated}$  (when  $V_{Rated} < 50V$ ) or, $8x V_{Rated}$  (when  $V_{Rated} = 50V$ ),Temp:  $140^{\\circ}C$ Time: 240 HoursSample Size: 30 parts</td><td># of Catastrophic Failures vs.Time</td></tr><tr><td>Destructive Physical Analysis (DPA)</td><td>EIA RS-469 or equivalent5 parts</td><td>Measure Design and Construction FeaturesIdentify Defects</td></tr><tr><td>Voltage Breakdown Strength</td><td>Voltage: Ramp to DestructionRamp Rate: 10 V/secTemp: Room AmbientSample Size: 20 parts</td><td>Record Breakdown Voltage</td></tr></table>",
+      "footnote": "\\*\\* Parametric limits per Vendor Data Sheet except for IR limits per MIL-PRF-55681",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Results and Discussion",
+      "content": "Results and Discussion"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Results and Discussion",
+      "content": "The following sections discuss the results obtained during this evaluation test program. The tabular results are presented in a manner conducive to comparing the results of screening and lot characterization testing with the results of 2000-hour life test in order to illuminate potential benefits of each test as an indicator of long-term performance. The term \"Parametric\" is used to identify lots containing one or more parts that failed to meet room temperature IR limits. Catastrophic failures are labeled as \"# Short\" to indicate the number of short circuit failures."
+    },
+    {
+      "block_idx": 43,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Voltage Conditioning and Life Test Results",
+      "content": "Voltage Conditioning and Life Test Results"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Voltage Conditioning and Life Test Results",
+      "content": "Table 5 shows the results of the voltage conditioning screen and the 2000-hour Life Test including interim results at 500 and 1000 hours of test. From each lot, 162 parts were tested to 100-hours of voltage conditioning as a screening inspection prior to life test. Of these 162 parts, 90 survivors were then subjected to the 2000-hour life test. Capacitance, DF and IR at room temperature were measured before and after test to judge pass or fail."
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Voltage Conditioning and Life Test Results",
+      "content": "Five (5) of the 15 COTS MLCC lots experienced at least one part failure (parametric and/or catastrophic) during voltage conditioning. Two (2) of these five (5)"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Voltage Conditioning and Life Test Results",
+      "content": "lots experienced either one or two catastrophic shorts (as noted) while the other three (3) lots contained slight parametric rejects only. These results were not considered to be very significant when reviewed independent of the subsequent life test results. However, when compared to life test performance, some disturbing observations were made."
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Voltage Conditioning and Life Test Results",
+      "content": "During the 2000-hour life test, eight (8) of the 15 COTS MLCC lots were considered rejectable due to excessive parametric and/or catastrophic failures. Five (5) of these lots experienced catastrophic shorts at test durations ranging from 500 through 2000 hours. These results were particularly disturbing because failures were observed at all stages of life test despite attempts to screen out substandard parts via 100-hours of voltage conditioning. Furthermore, life test failures were observed for at least one lot from each of the four COTS suppliers evaluated. This observation suggests that 100-hours of voltage conditioning is not an effective screening inspection for COTS MLCCs."
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Voltage Conditioning and Life Test Results",
+      "content": "The two MIL-ER MLCC lots experienced no failures (parametric or catastrophic) during either voltage conditioning or life test. These results were expected because the parts “as-received” had already been voltage conditioned by the manufacturer."
+    },
+    {
+      "block_idx": 49,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Voltage Conditioning and Life Test Results",
+      "caption": "Table 5: Voltage Conditioning vs. Life Test Results",
+      "content": "<table><tr><td></td><td>Mfr</td><td>Lot #</td><td>Cap (uF)</td><td>Rated Voltage (V)</td><td>Size</td><td>100 Hrs Volt Condition</td><td>500 Hrs Life Test</td><td>1000 Hrs Life Test</td><td>2000 Hrs Life Test</td><td>Life Test Disposition</td></tr><tr><td rowspan=\"15\">COTS</td><td rowspan=\"4\">A</td><td>1</td><td>0.0039</td><td>50</td><td>0402</td><td>Parametric</td><td>Parametric</td><td>Parametric</td><td>Parametric</td><td>Borderline</td></tr><tr><td>2</td><td>0.1000</td><td>50</td><td>0805</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td>3</td><td>0.0220</td><td>16</td><td>0402</td><td>Pass</td><td>Pass</td><td>Parametric</td><td>Parametric</td><td>Borderline</td></tr><tr><td>4</td><td>0.4700</td><td>16</td><td>0805</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td rowspan=\"3\">B</td><td>5</td><td>0.0056</td><td>16</td><td>0402</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td>6</td><td>0.0039</td><td>50</td><td>0402</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Parametric</td><td>Borderline</td></tr><tr><td>7</td><td>0.1000</td><td>50</td><td>0805</td><td>1 Short</td><td>Pass</td><td>Pass</td><td>1 Short</td><td>Fail</td></tr><tr><td rowspan=\"4\">C</td><td>8</td><td>0.0390</td><td>6.3</td><td>0402</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td>9</td><td>0.0047</td><td>50</td><td>0402</td><td>Parametric</td><td>Parametric</td><td>1 Short</td><td>12 Shorts</td><td>Fail</td></tr><tr><td>10</td><td>1.0000</td><td>10</td><td>0805</td><td>2 Shorts</td><td>1 Short</td><td>Parametric</td><td>Parametric</td><td>Fail</td></tr><tr><td>11</td><td>0.1200</td><td>50</td><td>0805</td><td>Pass</td><td>1 Short</td><td>1 Short</td><td>1 Short</td><td>Fail</td></tr><tr><td rowspan=\"4\">D</td><td>12</td><td>0.0100</td><td>6.3</td><td>0402</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td>13</td><td>0.0015</td><td>50</td><td>0402</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td>14</td><td>1.0000</td><td>6.3</td><td>0805</td><td>Parametric</td><td>1 Short</td><td>2 Shorts</td><td>1 Short</td><td>Fail</td></tr><tr><td>15</td><td>0.1000</td><td>50</td><td>0805</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td rowspan=\"2\">MIL</td><td>E</td><td>16</td><td>0.0180</td><td>50</td><td>0805</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr><tr><td>F</td><td>17</td><td>0.0180</td><td>50</td><td>0805</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td><td>Pass</td></tr></table>",
+      "footnote": "NOTE: Failures shown on this table refer to room temperature IR failures only. Shorts counted at each segment of the test are not counted again nor carried over to the next segment. For example, Lot D-14 had a total of four (4) shorts through 2000 hours of life test.",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Highly Accelerated Life Test (HALT) Results",
+      "content": "Highly Accelerated Life Test (HALT) Results"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Highly Accelerated Life Test (HALT) Results",
+      "content": "Figure 2 and Table 6 show the results of the highly accelerated life test (HALT). Thirty (30) parts from each lot were subjected to the HALT conditions described in Table 4. In Figure 2, the cumulative percentage of failures vs. time on HALT is plotted. To facilitate a comparison of HALT performance with standard life testing, the five (5) lots that experienced one or more shorts on standard life test are highlighted with a circle in the figure. In Table 6, the HALT performance of each lot has been assessed as either \"good\", \"moderate\" or \"poor\" based upon their performance relative to all other lots tested. For example, Lots C-9, C-10, C-11 and D-14 were judged to be \"poor\" HALT performers due to the relatively high percentage of failures during test."
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Highly Accelerated Life Test (HALT) Results",
+      "content": "“Poor” performance during HALT provided a good predictor of lots having rejectable 2000-hour life test performance (i.e., Lots C-9, C-10, C-11 and D-14). While lots having “good” HALT performance (i.e., zero or very few failures) tend to “pass” the standard life test, the correlation was not perfect. For example, Lots A-3, B-6 and especially B-7 all had very “good” HALT results, but their standard life test performance was judged to be “borderline” to “failing”. Note that there were no lots that were considered poor for HALT that passed life test."
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Highly Accelerated Life Test (HALT) Results",
+      "content": "Computation of acceleration factors for HALT based upon this evaluation were attempted, but the results were deemed to be inconclusive due to the insufficient number of failures produced across all lots. Nevertheless, the qualitative comparison of results suggests that HALT can be a useful lot characterization test to predict poor life test performance. HALT's small sample size, short duration, and relatively low cost (except for non-recurring engineering costs) make it an attractive tool to consider for pre-qualification assessment to eliminate substandard lots from further consideration. More experimentation and analysis is necessary in order to refine the test conditions and assign appropriate accept/reject criteria."
+    },
+    {
+      "block_idx": 54,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Highly Accelerated Life Test (HALT) Results",
+      "caption": "Table 6: Highly Accelerated Life Test (HALT) vs. Life Test Results",
+      "content": "<table><tr><td></td><td>Mfr</td><td>Lot #</td><td>Cap (uF)</td><td>Rated Voltage (V)</td><td>Size</td><td>Highly Accelerated Life Test (HALT)</td><td><img src=\"images/3c51b9d7c17041a0454d8e7693eda62d9cee06316f0856763f0d3afb6d6daf28.jpg\"/></td></tr><tr><td colspan=\"8\"></td></tr><tr><td rowspan=\"18\">COTS</td><td rowspan=\"4\">A</td><td>1</td><td>0.0039</td><td>50</td><td>0402</td><td>Moderate</td><td>Borderline</td></tr><tr><td>2</td><td>0.1000</td><td>50</td><td>0805</td><td>Good</td><td>Pass</td></tr><tr><td>3</td><td>0.0220</td><td>16</td><td>0402</td><td>Good</td><td>Borderline</td></tr><tr><td>4</td><td>0.4700</td><td>16</td><td>0805</td><td>Good</td><td>Pass</td></tr><tr><td colspan=\"7\"></td></tr><tr><td rowspan=\"3\">B</td><td>5</td><td>0.0056</td><td>16</td><td>0402</td><td>Good</td><td>Pass</td></tr><tr><td>6</td><td>0.0039</td><td>50</td><td>0402</td><td>Good</td><td>Borderline</td></tr><tr><td>7</td><td>0.1000</td><td>50</td><td>0805</td><td>Good</td><td>Pass</td></tr><tr><td colspan=\"7\"></td></tr><tr><td rowspan=\"4\">C</td><td>8</td><td>0.0390</td><td>6.3</td><td>0402</td><td>Good</td><td>Pass</td></tr><tr><td>9</td><td>0.0047</td><td>50</td><td>0402</td><td>Poor</td><td>Pass</td></tr><tr><td>10</td><td>1.0000</td><td>10</td><td>0805</td><td>Poor</td><td>Pass</td></tr><tr><td>11</td><td>0.1200</td><td>50</td><td>0805</td><td>Poor</td><td>Pass</td></tr><tr><td colspan=\"7\"></td></tr><tr><td rowspan=\"4\">D</td><td>12</td><td>0.0100</td><td>6.3</td><td>0402</td><td>Good</td><td>Pass</td></tr><tr><td>13</td><td>0.0015</td><td>50</td><td>0402</td><td>Good</td><td>Pass</td></tr><tr><td>14</td><td>1.0000</td><td>6.3</td><td>0805</td><td>Poor</td><td>Pass</td></tr><tr><td>15</td><td>0.1000</td><td>50</td><td>0805</td><td>Good</td><td>Pass</td></tr><tr><td colspan=\"8\"></td></tr><tr><td rowspan=\"3\">MIL</td><td>E</td><td>16</td><td>0.0180</td><td>50</td><td>0805</td><td>Good</td><td>Pass</td></tr><tr><td colspan=\"7\"></td></tr><tr><td>F</td><td>17</td><td>0.0180</td><td>50</td><td>0805</td><td>Good</td><td>Pass</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 55,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "content": "Destructive Physical Analysis (DPA) Results"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "content": "Each MLCC lot was sampled for DPA and construction analysis. Five capacitors per lot were randomly selected and cross-sectioned with inspection based upon EIA-469. Note that the DPA was done on only one plane, so the \"quality\" of the ceramic was based solely on that plane. Inspection consisted of optical microscopy to measure critical design features such as the thicknesses of the dielectric, cover plate, end margins and electrodes. Checks were made to identify workmanship defects such as delaminations, voids, cracks and inclusions. Optical microscopy was augmented by scanning electron microscopy (SEM) with energy dispersive spectroscopy (EDS) to identify lots manufactured using BME vs. PME materials and processes. No attempt was made to characterize the lots or to look for defects outside of the single plane of cross-section. Table 7 provides some of the findings of the DPA and construction analysis along with the lot disposition for life test. Some general discussion of the DPA observations is provided below, but a comprehensive understanding of these observations may not be possible until failure analysis of life test failures can be completed."
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "content": "Generally speaking, the DPA found the COTS MLCC lots to be of good quality with consistent construction features. The ceramic dielectric, for the most part, looked dense and uniform. The electrodes were continuous, and contact between electrodes and terminations were solid. Voids were observed in the terminations of several COTS lots. As expected, the DPA showed the MIL-ER lots to be of sound quality (both dielectric and termination) with no defects observed. Figure 3 shows cross-section images to illustrate the general observations for COTS and MIL-ER MLCCs."
+    },
+    {
+      "block_idx": 58,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "caption": "Figure 3: Typical DPA Observations for COTS (Mfr \"A\" Lot 2) and MIL-ER (Mfr \"E\" Lot 16) MLCCs",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_004__p00/images/1d691c5355cc232ad3ffcd42daadc6c046d7f6bd023f2e57f8e3d89ccede1517.jpg",
+      "content": "Figure 3: Typical DPA Observations for COTS (Mfr \"A\" Lot 2) and MIL-ER (Mfr \"E\" Lot 16) MLCCs",
+      "vlm_transcription": "1) Figure type & purpose: Destructive Physical Analysis (DPA) micrographs comparing the internal structure of two different types of multilayer ceramic chip capacitors (MLCCs). The purpose is to evaluate and contrast the physical construction and potential quality differences between Commercial Off-The-Shelf (COTS) parts (Mfr \"A\" Lot 2) and MIL-ER (Military-Grade) parts (Mfr \"E\" Lot 16).\n\n2) Axes & units: The images are grayscale micrographs with no explicit axes or units. The scale bar at the bottom left of each image indicates a length of 50 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, curves, or formulas are present. The images are qualitative visual comparisons.\n\n4) Parameter coupling or stress constraints shown: The images show the internal layer structure of the capacitors. The left image (Lot A-2) shows a more irregular and potentially defective structure with voids and non-uniform layers, while the right image (Lot E-16) shows a more uniform and consistent layer structure. This suggests a difference in manufacturing quality and reliability, with the MIL-ER part exhibiting a more robust construction. The micrographs do not show any stress constraints or parameter couplings."
+    },
+    {
+      "block_idx": 59,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "caption": "Figure 4. Delamination found during DPA of Lot C-9",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_004__p00/images/70fa62e74c5856be9faa6bb2da2c1093ca27d000ee2c0bcb49ae126892922d0c.jpg",
+      "content": "Figure 4. Delamination found during DPA of Lot C-9",
+      "vlm_transcription": "1) Figure type & purpose: Destructive Physical Analysis (DPA) micrograph showing delamination in a ceramic chip capacitor, used to assess internal defects and reliability.\n\n2) Axes & units: Not applicable (image is a grayscale micrograph, no plotted axes or units).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data or scale provided).\n\n4) Parameter coupling or stress constraints shown: Delamination is observed as a separation between internal layers, indicating potential failure due to mechanical stress, thermal cycling, or manufacturing defects. The white lines represent internal electrode layers, and the dark line indicates a delamination crack. The presence of this defect suggests a risk of electrical failure or reduced reliability under operational stress."
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "content": "One significant exception to the above general findings was observed during DPA of Lot C-9 where a significant delamination was found (Figure 4). As noted in Table 5, Lot C-9 also had the worst overall life test performance of the lots tested as shown by 13 short circuits out of 90 parts tested (12 shorts occurred between 1000 and 2000 hours of test). Although failure analysis of parts from Lot C-9 has not yet been performed, indications from other COTS MLCC testing programs have shown internal defects as the predominant cause of catastrophic shorting. $^{4}$ Direct failure analysis of life test failures is planned to assess root cause."
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "content": "The SEM/EDS revealed that ten (10) of the fifteen (15) COTS MLCC lots were made using BME technology. The remaining five (5) COTS lots plus the two (2) MIL-ER lots were made using PME technology. Note: Direct analysis of construction was required to identify BME vs. PME lots since catalog and part number schema for all four suppliers provide no indication of this construction feature. In fact, of the four (4) COTS lots from Manufacturer D, two were BME and two were PME."
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "content": "A simple comparison of electrode technology vs. life test disposition for the COTS lots shows that 4 out of"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "content": "10 BME lots failed life test compared to 1 out of 5 PME lots. This comparison alone does not appear to indicate any significant differences between BME vs. PME regarding long-term life performance. The authors intend to perform failure analyses in part to assess whether the different electrode technologies/processing may be important factors affecting long-term performance."
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "content": "Table 7 shows various design attributes quantified during the DPA of the MLCCs evaluated. As expected, the COTS MLCCs were found to have thinner dielectrics and higher electrode counts compared to the MIL-ER MLCCs in order to achieve the high capacitance values offered in the 0402 and 0805 chip sizes. For example, the thinnest 50 volt rated COTS lot (A-15) had a dielectric thickness of 0.44 mil compared to 0.82 mil for the thinnest 50 volt MIL-ER lot (Lot E-16). The thinner dielectrics did not necessarily translate to unreliability as indicated by the life test results. However, with thinner dielectrics, the margin for errors (in this case manufacturing defects) is not high; hence, internal defects may present unpredictable latencies as reflected in the life test results. In addition, conventional non-destruct testing such as ultrasonic scanning will not be useful in identifying lots containing voids that span even"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "content": "The results of the UVBS lot characterization indicate that this test, as we performed it, is not a useful predictor of long-term reliability. However, it may be a useful figure of merit by which to compare one manufacturer to another. More analysis of the data is needed to understand if the distribution of the breakdown voltages within a lot provides any clues to future life test performance. For example, UVBS testing on larger sample sizes may identify \"out-of-family\" parts (i.e., \"lower\" breakdown strength), which were not identifiable in the small sample size used in this evaluation."
+    },
+    {
+      "block_idx": 66,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "caption": "Table 8: Ultimate Voltage Breakdown Strength vs. Life Test Results",
+      "content": "<table><tr><td></td><td>Mfr</td><td>Lot #</td><td>Cap (uF)</td><td>Rated Voltage (V)</td><td>Size</td><td colspan=\"2\">Dielectric Breakdown Strength (V/mil)</td><td>Life Test Disposition</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>Mean</td><td>Std Deviation</td><td></td></tr><tr><td rowspan=\"15\">COTS</td><td rowspan=\"4\">A</td><td>1</td><td>0.0039</td><td>50</td><td>0402</td><td>2497</td><td>353</td><td>Borderline</td></tr><tr><td>2</td><td>0.1000</td><td>50</td><td>0805</td><td>2892</td><td>169</td><td>Pass</td></tr><tr><td>3</td><td>0.0220</td><td>16</td><td>0402</td><td>3567</td><td>276</td><td>Borderline</td></tr><tr><td>4</td><td>0.4700</td><td>16</td><td>0805</td><td>2007</td><td>90</td><td>Pass</td></tr><tr><td rowspan=\"3\">B</td><td>5</td><td>0.0056</td><td>16</td><td>0402</td><td>2146</td><td>300</td><td>Pass</td></tr><tr><td>6</td><td>0.0039</td><td>50</td><td>0402</td><td>2104</td><td>343</td><td>Borderline</td></tr><tr><td>7</td><td>0.1000</td><td>50</td><td>0805</td><td>1484</td><td>206</td><td>Fail</td></tr><tr><td rowspan=\"4\">C</td><td>8</td><td>0.0390</td><td>6.3</td><td>0402</td><td>2240</td><td>42</td><td>Pass</td></tr><tr><td>9</td><td>0.0047</td><td>50</td><td>0402</td><td>2624</td><td>310</td><td>Fail</td></tr><tr><td>10</td><td>1.0000</td><td>10</td><td>0805</td><td>1293</td><td>110</td><td>Fail</td></tr><tr><td>11</td><td>0.1200</td><td>50</td><td>0805</td><td>1378</td><td>136</td><td>Fail</td></tr><tr><td rowspan=\"4\">D</td><td>12</td><td>0.0100</td><td>6.3</td><td>0402</td><td>2316</td><td>296</td><td>Pass</td></tr><tr><td>13</td><td>0.0015</td><td>50</td><td>0402</td><td>1554</td><td>130</td><td>Pass</td></tr><tr><td>14</td><td>1.0000</td><td>6.3</td><td>0805</td><td>1924</td><td>167</td><td>Fail</td></tr><tr><td>15</td><td>0.1000</td><td>50</td><td>0805</td><td>2058</td><td>208</td><td>Pass</td></tr><tr><td rowspan=\"2\">MIL</td><td>E</td><td>16</td><td>0.0180</td><td>50</td><td>0805</td><td>1153</td><td>38</td><td>Pass</td></tr><tr><td>F</td><td>17</td><td>0.0180</td><td>50</td><td>0805</td><td>1241</td><td>137</td><td>Pass</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "content": "The results of the UVBS lot characterization indicate that this test, as we performed it, is not a useful predictor of long-term reliability. However, it may be a useful figure of merit by which to compare one manufacturer to another. More analysis of the data is needed to understand if the distribution of the breakdown voltages within a lot provides any clues to future life test performance. For example, UVBS testing on larger sample sizes may identify \"out-of-family\" parts (i.e., \"lower\" breakdown strength), which were not identifiable in the small sample size used in this evaluation."
+    },
+    {
+      "block_idx": 68,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Destructive Physical Analysis (DPA) Results",
+      "caption": "Table 8: Ultimate Voltage Breakdown Strength vs. Life Test Results",
+      "content": "<table><tr><td></td><td>Mfr</td><td>Lot #</td><td>Cap (uF)</td><td>Rated Voltage (V)</td><td>Size</td><td colspan=\"2\">Dielectric Breakdown Strength (V/mil)</td><td>Life Test Disposition</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>Mean</td><td>Std Deviation</td><td></td></tr><tr><td rowspan=\"15\">COTS</td><td rowspan=\"4\">A</td><td>1</td><td>0.0039</td><td>50</td><td>0402</td><td>2497</td><td>353</td><td>Borderline</td></tr><tr><td>2</td><td>0.1000</td><td>50</td><td>0805</td><td>2892</td><td>169</td><td>Pass</td></tr><tr><td>3</td><td>0.0220</td><td>16</td><td>0402</td><td>3567</td><td>276</td><td>Borderline</td></tr><tr><td>4</td><td>0.4700</td><td>16</td><td>0805</td><td>2007</td><td>90</td><td>Pass</td></tr><tr><td rowspan=\"3\">B</td><td>5</td><td>0.0056</td><td>16</td><td>0402</td><td>2146</td><td>300</td><td>Pass</td></tr><tr><td>6</td><td>0.0039</td><td>50</td><td>0402</td><td>2104</td><td>343</td><td>Borderline</td></tr><tr><td>7</td><td>0.1000</td><td>50</td><td>0805</td><td>1484</td><td>206</td><td>Fail</td></tr><tr><td rowspan=\"4\">C</td><td>8</td><td>0.0390</td><td>6.3</td><td>0402</td><td>2240</td><td>42</td><td>Pass</td></tr><tr><td>9</td><td>0.0047</td><td>50</td><td>0402</td><td>2624</td><td>310</td><td>Fail</td></tr><tr><td>10</td><td>1.0000</td><td>10</td><td>0805</td><td>1293</td><td>110</td><td>Fail</td></tr><tr><td>11</td><td>0.1200</td><td>50</td><td>0805</td><td>1378</td><td>136</td><td>Fail</td></tr><tr><td rowspan=\"4\">D</td><td>12</td><td>0.0100</td><td>6.3</td><td>0402</td><td>2316</td><td>296</td><td>Pass</td></tr><tr><td>13</td><td>0.0015</td><td>50</td><td>0402</td><td>1554</td><td>130</td><td>Pass</td></tr><tr><td>14</td><td>1.0000</td><td>6.3</td><td>0805</td><td>1924</td><td>167</td><td>Fail</td></tr><tr><td>15</td><td>0.1000</td><td>50</td><td>0805</td><td>2058</td><td>208</td><td>Pass</td></tr><tr><td rowspan=\"2\">MIL</td><td>E</td><td>16</td><td>0.0180</td><td>50</td><td>0805</td><td>1153</td><td>38</td><td>Pass</td></tr><tr><td>F</td><td>17</td><td>0.0180</td><td>50</td><td>0805</td><td>1241</td><td>137</td><td>Pass</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 69,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Conclusions",
+      "content": "Conclusions"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Conclusions",
+      "content": "For the multilayer ceramic chip capacitors (MLCCs) tested, this evaluation supports the following conclusions based upon the needs and expectations of high reliability military and aerospace applications:"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Conclusions",
+      "content": "1. Long-term performance of the MIL-ER MLCCs was excellent."
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Conclusions",
+      "content": "2. Long-term performance of the COTS MLCCs was variable. Eight (8) of 15 lots had unsatisfactory 2000-hour life test results despite having been screened via 100-hours of voltage conditioning prior to life test. Of these 8 lots, five (5) experienced one (1) or more catastrophic short circuit failures out of 90 parts tested at time intervals ranging from 100 to 2000 hours of test."
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Conclusions",
+      "content": "3. Destructive Physical Analysis (DPA) was found to be a useful indicator of very poor quality lots. It's quick turnaround and relative low-cost makes it an attractive test to eliminate substandard lots from further consideration prior to conducting expensive screening/qualification."
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Conclusions",
+      "content": "4. Highly Accelerated Life Test (HALT) was found to be a useful lot characterization tool to identify substandard MLCC lots prior to screening and qualification testing. More experimentation is needed to refine test conditions and develop quantitative lot accept/reject criteria."
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Conclusions",
+      "content": "5. Traditional MIL-type Voltage Conditioning (twice rated voltage, 125°C for 100 hours) was NOT an effective screen for the COTS MLCCs. Eight (8) of 15 lots subjected to this screen had unsatisfactory 2000-hour life test results."
+    },
+    {
+      "block_idx": 76,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Recommendations",
+      "content": "Recommendations"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Recommendations",
+      "content": "For high reliability military and aerospace applications that are considering the use of COTS MLCCs, the authors recommend the lot acceptance test flow of Figure 6. If MIL-ER MLCCs (e.g., MIL-PRF-55681 or MIL-PRF-123) are procured, the results of this test evaluation program support the recommendation to procure, then \"use as-is\", except in extremely critical applications where unique screening and/or qualification testing may be warranted. If COTS MLCCs are being considered, then following Steps 1 and 2 of the flow is encouraged. To maximize cost and time-saving benefits, the lot characterization tests of Step 1 should be completed prior to committing any resources to Step 2. In Step 1, lot characterization testing via both DPA and HALT is recommended in order to eliminate substandard lots from further consideration. Only lots that successfully pass both DPA and HALT should be processed via Step 2 screening and qualification. In Step 2, all parts should be $100\\%$ screened via voltage conditioning with a mandatory sample submitted to long-term life test. Lots failing life test should be rejected regardless of the results of voltage conditioning. For lots that pass life test, the parts surviving the voltage conditioning screen may be considered for use. In Step 2, other qualification tests may be warranted in addition to life test. Analysis of results from tests such as thermal shock, resistance to solder heat, moisture resistance and low voltage 85/85 could not be completed in time for incorporation in this report."
+    },
+    {
+      "block_idx": 78,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Recommendations",
+      "caption": "Figure 6. Recommended Lot Acceptance Test Flow for MLCCs Intended for Hi-Rel Applications",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_004__p00/images/15f64e68f2b7425846737292d0a37020fe04b37d74a68cc2bf0a7ba430b3456f.jpg",
+      "content": "Figure 6. Recommended Lot Acceptance Test Flow for MLCCs Intended for Hi-Rel Applications",
+      "vlm_transcription": "1) Figure type & purpose: Flowchart for a recommended lot acceptance test procedure for multilayer ceramic chip capacitors (MLCCs) intended for high-reliability (Hi-Rel) applications. It outlines a two-step process to characterize and screen/qualify a production lot.\n\n2) Axes & units: Not applicable (flowchart, not a graph).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- Decision point: \"MIL Caps?\" (Yes/No).\n- If \"YES\": Use \"As-Is\" M55681 or M123 types.\n- Step 1: Characterize Lot\n  - DPA (Destructive Physical Analysis) → Pass? (Yes/No).\n  - If DPA Passes: HALT (Highly Accelerated Life Test) → Pass? (Yes/No).\n  - If HALT Passes: Proceed to Step 2.\n  - If DPA or HALT fails: \"DO NOT USE\".\n- Step 2: Screen / Qualify Lot\n  - Screen (100%): Voltage, Conditioning.\n  - Qual (Sample): Life Test, Other???.\n  - Combined: Screen & Qual → Pass? (Yes/No).\n  - If Pass: \"USE Screened Parts\".\n  - If Fail: \"DO NOT USE\".\n\n4) Parameter coupling or stress constraints shown:\n- The flowchart shows a sequential dependency: a lot must pass DPA and HALT in Step 1 before it can proceed to Step 2.\n- Step 2 requires both 100% screening (voltage, conditioning) and sample qualification (life test, other unspecified tests) to be passed.\n- The \"Other???\" in Qual (Sample) indicates that additional tests beyond life test are required but not specified.\n- The \"USE Screened Parts\" outcome is contingent on passing both screening and qualification."
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Recommendations",
+      "content": "The authors suggest that further experimentation be conducted to assess the following:"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Recommendations",
+      "content": "1. Alternate conditions for voltage conditioning (e.g., higher or lower voltages and/or different durations) to determine a more effective screening test for COTS MLCCs"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Recommendations",
+      "content": "2. Refinement of test conditions and accept/reject conditions for HALT"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Recommendations",
+      "content": "3. Derating principles applicable to COTS vs. MILER MLCCs"
+    },
+    {
+      "block_idx": 83,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Future Work",
+      "content": "Future Work"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Future Work",
+      "content": "Analysis of the test results from this evaluation is continuing. In future technical reports, the authors plan to:"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Future Work",
+      "content": "1. Perform failure analysis (FA) on various parts evaluated during this investigation. In particular, FA on Lot C-9 will be performed to identify potential reasons for poor life test performance of this lot despite having one of the highest voltage breakdown strength characteristics of the lots examined."
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Future Work",
+      "content": "2. Review the performance of COTS Base Metal Electrode (BME) vs. COTS Precious Metal Electrode (PME) MLCCs"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Future Work",
+      "content": "3. More closely analyze the design/construction attributes of COTS MLCCs vs. long term performance"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Future Work",
+      "content": "4. Analyze other qualification and characterization tests such as thermal shock, resistance to solder heat, moisture resistance, low voltage 85/85, terminal strength and acoustic microscopy"
+    },
+    {
+      "block_idx": 89,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Acknowledgments",
+      "content": "Acknowledgments"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > Acknowledgments",
+      "content": "This work was performed under contract to the NASA EEE Parts Assurance Group (NEPAG). All testing services were expertly provided by NAVSEA Crane. We acknowledge Mike Rader (NAVSEA-Crane), Jocelyn Siplon (The Aerospace Corporation) and Ron Herin (Jet Propulsion Laboratory) for their technical contributions throughout the course of this evaluation. We also express our gratitude to the capacitor manufacturers for their cooperation and guidance."
+    },
+    {
+      "block_idx": 91,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > References",
+      "content": "References"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > References",
+      "content": "1) \"Commercialization of 01005 Size Chip Monolithic Ceramic Capacitors\", Murata Press Release NR0392E, October 2, 2003, http://www.murata.com/ninfo/nr0392e.html"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > References",
+      "content": "2) H. Park, D. McBrayer, \"Base Metal Electrode Multialyer Ceramic Capacitors\", Kemet TechTopics, Vol. 7, No. 4, November 1997"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > References",
+      "content": "3) M. Sampson, \"Cost/Benefit of Using COTS EEE Parts in Space\", 2003 Commercialization of Military and Space Electronics (CMSE) Conference"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > References",
+      "content": "4) Private Communications, J. Siplon, The Aerospace Corporation, January 2004"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "COTS Ceramic Chip Capacitors: An Evaluation of the Parts and Assurance Methodologies > References",
+      "content": ":"
+    }
+  ]
+}

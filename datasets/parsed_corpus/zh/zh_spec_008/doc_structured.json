@@ -1,0 +1,1607 @@
+{
+  "doc_id": "zh_spec_008",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "CAK-8-1-35V-10μF-M+中国振华(集团)新云电子元器件有限责任公司(国营第四三二六厂)+详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/CAK-8-1-35V-10μF-M+中国振华(集团)新云电子元器件有限责任公司(国营第四三二六厂)+详细规范.pdf",
+  "total_pages": 17,
+  "num_parts": 1,
+  "size_bytes": 7038917,
+  "sha256": "a37eb27ca7a42298873015c89230b1457053e688b0b6a245382ab8a36c54a1cb",
+  "num_blocks": 194,
+  "num_vlm_transcribed": 1,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "国营第四三六厂企业军用标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "Q. MM20058—96"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "标准机构\n确认号\n1.11 20001.16"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "CAK—8型有可靠性指标的"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "受控"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "气密封固体电解质钽电容器"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "详细规范"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "校验份"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "1997—01—18. 发布"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "1997—01—15 实施"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "国营第四三二六厂"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "发放单位 技术部\n发放编号 1997-1-07"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "批准"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "国营第四三二六厂企业军用标准"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "Q MM20058--96"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "拟制: 邓爱民"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "审核：李蓉"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "会签：谢蕴芳"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "标准化检查: 趙桂"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三六厂企业军用标准",
+      "content": "批准：冷时铭"
+    },
+    {
+      "block_idx": 20,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范",
+      "content": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范"
+    },
+    {
+      "block_idx": 21,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 22,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 1.1 主题内容",
+      "content": "1.1 主题内容"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 1.1 主题内容",
+      "content": "本规范规定了 CAK-8 型有可靠性指标的气密封固体电解质钽电容器的结构、外形尺寸、额定值、以及对 GJB63A-91《有可靠性指标的固体电解质钽电容器 总规范》的补充和特殊规定。"
+    },
+    {
+      "block_idx": 24,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 1.2 适用范围",
+      "content": "1.2 适用范围"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 1.2 适用范围",
+      "content": "本规范适用于带绝缘外套的金属外壳、气密封、烧结阳极、极性的 CAK-8 型有可靠性指标的固体电解质钽电容器。本详细规范所包括的电容器除应符合本详细规范外，并应符合 GJB63A-91《有可靠性指标的固体电解质钽电容器 总规范》的规定，当本规范与总规范有抵触时，以本规范为准。"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 1.2 适用范围",
+      "content": "本规范应与 GJB63A-91《有可靠性指标的固体电解质钽电容器 总规范》一起使用。"
+    },
+    {
+      "block_idx": 27,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 2 引用文件",
+      "content": "GJB63A-91 《有可靠性指标的固体电解质钽电容器 总规范》"
+    },
+    {
+      "block_idx": 29,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 30,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "3.1 设计和结构"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "电容器的设计、结构、外形尺寸、最大重量应符合图 1 和表 1 的规定。"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "3.2 电容器的额定值、性能参数见表 2、表 3 和表 4。"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "0362"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "国营第四三二六厂"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "1997-01-10 发布"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "1997-01-15 实施"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "1"
+    },
+    {
+      "block_idx": 38,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "caption": "图 1",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_008__p00/images/a1e9922acf4f563d8a38c21c70e5dd281528818e68a766cfd4e2beb1445ff55e.jpg",
+      "content": "图 1",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸公差图，展示CAK-8型钽电容器的机械结构尺寸及其公差要求。\n\n2) 坐标轴名称与单位：无坐标轴，为二维线性尺寸图，单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- S ± 0.5：电容器总长度，公差±0.5 mm。\n- d ± 0.1：引线直径，公差±0.1 mm。\n- 20 ± 5：引线伸出长度，公差±5 mm。\n- 25 ± 5：引线根部到绝缘套管端部的长度，公差±5 mm。\n- D ± 0.5：绝缘套管内径，公差±0.5 mm。\n- L ± 0.8：绝缘套管长度，公差±0.8 mm。\n- ≤ 4：引线与绝缘套管连接处的圆角半径，最大为4 mm。\n\n4) 体现的参数耦合或应力限制关系：\n- 引线直径（d）与绝缘套管内径（D）存在匹配关系，确保引线能顺利插入并固定。\n- 引线伸出长度（20 ± 5）和引线根部到绝缘套管端部的长度（25 ± 5）共同决定了引线的总长度和安装位置，影响电气连接的可靠性。\n- 绝缘套管长度（L ± 0.8）和内径（D ± 0.5）的公差控制，确保绝缘套管的机械强度和电气绝缘性能。\n- 引线与绝缘套管连接处的圆角半径（≤ 4）限制了应力集中，提高机械强度和可靠性。"
+    },
+    {
+      "block_idx": 39,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "caption": "表 1 电容器的外形尺寸和最大重量",
+      "content": "<table><tr><td rowspan=\"3\">外壳号</td><td colspan=\"5\">尺寸 mm</td><td rowspan=\"3\">最大重量(g)</td></tr><tr><td>无绝缘外套</td><td>有绝缘外套</td><td rowspan=\"2\">L±0.8</td><td rowspan=\"2\">D±0.1</td><td rowspan=\"2\">S±0.5</td></tr><tr><td>D</td><td> $Dmax^{1)}$ </td></tr><tr><td>1</td><td>5</td><td>5.25</td><td>8</td><td>0.6</td><td>1.31.8</td><td>2.5</td></tr><tr><td>2</td><td>6</td><td>6.25</td><td>10</td><td>0.6</td><td>1.82.3</td><td>3.5</td></tr><tr><td>3</td><td>8</td><td>8.25</td><td>12</td><td>0.8</td><td>2.03.3</td><td>6</td></tr><tr><td>4</td><td>8</td><td>8.25</td><td>14</td><td>0.8</td><td>2.53.3</td><td>10</td></tr></table>",
+      "footnote": "注：1)采用非热塑性绝缘外套时, 外套的两端均应超出电容器本体 $0.4 \\sim 1.6 \\mathrm{~mm}$ 。",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "a. 1. 2331. 耿名英 2009.12"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "Q/MM20058-96"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "2"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "0362"
+    },
+    {
+      "block_idx": 44,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "caption": "表 2 电容器的额定电压、类别电压及标称电容量",
+      "content": "<table><tr><td>额定电压V</td><td>6.3</td><td>10</td><td>16</td><td>25</td><td>35(32)</td><td>40</td><td>50</td></tr><tr><td>降额电压V</td><td>4</td><td>6.3</td><td>10</td><td>16</td><td>20</td><td>25</td><td>30</td></tr><tr><td>外壳号</td><td colspan=\"7\">标称电容量μF</td></tr><tr><td rowspan=\"5\">1</td><td>15</td><td>6.8</td><td>4.7</td><td>3.3</td><td>2.2</td><td>1.5</td><td>1.0</td></tr><tr><td>22</td><td>10</td><td>6.8</td><td>4.7</td><td>3.3</td><td>2.2</td><td>1.5</td></tr><tr><td>33</td><td>15</td><td>10</td><td>6.8</td><td>4.7</td><td>3.3</td><td>2.2</td></tr><tr><td></td><td>22</td><td>15</td><td>10</td><td>6.8</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>10</td><td></td><td></td></tr><tr><td rowspan=\"3\">2</td><td>47</td><td>33</td><td></td><td></td><td></td><td>4.7</td><td>3.3</td></tr><tr><td>68</td><td>47</td><td>22</td><td>15</td><td>15</td><td>6.8</td><td>4.7</td></tr><tr><td>100</td><td>68</td><td>33</td><td>22</td><td></td><td></td><td></td></tr><tr><td rowspan=\"3\">3</td><td>150</td><td>100</td><td>47</td><td>33</td><td>22</td><td>10</td><td>6.8</td></tr><tr><td></td><td></td><td>68</td><td>47</td><td>33</td><td>15</td><td>10</td></tr><tr><td>220</td><td>150</td><td>100</td><td>68</td><td>47</td><td></td><td></td></tr><tr><td rowspan=\"2\">4</td><td>330</td><td>220</td><td>150</td><td>100</td><td></td><td>22</td><td>15</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td>33</td><td>22</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 45,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "caption": "表 3 电容器的主要性能",
+      "content": "<table><tr><td rowspan=\"3\">标称电容量μF</td><td colspan=\"10\">最大值</td></tr><tr><td colspan=\"3\">电容量变化%</td><td colspan=\"4\">损耗角正切%</td><td colspan=\"3\">漏电流μA</td></tr><tr><td>-55°C</td><td>85°C</td><td>125°C</td><td>-55°C</td><td>25°C</td><td>85°C</td><td>125°C</td><td>25°C</td><td>85°C</td><td>125°C</td></tr><tr><td>≤1</td><td rowspan=\"3\">-8</td><td rowspan=\"3\">+8</td><td rowspan=\"3\">+12</td><td>6</td><td>4</td><td>6</td><td>6</td><td rowspan=\"3\"> $I_{o} \\leqslant 0.01$  $C_{R}U_{R}$ 或0.5(取大者)</td><td rowspan=\"3\">≤10I0</td><td rowspan=\"3\">≤12.5I0</td></tr><tr><td>1.5~68</td><td>8</td><td>6</td><td>8</td><td>8</td></tr><tr><td>100~330</td><td>10</td><td>8</td><td>10</td><td>10</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "Q/MM20058-96"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "3"
+    },
+    {
+      "block_idx": 48,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "caption": "表 4 额定电压、标称容量与 $100 \\mathrm{K} \\mathrm{~Hz}$ 下阻抗",
+      "content": "<table><tr><td>额定电压 V</td><td>6.3</td><td>10</td><td>16</td><td>25</td><td>32(35)</td><td>40</td><td>50</td></tr><tr><td>标称电容量 μF</td><td colspan=\"7\">阻抗Ω</td></tr><tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td>8</td></tr><tr><td>1.5</td><td></td><td></td><td></td><td></td><td></td><td></td><td>8</td></tr><tr><td>2.2</td><td></td><td></td><td></td><td></td><td>5</td><td>5</td><td>5</td></tr><tr><td>3.3</td><td></td><td></td><td></td><td>4</td><td>4</td><td>3.5</td><td>3</td></tr><tr><td>4.7</td><td></td><td></td><td>3.5</td><td>3.5</td><td>2.5</td><td>2.2</td><td>2</td></tr><tr><td>6.8</td><td></td><td>3</td><td>3</td><td>2.5</td><td>2</td><td>1.9</td><td>1.8</td></tr><tr><td>10</td><td></td><td>2</td><td>1.5</td><td>1.3</td><td>1</td><td>1</td><td>1</td></tr><tr><td>15</td><td>2</td><td>1.8</td><td>1.3</td><td>1</td><td>0.95</td><td>0.95</td><td>0.9</td></tr><tr><td>22</td><td>1.5</td><td>1</td><td>1</td><td>0.85</td><td>0.8</td><td>0.8</td><td>0.75</td></tr><tr><td>33</td><td>0.9</td><td>0.9</td><td>0.8</td><td>0.6</td><td>0.55</td><td>0.55</td><td></td></tr><tr><td>47</td><td>0.7</td><td>0.7</td><td>0.65</td><td>0.55</td><td>0.50</td><td></td><td></td></tr><tr><td>68</td><td>0.6</td><td>0.6</td><td>0.55</td><td>0.50</td><td></td><td></td><td></td></tr><tr><td>100</td><td>0.55</td><td>0.55</td><td>0.50</td><td>0.45</td><td></td><td></td><td></td></tr><tr><td>150</td><td>0.50</td><td>0.50</td><td>0.45</td><td></td><td></td><td></td><td></td></tr><tr><td>220</td><td>0.45</td><td>0.45</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>330</td><td>0.45</td><td></td><td></td><td>-</td><td></td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "0362"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "Q/MM20058-96"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.1 设计和结构",
+      "content": "4"
+    },
+    {
+      "block_idx": 52,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.3 使用环境温度范围",
+      "content": "3.3 使用环境温度范围"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.3 使用环境温度范围",
+      "content": "最高环境温度 $125^{\\circ}C$ ，额定温度 $85^{\\circ}C$ ，最低环境温度 $-55^{\\circ}C$ 。"
+    },
+    {
+      "block_idx": 54,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.4 降额电压",
+      "content": "3.4 降额电压"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.4 降额电压",
+      "content": "电容器在高环境温度下施加的降额电压按下表规定。"
+    },
+    {
+      "block_idx": 56,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.4 降额电压",
+      "caption": "[Continued Table] 表 4 额定电压、标称容量与 $100 \\mathrm{K} \\mathrm{~Hz}$ 下阻抗",
+      "content": "<table><tr><td>额定电压 V</td><td>6.3</td><td>10</td><td>16</td><td>25</td><td>32(35)</td><td>40</td><td>50</td></tr><tr><td>额定电压 V</td><td>6.3</td><td>10</td><td>16</td><td>25</td><td>32(35)</td><td>40</td><td>50</td></tr><tr><td>降额电压 V</td><td>4</td><td>6.3</td><td>10</td><td>16</td><td>20</td><td>25</td><td>30</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 57,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.5 漏电流",
+      "content": "3.5 漏电流"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.5 漏电流",
+      "content": "电容器在正常大气条件下（25℃）的漏电流应不超过表3规定值。"
+    },
+    {
+      "block_idx": 59,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.6 标称电容量允许偏差",
+      "content": "3.6 标称电容量允许偏差"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.6 标称电容量允许偏差",
+      "content": "电容器的实际电容量与标称电容量之间的允许偏差为±10%或±20%。"
+    },
+    {
+      "block_idx": 61,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.7 损耗角正切",
+      "content": "3.7 损耗角正切"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.7 损耗角正切",
+      "content": "电容器在正常大气条件下(25℃)的损耗角正切应不超过表3的规定值。"
+    },
+    {
+      "block_idx": 63,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.8 阻抗",
+      "content": "3.8 阻抗"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.8 阻抗",
+      "content": "电容器在正常大气条件下(25℃)100KHz的阻抗应不超过表4的规定值。"
+    },
+    {
+      "block_idx": 65,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.9 耐湿",
+      "content": "3.9 耐湿"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.9 耐湿",
+      "content": "漏电流：应不超过表 3 中（25℃）规定值；"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.9 耐湿",
+      "content": "电容量：变化量应不超过试验前测量值的±5%；"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.9 耐湿",
+      "content": "损耗角正切：应不超过表 3（25℃）规定值。"
+    },
+    {
+      "block_idx": 69,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "3.10 高低温稳定性"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "第1步（25℃）:"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "漏电流: 应不超过表 3 的规定值;"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "电容量：在标称电容量及其允许偏差范围内；"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "损耗角正切：应不超过表 3 规定值。"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "第2步（-55℃）:"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "电容量: 变化量应不超过表 3 的规定值(与第 1 步测量相比较);"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "损耗角正切：应不超过表 3 规定值。"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "第3步（25℃）："
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "漏电流：应不超过表 3 的规定值；"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "Q/MM20058-96"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "2362"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "5"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "电容量：变化量应不超过第1步测量值的±5%；"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "损耗角正切：应不超过表 3 的规定值。"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "第4步（85℃）:"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "漏电流：应不超过表 3 的规定值；"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "电容量: 变化量应不超过表 3 的规定值 (与第 1 步测量值相比);"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "损耗角正切：应不超过表 3 的规定值。"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "第 5 步（125℃）（施加的降额电压见 3.4 条）："
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "漏电流: 应不超过表 3 的规定值;"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "电容量: 变化量应不超过表 3 的规定值(与第 1 步测量值相比);"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "损耗角正切：应不超过表 3 的规定值。"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "第6步（25℃）："
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "漏电流: 应不超过表 3 的规定值;"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "电容量：变化量应不超过第1步测量值的±5%；"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.10 高低温稳定性",
+      "content": "损耗角正切：应不超过表 3（25℃）规定值。"
+    },
+    {
+      "block_idx": 96,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.11 浪涌电压",
+      "content": "3.11 浪涌电压"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.11 浪涌电压",
+      "content": "电容器上施加的浪涌电压按下表规定。"
+    },
+    {
+      "block_idx": 98,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.11 浪涌电压",
+      "caption": "[Continued Table] [Continued Table] 表 4 额定电压、标称容量与 $100 \\mathrm{K} \\mathrm{~Hz}$ 下阻抗",
+      "content": "<table><tr><td>额定电压 V</td><td>6.3</td><td>10</td><td>16</td><td>25</td><td>32(35)</td><td>40</td><td>50</td></tr><tr><td>额定电压 V</td><td>6.3</td><td>10</td><td>16</td><td>25</td><td>32(35)</td><td>40</td><td>50</td></tr><tr><td>浪涌电压 V</td><td>8</td><td>13</td><td>20</td><td>32</td><td>46</td><td>50</td><td>65</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.11 浪涌电压",
+      "content": "漏电流: 应不超过表 3 的规定值;"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.11 浪涌电压",
+      "content": "电容量：变化量应不超过试验前测量值的±5%；"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.11 浪涌电压",
+      "content": "损耗角正切：应不超过表 3 的规定值。"
+    },
+    {
+      "block_idx": 102,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.12 耐焊接热",
+      "content": "3.12 耐焊接热"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.12 耐焊接热",
+      "content": "漏电流：应不超过表 3 的规定值；"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.12 耐焊接热",
+      "content": "电容量: 变化量应不超过试验前测量值的±5%;"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.12 耐焊接热",
+      "content": "损耗角正切：应不超过表 3 的规定值；"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.12 耐焊接热",
+      "content": "外观检查：应无外部损伤现象。"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.12 耐焊接热",
+      "content": "0362"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.12 耐焊接热",
+      "content": "Q/MM20058-96"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.12 耐焊接热",
+      "content": "6"
+    },
+    {
+      "block_idx": 110,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.13 寿命",
+      "content": "3.13 寿命"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.13 寿命",
+      "content": "时间：240h、1000h 和 2000h"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.13 寿命",
+      "content": "在 ${25}^{ \\circ  }\\mathrm{C}$ 下："
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.13 寿命",
+      "content": "漏电流：应不超过表 3 规定值的 2.5 倍；"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.13 寿命",
+      "content": "电容量：变化量应不超过试验前测量值的±8%；"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.13 寿命",
+      "content": "损耗角正切：应不超过表 3 的规定值。"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.13 寿命",
+      "content": "在 ${85}^{ \\circ  }\\mathrm{C}$ 下："
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.13 寿命",
+      "content": "漏电流：应不超过表 3 规定值的 2 倍。"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.13 寿命",
+      "content": "在 $125^{\\circ} \\mathrm{C}$ 下:"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.13 寿命",
+      "content": "漏电流：应不超过表 3 规定值的 2.5 倍。"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.13 寿命",
+      "content": "2362"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.13 寿命",
+      "content": "Q/MM20058-96"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "国营第四三二六厂企业军用标准 CAK-8 型有可靠性指标的 Q/MM20058-96 气密封固体电解质钽电容器详细规范 > 3.13 寿命",
+      "content": "7"
+    },
+    {
+      "block_idx": 123,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器",
+      "content": "CAK-8型有可靠性指标的气密封固体电解质钽电容器"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器",
+      "content": "详细规范编制说明"
+    },
+    {
+      "block_idx": 125,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 1、任务来源，产品用途和参照标准",
+      "content": "1、任务来源，产品用途和参照标准"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 1、任务来源，产品用途和参照标准",
+      "content": "CAK-8型有可靠性指标的气密封固体电解质钽电容器详细规范企业军用标准是根据XXX工程、06-508部及06-35所XXX系统和06-704所XXX系统的特殊要求而制定的，由于目前市场需要，在原来CAK-8型产品（合同要求）的基础上扩大品种规格而制定的本标准。"
+    },
+    {
+      "block_idx": 127,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 2、引用标准和标准格式",
+      "content": "2、引用标准和标准格式"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 2、引用标准和标准格式",
+      "content": "该标准是引用执行 GJB63A-91《有可靠性指标的固体电解质钽电容器 总规范》。详细规范的格式是按军标委规定的企业军标编制要求拟制的。"
+    },
+    {
+      "block_idx": 129,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3、详细规范主要参数的确定",
+      "content": "3、详细规范主要参数的确定"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3、详细规范主要参数的确定",
+      "content": "3.1、详细规范中产品规格，电容量允许偏差，漏电流和产品外形尺寸按 XXX 工程要求以及用户要求而定。"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.2、产品使用环境温度",
+      "content": "3.2、产品使用环境温度"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.2、产品使用环境温度",
+      "content": "产品的使用环境温度范围： $-55^{\\circ}C \\sim 125^{\\circ}C$ ;"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.2、产品使用环境温度",
+      "content": "额定温度为 $85^{\\circ} \\mathrm{C}$ ;"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.2、产品使用环境温度",
+      "content": "3.3、产品其余性能均符合 GJB63A-91《有可靠性指标的固体电解质钽电容器 总规范》中的有关要求。"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.2、产品使用环境温度",
+      "content": "目前尚未找到有关小体积又有频率特性要求的产品标准, 所以只能用我国 CAK 型来比较, 详见性能对比表。"
+    },
+    {
+      "block_idx": 136,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.4、产品寿命试验后电参数指标确定的依据",
+      "content": "3.4、产品寿命试验后电参数指标确定的依据"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.4、产品寿命试验后电参数指标确定的依据",
+      "content": "由于该产品的体积小，而且电容量要求精度高，因此设计试制难度较大，所以经寿命试验后漏电流指标适当放宽。详见主要性能对照表。"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.4、产品寿命试验后电参数指标确定的依据",
+      "content": "2362"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.4、产品寿命试验后电参数指标确定的依据",
+      "content": "1"
+    },
+    {
+      "block_idx": 140,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.4、产品寿命试验后电参数指标确定的依据",
+      "caption": "CAK-8型和CAK型对照表",
+      "content": "<table><tr><td colspan=\"3\">性能项目</td><td>CAK-8型</td><td>CAK型</td><td>比较结果</td></tr><tr><td colspan=\"3\">使用环境温度范围</td><td>-55~125°C</td><td>-55~125°C</td><td>相同</td></tr><tr><td colspan=\"3\">额定电压范围</td><td>6.3V~50V</td><td>6.3V~63V</td><td>CAK-8略小</td></tr><tr><td colspan=\"3\">标称电容量范围</td><td>1~330μF</td><td>0.1~470μF</td><td>CAK-8略小</td></tr><tr><td rowspan=\"3\">常温电参数</td><td colspan=\"2\">漏电流Io</td><td>Io≤0.01CRUR或0.5μA(取大者)</td><td>Io≤0.01CRUR或0.5μA(取大者)</td><td>相同</td></tr><tr><td colspan=\"2\">损耗角正切</td><td>C≤1μFtgδo≤4%C=1.5~68μFtgδo≤6%C=100~330μFtgδo≤8%</td><td>C≤1μFtgδo≤2%C=1.5~4.7μFtgδ≤3%C=6.8~68μFtgδ≤5%C=100~330μFtgδ≤6%C=470μFtgδ≤8%</td><td>CAK略小</td></tr><tr><td colspan=\"2\">阻抗100KHz</td><td>有频率性要求</td><td>无</td><td>CAK-8略高</td></tr><tr><td rowspan=\"4\">温度冲击</td><td colspan=\"2\">次数</td><td>5</td><td>5</td><td>相同</td></tr><tr><td colspan=\"2\">I</td><td>I≤Io</td><td>I≤Io</td><td>相同</td></tr><tr><td colspan=\"2\">△C/C</td><td>±5%</td><td>±5%</td><td>相同</td></tr><tr><td colspan=\"2\">tgδ</td><td>≤tgδ</td><td>≤tgδ</td><td>相同</td></tr><tr><td rowspan=\"3\">温稳</td><td colspan=\"2\">I</td><td>I≤Io</td><td>I≤Io</td><td>相同</td></tr><tr><td colspan=\"2\">△C/C</td><td>±5%</td><td>±5%</td><td>相同</td></tr><tr><td colspan=\"2\">tgδ</td><td>≤tgδo</td><td>≤tgδo</td><td>相同</td></tr><tr><td rowspan=\"8\">高、低温稳定性</td><td rowspan=\"2\">在-55°C下</td><td>△C/Co</td><td>±8%</td><td>±8%</td><td>相同</td></tr><tr><td>tgδ</td><td>1.5~68μF≤8%100~330μF≤10%</td><td>1.5~4.7μF≤4%6.8~68μF≤6%100~330μF≤8%</td><td>略大</td></tr><tr><td rowspan=\"3\">在85°C下</td><td>I</td><td>I≤10Io</td><td>I≤10Io</td><td>相同</td></tr><tr><td>△C/Co</td><td>±8%</td><td>±8%</td><td>相同</td></tr><tr><td>tgδ</td><td>1.5~68μF≤8%100~330μF≤8%</td><td>1.5~4.7μF≤4%6.8~68μF≤6%100~330μF≤8%</td><td>略大</td></tr><tr><td rowspan=\"3\">在125°C下</td><td>I</td><td>I≤12.5Io</td><td>I≤12.5Io</td><td>相同</td></tr><tr><td>△C/Co</td><td>≤12%</td><td>≤12%</td><td>相同</td></tr><tr><td>tgδ</td><td>1.5~68μF≤8%100~330μF≤8%</td><td>1.5~4.7μF≤4%6.8~68μF≤6%100~330μF≤8%</td><td>略大</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.4、产品寿命试验后电参数指标确定的依据",
+      "content": "2"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.4、产品寿命试验后电参数指标确定的依据",
+      "content": "0362"
+    },
+    {
+      "block_idx": 143,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.4、产品寿命试验后电参数指标确定的依据",
+      "caption": "CAK-8型和CAK型对照表",
+      "content": "<table><tr><td colspan=\"3\">性能项目</td><td>CAK-8型</td><td>CAK型</td><td>比较结果</td></tr><tr><td rowspan=\"12\">低温稳定性</td><td rowspan=\"3\">在85°C</td><td>I</td><td>≤10Io</td><td>≤10Io</td><td>相同</td></tr><tr><td>△C/C</td><td>±8%</td><td>±8%</td><td>相同</td></tr><tr><td>tgδ</td><td>1.5~68μF ≤8%100~330μF ≤8%</td><td>1.5~4.7μF ≤4%6.8~68μF ≤6%100~330μF ≤8%</td><td>略大</td></tr><tr><td rowspan=\"3\">在125°C</td><td>I</td><td>I≤12.5Io</td><td>I≤12.5Io</td><td>相同</td></tr><tr><td>△C/C</td><td>≤12%</td><td>≤12%</td><td>相同</td></tr><tr><td>tgδ</td><td>1.5~68μF ≤8%100~330μF ≤8%</td><td>1.5~4.7μF ≤4%6.8~68μF ≤6%100~330μF ≤8%</td><td>因体积太小比CAK型大</td></tr><tr><td rowspan=\"4\">在25°C下</td><td>I</td><td>≤2.5Io</td><td>≤2Io</td><td>因体积太小比CAK型大</td></tr><tr><td>△C/C</td><td>±8%</td><td>±5%</td><td>相同</td></tr><tr><td>△C/C</td><td>≤±12%</td><td>≤±10%</td><td>相同</td></tr><tr><td>tgδ</td><td>1.5~68μF ≤6%</td><td>1.5~4.7μF ≤4%6.8~68μF ≤6%100~330μF ≤8%</td><td>6.8μF~330μF与CAK型相同</td></tr><tr><td>85°C</td><td>I</td><td>≤20Io</td><td>≤20Io</td><td>相同</td></tr><tr><td>125°C</td><td>I</td><td>≤25Io</td><td>≤25Io</td><td>相同</td></tr><tr><td rowspan=\"2\">冲击</td><td colspan=\"2\">条件</td><td>980/S(mg)</td><td>980/S(mg)</td><td>相同</td></tr><tr><td colspan=\"2\">要求</td><td>无瞬时短路和机械损伤</td><td>无瞬时短路和机械损伤</td><td>相同</td></tr><tr><td rowspan=\"2\">振动</td><td colspan=\"2\">条件</td><td>196/S(mg)</td><td>196/S(mg)</td><td>相同</td></tr><tr><td colspan=\"2\">要求</td><td>无瞬时短路和机械损伤</td><td>无瞬时短路和机械损伤</td><td>相同</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.4、产品寿命试验后电参数指标确定的依据",
+      "content": "0362"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 3.4、产品寿命试验后电参数指标确定的依据",
+      "content": "3"
+    },
+    {
+      "block_idx": 146,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 附录:",
+      "content": "附录:"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 附录:",
+      "content": "由于该标准引用的总规范换版，在使用该标准时，相应条款内容应按总规范新版要求进行试验。"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 附录:",
+      "content": "0362"
+    },
+    {
+      "block_idx": 149,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 关于 CAK70 型、CAK-1 型、CAK-8 型",
+      "content": "关于 CAK70 型、CAK-1 型、CAK-8 型"
+    },
+    {
+      "block_idx": 150,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 贯标标准补充加严规定的通知",
+      "content": "贯标标准补充加严规定的通知"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 贯标标准补充加严规定的通知",
+      "content": "七车间生产的 CAK70 型、CAK-1 型、CAK-8 型钽电容器，除执行以下补充规定外，其余要求："
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 贯标标准补充加严规定的通知",
+      "content": "CAK70 型按 GJB63B-2001 总规范和 Q/MM20072-1999 CAK70 型详细规范、CAK-1 型按 GJB63B-2001 总规范 和 Q/MM1001-92 详细规范、CAK-8 型按 GJB63B-2001 总规范和 Q/MM20058-96 详细规范规定进行质量一致性检验，合格后即可交库。"
+    },
+    {
+      "block_idx": 153,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 补充规定:",
+      "content": "补充规定:"
+    },
+    {
+      "block_idx": 154,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 一、CAK70型",
+      "content": "一、CAK70型"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 一、CAK70型",
+      "content": "1. 由于引用总规范的换版，在使用本规范生产、试验电容器时相应内容按照新版总规范进行。"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 一、CAK70型",
+      "content": "2. 在生产、试验过程中标准第 3 页 3.5 条损耗角正切参数执行以下内容:"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 一、CAK70型",
+      "content": "当 $C \\leqslant 0.47 \\mu F$ 时， $tg \\delta \\leqslant 2\\%$ ;"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 一、CAK70型",
+      "content": "$C=0.68\\mu F\\sim2.2\\mu F$ 时， $tg\\delta\\leqslant3\\%$ ;"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 一、CAK70型",
+      "content": "C=3.3μF\\~33μF时，tgδ≤5%;"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 一、CAK70型",
+      "content": "$C=47\\ \\mu\\ F\\sim150\\ \\mu\\ F$ 时， $tg\\ \\delta\\leqslant6\\%$ ;"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 一、CAK70型",
+      "content": "C=220 μF 时，tg δ ≤8%;"
+    },
+    {
+      "block_idx": 162,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "二、CAK-1 型"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "1. 由于引用总规范的换版，因此在使用该标准时执行新版总规范的相关规定。"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "2. 在生产、试验过程中标准第 2 页内容按本通知附录 1 执行，第 4 页 3.5 条损耗角正切参数执行以下内容："
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "当 $C \\leqslant 1 \\mu F$ 时， $\\mathrm{tg} \\delta \\leqslant 2\\%$ ；"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "$C=1.2\\mu F\\sim5.6\\mu F$ 时， $tg\\delta\\leqslant3\\%$ ;"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "$C=6.8\\ \\mu\\ F\\sim82\\ \\mu\\ F$ 时， $tg\\ \\delta\\leqslant5\\%$ ;"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "AK-8"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "发放单位 技术部\n发放编号 2005-12-06"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "厂技字 2005-118 号"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "通知"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "2005年12月22日"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "1"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "$C=100\\ \\mu\\ F\\sim330\\ \\mu\\ F$ 时， $tg\\ \\delta\\leqslant6\\%$ ;"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "$C=390\\ \\mu\\ F\\sim470\\ \\mu\\ 时,\\quad tg\\ \\delta\\leqslant8\\%;$"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 二、CAK-1 型",
+      "content": "第 5 页内容按本通知附录 1 执行。"
+    },
+    {
+      "block_idx": 177,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 三、CAK-8 型",
+      "content": "三、CAK-8 型"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 三、CAK-8 型",
+      "content": "1. 由于该标准引用的总规范换版，在使用该标准时，相应条款内容应按总规范新版要求进行试验。"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 三、CAK-8 型",
+      "content": "2. 在生产、试验过程中标准第 2 页中表 1 注解为：注解 1）外套绝缘套管后直径 D 最大增加 0.3 mm，长度 L 最大增加 1 mm；第 3 页及电压分组按本通知附录 2 执行。"
+    },
+    {
+      "block_idx": 180,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 三、CAK-8 型",
+      "caption": "",
+      "content": "<table><tr><td>发送单位</td><td>签字</td><td>发送单位</td><td>签字</td><td>拟制:周萍22/12-05</td></tr><tr><td rowspan=\"2\">总师办</td><td rowspan=\"2\"></td><td rowspan=\"2\">技术部</td><td rowspan=\"2\"></td><td>审核:蒋强22/12-05</td></tr><tr><td>会签:沈建平22/12-05</td></tr><tr><td rowspan=\"2\">质量部</td><td rowspan=\"2\"></td><td rowspan=\"2\">七车间</td><td rowspan=\"2\"></td><td>标准化:周萍22/12-05</td></tr><tr><td>批准:张浩22/12-05</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 三、CAK-8 型",
+      "content": "2"
+    },
+    {
+      "block_idx": 182,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 三、CAK-8 型",
+      "caption": "表 2 电容器的额定电压、类别电压和标称电容量",
+      "content": "<table><tr><td>额定电压V</td><td>6.3</td><td>10</td><td>16</td><td>25</td><td>32(35)</td><td>40</td><td>50</td></tr><tr><td>类别电压V</td><td>4</td><td>6.3</td><td>10</td><td>16</td><td>20</td><td>25</td><td>30</td></tr><tr><td>外壳号</td><td colspan=\"7\">标称电容量 μF</td></tr><tr><td rowspan=\"5\">1</td><td>15</td><td>6.8</td><td>4.7</td><td>3.3</td><td>2.2</td><td>1.5</td><td>1.0</td></tr><tr><td>22</td><td>10</td><td>6.8</td><td>4.7</td><td>3.3</td><td>2.2</td><td>1.5</td></tr><tr><td>33</td><td>15</td><td>10</td><td>10</td><td>4.7</td><td>3.3</td><td>2.2</td></tr><tr><td></td><td>22</td><td>15</td><td></td><td>6.8</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>10</td><td></td><td></td></tr><tr><td rowspan=\"3\">2</td><td>47</td><td>33</td><td></td><td></td><td></td><td>4.7</td><td>3.3</td></tr><tr><td>68</td><td>47</td><td>22</td><td>15</td><td>15</td><td>6.8</td><td>4.7</td></tr><tr><td>100</td><td>68</td><td>33</td><td>22</td><td></td><td></td><td></td></tr><tr><td rowspan=\"3\">3</td><td>150</td><td>100</td><td>47</td><td>47</td><td>22</td><td>10</td><td>6.8</td></tr><tr><td></td><td></td><td>68</td><td>68</td><td>33</td><td>15</td><td>10</td></tr><tr><td>220</td><td>150</td><td>100</td><td>33</td><td>47</td><td></td><td></td></tr><tr><td rowspan=\"2\">4</td><td>330</td><td>220</td><td>150</td><td>100</td><td></td><td>22</td><td>15</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td>33</td><td>22</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 183,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 三、CAK-8 型",
+      "caption": "表 3 电容器的主要性能",
+      "content": "<table><tr><td rowspan=\"3\">标称电容量μF</td><td colspan=\"10\">最大值</td></tr><tr><td colspan=\"3\">电容量变化%</td><td colspan=\"4\">损耗角正切%</td><td colspan=\"3\">漏电流 μA</td></tr><tr><td>-55°C</td><td>85°C</td><td>125°C</td><td>-55°C</td><td>25°C</td><td>85°C</td><td>125°C</td><td>25°C</td><td>85°C</td><td>125°C</td></tr><tr><td>≤1</td><td rowspan=\"3\">±8</td><td rowspan=\"3\">±8</td><td rowspan=\"3\">±10</td><td>3</td><td>2</td><td>3</td><td>3</td><td rowspan=\"3\">Io≤0.01 $C_R U_R$ 或0.5μA(取大者)</td><td rowspan=\"3\">8Io</td><td rowspan=\"3\">10Io</td></tr><tr><td>1.5~68</td><td>5</td><td>5</td><td>5</td><td>5</td></tr><tr><td>100~330</td><td>6</td><td>6</td><td>6</td><td>6</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 三、CAK-8 型",
+      "content": "0362"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 三、CAK-8 型",
+      "content": "付录2"
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 三、CAK-8 型",
+      "content": "Q/MM20058-96"
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 三、CAK-8 型",
+      "content": "1. 以32. 平面日2002.9"
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 三、CAK-8 型",
+      "content": "3"
+    },
+    {
+      "block_idx": 189,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 附录2",
+      "content": "附录2"
+    },
+    {
+      "block_idx": 190,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 4、鉴定组按表 5 划分",
+      "content": "4、鉴定组按表 5 划分"
+    },
+    {
+      "block_idx": 191,
+      "type": "table",
+      "page": 17,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 4、鉴定组按表 5 划分",
+      "caption": "表 5 鉴定组",
+      "content": "<table><tr><td>鉴定组代号</td><td>额定电压范围 (V)</td><td>外壳编号</td></tr><tr><td>1</td><td>6.3~25</td><td>1#~2#</td></tr><tr><td>2</td><td>6.3~25</td><td>3#~4#</td></tr><tr><td>3</td><td>35(32)~50</td><td>1#~2#</td></tr><tr><td>4</td><td>35(32)~50</td><td>3#~4#</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 4、鉴定组按表 5 划分",
+      "content": "附1页96、1"
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CAK-8型有可靠性指标的气密封固体电解质钽电容器 > 4、鉴定组按表 5 划分",
+      "content": "0362"
+    }
+  ]
+}

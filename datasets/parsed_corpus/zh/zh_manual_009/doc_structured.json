@@ -1,0 +1,169 @@
+{
+  "doc_id": "zh_manual_009",
+  "lang": "zh",
+  "space": "normative_datasheet",
+  "subdir": "产品手册",
+  "filename": "电缆组件_J.SMA-JB2G-JB2G-164mm_技术规格说明书（产品手册）.pdf",
+  "rel_path": "datasets/original/产品手册/电缆组件_J.SMA-JB2G-JB2G-164mm_技术规格说明书（产品手册）.pdf",
+  "total_pages": 1,
+  "num_parts": 1,
+  "size_bytes": 88060,
+  "sha256": "c444c8d665c58ab2664f3dcb53e9a38822c793e9da764c466641af2691fe7dd4",
+  "num_blocks": 18,
+  "num_vlm_transcribed": 2,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图",
+      "content": "射频同轴电缆组件外形图"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图",
+      "content": "尊敬的 \\_\\_\\_\\_"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图",
+      "content": "您好！"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图",
+      "content": "以下是您需要的产品，请核实后签字确认回传。如有其它要求，请来电！"
+    },
+    {
+      "block_idx": 4,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图",
+      "caption": "",
+      "content": "<table><tr><td>产品型号</td><td colspan=\"5\">J.SMA-JB2G/JB2G-164mm</td></tr><tr><td>执行标准</td><td colspan=\"5\">GJB 1215A-2005</td></tr><tr><td>配接电缆</td><td>JB02</td><td>电缆外径</td><td> $\\varnothing 2.2\\text{mm}$ </td><td>电缆最小弯曲半径</td><td>6mm</td></tr><tr><td>特性阻抗</td><td>50Ω</td><td>绝缘电阻</td><td> $\\geqslant 1000M\\Omega$ </td><td>介质耐压</td><td>750V</td></tr><tr><td>频率范围</td><td>DC~12GHz</td><td>插入损耗</td><td> $\\leqslant 0.75\\text{dB}$ </td><td>电压驻波比</td><td> $\\leqslant 1.2$ </td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图",
+      "content": "93.5"
+    },
+    {
+      "block_idx": 6,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_manual_009__p00/images/ad192c459807a8dde4a78f9f52c28e7a4edc1151b10231260879c4fc9ae16d2e.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，展示J.SMA-JB2G-JB2G射频同轴电缆组件的二维轮廓和关键尺寸。\n\n2) 坐标轴名称与单位：无坐标轴，尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- 总长度：93.5 mm\n- 总高度：53.2 mm\n- 右侧垂直段高度：21.6 mm\n- 标志位置：JB02\n- 连接器型号：J.SMA-JB2G\n\n4) 体现的参数耦合或应力限制关系：无。"
+    },
+    {
+      "block_idx": 7,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_manual_009__p00/images/ecb7bec2992848cdf9f841f77610c7e0292160ca5a2c80b627237eeac8764b3a.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，展示射频同轴电缆组件的几何结构与关键尺寸。\n\n2) 坐标轴名称与单位：无坐标轴，为二维线性尺寸图，单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- 直段长度：48 mm\n- 倾斜段长度：12.85 mm\n- 两端连接器为J.SMA型，呈六角形结构，中心为同轴接口。\n\n4) 体现的参数耦合或应力限制关系：无明确参数耦合或应力限制关系，仅提供物理尺寸信息。"
+    },
+    {
+      "block_idx": 8,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图 > 注：打弯半径为R6",
+      "content": "注：打弯半径为R6"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图 > 注：打弯半径为R6",
+      "content": "设计: 晁新卫2018.10.19"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图 > 注：打弯半径为R6",
+      "content": "用户确认: \\_\\_\\_\\_"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图 > 注：打弯半径为R6",
+      "content": "批准：郭西英2018.10.19"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图 > 注：打弯半径为R6",
+      "content": "审核：温成明2018.10.19"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图 > 注：打弯半径为R6",
+      "content": "西安金波科技有限责任公司\n网址：www.xiangoldwave.com\nE-mail: sales@xiangoldwave.com电话: 029-68064592"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图 > 注：打弯半径为R6",
+      "content": "029-68064593(市场部)"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图 > 注：打弯半径为R6",
+      "content": "029-68064588-817 029-68064589-817（技术部）"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图 > 注：打弯半径为R6",
+      "content": "传真: 029-68064590"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴电缆组件外形图 > 注：打弯半径为R6",
+      "content": "029-68064591"
+    }
+  ]
+}

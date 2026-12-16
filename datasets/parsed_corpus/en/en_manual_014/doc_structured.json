@@ -1,0 +1,773 @@
+{
+  "doc_id": "en_manual_014",
+  "lang": "en",
+  "space": "normative_datasheet",
+  "subdir": "datasheets",
+  "filename": "Vishay_M55342_MIL-PRF-55342_Thin_Film_Chip_Resistor_Datasheet.pdf",
+  "rel_path": "datasets/english_open/datasheets/Vishay_M55342_MIL-PRF-55342_Thin_Film_Chip_Resistor_Datasheet.pdf",
+  "total_pages": 5,
+  "num_parts": 1,
+  "size_bytes": 108046,
+  "sha256": "41baecde8dec6b784ae4a5dfd2618f8545245088e973665dcd802031ad80a4fa",
+  "num_blocks": 89,
+  "num_vlm_transcribed": 2,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Vishay_M55342_MIL-PRF-55342_Thin_Film_Chip_Resistor_Datasheet.pdf",
+      "content": "Packages"
+    },
+    {
+      "block_idx": 1,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip",
+      "content": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip"
+    },
+    {
+      "block_idx": 2,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_014__p00/images/83cf2e9ee117b8309a42f43f17e69cf67a56d132d8411844708750ddc8d0baf1.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > LINKS TO ADDITIONAL RESOURCES",
+      "content": "LINKS TO ADDITIONAL RESOURCES"
+    },
+    {
+      "block_idx": 4,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > LINKS TO ADDITIONAL RESOURCES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_014__p00/images/b6e710d924ba4dec14094822f72a6e7e536e2845bf5337156c5e855c559e05ae.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 5,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > LINKS TO ADDITIONAL RESOURCES",
+      "caption": "",
+      "footnote": "Product Page",
+      "img_rel_path": "parts/en_manual_014__p00/images/664a97b99442e80174d9961d5c72731a52cc803ce6a64303c2158732186562cd.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 6,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > LINKS TO ADDITIONAL RESOURCES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_014__p00/images/2760624ddcac647e4040a55c8f0a78a8584daf91367b1796c038825b64254b2a.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 7,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > LINKS TO ADDITIONAL RESOURCES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_014__p00/images/9dfcebe306b7ef3659b0880c52c8675c9c41d7439d832e3914b10b1645554dea.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > LINKS TO ADDITIONAL RESOURCES",
+      "content": "Thin film MIL chip resistors feature all sputtered wraparound termination for excellent adhesion and dimensional uniformity. They are ideal in applications requiring stringent performance requirements. Established reliability is assured through 100 % screening and extensive environmental lot testing."
+    },
+    {
+      "block_idx": 9,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > LINKS TO ADDITIONAL RESOURCES",
+      "caption": "CONSTRUCTION",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_014__p00/images/ab8a3a3adde46f51c5ef2a01a23b68f2df2a0d3d916d359930d2fdeff1474779.jpg",
+      "content": "CONSTRUCTION",
+      "vlm_transcription": "1) Figure type & purpose: Cross-sectional diagram illustrating the construction layers of a Vishay M55342 qualified thin film surface-mount chip resistor, as per MIL-PRF-55342.\n\n2) Axes & units: Not applicable (no axes or units; this is a schematic cross-section, not a graph).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data, curves, or formulas are present).\n\n4) Parameter coupling or stress constraints shown: The diagram shows the layered structure of the resistor, indicating that the resistor film is deposited on a high-purity alumina substrate, with an adhesion layer, nickel barrier, and solder coating. Passivation is applied over the resistor film. The structure implies that the mechanical integrity and electrical performance depend on the quality and thickness of each layer, particularly the adhesion layer and nickel barrier, which are critical for reliability under thermal and mechanical stress. The solder coating is essential for surface-mount assembly. The passivation layer protects the resistor film from environmental degradation."
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > LINKS TO ADDITIONAL RESOURCES",
+      "content": "\\- Established reliability, “S” and “V” failure rate level (10 ppm), C = 2"
+    },
+    {
+      "block_idx": 11,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > FEATURES",
+      "content": "FEATURES"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > FEATURES",
+      "content": "• High purity alumina substrate"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > FEATURES",
+      "content": "\\- Wraparound termination featuring a tenacious adhesion layer covered with an electroplated nickel barrier layer for +150 °C operating conditions"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > FEATURES",
+      "content": "\\- Very low noise and voltage coefficient (< -25 dB, 0.1 ppm/V)"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > FEATURES",
+      "content": "\\- Non-inductive"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > FEATURES",
+      "content": "\\- Laser-trimmed tolerances $\\pm 0.1\\%$"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > FEATURES",
+      "content": "\\- Wraparound resistance less than $0.010 \\Omega$ typical"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > FEATURES",
+      "content": "\\- In-lot tracking less than 5 ppm/°C"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > FEATURES",
+      "content": "\\- Complete MIL-testing available in-house"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > FEATURES",
+      "content": "\\- Antistatic waffle pack or tape and reel packaging available"
+    },
+    {
+      "block_idx": 21,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > FEATURES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_014__p00/images/a2e43cf13b76a24db894dcb1f0d309ff332b1c43490cba87d803c0d38cb8a06d.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > FEATURES",
+      "content": "• Military / aerospace / QPL"
+    },
+    {
+      "block_idx": 23,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > TYPICAL PERFORMANCE",
+      "content": "TYPICAL PERFORMANCE"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > TYPICAL PERFORMANCE",
+      "content": "ATTENTION!\nObserve Precautions for\nHandling Electrostatic Sensitive Devices!"
+    },
+    {
+      "block_idx": 25,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > TYPICAL PERFORMANCE",
+      "caption": "",
+      "content": "<table><tr><td></td><td>ABSOLUTE</td></tr><tr><td>TCR</td><td>25</td></tr><tr><td>TOL.</td><td>0.1</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 26,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > TYPICAL PERFORMANCE",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"3\">STANDARD ELECTRICAL SPECIFICATIONS</td></tr><tr><td>TEST</td><td>SPECIFICATIONS</td><td>CONDITIONS</td></tr><tr><td>Material</td><td>Tamelox resistor film (passivated nichrome)</td><td>-</td></tr><tr><td>Resistance range</td><td>10 Ω to 6.19 MΩ</td><td>-</td></tr><tr><td>TCR: absolute</td><td>±25 ppm/°C to ±300 ppm/°C</td><td>-55 °C to +125 °C</td></tr><tr><td>Tolerance: absolute</td><td>±0.1%, ±0.25%, ±0.5%, ±1%, ±2%, 5%, ±10%</td><td>+25 °C</td></tr><tr><td>Stability: absolute</td><td>ΔR ± 0.02 %</td><td>2000 h at +70 °C</td></tr><tr><td>Stability: ratio</td><td>-</td><td>-</td></tr><tr><td>Voltage coefficient</td><td>0.1 ppm/V</td><td>-</td></tr><tr><td>Working voltage</td><td>30 V to 200 V</td><td>-</td></tr><tr><td>Operating temperature range</td><td>-65 °C to +150 °C</td><td>-</td></tr><tr><td>Storage temperature range</td><td>-65 °C to +150 °C</td><td>-</td></tr><tr><td>Noise</td><td>&lt; -25 dB</td><td>-</td></tr><tr><td>Shelf life stability: absolute</td><td>ΔR ± 0.01 %</td><td>1 year at +25 °C</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > TYPICAL PERFORMANCE",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > TYPICAL PERFORMANCE",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > TYPICAL PERFORMANCE",
+      "content": "E/H (Military M/D55342)"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > TYPICAL PERFORMANCE",
+      "content": "Vishay Dale Thin Film"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > TYPICAL PERFORMANCE",
+      "content": "Revision: 15-Sep-2026"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > TYPICAL PERFORMANCE",
+      "content": "1"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > TYPICAL PERFORMANCE",
+      "content": "Document Number: 60018"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > TYPICAL PERFORMANCE",
+      "content": "For technical questions, contact: thinfilm@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 35,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > TYPICAL PERFORMANCE",
+      "caption": "COMPONENT RATINGS",
+      "content": "<table><tr><td colspan=\"7\">COMPONENT RATINGS</td></tr><tr><td rowspan=\"2\">CASE SIZE</td><td rowspan=\"2\">POWER RATING (mW)</td><td rowspan=\"2\">WORKING VOLTAGE (V)</td><td colspan=\"4\">RESISTANCE RANGE ( $\\Omega$ ) BY CHARACTERISTICS TOLERANCE</td></tr><tr><td>E(0.1 %, 0.25 %, 0.5 %)</td><td>E(1 %, 2 %, 5 %, 10 %)</td><td>H, K, L, M(0.1 %, 0.25 %, 0.5 %)</td><td>H, K, L, M(1 %, 2 %, 5 %, 10 %)</td></tr><tr><td>M55342/01</td><td>50</td><td>40</td><td>49.9 to 150K</td><td>49.9 to 150K</td><td>20 to 150K</td><td>20 to 150K</td></tr><tr><td>M55342/02</td><td>125</td><td>40</td><td>49.9 to 301K</td><td>49.9 to 301K</td><td>20 to 301K</td><td>20 to 301K</td></tr><tr><td>M55342/03</td><td>200</td><td>75</td><td>49.9 to 649K</td><td>49.9 to 649K</td><td>10 to 649K</td><td>10 to 649K</td></tr><tr><td>M55342/04</td><td>150</td><td>125</td><td>49.9 to 1.69M</td><td>49.9 to 1.69M</td><td>10 to 1.69M</td><td>10 to 1.69M</td></tr><tr><td>M55342/05</td><td>225</td><td>175</td><td>49.9 to 3.16M</td><td>49.9 to 3.16M</td><td>10 to 3.16M</td><td>10 to 3.16M</td></tr><tr><td>M55342/06</td><td>150</td><td>50</td><td>49.9 to 475K</td><td>49.9 to 475K</td><td>10 to 475K</td><td>10 to 475K</td></tr><tr><td>D55342/07</td><td>250</td><td>100</td><td>49.9 to 1.5M</td><td>49.9 to 1.5M</td><td>10 to 1.5M</td><td>10 to 1.5M</td></tr><tr><td>M55342/08</td><td>800</td><td>150</td><td>49.9 to 4.02M</td><td>49.9 to 4.02M</td><td>10 to 4.02M</td><td>10 to 4.02M</td></tr><tr><td>M55342/09</td><td>1000</td><td>200</td><td>49.9 to 6.19M</td><td>49.9 to 6.19M</td><td>10 to 6.19M</td><td>10 to 6.19M</td></tr><tr><td>M55342/10</td><td>500</td><td>75</td><td>49.9 to 1M</td><td>49.9 to 1M</td><td>49.9 to 1M</td><td>49.9 to 1M</td></tr><tr><td>M55342/11</td><td>50</td><td>30</td><td>49.9 to 100K</td><td>49.9 to 100K</td><td>20 to 100K</td><td>20 to 100K</td></tr><tr><td>M55342/12</td><td>100</td><td>50</td><td>49.9 to 258K</td><td>49.9 to 261K</td><td>10 to 258K</td><td>10 to 261K</td></tr></table>",
+      "footnote": "- Values listed are a guide, refer to MIL spec for value / tolerance allowance Note",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DIMENSIONS in inches",
+      "content": "DIMENSIONS in inches"
+    },
+    {
+      "block_idx": 37,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DIMENSIONS in inches",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_014__p00/images/540f648ca69a1bc75114d2fa6fbbe5099f8b62d006604eac1dda5b680d89fb61.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a surface-mount chip resistor, specifying physical dimensions in inches.\n\n2) Axes & units: The drawing shows a 3D isometric view of the resistor with labeled dimensions. Units are inches (in).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- L: Length of the resistor (in inches).\n- W: Width of the resistor (in inches).\n- T: Thickness of the resistor (in inches).\n- D: Length of the terminations (in inches).\n- E: Width of the terminations (in inches).\n- No numerical values, tolerances, or formulas are provided in the image.\n\n4) Parameter coupling or stress constraints shown: No parameter coupling or stress constraints are shown. The drawing only provides dimensional information."
+    },
+    {
+      "block_idx": 38,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DIMENSIONS in inches",
+      "caption": "",
+      "content": "<table><tr><td>CASE SIZE</td><td>TERM.</td><td>L</td><td>W</td><td>T</td><td>D</td><td>E</td><td>WEIGHT (g)</td></tr><tr><td>M55342/01</td><td>B</td><td>0.055 ± 0.006</td><td>0.025 ± 0.005</td><td>0.010 to 0.033</td><td>0.010 ± 0.005</td><td>0.015 ± 0.005</td><td>0.002</td></tr><tr><td>M55342/02</td><td>B</td><td>0.055 ± 0.006</td><td>0.050 ± 0.005</td><td>0.010 to 0.033</td><td>0.010 ± 0.005</td><td>0.015 ± 0.005</td><td>0.004</td></tr><tr><td>M55342/03</td><td>B</td><td>0.105 ± 0.007</td><td>0.050 ± 0.005</td><td>0.010 to 0.033</td><td>0.015 ± 0.005</td><td>0.015 ± 0.005</td><td>0.006</td></tr><tr><td>M55342/04</td><td>B</td><td>0.155 ± 0.007</td><td>0.050 ± 0.005</td><td>0.015 to 0.033</td><td>0.015 ± 0.005</td><td>0.015 ± 0.005</td><td>0.011</td></tr><tr><td>M55342/05</td><td>B</td><td>0.230 ± 0.007</td><td>0.075 ± 0.005</td><td>0.010 to 0.033</td><td>0.020 ± 0.005</td><td>0.020 ± 0.005</td><td>0.017</td></tr><tr><td>M55342/06</td><td>B</td><td>0.080 ± 0.006</td><td>0.050 ± 0.005</td><td>0.010 to 0.033</td><td>0.016 ± 0.008</td><td>0.015 ± 0.005</td><td>0.005</td></tr><tr><td>D55342/07</td><td>B</td><td>0.126 ± 0.008</td><td>0.063 ± 0.005</td><td>0.010 to 0.033</td><td>0.020 + 0.005 / - 0.010</td><td>0.020 + 0.005 / - 0.010</td><td>0.009</td></tr><tr><td>M55342/08</td><td>B</td><td>0.209 + 0.009/- 0.018</td><td>0.098 ± 0.005</td><td>0.010 to 0.033</td><td>0.020 ± 0.005</td><td>0.020 ± 0.005</td><td>0.022</td></tr><tr><td>M55342/09</td><td>B</td><td>0.259 + 0.009/- 0.015</td><td>0.124 ± 0.005</td><td>0.010 to 0.033</td><td>0.020 ± 0.005</td><td>0.020 ± 0.005</td><td>0.033</td></tr><tr><td>M55342/10</td><td>B</td><td>0.105 ± 0.007</td><td>0.100 ± 0.005</td><td>0.010 to 0.033</td><td>0.015 ± 0.005</td><td>0.015 ± 0.005</td><td>0.011</td></tr><tr><td>M55342/11</td><td>B</td><td>0.040 ± 0.005</td><td>0.022 ± 0.005</td><td>0.010 to 0.033</td><td>0.010 ± 0.005</td><td>0.010 ± 0.005</td><td>0.002</td></tr><tr><td>M55342/12</td><td>B</td><td>0.064 ± 0.006</td><td>0.032 ± 0.005</td><td>0.010 to 0.033</td><td>0.012 ± 0.005</td><td>0.015 ± 0.005</td><td>0.003</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DIMENSIONS in inches",
+      "content": "Vishay Dale Thin Film"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DIMENSIONS in inches",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DIMENSIONS in inches",
+      "content": "E/H (Military M/D55342)"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DIMENSIONS in inches",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DIMENSIONS in inches",
+      "content": "Revision: 15-Sep-2026"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DIMENSIONS in inches",
+      "content": "2"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DIMENSIONS in inches",
+      "content": "Document Number: 60018"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DIMENSIONS in inches",
+      "content": "For technical questions, contact: thinfilm@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 47,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DIMENSIONS in inches",
+      "caption": "ENVIRONMENTAL TESTS",
+      "content": "<table><tr><td>ENVIRONMENTAL TEST</td><td>MIL-PRF-55342 LIMITS (ΔR ±)</td><td>VISHAY PERFORMANCE (ΔR ±)</td></tr><tr><td>Thermal shock</td><td>0.1 %</td><td>0.020 %</td></tr><tr><td>Low temperature operation</td><td>0.1 %</td><td>0.025 %</td></tr><tr><td>Short time overload</td><td>0.1 %</td><td>0.050 %</td></tr><tr><td>High temperature exposure</td><td>0.1 %</td><td>0.009 %</td></tr><tr><td>Resistance to bonding</td><td>0.2 %</td><td>0.006 %</td></tr><tr><td>Moisture resistance</td><td>0.2 %</td><td>0.004 %</td></tr><tr><td>TCR</td><td>± 25 ppm/°C</td><td>&lt; 15 ppm/°C</td></tr><tr><td>Life (2000 h at +70 °C)</td><td>0.5 %</td><td>0.02 %</td></tr><tr><td>Life (10 000 h at +70 °C)</td><td>2.0 %</td><td>0.04 %</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 48,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DIMENSIONS in inches",
+      "caption": "FSCM CAGE # - 57489",
+      "content": "<table><tr><td colspan=\"2\">MECHANICAL SPECIFICATIONS</td></tr><tr><td>Resistive element</td><td>Tamelox</td></tr><tr><td>Substrate material</td><td>Alumina</td></tr><tr><td>Chip terminations</td><td>Solder over nickel</td></tr><tr><td>Fused solder</td><td>Tin / lead solder alloy</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 49,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DERATING",
+      "content": "DERATING"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DERATING",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DERATING",
+      "content": "E/H (Military M/D55342)"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DERATING",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DERATING",
+      "content": "Vishay Dale Thin Film"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DERATING",
+      "content": "Revision: 15-Sep-2026"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DERATING",
+      "content": "3"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DERATING",
+      "content": "Document Number: 60018"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DERATING",
+      "content": "For technical questions, contact: thinfilm@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 58,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > DERATING",
+      "caption": "[Continued Table] FSCM CAGE # - 57489",
+      "content": "<table><tr><td colspan=\"2\">MECHANICAL SPECIFICATIONS</td></tr><tr><td colspan=\"16\">GLOBAL PART NUMBER INFORMATION</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"16\">New Global Part Numbering: M55342E06B1C00RTS</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>M</td><td>5</td><td>5</td><td>3</td><td>4</td><td>2</td><td>E</td><td>0</td><td>6</td><td>B</td><td>1</td><td>C</td><td>0</td><td>0</td><td>R</td><td>T</td><td>S</td><td>V</td><td></td><td></td></tr><tr><td>GLOBAL MODEL</td><td colspan=\"3\">TCR CHARACTERISTIC</td><td>CASE SIZE</td><td>TERMINATION</td><td colspan=\"5\">OHMIC VALUE</td><td>FAILURE RATE</td><td colspan=\"3\">PACKAGING</td><td>THIN FILM CODE</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>M55342 or D55342 (/07 size only)</td><td colspan=\"3\">E = 25 ppm/°CH = 50 ppm/°CK = 100 ppm/°CL = 200 ppm/°CM = 300 ppm/°C</td><td colspan=\"2\">01 = RM050202 = RM050503 = RM100504 = RM150505 = RM220806 = RM070507 = RM120608 = RM201009 = RM251210 = RM101011 = RM040212 = RM0603</td><td colspan=\"5\">Three digits and a letter. Letter identifies tolerance, acts as multiplier and decimal locator. MULTIPLIER Tolerance 1 Ω 1 kΩ 1 MΩ 0.1 % A B C 0.25 % R U V 0.5 % W Y Z 1 % D E F 2 % G H T 5 % J K L 10 % M N P</td><td>M = 1.0 % per 1000 hP = 0.1 % per 1000 hR = 0.01 % per 1000 hU = 0.01 % per 1000 h(3)S = 0.001 % per 1000 hV = 0.001 % per 1000 h(3)C = non ER version</td><td colspan=\"9\">Standard Packaging: BS = BULK 25 min., 1 mult.WS = WAFFLE 25 min., 1 mult.WO = WAFFLE 100 min.,100 mult.TAPE AND REEL T0 = 100 min., 100 mult.T1 = 1000 min., 1000 mult.T3 = 300 min., 300 mult.T5 = 500 min., 500 mult.TF = full reel (2K, 4K, or 5K dependent on case size) per tape and reel document 60034TS = 25 min., 1 mult.Special Packaging: WAFFLE WI = 25 min., 1 mult. (item single lot date code)WP = 25 min., 1 mult. (package unit single lot date code)TAPE AND REEL TI = 25 min., 1 mult. (item single lot date code)TP = 25 min., 1 mult. (package unit single lot date code)</td></tr><tr><td colspan=\"16\">Historical Part Number Example: M55342K06B5E60R (for reference purposes only) <img src=\"images/4b8c882ccd4359998771d85b948dc00a22558441770618dc4f1de85505c94179.jpg\"/></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 59,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > Notes",
+      "content": "Notes"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > Notes",
+      "content": "\\- For M/D55342 T-level failure rate options please see VTF E/H (T-level) datasheet: www.vishay.com/ppg?60060"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > Notes",
+      "content": "(1) For K, L and M TCR ≥ 1 % tolerance add a \"V\" at end of part number to specify Vishay Thin Film, e.g. M55342K06B1F00RWSV"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > Notes",
+      "content": "(2) Option 1 marking only. Case sizes 01, 02, 11, and 12 not available due to size"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > Notes",
+      "content": "(3) Failure rate U and V require group A and B testing on a production lot basis"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > Notes",
+      "content": "E/H (Military M/D55342)"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > Notes",
+      "content": "Vishay Dale Thin Film"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > Notes",
+      "content": "Revision: 15-Sep-2026"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > Notes",
+      "content": "4"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > Notes",
+      "content": "Document Number: 60018"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "QPL MIL-PRF-55342 Qualified Thin Film Resistor, Surface-Mount Chip > Notes",
+      "content": "For technical questions, contact: thinfilm@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 72,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "Disclaimer"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "ALL PRODUCT, PRODUCT SPECIFICATIONS AND DATA ARE SUBJECT TO CHANGE WITHOUT NOTICE TO IMPROVE RELIABILITY, FUNCTION OR DESIGN OR OTHERWISE."
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay Intertechnology, Inc., its affiliates, agents, and employees, and all persons acting on its or their behalf (collectively, \"Vishay\"), disclaim any and all liability for any errors, inaccuracies or incompleteness contained in any datasheet or in any other disclosure relating to any product."
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay makes no warranty, representation or guarantee regarding the suitability of the products for any particular purpose or the continuing production of any product. To the maximum extent permitted by applicable law, Vishay disclaims (i) any and all liability arising out of the application or use of any product, (ii) any and all liability, including without limitation special, consequential or incidental damages, and (iii) any and all implied warranties, including warranties of fitness for particular purpose, non-infringement and merchantability."
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "Statements regarding the suitability of products for certain types of applications are based on Vishay's knowledge of typical requirements that are often placed on Vishay products in generic applications. Such statements are not binding statements about the suitability of products for a particular application. It is the customer's responsibility to validate that a particular product with the properties described in the product specification is suitable for use in a particular application. Parameters provided in datasheets and / or specifications may vary in different applications and performance may vary over time. All operating parameters, including typical parameters, must be validated for each customer application by the customer's technical experts. Product specifications do not expand or otherwise modify Vishay's terms and conditions of purchase, including but not limited to the warranty expressed therein."
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "Hyperlinks included in this datasheet may direct users to third-party websites. These links are provided as a convenience and for informational purposes only. Inclusion of these hyperlinks does not constitute an endorsement or an approval by Vishay of any of the products, services or opinions of the corporation, organization or individual associated with the third-party website. Vishay disclaims any and all liability and bears no responsibility for the accuracy, legality or content of the third-party website or for that of subsequent links."
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay products are not designed for use in life-saving or life-sustaining applications or any application in which the failure of the Vishay product could result in personal injury or death unless specifically qualified in writing by Vishay. Customers using or selling Vishay products not expressly indicated for use in such applications do so at their own risk. Please contact authorized Vishay personnel to obtain written terms and conditions regarding products designed for such applications."
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "No license, express or implied, by estoppel or otherwise, to any intellectual property rights is granted by this document or by any conduct of Vishay. Product names and markings noted herein may be trademarks of their respective owners."
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "Legal Disclaimer Notice"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "© 2026 VISHAY INTERTECHNOLOGY, INC. ALL RIGHTS RESERVED"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "Revision: 01-Jan-2026"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "1"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "Document Number: 91000"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Disclaimer",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    }
+  ]
+}

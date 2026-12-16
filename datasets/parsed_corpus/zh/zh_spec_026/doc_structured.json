@@ -1,0 +1,1548 @@
+{
+  "doc_id": "zh_spec_026",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "GJB599A 系列III耐环境快速分离高密度小圆形电连接器详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/GJB599A 系列III耐环境快速分离高密度小圆形电连接器详细规范.pdf",
+  "total_pages": 23,
+  "num_parts": 1,
+  "size_bytes": 66365751,
+  "sha256": "2e9907037a3ad9179f3e7193f37ba16d8f3d19ef740277db440d359c7c2c879e",
+  "num_blocks": 181,
+  "num_vlm_transcribed": 6,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "GJB599A 系列III 耐环境快速分离高密度小圆形 电连接器详细规范",
+      "content": "GJB599A 系列III 耐环境快速分离高密度小圆形 电连接器详细规范"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "GJB599A 系列III 耐环境快速分离高密度小圆形 电连接器详细规范",
+      "content": "2009-10-30 发布"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "GJB599A 系列III 耐环境快速分离高密度小圆形 电连接器详细规范",
+      "content": "2009-10-30 实施"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "GJB599A 系列III 耐环境快速分离高密度小圆形 电连接器详细规范",
+      "content": "中国航天科技集团公司九院六九三厂 批准"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "GJB599A 系列III 耐环境快速分离高密度小圆形 电连接器详细规范",
+      "content": "长征火箭股份有限公司企业军用标准\nFL5935 Q/Kh 30001-2005"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "GJB599A 系列III 耐环境快速分离高密度小圆形 电连接器详细规范",
+      "content": "Q/kh"
+    },
+    {
+      "block_idx": 6,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 2,
+      "breadcrumb": "签署页",
+      "content": "签署页"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "签署页",
+      "content": "编写：朱凤伟 091013"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "签署页",
+      "content": "校 对: 何文d'14 091014"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "签署页",
+      "content": "审核：刘兆生 09/10/16"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "签署页",
+      "content": "质量会签: 极 2019 091019"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "签署页",
+      "content": "标审：王玉红 081019"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "签署页",
+      "content": "批准: 091026"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "签署页",
+      "content": "中国航天科技集团公司九院六九三厂"
+    },
+    {
+      "block_idx": 14,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "签署页 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "签署页 > 前言",
+      "content": "本规范是在2006年3月批准的Q/Kh30001-2005(备案号CESI/5935xp06017)的基础上完善修订而成的，完善的内容主要有：扩展了F类的品种规格，增加了K类产品，增加了24型插座；完善了A、B组检验，增加了批次周期检验，鉴定检验中增加了K类的相应检验项目；增加了试验导线的要求，完善了鉴定检验抽样规格及数量，简化了3.2中外形尺寸附图的要求。"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "签署页 > 前言",
+      "content": "本规范是 GJB599A-1993《耐环境快速分离高密度小圆形电连接器总规范》的相关详细规范。"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "签署页 > 前言",
+      "content": "本规范的附录A和附录B为规范性附录。"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "签署页 > 前言",
+      "content": "本规范起草单位：中国航天科技集团公司九院六九三厂"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "签署页 > 前言",
+      "content": "本规范主要起草人：朱凤伟"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "签署页 > 前言",
+      "content": "本规范批准人：朱凤飞"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "签署页 > 前言",
+      "content": "Q/Kh 30001——2005"
+    },
+    {
+      "block_idx": 22,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 4,
+      "breadcrumb": "GJB599A 系列III耐环境快速分离高密度",
+      "content": "GJB599A 系列III耐环境快速分离高密度"
+    },
+    {
+      "block_idx": 23,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范",
+      "content": "小圆形电连接器详细规范"
+    },
+    {
+      "block_idx": 24,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 1 范围",
+      "content": "本规范规定了 GJB599A 系列Ⅲ耐环境快速分离高密度小圆形电连接器（以下简称连接器）详细要求。"
+    },
+    {
+      "block_idx": 26,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 2 引用文件",
+      "content": "下列文件中的章条通过引用而成为本标准的章条。凡是注日期的引用文件，其随后的任何修改单（不包括勘误的内容）或修订版本均不适用于本规范，但提倡使用本规范的各方探讨使用其最新版本的可能性。凡不注日期或版次的引用文件，其最新版本适用于本规范。"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 2 引用文件",
+      "content": "GJB150.18-1986 军用设备环境试验方法 冲击试验"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 2 引用文件",
+      "content": "GJB599A-1993 耐环境快速分离高密度小圆形电连接器总规范"
+    },
+    {
+      "block_idx": 30,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 31,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 3.1 总则",
+      "content": "3.1 总则"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 3.1 总则",
+      "content": "连接器应符合本规范和GJB599A-1993规定的所有要求。本规范的要求与GJB599A-1993不一致时，应以本规范为准。"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 3.1 总则",
+      "content": "按本规范提供的电连接器应是经鉴定合格的产品。"
+    },
+    {
+      "block_idx": 34,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 3.2 设计和结构",
+      "content": "3.2 设计和结构"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 3.2 设计和结构",
+      "content": "连接器的互配尺寸应符合本规范图 1 的要求；连接器的外形尺寸应符合本规范图 2、图 3 和图 4 的要求。"
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 3.3 振动（仅鉴定试验）",
+      "content": "3.3 振动（仅鉴定试验）"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 3.3 振动（仅鉴定试验）",
+      "content": "试验温度为 $175^{\\circ}C \\pm 5^{\\circ}C$ 。"
+    },
+    {
+      "block_idx": 38,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 3.4 冲击",
+      "content": "3.4 冲击"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 3.4 冲击",
+      "content": "高强度冲击按 GJB150.18-1986 中轻量级试验进行。"
+    },
+    {
+      "block_idx": 40,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1 鉴定检验",
+      "content": "4.1 鉴定检验"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1 鉴定检验",
+      "content": "鉴定检验按 GJB599A-1993 及以下章条进行。"
+    },
+    {
+      "block_idx": 43,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.1 品种规格",
+      "content": "4.1.1 品种规格"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.1 品种规格",
+      "content": "本规范包括的品种规格见附录A。"
+    },
+    {
+      "block_idx": 45,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.2 试验样品数",
+      "content": "4.1.2 试验样品数"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.2 试验样品数",
+      "content": "鉴定检验试验样品数、分组及规格见附录 B。样品应按附录 B 的规定配接导线（可参考表 1 的规定，表 1 规定的导线应为挤制绝缘护套）。"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.2 试验样品数",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.2 试验样品数",
+      "content": "1"
+    },
+    {
+      "block_idx": 49,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.2 试验样品数",
+      "caption": "表 1 试验导线",
+      "content": "<table><tr><td>接触件规格</td><td>所配导线名称</td><td>技术参数</td><td>备注</td></tr><tr><td>22#</td><td>AF-250-1</td><td>镀银铜线,标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>最大/最小直径</td></tr><tr><td rowspan=\"2\">20#</td><td>AF-250</td><td>镀银铜线,标称截面 $0.5mm^{2}$ ,平均外径上限1.8mm</td><td>最大直径</td></tr><tr><td>AF-250</td><td>镀银铜线,标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>最小直径</td></tr><tr><td rowspan=\"2\">16#</td><td>AF-250</td><td>镀银铜线,标称截面 $1.2mm^{2}$ ,平均外径上限2.4mm</td><td>最大直径</td></tr><tr><td>AF-250</td><td>镀银铜线,标称截面 $0.75mm^{2}$ ,平均外径上限2.05mm</td><td>最小直径</td></tr><tr><td rowspan=\"2\">12#</td><td>AF-250</td><td>镀银铜线,标称截面 $3.0mm^{2}$ ,平均外径上限3.5mm</td><td>最大直径</td></tr><tr><td>AF-250-1</td><td>镀银铜线,标称截面 $2.5mm^{2}$ ,平均外径上限3.05mm</td><td>最小直径</td></tr><tr><td rowspan=\"2\">10#</td><td>AF-250</td><td>镀银铜线,标称截面 $5.0mm^{2}$ ,平均外径上限4.3mm</td><td>最大直径</td></tr><tr><td>AF-250</td><td>镀银铜线,标称截面 $4.0mm^{2}$ ,平均外径上限3.8mm</td><td>最小直径</td></tr><tr><td>8#</td><td>AF-200</td><td>镀银铜线,标称截面 $8.0mm^{2}$ ,外径4.5~6.0mm</td><td>标称直径</td></tr><tr><td>12#同轴</td><td>SFF-50-1.5-1</td><td>标称外径2.55mm</td><td>标称直径</td></tr><tr><td>8#同轴</td><td>SFF-95-3</td><td>标称外径3.58mm</td><td>标称直径</td></tr><tr><td>8#双同轴</td><td colspan=\"3\">M17/176-000012(或者“瑞侃”公司的10612)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.3 检验项目",
+      "content": "4.1.3 检验项目"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.3 检验项目",
+      "content": "鉴定检验项目见下表2。"
+    },
+    {
+      "block_idx": 52,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.3 检验项目",
+      "caption": "表 2 鉴定检验",
+      "content": "<table><tr><td rowspan=\"2\">检验项目</td><td colspan=\"2\">要求</td><td colspan=\"2\">试验方法章条号</td></tr><tr><td>本规范章条号</td><td>GJB599A 章条号</td><td>本规范章条号</td><td>GJB599A 章条号</td></tr><tr><td colspan=\"5\">1 组</td></tr><tr><td>外观和机械性能检查</td><td>3.2</td><td>3.1, 3.3, 3.5, 3.49, 3.50</td><td></td><td>4.7.1</td></tr><tr><td>磁导率</td><td></td><td>3.3.4</td><td></td><td>4.7.41</td></tr><tr><td>维修老化</td><td></td><td>3.6</td><td></td><td>4.7.2</td></tr><tr><td>温度冲击</td><td></td><td>3.8</td><td></td><td>4.7.4</td></tr><tr><td>连接扭矩</td><td></td><td>3.10</td><td></td><td>4.7.6</td></tr><tr><td>机械寿命</td><td></td><td>3.11</td><td></td><td>4.7.7</td></tr><tr><td>低气压浸渍a</td><td></td><td>3.12</td><td></td><td>4.7.8</td></tr><tr><td>室温绝缘电阻</td><td></td><td>3.13.1</td><td></td><td>4.7.9.1</td></tr><tr><td>海平面耐压</td><td></td><td>3.14</td><td></td><td>4.7.10.1</td></tr><tr><td>绝缘安装板固定性</td><td></td><td>3.15</td><td></td><td>4.7.11</td></tr><tr><td>外壳间导电性(仅表面处理 F 类)</td><td></td><td>3.28</td><td></td><td>4.7.24</td></tr><tr><td>盐雾(仅表面处理 F 类)</td><td></td><td>3.16</td><td></td><td>4.7.12.1</td></tr><tr><td>连接扭矩</td><td></td><td>3.10</td><td></td><td>4.7.6</td></tr><tr><td>外壳间导电性(仅表面处理 F 类)</td><td></td><td>3.28</td><td></td><td>4.7.24</td></tr><tr><td>电啮合长度</td><td></td><td>3.18</td><td></td><td>4.7.14</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.3 检验项目",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.3 检验项目",
+      "content": "ai GJC.C.20-179 何秀文 20200628"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.3 检验项目",
+      "content": "2"
+    },
+    {
+      "block_idx": 56,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.3 检验项目",
+      "caption": "表 2（续） 鉴定检验",
+      "content": "<table><tr><td rowspan=\"2\">检验项目</td><td colspan=\"2\">要求</td><td colspan=\"2\">试验方法章条号</td></tr><tr><td>本规范章条号</td><td>GJB599A 章条号</td><td>本规范章条号</td><td>GJB599A 章条号</td></tr><tr><td> $外部弯曲力矩^b$ </td><td></td><td>3.19</td><td></td><td>4.7.15</td></tr><tr><td>试验后检查</td><td></td><td>3.49; 3.50</td><td></td><td>4.7.42</td></tr><tr><td colspan=\"5\">2组</td></tr><tr><td>外观和机械性能检查</td><td>3.2</td><td>3.1; 3.3; 3.5; 3.49;3.50</td><td></td><td>4.7.1</td></tr><tr><td> $试验规测位^c$ </td><td></td><td>3.21</td><td></td><td>4.7.17</td></tr><tr><td> $试验规固定性^c$ </td><td></td><td>3.22</td><td></td><td>4.7.18</td></tr><tr><td>维修老化</td><td></td><td>3.6</td><td></td><td>4.7.2</td></tr><tr><td>接触件固定性</td><td></td><td>3.23</td><td></td><td>4.7.19.1</td></tr><tr><td>低温低气压</td><td></td><td>3.24</td><td></td><td>4.7.20</td></tr><tr><td>室温绝缘电阻</td><td></td><td>3.13.1</td><td></td><td>4.7.9.1</td></tr><tr><td>海平面耐压</td><td></td><td>3.14</td><td></td><td>4.7.10.1</td></tr><tr><td>温度冲击</td><td></td><td>3.8</td><td></td><td>4.7.4</td></tr><tr><td>连接扭矩</td><td></td><td>3.10</td><td></td><td>4.7.6</td></tr><tr><td>高温绝缘电阻</td><td></td><td>3.13.2</td><td></td><td>4.7.9.2</td></tr><tr><td>海平面耐压</td><td></td><td>3.14</td><td></td><td>4.7.10.1</td></tr><tr><td> $低气压耐压^a$ </td><td></td><td>3.14</td><td></td><td>4.7.10.2</td></tr><tr><td>机械寿命</td><td></td><td>3.11</td><td></td><td>4.7.7</td></tr><tr><td> $附件螺纹强度^b$ </td><td></td><td>3.25</td><td></td><td>4.7.21</td></tr><tr><td> $振动^a$ </td><td>3.3</td><td>3.26</td><td></td><td>4.7.22</td></tr><tr><td>冲击</td><td></td><td>3.27</td><td></td><td>4.7.23.1</td></tr><tr><td>外壳间导电性</td><td></td><td>3.28</td><td></td><td>4.7.24</td></tr><tr><td> $高温寿命^a$ </td><td></td><td>3.37.2</td><td></td><td>4.7.33.2</td></tr><tr><td>耐湿</td><td></td><td>3.29</td><td></td><td>4.7.25</td></tr><tr><td>室温绝缘电阻</td><td></td><td>3.13.1</td><td></td><td>4.7.9.1</td></tr><tr><td>海平面耐压</td><td></td><td>3.14</td><td></td><td>4.7.10.1</td></tr><tr><td>接触件固定性</td><td></td><td>3.23</td><td></td><td>4.7.19.1</td></tr><tr><td>试验后检查</td><td></td><td>3.49; 3.50</td><td></td><td>4.7.42</td></tr><tr><td colspan=\"5\">3组(气密封固定电连接器)不适用</td></tr><tr><td colspan=\"5\">4组(带弹簧爪外壳)</td></tr><tr><td>外观和机械性能检查</td><td>3.2</td><td>3.1; 3.3; 3.5; 3.49;3.50</td><td></td><td>4.7.1</td></tr><tr><td>机械寿命</td><td></td><td>3.11</td><td></td><td>4.7.7</td></tr><tr><td> $外壳弹簧爪力^b$ </td><td></td><td>3.30</td><td></td><td>4.7.26</td></tr><tr><td>外壳间导电性</td><td></td><td>3.28</td><td></td><td>4.7.24</td></tr><tr><td>电磁干扰屏蔽</td><td></td><td>3.31</td><td></td><td>4.7.27</td></tr><tr><td>试验后检查</td><td></td><td>3.49; 3.50</td><td></td><td>4.7.42</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.3 检验项目",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.3 检验项目",
+      "content": "3"
+    },
+    {
+      "block_idx": 59,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.3 检验项目",
+      "caption": "表 2（续） 鉴定检验",
+      "content": "<table><tr><td rowspan=\"2\">检验项目</td><td colspan=\"2\">要求</td><td colspan=\"2\">试验方法章条号</td></tr><tr><td>本规范章条号</td><td>GJB599A 章条号</td><td>本规范章条号</td><td>GJB599A 章条号</td></tr><tr><td colspan=\"5\">5组(介质材料)</td></tr><tr><td>外观和机械性能检查</td><td>3.2</td><td>3.1; 3.3; 3.5; 3.49; 3.50</td><td></td><td>4.7.1</td></tr><tr><td>臭氧暴露</td><td></td><td>3.32</td><td></td><td>4.7.28</td></tr><tr><td>室温绝缘电阻</td><td></td><td>3.13.1</td><td></td><td>4.7.9.1</td></tr><tr><td>海平面耐压</td><td></td><td>3.14</td><td></td><td>4.7.10.1</td></tr><tr><td>液体浸渍</td><td></td><td>3.33</td><td>4.3.1</td><td></td></tr><tr><td>海平面耐压</td><td></td><td>3.14</td><td></td><td>4.7.10.1</td></tr><tr><td>连接扭矩</td><td></td><td>3.10</td><td></td><td>4.7.6</td></tr><tr><td>试验后检查</td><td></td><td>3.49; 3.50</td><td></td><td>4.7.42</td></tr><tr><td colspan=\"5\">6组(固定机构)</td></tr><tr><td>外观和机械性能检查</td><td>3.2</td><td>3.1; 3.3; 3.5; 3.49; 3.50</td><td></td><td>4.7.1</td></tr><tr><td>固位机构的液体浸渍</td><td></td><td>3.33.1</td><td>4.3.1.1</td><td></td></tr><tr><td>接触件固定性</td><td></td><td>3.23</td><td></td><td>4.7.19.1</td></tr><tr><td>试验后检查</td><td></td><td>3.49; 3.50</td><td></td><td>4.7.42</td></tr><tr><td colspan=\"5\">7组(固定机构)</td></tr><tr><td>外观和机械性能检查</td><td>3.2</td><td>3.1; 3.3; 3.5; 3.49; 3.50</td><td></td><td>4.7.1</td></tr><tr><td>插针接触件稳定性</td><td></td><td>3.34</td><td></td><td>4.7.30</td></tr><tr><td>接触件离位</td><td></td><td>3.35</td><td></td><td>4.7.31</td></tr><tr><td>耐嵌卸工具 $\\text{滥用}^{\\mathrm{a}}$ </td><td></td><td>3.36</td><td></td><td>4.7.32</td></tr><tr><td>接触件受力高温寿命</td><td></td><td>3.37.1</td><td></td><td>4.7.33.1</td></tr><tr><td>绝缘安装板固定性</td><td></td><td>3.15</td><td></td><td>4.7.11</td></tr><tr><td>试验后检查</td><td></td><td>3.49; 3.50</td><td></td><td>4.7.42</td></tr><tr><td colspan=\"5\">8组(用压接型作配对件插合的气密封固定电连接器)不适用</td></tr><tr><td colspan=\"5\">9组</td></tr><tr><td>外观和机械性能检查</td><td>3.2</td><td>3.1; 3.3; 3.5; 3.49; 3.50</td><td></td><td>4.7.1</td></tr><tr><td>冲击(高强度)</td><td>3.4</td><td></td><td></td><td>4.7.23.2</td></tr><tr><td>海平面耐压</td><td></td><td>3.14</td><td></td><td>4.7.10.1</td></tr><tr><td>电化学腐蚀</td><td></td><td>3.38</td><td>4.3.2</td><td></td></tr><tr><td>外壳间导电性(K类)</td><td></td><td>3.28</td><td></td><td>4.7.24</td></tr><tr><td>盐雾(动态试验)(K类)</td><td></td><td>3.16</td><td></td><td>4.7.12.2</td></tr><tr><td>连接扭矩</td><td></td><td>3.10</td><td></td><td>4.7.6</td></tr><tr><td>外壳间导电性(K类)</td><td></td><td>3.28</td><td></td><td>4.7.24</td></tr><tr><td>试验后检查</td><td></td><td>3.49; 3.50</td><td></td><td>4.7.42</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.3 检验项目",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.3 检验项目",
+      "content": "4"
+    },
+    {
+      "block_idx": 62,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.1.3 检验项目",
+      "caption": "表 2（续） 鉴定检验",
+      "content": "<table><tr><td rowspan=\"2\">检验项目</td><td colspan=\"2\">要求</td><td colspan=\"2\">试验方法章条号</td></tr><tr><td>本规范章条号</td><td>GJB599A 章条号</td><td>本规范章条号</td><td>GJB599A 章条号</td></tr><tr><td colspan=\"5\">10组</td></tr><tr><td>外观和机械性能检查</td><td>3.2</td><td>3.1; 3.3; 3.5; 3.49; 3.50</td><td></td><td>4.7.1</td></tr><tr><td>防火</td><td></td><td>3.39</td><td></td><td>4.7.35</td></tr><tr><td colspan=\"5\">11组</td></tr><tr><td>外观和机械性能检查</td><td>3.2</td><td>3.1; 3.3; 3.5; 3.49; 3.50</td><td></td><td>4.7.1</td></tr><tr><td>耐冰冻</td><td></td><td>3.43</td><td></td><td>4.7.39</td></tr><tr><td>砂尘(粗沙)</td><td></td><td>3.44</td><td></td><td>4.7.40</td></tr><tr><td>试验后检查</td><td></td><td>3.49; 3.50</td><td></td><td>4.7.42</td></tr><tr><td colspan=\"5\">12组</td></tr><tr><td>绝缘安装板封线体粘接性</td><td></td><td>3.47</td><td></td><td>4.7.45</td></tr><tr><td colspan=\"5\">注:a仅用于鉴定试验。b以不大于规定的速率实施。c试验规外形尺寸公差0.005mm改为0.01mm。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 63,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2 质量一致性检验",
+      "content": "4.2 质量一致性检验"
+    },
+    {
+      "block_idx": 64,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.1 产品交货检验",
+      "content": "4.2.1 产品交货检验"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.1 产品交货检验",
+      "content": "产品交货检验由A组和B组检验组成。"
+    },
+    {
+      "block_idx": 66,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.1.1 A组检验",
+      "content": "4.2.1.1 A组检验"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.1.1 A组检验",
+      "content": "A组检验项目见表3。"
+    },
+    {
+      "block_idx": 68,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.1.1 A组检验",
+      "caption": "表 3 A 组检验",
+      "content": "<table><tr><td rowspan=\"2\">检验项目</td><td colspan=\"2\">要求</td><td rowspan=\"2\">GJB599A试验方法章条号</td><td rowspan=\"2\">备注</td></tr><tr><td>本规范章条号</td><td>GJB599A章条号</td></tr><tr><td> $外观检验^a$ </td><td>3.2</td><td>3.1; 3.3; 3.5; 3.49; 3.50</td><td>4.5.1.1.1</td><td rowspan=\"4\">100%检验,不合格者应修复,不能修复者应剔除。</td></tr><tr><td> $关键性检查^a$ </td><td></td><td>3.1</td><td>4.5.1.1.2</td></tr><tr><td> $室温绝缘电阻^{ab}$ </td><td></td><td>3.13.1</td><td>4.7.9.1</td></tr><tr><td> $海平面耐压^{ab}$ </td><td></td><td>3.14</td><td>4.7.10.1</td></tr><tr><td colspan=\"5\">注: $^a承制方可以采用加工过程中的质量控制来满足这一要求。$  $^b在两相邻接触件之间、周边的接触件和外壳之间进行试验。$ </td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 69,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.1.2 B组检验",
+      "content": "4.2.1.2 B组检验"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.1.2 B组检验",
+      "content": "B组检验项目及样品抽样方案见表4。"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.1.2 B组检验",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.1.2 B组检验",
+      "content": "5"
+    },
+    {
+      "block_idx": 73,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.1.2 B组检验",
+      "caption": "表 4 B 组检验",
+      "content": "<table><tr><td rowspan=\"2\">检验项目</td><td colspan=\"2\">要求</td><td rowspan=\"2\">GJB599A试验方法章条号</td><td rowspan=\"2\">批次数量(只)</td><td rowspan=\"2\">抽样数(只)</td></tr><tr><td>本规范章条号</td><td>GJB599A章条号</td></tr><tr><td rowspan=\"2\">外观和机械性能检查a</td><td rowspan=\"2\">3.2</td><td rowspan=\"2\">3.1; 3.3; 3.5; 3.49; 3.50</td><td rowspan=\"2\">4.7.1</td><td>1~13</td><td>100%检验</td></tr><tr><td>14~150</td><td>13</td></tr><tr><td rowspan=\"2\">接触件插入和分离力ab</td><td rowspan=\"2\"></td><td rowspan=\"2\">3.41</td><td rowspan=\"2\">4.7.37</td><td>151~280</td><td>20</td></tr><tr><td>281~500</td><td>29</td></tr><tr><td rowspan=\"2\">外壳弹簧爪力(仅带弹簧爪的自由端电连接器)a.c.d</td><td rowspan=\"2\"></td><td rowspan=\"2\">3.30</td><td rowspan=\"2\">4.7.26</td><td>501~1200</td><td>34</td></tr><tr><td>1201~3200</td><td>42</td></tr><tr><td colspan=\"6\">注:a承制方可以采用加工过程中的质量控制来满足这一要求。b随机抽取32个接触件(接触件品种包括普通插孔、屏蔽、同轴、双同轴接触件),抽样应覆盖所有规格的接触件,连接器数量不少于3只,不允许失效。当连接器少于3只或接触件数目少于32个时,应全检。c试验5件,不允许失效。d以不大于规定的速率实施。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 74,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2 周期检验（C组检验）",
+      "content": "4.2.2 周期检验（C组检验）"
+    },
+    {
+      "block_idx": 75,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1 批次周期检验",
+      "content": "4.2.2.1 批次周期检验"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1 批次周期检验",
+      "content": "批次周期检验每批皆做，每种规格应随机提供2套完整的产品，全部接上本规范表1规定的最小直径导线（对于同轴、双同轴接触件应接上表1规定的导线）。其中1套样品按照表5中1组规定的项目和顺序进行批次周期检验，另1套样品按照表5中2组规定的项目和顺序进行批次周期检验。"
+    },
+    {
+      "block_idx": 77,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1 批次周期检验",
+      "caption": "表 5 批次周期检验",
+      "content": "<table><tr><td rowspan=\"2\">检验项目</td><td colspan=\"2\">要求</td><td colspan=\"2\">试验方法章条号</td></tr><tr><td>本规范章条号</td><td>GJB599A 章条号</td><td>本规范章条号</td><td>GJB599A 章条号</td></tr><tr><td colspan=\"5\">1组</td></tr><tr><td>外观和机械性能检查</td><td>3.2</td><td>3.1, 3.3, 3.5, 3.49, 3.50</td><td></td><td>4.7.1</td></tr><tr><td>试验规测位ab</td><td></td><td>3.21</td><td></td><td>4.7.17</td></tr><tr><td>试验规固定性ab</td><td></td><td>3.22</td><td></td><td>4.7.18</td></tr><tr><td>维修老化b</td><td></td><td>3.6</td><td></td><td>4.7.2</td></tr><tr><td>接触件固定性</td><td></td><td>3.23</td><td></td><td>4.7.19.1</td></tr><tr><td>温度冲击</td><td></td><td>3.8</td><td></td><td>4.7.4</td></tr><tr><td>机械寿命</td><td></td><td>3.11</td><td></td><td>4.7.7</td></tr><tr><td>随机振动</td><td></td><td>3.26</td><td>4.2.2.1.1</td><td></td></tr><tr><td>接触件固定性</td><td></td><td>3.23</td><td></td><td>4.7.19.1</td></tr><tr><td>潮湿</td><td></td><td>3.29</td><td>4.2.2.1.2</td><td></td></tr><tr><td colspan=\"5\">2组b</td></tr><tr><td>外观和机械性能检查</td><td>3.2</td><td>3.1; 3.3; 3.5; 3.49; 3.50</td><td></td><td>4.7.1</td></tr><tr><td>插针接触件稳定性</td><td></td><td>3.34</td><td></td><td>4.7.30</td></tr><tr><td>接触件离位</td><td></td><td>3.35</td><td></td><td>4.7.31</td></tr><tr><td>耐嵌卸工具滥用</td><td></td><td>3.36</td><td></td><td>4.7.32</td></tr><tr><td>试验后检查</td><td></td><td>3.49; 3.50</td><td></td><td>4.7.42</td></tr><tr><td colspan=\"5\">注:a试验规外形尺寸公差0.005mm改为0.01mm。-a3b穿墙式连接器不适用(接触件标志代号为C、D、PS的连接器)。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1 批次周期检验",
+      "content": "a3 GJC.C.20-16 何秀文 20200224"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1 批次周期检验",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 80,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.1 随机振动",
+      "content": "4.2.2.1.1 随机振动"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.1 随机振动",
+      "content": "连接器按GJB1217中方法2005的规定进行试验。并采用下列细则："
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.1 随机振动",
+      "content": "a. 试验条件为 V，试验条件字母为 G;"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.1 随机振动",
+      "content": "b.要在室温下进行振动；"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.1 随机振动",
+      "content": "c. 振动时间：纵向为 15min，横向为 15min，共 0.5h;"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.1 随机振动",
+      "content": "d. 不需要 GJB599A 中图 23 的试验附件。"
+    },
+    {
+      "block_idx": 86,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.2 潮湿",
+      "content": "4.2.2.1.2 潮湿"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.2 潮湿",
+      "content": "连接器按GJB1217中方法1002的规定进行试验。并采用下列细则："
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.2 潮湿",
+      "content": "a. 连接器应是接好线并是插合好的；"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.2 潮湿",
+      "content": "b. 试验类型为 I 型，试验条件为 B（96h）。"
+    },
+    {
+      "block_idx": 90,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.3 试验样品处理",
+      "content": "4.2.2.1.3 试验样品处理"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.3 试验样品处理",
+      "content": "承受过批次周期检验的试验样品不能按合同或订单交货。"
+    },
+    {
+      "block_idx": 92,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.4 不合格处理",
+      "content": "4.2.2.1.4 不合格处理"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.1.4 不合格处理",
+      "content": "批次周期检验为零失效，如果试验样品未能通过检验，应暂停产品的验收和交货。承制方应根据不合格的原因，对材料和工艺在基本相同的条件下制造的，有相同失效机理的，可以修复的全部产品采取修复措施。在采取纠正措施之后，应另行抽取试验样品重新进行批次周期检验。复验通过之后，才能进行最后的验收和交货。"
+    },
+    {
+      "block_idx": 94,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.2 周期检验",
+      "content": "4.2.2.2 周期检验"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.2.2.2 周期检验",
+      "content": "12 个月的周期检验和 24 个月的周期检验按 GJB599A-1993 进行。"
+    },
+    {
+      "block_idx": 96,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.3 检查和试验方法",
+      "content": "4.3 检查和试验方法"
+    },
+    {
+      "block_idx": 97,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.3.1 液体浸渍",
+      "content": "4.3.1 液体浸渍"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.3.1 液体浸渍",
+      "content": "电连接器试验样品浸入表 6 中规定的液体中，每个试验样品要承受表中适用的试验。按照各个试验程序的规定进行试验后，应对连接器进行目视检查（不用放大镜）是否有破碎和裂纹，并应使用手进行插合。"
+    },
+    {
+      "block_idx": 99,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.3.1 液体浸渍",
+      "caption": "表 6 液体浸渍试验液体及试验程序",
+      "content": "<table><tr><td>试品号</td><td>试验液体</td><td>试验程序</td></tr><tr><td>1</td><td>4109号合成航空润滑油</td><td rowspan=\"2\">未插合的连接器浸入温度为 $120^{\\circ}C \\pm 3^{\\circ}C$ 的液体中5min。取出连接器置于室温条件下至少沥尽1h。液体应从所有凹面处沥尽。插合好连接器并暴露在 $125^{\\circ}C \\pm 3^{\\circ}C$ 的循环空气烘箱中6h。重复程序共7次。</td></tr><tr><td>2</td><td>4106号合成航空润滑油</td></tr><tr><td>3</td><td>YH-12航空液压油</td><td rowspan=\"2\">未插合的连接器浸入温度为 $85^{\\circ}C \\pm 3^{\\circ}C$ 的液体中5min。取出连接器并置于室温条件下至少沥尽1h。液体应从所有凹面处沥尽。插合好连接器并暴露在 $100^{\\circ}C \\pm 3^{\\circ}C$ 的循环空气烘箱中6h。重复程序共7次。</td></tr><tr><td>4</td><td>液压油</td></tr><tr><td>5</td><td>乙二醇防冻液</td><td rowspan=\"2\">插合的连接器浸入温度为 $65^{\\circ}C \\pm 3^{\\circ}C$ 的液体中5min。取出连接器并允许在室温下至少沥尽1h。液体应从所有凹面处沥尽。分离连接器并暴露在 $100^{\\circ}C \\pm 3^{\\circ}C$ 的循环空气烘箱中6h。重复程序共计7次。</td></tr><tr><td>6</td><td>清洗剂稀释液</td></tr><tr><td>7</td><td>RP-5高闪点煤油型喷气燃料</td><td>与程序1相同,但液体温度为 $25^{\\circ}C \\pm 3^{\\circ}C$ ,而烘箱温度为 $55^{\\circ}C \\pm 3^{\\circ}C$ 烘干6h。</td></tr><tr><td>8</td><td>硅酸脂冷却—绝缘液</td><td>未插合连接器1应在 $175^{\\circ}C$ 下预处理30min。连接器完全浸入室温的液体中1h。取出连接器并置于在室温下稳定至少1h。应从所有凹面处沥干液体。</td></tr><tr><td>9</td><td>90号车用汽油</td><td rowspan=\"2\">接好线并组装好的未插合连接器应浸入温度为 $25^{\\circ}C \\pm 3^{\\circ}C$ 的液体中5min。从液体中取出连接器并暴露在大气中24h。这样条件试验循环应重复到连接器承受了5次循环完成为止。对于最后2次循环的最多时间暴露在无流动空气中延续到75h。</td></tr><tr><td>10</td><td>按容量计1份异丙醇和3份溶剂油(或3份按容量计80%煤油和20%乙苯的混合液)的混合液</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.3.1 液体浸渍",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.3.1 液体浸渍",
+      "content": "7"
+    },
+    {
+      "block_idx": 102,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.3.1 液体浸渍",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_026__p00/images/4649dbb432deca1cb20b8bdc7549ab6753882d5d75a016b774fad82dfc227c05.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n该图为电连接器的订货编码（型号）结构图，用于解析和定义GJB599A系列电连接器的完整型号代号。其物理含义是通过分段编码规则，将连接器的主称、壳体类型、类别、绝缘安装板孔位、接触件类别、主键/键槽定位等关键参数标准化地组合成一个唯一的型号标识。\n\n2) 坐标轴名称与单位：  \n无坐标轴，为分段式编码结构图。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n- 主称代号：J599  \n- 壳体型号：20、24、26  \n- 类别：F、K  \n- 壳体代号：A、B、C、D、E、F、G、H、J  \n- 绝缘安装板孔位排列：若接点字符为字母时，则在型号代号后加“e”表示；若为数字，则直接使用。  \n- 接触件类别：P—插针、S—插孔  \n- 主键/键槽定位：N、A、B、C、D、E  \n\n4) 体现的参数耦合或应力限制关系：  \n- 型号编码遵循从左到右的层级结构，各字段之间存在严格的顺序和组合关系，构成一个完整的型号标识。  \n- 壳体型号（20、24、26）与壳体代号（A-J）共同定义了连接器的物理尺寸和结构。  \n- 接触件类别（P/S）与绝缘安装板孔位排列（字母或数字）共同决定了电气连接方式和布局。  \n- 主键/键槽定位（N、A-E）用于确保连接器的正确安装方向，防止错误连接。  \n- 类别（F/K）可能代表不同的电气性能或应用环境要求。  \n- 所有参数通过编码组合，形成一个唯一的型号，体现了参数间的耦合关系，确保了连接器的互换性和可靠性。"
+    },
+    {
+      "block_idx": 103,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.3.1.1 固位机构的液体浸渍",
+      "content": "4.3.1.1 固位机构的液体浸渍"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.3.1.1 固位机构的液体浸渍",
+      "content": "按GJB599A-1993中4.7.29.1的方法进行试验，但浸入液体的种类按本规范中表6。"
+    },
+    {
+      "block_idx": 105,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.3.2 电化学腐蚀",
+      "content": "4.3.2 电化学腐蚀"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 4.3.2 电化学腐蚀",
+      "content": "接好线的装有插针接触件的固定电连接器应竖直牢固安装好，使插针的插合面朝上。将盐水溶液（重量浓度为5%）灌入插针界面上，使液面刚好达到插针末端。溶液在电连接器里保持时间最少应为30s，然后倒出溶液，轻轻甩掉电连接器里的残余液体，并立即用对应的自由端电连接器与固定电连接器插合好。然后使一个中心接触件处于负极性，使其它所有与中心接触件相邻的接触件处于正极性，并且以已给定的接触件排列相对均匀的分布，构成一个电池模型，在中心接触件和所有相邻接触件之间加上60V直流电压，保持激活40h，随后断电，分离电连接器并取出接触件（气密封除外）。用3倍放大镜检查接触件有无基体金属的腐蚀情况。"
+    },
+    {
+      "block_idx": 107,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 5 交货准备",
+      "content": "5 交货准备"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 5 交货准备",
+      "content": "按 GJB599A-1993 进行。"
+    },
+    {
+      "block_idx": 109,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 6 说明事项",
+      "content": "6 说明事项"
+    },
+    {
+      "block_idx": 110,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "content": "6.1 军用元件号"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "content": "本规范所包括连接器的军用元件号应符合下列规定。"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "content": "a1"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "content": "GJC.C.19-159 何秀文 20190528"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "content": "8"
+    },
+    {
+      "block_idx": 116,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_026__p00/images/7bbda3ce68d751ec4407d698ff7a4701296f6e0086dcfadcd4217bb246a476ff.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸公差图，展示小圆形电连接器的剖面结构及关键尺寸标注。\n\n2) 坐标轴名称与单位：无坐标轴，为二维工程图，尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- D：连接器外径，具体数值未标注。\n- H：连接器总高度，具体数值未标注。\n- N：连接器底部宽度，具体数值未标注。\n- ΦJ：连接器内部孔径，具体数值未标注。\n\n4) 体现的参数耦合或应力限制关系：图中未体现参数耦合或应力限制关系。"
+    },
+    {
+      "block_idx": 117,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "caption": "",
+      "footnote": "单位为毫米",
+      "img_rel_path": "parts/zh_spec_026__p00/images/cc72a5c9ae397abe88293355b98988a78dbb996fb01ca2fdcd84cd4270db3646.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n该图为电连接器的剖面结构示意图，展示其内部结构与关键尺寸，用于说明小圆形电连接器的机械构造和装配关系。\n\n2) 坐标轴名称与单位：  \n无传统坐标轴。图中为二维剖面视图，标注尺寸参数，单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n- φW：连接器外径，标注为直径尺寸。  \n- S：连接器端面到某基准面的轴向距离。  \n- Z：连接器整体轴向长度。  \n- 图中未显示明确的拐点或斜率趋势，仅包含几何尺寸标注。\n\n4) 体现的参数耦合或应力限制关系：  \n- φW 与 Z 体现连接器的外形尺寸约束，影响安装空间与机械兼容性。  \n- S 与 φW 的组合关系可能影响连接器的密封性或插拔配合精度。  \n- 内部结构（如密封圈、接触件）的布局与尺寸（如 S、Z）共同决定连接器的耐环境性能与机械可靠性。"
+    },
+    {
+      "block_idx": 118,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "caption": "图1 连接器互配尺寸",
+      "content": "<table><tr><td>壳体号</td><td>D插孔绝缘安装板位置</td><td>ΦH</td><td>ΦJ</td><td>N插针绝缘安装板位置</td><td>S插针绝缘安装板位置</td><td>ΦV</td><td>ΦW</td><td>Z插孔绝缘安装板位置</td></tr><tr><td>9</td><td rowspan=\"9\">0.940.64</td><td>11.3611.20</td><td>12.6312.34</td><td rowspan=\"9\">15.4615.04</td><td rowspan=\"9\">0.650.24</td><td>12.2711.99</td><td>11.1310.97</td><td rowspan=\"9\">15.0614.76</td></tr><tr><td>11</td><td>14.6114.45</td><td>15.8815.60</td><td>15.5215.24</td><td>14.3814.22</td></tr><tr><td>13</td><td>17.4517.30</td><td>19.6619.38</td><td>19.3119.02</td><td>17.2217.07</td></tr><tr><td>15</td><td>20.6320.44</td><td>22.8422.56</td><td>22.4822.20</td><td>20.4020.24</td></tr><tr><td>17</td><td>23.8023.64</td><td>26.0125.73</td><td>25.6625.37</td><td>23.5723.42</td></tr><tr><td>19</td><td>26.4726.31</td><td>28.6328.40</td><td>28.3228.04</td><td>26.2426.09</td></tr><tr><td>21</td><td>29.6429.49</td><td>31.8531.57</td><td>31.5031.22</td><td>29.4229.26</td></tr><tr><td>23</td><td>32.8232.66</td><td>35.0334.75</td><td>34.6734.39</td><td>32.5932.44</td></tr><tr><td>25</td><td>35.9935.84</td><td>38.2037.92</td><td>37.8537.57</td><td>35.7735.61</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "content": "9"
+    },
+    {
+      "block_idx": 121,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "caption": "",
+      "footnote": "单位为毫米",
+      "img_rel_path": "parts/zh_spec_026__p00/images/cde7de309c5615ae648e45461a6674500e881ab6e66a30badc98f0bb773403db.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸公差图，展示电连接器的侧视图和俯视图，用于定义其几何尺寸和安装特征。\n\n2) 坐标轴名称与单位：无传统坐标轴，尺寸标注单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- 侧视图：总长度最大为 31.5 mm。\n- 俯视图：方形安装面边长为 E，四个角有椭圆形安装孔，中心为圆形连接器接口。\n\n4) 体现的参数耦合或应力限制关系：尺寸 E 决定了安装面的大小，影响连接器的机械稳定性；31.5 mm 的最大长度限制了连接器的轴向尺寸，确保其在设备中的兼容性。安装孔位置和尺寸需与设备安装孔匹配，以保证连接器的可靠安装。"
+    },
+    {
+      "block_idx": 122,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "caption": "图2 J599/20墙式法兰安装固定电连接器",
+      "content": "<table><tr><td>壳体号</td><td>9</td><td>11</td><td>13</td><td>15</td><td>17</td><td>19</td><td>21</td><td>23</td><td>25</td></tr><tr><td>E±0.3</td><td>23.80</td><td>26.20</td><td>28.60</td><td>31.00</td><td>33.30</td><td>36.50</td><td>39.70</td><td>42.90</td><td>46.00</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 123,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "caption": "",
+      "footnote": "单位为毫米",
+      "img_rel_path": "parts/zh_spec_026__p00/images/061579408da718e1ff51f0e8a5111379e1621af855d11c60eba7bad48b51b400.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸公差图，展示GJB599A系列III耐环境快速分离高密度小圆形电连接器的轴测图和俯视图，用于定义其关键几何尺寸和公差。\n\n2) 坐标轴名称与单位：无坐标轴，为二维工程图，尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- 总长度：32.5mm（最大值，max）。\n- 俯视图中，外轮廓为六边形，标注直径ΦA（具体数值未给出，需结合图纸其他部分确定）。\n- 连接器主体包含多个同心圆环结构，内部有卡扣或定位结构，具体尺寸未标注。\n- 侧面视图中，可见多个台阶和螺纹结构，螺纹部分为锯齿状，用于连接或密封。\n\n4) 体现的参数耦合或应力限制关系：\n- 32.5mm max 限制了连接器的总长度，确保其在安装空间中的兼容性。\n- 六边形外轮廓和ΦA直径定义了连接器的安装接口尺寸，确保与对应设备的匹配。\n- 内部同心圆环和卡扣结构设计用于实现电气连接和机械固定，其尺寸和公差直接影响连接的可靠性和密封性能。"
+    },
+    {
+      "block_idx": 124,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "caption": "图3 J599/24螺母安装固定电连接器",
+      "content": "<table><tr><td>壳体号</td><td>9</td><td>11</td><td>13</td><td>15</td><td>17</td><td>19</td><td>21</td><td>23</td><td>25</td></tr><tr><td>Amax</td><td>30.5</td><td>35.2</td><td>38.4</td><td>41.6</td><td>44.8</td><td>49.5</td><td>52.7</td><td>55.9</td><td>59.0</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "content": "10"
+    },
+    {
+      "block_idx": 127,
+      "type": "figure",
+      "page": 14,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "caption": "",
+      "footnote": "单位为毫米",
+      "img_rel_path": "parts/zh_spec_026__p00/images/9114f8bd3e71140073b4fec9cc05e66ae0bc93b212cb6df77143db9a5e2c4921.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，展示电连接器的侧视图和俯视图，用于定义其几何尺寸和结构特征。\n\n2) 坐标轴名称与单位：无坐标轴，为二维工程图，尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n   - 侧视图：总长度标注为 \"3lmax\"，表示最大长度。\n   - 俯视图：外径标注为 \"Φ\"，表示连接器的外径。\n\n4) 体现的参数耦合或应力限制关系：无明确的参数耦合或应力限制关系，仅提供几何尺寸信息。"
+    },
+    {
+      "block_idx": 128,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "caption": "图 4 J599/26 直式自由端电连接器",
+      "content": "<table><tr><td>壳体号</td><td>9</td><td>11</td><td>13</td><td>15</td><td>17</td><td>19</td><td>21</td><td>23</td><td>25</td></tr><tr><td> $\\Phi$  Cmax</td><td>21.80</td><td>25.00</td><td>29.40</td><td>32.50</td><td>35.70</td><td>38.50</td><td>41.70</td><td>44.90</td><td>48.00</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "小圆形电连接器详细规范 > 6.1 军用元件号",
+      "content": "11"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "附录A"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "品种规格"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "A.1 本规范包括的型谱规格见下图。"
+    },
+    {
+      "block_idx": 135,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "caption": "[Continued Table] 图 4 J599/26 直式自由端电连接器",
+      "content": "<table><tr><td>壳体号</td><td>9</td><td>11</td><td>13</td><td>15</td><td>17</td><td>19</td><td>21</td><td>23</td><td>25</td></tr><tr><td>09/A</td><td><img src=\"images/26e65b702c7d16fb786b555cf52c55968c9e5c0a640e1ee453230e20bf18efff.jpg\"/></td><td>44M4-220#</td><td>98C3-20#</td><td colspan=\"2\"></td></tr><tr><td rowspan=\"2\">11/B</td><td>35M13-220#</td><td>99I7-20#</td><td colspan=\"2\">98I6-20#</td><td><img src=\"images/39758bf4866eb7c5222a9ff0f7dd495d138dd02f65617ba17711ba7e3cb4fcd0.jpg\"/></td></tr><tr><td>04I4-20#</td><td><img src=\"images/aec0c3882459c2d10513718c0283236509609fc784869e740c85aef783fc88c1.jpg\"/></td><td colspan=\"2\"><img src=\"images/0a98a6f20d518438067836e0b1816577e5fa57585d17109d16693492a38ae7ac.jpg\"/></td><td></td></tr><tr><td>13/C</td><td>35M22-220#</td><td>98H10-20#</td><td colspan=\"2\">08I8-20#</td><td><img src=\"images/fb796b97565d9c91a06aae9c6e2d189e3f1ce1434f069c92c4bf7405b3681f47.jpg\"/></td></tr><tr><td rowspan=\"2\">15/D</td><td><img src=\"images/fd1073e2ec4c202640cefa5daed9ad3491d4ccf041d208f013a9ac8e96709183.jpg\"/></td><td><img src=\"images/dd2ce366c7d114e0e3ba7979bb5331a6712320921dab9e2470cbda2c6440db19.jpg\"/></td><td colspan=\"2\">19U19-20#</td><td>18L18-20#</td></tr><tr><td><img src=\"images/b202d7dfb9b2a790a3e256ee2db9136594e8306825461f268f635bbbf2ddc35f.jpg\"/></td><td><img src=\"images/cd4ec67326f59b91f131917afcc11eb17ff9577f01f9662452c2722bea46f572.jpg\"/></td><td colspan=\"3\"></td></tr><tr><td rowspan=\"2\">17/E</td><td>35M55-220#</td><td colspan=\"2\">-GWAK双网轴-220#</td><td colspan=\"2\"><img src=\"images/210aa1e40e5d3f2477503ae1165128d410a8707ef05aee335fc39f9a1af32e88.jpg\"/></td></tr><tr><td><img src=\"images/a958de564fd44b05ae46f2982d31f3445f20fbf95b9b587b1ad0e9d986c86834.jpg\"/></td><td colspan=\"2\"><img src=\"images/01fe4488d4f981abdfeef7378923aef580eb98d08b97079d9deeb2ee5abbc727.jpg\"/></td><td colspan=\"2\">06<img src=\"images/1f63394941c7594bc79dadd18dd93fe545c768a2cc37fa86201be2ff4d5ed11c.jpg\"/></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "12"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "GJC.C.11-157 薛冉冉 110630"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "aI"
+    },
+    {
+      "block_idx": 140,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "caption": "[Continued Table] [Continued Table] 图 4 J599/26 直式自由端电连接器",
+      "content": "<table><tr><td>壳体号</td><td>9</td><td>11</td><td>13</td><td>15</td><td>17</td><td>19</td><td>21</td><td>23</td><td>25</td></tr><tr><td> $\\frac{17}{E}$ </td><td></td><td><img src=\"images/a3f8e37da843671ae0738361e13c3c686dd4b80b9ca4050f7bd58d447758d124.jpg\"/></td><td><img src=\"images/3658941fb30c713b32ea73542fff5cfb1fd173d63c4b5506cfe6bb30a442c5fa.jpg\"/></td><td><img src=\"images/4f3be98f60ae41bea5a563cec1e2acf0648b25d65fd8d97dbfa9d6b7fed650e4.jpg\"/></td><td><img src=\"images/a73f5099d35a4cf052ef58aa54d7e5e3f347b30f7559931ed00c0e577bd62c84.jpg\"/></td></tr><tr><td rowspan=\"2\"> $\\frac{19}{F}$ </td><td>35</td><td>[A]</td><td><img src=\"images/9022aa7c080a9baf430ad3fedd8b612a0cba45b474dd2335bb21596d58625446.jpg\"/></td><td><img src=\"images/25ae5b4ae30fa2e076a3b8aca10b34f16c1a710658ec417647ed144689c59ba8.jpg\"/></td><td><img src=\"images/bcffc8cabbd2be009cbea4f698df136a11526fc62eed3b425dab698f2f7e3296.jpg\"/></td></tr><tr><td>30</td><td><img src=\"images/8037e8b91468685d629320b14ed1de3913a2b5c3c1967936ed8da07ff671ff73.jpg\"/></td><td>[DHZ]</td><td><img src=\"images/b17f34ddfa5e1bf0a3925c950be530793fa1cdae34baf95ce5642dd64056f9fa.jpg\"/></td><td><img src=\"images/4df68f8e0831e2fa56cca43eaa88b2d27cd53cb98610cef0ffb1d40c3ab9a096.jpg\"/></td></tr><tr><td rowspan=\"3\"> $\\frac{21}{G}$ </td><td></td><td><img src=\"images/e297662184f300a10a4d47659ce7969aa1586d9213b8462924060ac4a775b5d0.jpg\"/></td><td><img src=\"images/0f6dda7d4584bfbb24749adf8022ea6e99affff81772790a3b6d0821d5d34b64.jpg\"/></td><td><img src=\"images/92847bf3ce719f892c3d026bc3a05eaf057d10ac2105bd25e7ec91a63b7c702a.jpg\"/></td><td><img src=\"images/e4cf05db0cfb6c45a84c0375382bd876a35ed69b8863e6f16761f0513eaa08fe.jpg\"/></td></tr><tr><td></td><td><img src=\"images/6507af9a2e0ad215b3755f8095b4f6b820252b945ad63fb6c4cc7e97e2a20023.jpg\"/></td><td><img src=\"images/40b6179a724f9d79e8f1811a5f8520e7856a62c190ffe0c0501bb381415482d5.jpg\"/></td><td><img src=\"images/f8aa3cabe79bcb95bd2785c8631497faecac4e01d9f442b0d911cc259246f89a.jpg\"/></td><td><img src=\"images/3e117ca98056629e07621f2a77a7a9a6cf778e2995e3eb98e0adf369c84519e5.jpg\"/></td></tr><tr><td></td><td><img src=\"images/7da1f32c9dd832974babc1de9325625f54937ede10ac0f9af81e29e8a5512657.jpg\"/></td><td><img src=\"images/6ec3e254b936411c195795c2cf5f00eadd0b70b9604f93d92b3266d663cb2ea7.jpg\"/></td><td><img src=\"images/75f28062a5906ceeaff15f0a4a50515d13b4b226f224b6afe63753a284c5435c.jpg\"/></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "aI GJC.C.11-157 薛冉冉 110630"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "13"
+    },
+    {
+      "block_idx": 144,
+      "type": "table",
+      "page": 17,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] 图 4 J599/26 直式自由端电连接器",
+      "content": "<table><tr><td>壳体号</td><td>9</td><td>11</td><td>13</td><td>15</td><td>17</td><td>19</td><td>21</td><td>23</td><td>25</td></tr><tr><td><img src=\"images/1a3b0ea72611edc35059bad5a9c7d8e41c6652583e1213f0d037ab6ec31a4d4f.jpg\"/></td><td><img src=\"images/65388855d65e6f37bf70af887c50d877bc981d2fcc0965a8ae6b9f39c64fa41a.jpg\"/></td><td><img src=\"images/5653fc8d1795d2c38426285050a46e3f51a53f09512bbbb3c53a1f055fd01125.jpg\"/></td></tr><tr><td><img src=\"images/7754943c293b82dda4bd2dce6b27ad77fd28c0e8ea9eddda733331819a17bc5f.jpg\"/></td><td><img src=\"images/8883a3d1eb05b3c67943fb10ba01dd69cf3a02f3418ded0ed460b999a97e5fdf.jpg\"/></td><td><img src=\"images/c8dcfe55cbaf63fa5148a23019c8dba8001161e85ac7625874602e0e60a88032.jpg\"/></td></tr><tr><td><img src=\"images/2228c73148107bbe28d94fa5c6f370dac05c14d67a321954e9eac23a203683ae.jpg\"/></td><td><img src=\"images/662ffc973683961f3ddec4d673c64f43f9c7e52f09742d88149b9cc554b938d1.jpg\"/></td><td><img src=\"images/f389c0f94d9821e9514dfa94115a20bed5bdf9398e784314c2f0135ff0934b90.jpg\"/></td></tr><tr><td><img src=\"images/d6392fbdaeaaba77b0409b6aed178bf0eb0ca490a9099d6be93784d922d6294a.jpg\"/></td><td></td><td></td></tr><tr><td><img src=\"images/8b0faa62ead30e6ff533adf21a7166e3082998e1ae06a36978e38707d0a29326.jpg\"/></td><td><img src=\"images/65a07156345b87e3266115b3ad751e85a0555c7ba26bce0233c2bd8a2a080ca9.jpg\"/></td><td><img src=\"images/8fd4a66ff6c4377b650972b96217ef76da6e012c1ed043ac95cb2d11350ab304.jpg\"/></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "aI GJC.C.11-157 韵肉肉 110630"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "14"
+    },
+    {
+      "block_idx": 148,
+      "type": "table",
+      "page": 18,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] 图 4 J599/26 直式自由端电连接器",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "bII"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "15"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录A",
+      "content": "GJC.C.20-179 何秀文 20200628"
+    },
+    {
+      "block_idx": 153,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "附录B"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "抽样规格及数量"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "B.1 本规范所包括的产品抽取表 B.1 所规定的规格、数量进行鉴定试验。"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "表 B.1 所述样品规格为铝合金镀镍（F 类）产品的抽样要求（第 10 组除外），当鉴定的系列包含材料类别为不锈钢钝化（K 类）产品时，第 1、2、4、9 组还需要增加抽取对应规格、数量相同的 K 类样品，并配上对应规格的不锈钢材料的附件。第 4 组对应的 K 类插座壳体图号为：小号壳体 Jc8.034.1929、中号壳体 Jc8.034.1935、大号壳体 Jc8.034.1953。"
+    },
+    {
+      "block_idx": 158,
+      "type": "table",
+      "page": 19,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "caption": "B.2 抽样规格及数量见表 B.1 表 B. 1 抽样规格及数量",
+      "content": "<table><tr><td>鉴定检验项目组</td><td>试验规格</td><td>数量</td><td>配线</td><td>备注</td></tr><tr><td rowspan=\"9\">1组</td><td>J599/20FA35PNJ599/26FA35SN配附件 J1784/38-09N</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>小号壳体、密度最高、22号接触件、使用等级M、镀镍</td></tr><tr><td>J599/20FB35SNJ599/26FB35PN配附件 J1784/38-11N</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>小号壳体、密度最高、22号接触件、使用等级M、镀镍</td></tr><tr><td>J599/20FC98PNJ599/26FC98SN配附件 J1784/38-13N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.5mm^{2}$ ,平均外径上限1.8mm</td><td>小号壳体、密度最高、20号接触件、使用等级I、镀镍</td></tr><tr><td>J599/20FD05SNJ599/26FD05PN配附件 J1784/38-15N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $1.2mm^{2}$ ,平均外径上限2.4mm</td><td>中号壳体、密度最高、16号接触件、使用等级II、镀镍</td></tr><tr><td>J599/20FE08PNJ599/26FE08SN配附件 J1784/38-17N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.75mm^{2}$ ,平均外径上限2.05mm</td><td>中号壳体、密度最高、16号接触件、使用等级II、镀镍</td></tr><tr><td>J599/20FF32SNJ599/26FF32PN配附件 J1784/38-19N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>中号壳体、密度最高、20号接触件、使用等级I、镀镍</td></tr><tr><td>J599/20FG11PNJ599/26FG11SN配附件 J1784/38-21N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $3.0mm^{2}$ ,平均外径上限3.5mm</td><td>大号壳体、密度最高、12号接触件、使用等级II、镀镍</td></tr><tr><td>J599/20FH55SNJ599/26FH55PN配附件 J1784/38-23N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>大号壳体、密度最高、20号接触件、使用等级I、镀镍</td></tr><tr><td>J599/20FJ35PNJ599/26FJ35SN配附件 J1784/38-25N</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>大号壳体、密度最高、22号接触件、使用等级M、镀镍</td></tr><tr><td rowspan=\"2\">2组</td><td>J599/20FA35SNJ599/26FA35PN配附件 J1784/38-09N</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>小号壳体、密度最高、22号接触件、使用等级M、镀镍</td></tr><tr><td>J599/20FB35PNJ599/26FB35SN配附件 J1784/38-11N</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>小号壳体、密度最高、22号接触件、使用等级M、镀镍</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "aI GJC·C-157 薛肉肉"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "16"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "110630"
+    },
+    {
+      "block_idx": 163,
+      "type": "table",
+      "page": 20,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "caption": "表 B.1（续） 抽样规格及数量",
+      "content": "<table><tr><td>鉴定检验项目组</td><td>试验规格</td><td>数量</td><td>配线</td><td>备注</td></tr><tr><td rowspan=\"7\">2组</td><td>J599/20FC98SNJ599/26FC98PN配附件 J1784/38-13N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>小号壳体、密度最高、20号接触件、使用等级I、镀镍</td></tr><tr><td>J599/20FD05PNJ599/26FD05SN配附件 J1784/38-15N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.75mm^{2}$ ,平均外径上限2.05mm</td><td>中号壳体、密度最高、16号接触件、使用等级II、镀镍</td></tr><tr><td>J599/20FE08SNJ599/26FE08PN配附件 J1784/38-17N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $1.2mm^{2}$ ,平均外径上限2.4mm</td><td>中号壳体、密度最高、16号接触件、使用等级II、镀镍</td></tr><tr><td>J599/20FF32PNJ599/26FF32SN配附件 J1784/38-19N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.5mm^{2}$ ,平均外径上限1.8mm</td><td>中号壳体、密度最高、20号接触件、使用等级I、镀镍</td></tr><tr><td>J599/20FG11SNJ599/26FG11PN配附件 J1784/38-21N</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $2.5mm^{2}$ ,平均外径上限3.05mm</td><td>大号壳体、密度最高、12号接触件、使用等级II、镀镍</td></tr><tr><td>J599/20FH55PNJ599/26FH55SN配附件 J1784/38-23N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.5mm^{2}$ ,平均外径上限1.8mm</td><td>大号壳体、密度最高、20号接触件、使用等级I、镀镍</td></tr><tr><td>J599/20FJ35SNJ599/26FJ35PN配附件 J1784/38-25N</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>大号壳体、密度最高、22号接触件、使用等级M、镀镍</td></tr><tr><td rowspan=\"3\">4组</td><td>J599/20FC98SNJ599/26FC98PN插座壳体1只,图号Jc8.034.2463</td><td>1套</td><td>无</td><td>小号壳体,镀镍</td></tr><tr><td>J599/20FF32PNJ599/26FF32SN插座壳体1只,图号Jc8.034.2481</td><td>1套</td><td>无</td><td>中号壳体、镀镍</td></tr><tr><td>J599/20FJ35SNJ599/26FJ35PN插座壳体1只,图号Jc8.034.2499</td><td>1套</td><td>无</td><td>大号壳体、镀镍</td></tr><tr><td>5组</td><td>J599/20FF32PNJ599/26FF32SN</td><td>12套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>中号壳体、密度最高、20号接触件、使用等级I、镀镍</td></tr><tr><td rowspan=\"3\">6组</td><td>J599/20FB35PNJ599/26FB35SN</td><td>1套</td><td>无</td><td>22号接触件、使用等级M</td></tr><tr><td>J599/20FE08PNJ599/26FE08SN</td><td>1套</td><td>无</td><td>16号接触件、使用等级II</td></tr><tr><td>J599/20FG11PNJ599/26FG11SN</td><td>1套</td><td>无</td><td>12号接触件、使用等级II</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "GJC·C·11-157 薛冉冉 110630"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "17"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "aI"
+    },
+    {
+      "block_idx": 168,
+      "type": "table",
+      "page": 21,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "caption": "表 B. 1（续） 抽样规格及数量",
+      "content": "<table><tr><td>鉴定检验项目组</td><td>试验规格</td><td>数量</td><td>配线</td><td>备注</td></tr><tr><td rowspan=\"3\">6组</td><td>J599/20FH55SNJ599/26FH55PN</td><td>1套</td><td>无</td><td>20号接触件、使用等级I</td></tr><tr><td>J599/20FJ11PNJ599/26FJ11SN</td><td>1套</td><td>无</td><td>20号、10号接触件、使用等级N</td></tr><tr><td>J599/20FJ35PNJ599/26FJ35SN</td><td>1套</td><td>无</td><td>22号接触件、使用等级M</td></tr><tr><td rowspan=\"5\">7组</td><td>J599/20FE08PNJ599/26FE08SN</td><td>3套</td><td>AF-250(挤制绝缘护套),标称截面 $0.75mm^{2}$ ,平均外径上限2.05mm</td><td>16号接触件、使用等级II</td></tr><tr><td>J599/20FG11PNJ599/26FG11SN</td><td>2套</td><td>AF-250-1(挤制绝缘护套),标称截面 $2.5mm^{2}$ ,平均外径上限3.05mm</td><td>12号接触件、使用等级II</td></tr><tr><td>J599/20FH55SNJ599/26FH55PN</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>20号接触件、使用等级I</td></tr><tr><td>J599/20FJ11PNJ599/26FJ11SN</td><td>1套</td><td>10号接触件:AF-250(挤制绝缘护套),标称截面 $4.0mm^{2}$ ,平均外径上限3.8mm20号接触件:AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>20号、10号接触件、使用等级N</td></tr><tr><td>J599/20FJ35PNJ599/26FJ35SN</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>22号接触件、使用等级M</td></tr><tr><td rowspan=\"6\">9组</td><td>J599/20FA35PNJ599/26FA35SN配附件J1784/38-09N</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>小号壳体、密度最高、22号接触件、使用等级M、镀镍</td></tr><tr><td>J599/20FB35PNJ599/26FB35SN配附件J1784/38-11N</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>小号壳体、密度最高、22号接触件、使用等级M、镀镍</td></tr><tr><td>J599/20FC98PNJ599/26FC98SN配附件J1784/38-13N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>小号壳体、密度最高、20号接触件、使用等级I、镀镍</td></tr><tr><td>J599/20FD05PNJ599/26FD05SN配附件J1784/38-15N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.75mm^{2}$ ,平均外径上限2.05mm</td><td>中号壳体、密度最高、16号接触件、使用等级II、镀镍</td></tr><tr><td>J599/20FE08PNJ599/26FE08SN配附件J1784/38-17N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.75mm^{2}$ ,平均外径上限2.05mm</td><td>中号壳体、密度最高、16号接触件、使用等级II、镀镍</td></tr><tr><td>J599/20FF32PNJ599/26FF32SN配附件J1784/38-19N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>中号壳体、密度最高、20号接触件、使用等级I、镀镍</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "Z GJG: C. 11-157 薛冉冉 110630"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "18"
+    },
+    {
+      "block_idx": 172,
+      "type": "table",
+      "page": 22,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "caption": "表 B. 1 (续) 抽样规格及数量",
+      "content": "<table><tr><td>鉴定检验项目组</td><td>试验规格</td><td>数量</td><td>配线</td><td>备注</td></tr><tr><td rowspan=\"3\">9组</td><td>J599/20FG11PNJ599/26FG11SN配附件 J1784/38-21N</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $2.5mm^{2}$ ,平均外径上限3.05mm</td><td>大号壳体、密度最高、12号接触件、使用等级II、镀镍</td></tr><tr><td>J599/20FH55PNJ599/26FH55SN配附件 J1784/38-23N</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>大号壳体、密度最高、20号接触件、使用等级I、镀镍</td></tr><tr><td>J599/20FJ35PNJ599/26FJ35SN配附件 J1784/38-25N</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>大号壳体、密度最高、22号接触件、使用等级M、镀镍</td></tr><tr><td rowspan=\"9\">10组</td><td>J599/20KA35PNJ599/26KA35SN</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>小号壳体、密度最高、22号接触件、使用等级M、不锈钢钝化</td></tr><tr><td>J599/20KB35PNJ599/26KB35SN</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>小号壳体、密度最高、22号接触件、使用等级M、不锈钢钝化</td></tr><tr><td>J599/20KC98PNJ599/26KC98SN</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>小号壳体、密度最高、20号接触件、使用等级I、不锈钢钝化</td></tr><tr><td>J599/20KD05PNJ599/26KD05SN</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.75mm^{2}$ ,平均外径上限2.05mm</td><td>中号壳体、密度最高、16号接触件、使用等级II、不锈钢钝化</td></tr><tr><td>J599/20KE08PNJ599/26KE08SN</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.75mm^{2}$ ,平均外径上限2.05mm</td><td>中号壳体、密度最高、16号接触件、使用等级II、不锈钢钝化</td></tr><tr><td>J599/20KF32PNJ599/26FF32SN</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>中号壳体、密度最高、20号接触件、使用等级I、不锈钢钝化</td></tr><tr><td>J599/20KG11PNJ599/26KG11SN</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $2.5mm^{2}$ ,平均外径上限3.05mm</td><td>大号壳体、密度最高、12号接触件、使用等级II、不锈钢钝化</td></tr><tr><td>J599/20KH55PNJ599/26KH55SN</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>大号壳体、密度最高、20号接触件、使用等级I、不锈钢钝化</td></tr><tr><td>J599/20KJ35PNJ599/26KJ35SN</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>大号壳体、密度最高、22号接触件、使用等级M、不锈钢钝化</td></tr><tr><td rowspan=\"3\">11组</td><td>J599/20FA35PNJ599/26FA35SN</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>小号壳体、密度最高、22号接触件、使用等级M、镀镍</td></tr><tr><td>J599/20FB35PNJ599/26FB35SN</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>小号壳体、密度最高、22号接触件、使用等级M、镀镍</td></tr><tr><td>J599/20FC98PNJ599/26FC98SN</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>小号壳体、密度最高、20号接触件、使用等级I、镀镍</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "GJ C·C·11-157"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "Z GJC.C.11-157.薛冉冉 110630"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "19"
+    },
+    {
+      "block_idx": 177,
+      "type": "table",
+      "page": 23,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "caption": "表 B. 1（续） 抽样规格及数量",
+      "content": "<table><tr><td>鉴定检验项目组</td><td>试验规格</td><td>数量</td><td>配线</td><td>备注</td></tr><tr><td rowspan=\"6\">11组</td><td>J599/20FD05PNJ599/26FD05SN</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.75mm^{2}$ ,平均外径上限2.05mm</td><td>中号壳体、密度最高、16号接触件、使用等级II、镀镍</td></tr><tr><td>J599/20FE08PNJ599/26FE08SN</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.75mm^{2}$ ,平均外径上限2.05mm</td><td>中号壳体、密度最高、16号接触件、使用等级II、镀镍</td></tr><tr><td>J599/20FF32PNJ599/26FF32SN</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>中号壳体、密度最高、20号接触件、使用等级I、镀镍</td></tr><tr><td>J599/20FG11PNJ599/26FG11SN</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $2.5mm^{2}$ ,平均外径上限3.05mm</td><td>大号壳体、密度最高、12号接触件、使用等级II、镀镍</td></tr><tr><td>J599/20FH55PNJ599/26FH55SN</td><td>1套</td><td>AF-250(挤制绝缘护套),标称截面 $0.35mm^{2}$ ,平均外径上限1.6mm</td><td>大号壳体、密度最高、20号接触件、使用等级I、镀镍</td></tr><tr><td>J599/20FJ35PNJ599/26FJ35SN</td><td>1套</td><td>AF-250-1(挤制绝缘护套),标称截面 $0.2mm^{2}$ ,平均外径上限1.35mm</td><td>大号壳体、密度最高、22号接触件、使用等级M、镀镍</td></tr><tr><td rowspan=\"2\">12组</td><td>孔位排列为J35的插针安装板组件</td><td>2只</td><td>无</td><td>——</td></tr><tr><td>孔位排列为J35的插孔安装板组件</td><td>2只</td><td>无</td><td>——</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "Z GJC.C.11-157 薛冉冉"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "Q/Kh30001—2005"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "小圆形电连接器详细规范 > 附录B",
+      "content": "20"
+    }
+  ]
+}

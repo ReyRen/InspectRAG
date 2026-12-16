@@ -1,0 +1,1240 @@
+{
+  "doc_id": "en_spec_004",
+  "lang": "en",
+  "space": "normative_spec",
+  "subdir": "specifications",
+  "filename": "NASA-STD-8739.11_EEEE_Parts_Selection_Testing_Derating_Standard_Overview.pdf",
+  "rel_path": "datasets/english_open/specifications/NASA-STD-8739.11_EEEE_Parts_Selection_Testing_Derating_Standard_Overview.pdf",
+  "total_pages": 19,
+  "num_parts": 1,
+  "size_bytes": 1282420,
+  "sha256": "a3c0955c58289a5f8be57925fee5cce887ed3ef1a9cf48bf1ce661d6d291e6c2",
+  "num_blocks": 147,
+  "num_vlm_transcribed": 0,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "NASA Standards Update:",
+      "content": "NASA Standards Update:"
+    },
+    {
+      "block_idx": 1,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "NASA Standards Update: > Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating St",
+      "content": "Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating Standard (NASA-STD-8739.11)"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA Standards Update: > Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating St",
+      "content": "Peter Majewicz"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA Standards Update: > Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating St",
+      "content": "NEPP Program Manager"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA Standards Update: > Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating St",
+      "content": "peter.majewicz@nasa.gov\nNASA/GSFC"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA Standards Update: > Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating St",
+      "content": "Susana Douglas"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA Standards Update: > Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating St",
+      "content": "NASA EEEE Parts Manager"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA Standards Update: > Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating St",
+      "content": "DPM NEPP Program"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA Standards Update: > Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating St",
+      "content": "susana.p.douglas@nasa.gov"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA Standards Update: > Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating St",
+      "content": "NASA/GSFC"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA Standards Update: > Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating St",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA Standards Update: > Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating St",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA Standards Update: > Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating St",
+      "content": "1"
+    },
+    {
+      "block_idx": 13,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "content": "Policy / Guidance"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "content": "NPR 8705.4\nRisk Classification for NASA\nPayloads"
+    },
+    {
+      "block_idx": 15,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_spec_004__p00/images/02965b753657a0338fea07bc0406d728097c2aed452043ab186764f4bd1cdd07.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 16,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_spec_004__p00/images/455f9aee2e52f106400c2d1ed6d6a9107f887f1af047fffb7a0d0f9eb8a351b9.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "content": "NASA-STD-8739.10\nNASA EEE Parts Assurance\nStandard \\*"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "content": "NASA-STD-8739.11\nNASA EEEE Parts Testing\nStandard"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "content": "NPR 8705.2\nHuman Rated Requirements\nfor Space Systems"
+    },
+    {
+      "block_idx": 20,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_spec_004__p00/images/1496567b870f17ad9022b6ae49782a7f51b08bbda96a10a0e4d6dc9db5960ff2.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 21,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_spec_004__p00/images/248fd482d282559c2b7d54f5c38f1ade3940820533f1c0818eb793977e1151d7.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "content": "NASA-STD-8739.XX\nNASA RHA Process Standard\nfor Space Flight Hardware"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "content": "\\* Not a direct reference"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "content": "\\* Revision planned for FY25"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "NASA Standards Update: > Policy / Guidance",
+      "content": "2"
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > NASA Engineering and Safety Center Recommendations on the Use of COTS EEE Parts for NASA Missions",
+      "content": "NASA Engineering and Safety Center Recommendations on the Use of COTS EEE Parts for NASA Missions"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > NASA Engineering and Safety Center Recommendations on the Use of COTS EEE Parts for NASA Missions",
+      "content": "NASA/TM-20220018183\nNESC-RP-19-01490"
+    },
+    {
+      "block_idx": 30,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > NASA Engineering and Safety Center Recommendations on the Use of COTS EEE Parts for NASA Missions",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_spec_004__p00/images/e81aab5e25fa7a9375f053c09eb52843ef725027972d562b69067c7539538104.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 31,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > NASA Engineering and Safety Center Recommendations on the Use of COTS EEE Parts for NASA Missions",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_spec_004__p00/images/714aba01b15cf2c8b1316d1e7b1cb9bc705458f7b586e5c68c691d55442c961b.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 32,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts for NASA Missions – Phase II"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "Robert F. Hodson/NESC, Yuan Chen, and John E. Pandolf Langley Research Center, Hampton, Virginia"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "Kuok Ling\nAmes Research Center, Moffett Field, California"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "Kristen T. Boomer\nGlenn Research Center, Cleveland, Ohio"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "Christopher M. Green, Susana P. Douglas, Jesse A. Leitner, and Peter Majewicz\nGoddard Space Flight Center, Beltsville, Maryland"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "Scott H. Gore  \nJet Propulsion Laboratory, Pasadena, California"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "Carlton S. Faller\nJohnson Space Center, Houston, Texas"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "Erik C. Denson  \nKennedy Space Center, Kennedy Space Center, Florida"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "Ronald E. Hodge\nMarshall Space Flight Center, Huntsville, Alabama"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "Angela P. Thoren\nJacobs Space Exploration Group, Huntsville, Alabama"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "Michael A. Defrancis\nScience Applications International Corporation, Reston, Virginia"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "December 2022"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA Standards Update: > Recommendations on the Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts ",
+      "content": "3"
+    },
+    {
+      "block_idx": 46,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "NASA Standards Update: > EEE Parts Assessment Flow Using the ILPM Process",
+      "content": "EEE Parts Assessment Flow Using the ILPM Process"
+    },
+    {
+      "block_idx": 47,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "NASA Standards Update: > EEE Parts Assessment Flow Using the ILPM Process",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_spec_004__p00/images/64b14d2732c7baee4de36408e6a29e16c2a70c0e358a9ce16eb10a31022ce27f.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA Standards Update: > EEE Parts Assessment Flow Using the ILPM Process",
+      "content": "Implementation of ILPM Established COTS part usage in a mission is project-driven for now. Executing at an agency-level is best."
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA Standards Update: > EEE Parts Assessment Flow Using the ILPM Process",
+      "content": "To be presented at IEEE SCC 2024, 17-Jul"
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "NASA Standards Update: > Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating St",
+      "content": "Electrical, Electronic, Electromechanical, and Electro-optical (EEEE or Quad-E) Parts Selection, Testing and Derating Standard"
+    },
+    {
+      "block_idx": 51,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "NASA Standards Update: > - Purpose:",
+      "content": "- Purpose:"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "NASA Standards Update: > - Purpose:",
+      "content": "\\- Establishes a consistent set of requirements for selection, screening, lot acceptance testing, and derating of quad-E parts for use on NASA spaceflight projects."
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "NASA Standards Update: > - Purpose:",
+      "content": "\\- Provides a mechanism to ensure that appropriate parts are used that will support mission reliability objectives within budget constraints."
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "NASA Standards Update: > - Purpose:",
+      "content": "\\- Does not attempt to adequately cover radiation effects of EEEE parts."
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "NASA Standards Update: > - Purpose:",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "NASA Standards Update: > - Purpose:",
+      "content": "5"
+    },
+    {
+      "block_idx": 57,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "NASA Standards Update: > - Purpose:",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_spec_004__p00/images/de2622b27fe014a37cbb536bfd9ec0a80e0d5445171d1543f03a47e069f60287.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 58,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "NASA Standards Update: > History",
+      "content": "History"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "NASA Standards Update: > History",
+      "content": "\\- Based on the EEE-INST-002, Instructions for EEE Parts Selection, Screening, Qualification, and Derating"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "NASA Standards Update: > History",
+      "content": "• GSFC document (used by other Centers)"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "NASA Standards Update: > History",
+      "content": "• 3 Quality Levels"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "NASA Standards Update: > History",
+      "content": "• 18 Device Specific Sections"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "NASA Standards Update: > History",
+      "content": "• Technology specific electrical testing (outdated)"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "NASA Standards Update: > History",
+      "content": "\\- Last update 2003"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "NASA Standards Update: > History",
+      "content": "• Science Mission Directorate Policy: SMD Standard Mission Assurance Requirements For Payload Classification D"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "NASA Standards Update: > History",
+      "content": "\\- SMD encourages and empowers small mission project teams to take higher programmatic and technical risks when the potential for high scientific return at low cost has a fair likelihood of being achieved..."
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "NASA Standards Update: > History",
+      "content": "\\- The Developer shall document and implement a Parts Control Plan. Per NASA-STD-8739.10, Level 4 or Commercial-Off-The-Shelf (COTS) parts may be used without additional screening."
+    },
+    {
+      "block_idx": 68,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "NASA Standards Update: > NASA-STD-8739.11",
+      "content": "NASA-STD-8739.11"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "NASA Standards Update: > NASA-STD-8739.11",
+      "content": "\\- NASA Standard – Applicable to NASA Headquarters, Centers, JPL, contractors,... IAW contracts..."
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "NASA Standards Update: > NASA-STD-8739.11",
+      "content": "• 4 Assurance Levels"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "NASA Standards Update: > NASA-STD-8739.11",
+      "content": "• 24 Device Specific Sections"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "NASA Standards Update: > NASA-STD-8739.11",
+      "content": "\\- Includes MIL-Spec Plastic Encapsulated Classes"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "NASA Standards Update: > NASA-STD-8739.11",
+      "content": "\\- Does not include technology specific electrical testing"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "NASA Standards Update: > NASA-STD-8739.11",
+      "content": "\\- Lot Acceptance Testing vice Qualification"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "NASA Standards Update: > NASA-STD-8739.11",
+      "content": "• No Screening Tests for AL 4"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "NASA Standards Update: > NASA-STD-8739.11",
+      "content": "\\- No LAT Testing for AL 3 & 4"
+    },
+    {
+      "block_idx": 77,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "NASA Standards Update: > NASA-STD-8739.11",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_spec_004__p00/images/eb19aa2f93c672899c0c131dd27f96a5e8be0d96baf1e67b4370ff171b5b34a8.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 78,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "NASA Standards Update: > Sections (new in red)",
+      "content": "Sections (new in red)"
+    },
+    {
+      "block_idx": 79,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "NASA Standards Update: > LIST OF SECTIONS",
+      "content": "LIST OF SECTIONS"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "NASA Standards Update: > LIST OF SECTIONS",
+      "content": "SECTION C1. CAPACITORS 25\nSECTION C2. CONNECTORS AND CONTACTS 81\nSECTION C3. CRYSTALS 112\nSECTION C4. CRYSTAL OSCILLATORS 119\nSECTION D1. DETECTORs 130\nSECTION F1. FIBER OPTICS, PASSIVE 143\nSECTION F2. FILTERS 162\nSECTION F3. FUSES 168\nSECTION H1. HEATERS 189\nSECTION L1. LASER DEVICES 197\nSECTION M1. MAGNETICS 212\nSECTION M2. MICROCIRCUITS HYBRID (HERMETIC) 231\nSECTION M3. MICROCIRCUITS, MONOLITHIC 239\nSECTION M5. MICROCIRCUITS, PLASTIC ENCAPSULATED 257\nSECTION M6. RF AND MICROWAVE DEVICES 265\nSECTION M7. MICROCIRCUITS, HYBRID (NON-HERMETIC) 239\nSECTION O1. OPTOELECTRONICS 271\nSECTION R1. RELAYS, ELECTROMAGNETIC 285\nSECTION R2. RESISTORS 307\nSECTION S1. SEMICONDUCTOR DEVICES, DISCRETE 356\nSECTION S2. SEMICONDUCTOR DEVICES, PLASTIC ENCAPSULATED 369\nSECTION S3. SWITCHES 378\nSECTION T1. THERMAL SENSORS 400\nSECTION W1. WIRE AND CABLE 418"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "NASA Standards Update: > LIST OF SECTIONS",
+      "content": "8"
+    },
+    {
+      "block_idx": 82,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "NASA Standards Update: > Review Comments: 849 Total",
+      "content": "Review Comments: 849 Total"
+    },
+    {
+      "block_idx": 83,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "NASA Standards Update: > LIST OF SECTIONS",
+      "content": "LIST OF SECTIONS"
+    },
+    {
+      "block_idx": 84,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "NASA Standards Update: > COMMENTS",
+      "content": "COMMENTS"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "NASA Standards Update: > COMMENTS",
+      "content": "SECTIONS 1-4 128\nSECTION C1. CAPACITORS 82\nSECTION C2. CONNECTORS AND CONTACTS 37\nSECTION C3. CRYSTALS 20\nSECTION C4. CRYSTAL OSCILLATORS 24\nSECTION D1. DETECTORs 12\nSECTION F1. FIBER OPTICS, PASSIVE 3\nSECTION F2. FILTERS 46\nSECTION F3. FUSES 26\nSECTION H1. HEATERS 11\nSECTION L1. LASER DEVICES 14\nSECTION M1. MAGNETICS 10\nSECTION M2. MICROCIRCUITS HYBRID (HERMETIC) 13\nSECTION M3. MICROCIRCUITS HYBRID (NONHERMETIC) 17\nSECTION M4. MICROCIRCUITS, MONOLITHIC 4\nSECTION M5. MICROCIRCUITS, PLASTIC ENCAPSULATED 20\nSECTION M6. RF AND MICROWAVE DEVICES 11\nSECTION M7. MICROCIRCUITS, HYBRID (NON-HERMETIC)\nSECTION O1. OPTOELECTRONICS 31\nSECTION R1. RELAYS, ELECTROMAGNETIC 17\nSECTION R2. RESISTORS 71\nSECTION S1. SEMICONDUCTOR DEVICES, DISCRETE 30\nSECTION S2. SEMICONDUCTOR DEVICES, PLASTIC ENCAPSULATED 48\nSECTION S3. SWITCHES 8\nSECTION T1. THERMAL SENSORS 27\nSECTION W1. WIRE AND CABLE 31"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "NASA Standards Update: > COMMENTS",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "NASA Standards Update: > COMMENTS",
+      "content": "9"
+    },
+    {
+      "block_idx": 88,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "NASA Standards Update: > Notes from comments adjudication",
+      "content": "Notes from comments adjudication"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA Standards Update: > Notes from comments adjudication",
+      "content": "• Evident of meticulous review"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA Standards Update: > Notes from comments adjudication",
+      "content": "\\- Not adding tests to raise “Class B” to “Class B+”\n  - X-ray, PIND, NDBP"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA Standards Update: > Notes from comments adjudication",
+      "content": "\\- Not limiting method of hermetic testing."
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA Standards Update: > Notes from comments adjudication",
+      "content": "\\- Removed glass type capacitors"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA Standards Update: > Notes from comments adjudication",
+      "content": "\\- Includes reference to ILPMs"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA Standards Update: > Notes from comments adjudication",
+      "content": "\\- Wire and Cable Section in rewrite."
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA Standards Update: > Notes from comments adjudication",
+      "content": "\\- Adding an option row for AEC-Q qualified devices for different data elements from manufacturer"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA Standards Update: > Notes from comments adjudication",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA Standards Update: > Notes from comments adjudication",
+      "content": "10"
+    },
+    {
+      "block_idx": 98,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "NASA Standards Update: > Section M5 PEMs Table 1",
+      "content": "Section M5 PEMs Table 1"
+    },
+    {
+      "block_idx": 99,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "NASA Standards Update: > Table 1. PLASTIC ENCAPSULATED MICROCIRCUIT REQUIREMENTS 1/",
+      "content": "Table 1. PLASTIC ENCAPSULATED MICROCIRCUIT REQUIREMENTS 1/"
+    },
+    {
+      "block_idx": 100,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "NASA Standards Update: > Table 1. PLASTIC ENCAPSULATED MICROCIRCUIT REQUIREMENTS 1/",
+      "caption": "",
+      "content": "<table><tr><td>Assurance Level</td><td>Monolithic Microcircuit Type</td><td>Specification</td><td>Use as Is</td><td>Screening 4/</td><td>LAT 4/</td><td>DPA 4/</td></tr><tr><td rowspan=\"3\">Level 1</td><td>QML Class P</td><td>MIL-PRF-38535</td><td></td><td></td><td></td><td>X</td></tr><tr><td>QML Class N 2/</td><td>MIL-PRF-38535</td><td></td><td>X</td><td>X</td><td>X</td></tr><tr><td>Automotive, Commercial, SCD 3/</td><td>AEC-Q100, VICD, SCD</td><td></td><td>X</td><td>X</td><td>X</td></tr><tr><td rowspan=\"2\">Level 2</td><td>QML Class P or N</td><td>MIL-PRF-38535</td><td></td><td></td><td></td><td>X</td></tr><tr><td>Automotive, Commercial, SCD 3/</td><td>AEC-Q100, VICD, SCD</td><td></td><td>X</td><td>X</td><td>X</td></tr><tr><td rowspan=\"2\">Level 3</td><td>QML Class P or N</td><td>MIL-PRF-38535</td><td></td><td></td><td></td><td>X</td></tr><tr><td>Automotive, Commercial, SCD 3/</td><td>AEC-Q100, VICD, SCD</td><td></td><td>X</td><td></td><td>X</td></tr><tr><td rowspan=\"2\">Level 4</td><td>QML Class P or N</td><td>MIL-PRF-38535</td><td>X</td><td></td><td></td><td></td></tr><tr><td>Automotive, Commercial, SCD 3/</td><td>AEC-Q100, VICD, SCD</td><td>X</td><td></td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "NASA Standards Update: > Table 1. PLASTIC ENCAPSULATED MICROCIRCUIT REQUIREMENTS 1/",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "NASA Standards Update: > Table 1. PLASTIC ENCAPSULATED MICROCIRCUIT REQUIREMENTS 1/",
+      "content": "11"
+    },
+    {
+      "block_idx": 103,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "NASA Standards Update: > Table 2. PLASTIC ENCAPSULATED MICROCIRCUIT SCREENING 1/4/",
+      "content": "Table 2. PLASTIC ENCAPSULATED MICROCIRCUIT SCREENING 1/4/"
+    },
+    {
+      "block_idx": 104,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "NASA Standards Update: > Table 2. PLASTIC ENCAPSULATED MICROCIRCUIT SCREENING 1/4/",
+      "caption": "[Continued Table] NASA Standards Update: > Table 1. PLASTIC ENCAPSULATED MICROCIRCUIT REQUIREMENTS 1/",
+      "content": "<table><tr><td>Assurance Level</td><td>Monolithic Microcircuit Type</td><td>Specification</td><td>Use as Is</td><td>Screening 4/</td><td>LAT 4/</td><td>DPA 4/</td></tr><tr><td></td><td>Test</td><td>Test Methods, Conditions, and Requirements</td><td>Level 1</td><td>Level 2</td><td>Level 3</td></tr><tr><td>1</td><td>Wafer Lot Acceptance</td><td>MIL-STD-883, Methods 5010 Appendix II and 5007</td><td>X</td><td></td><td></td></tr><tr><td>2</td><td>Internal Visual</td><td>MIL-STD-883, Method 2010</td><td>XCond. A</td><td></td><td></td></tr><tr><td>3</td><td>Temperature Cycling</td><td>MIL-STD-883, 1010, Condition B, 10 Cycles min.</td><td>X</td><td>X</td><td></td></tr><tr><td>4</td><td>External Visual</td><td>MIL-STD-883, 2009 (3 to 10X)</td><td>X</td><td>R</td><td></td></tr><tr><td>5</td><td>PIND 2/</td><td>MIL-STD-883, 1010, Condition A</td><td>X</td><td>X</td><td></td></tr><tr><td>6</td><td>Serialization</td><td></td><td>X</td><td>X</td><td></td></tr><tr><td>7</td><td>Radiographic</td><td>PEM-INST-001 Para 5.3.2</td><td>X</td><td></td><td></td></tr><tr><td>8</td><td>Burn-in 3/</td><td>MIL-STD-883, 1015, Condition D.</td><td>X240 hr. @125 °C</td><td>X160 hr. @125 °C</td><td>R96 hr. @ 125 °C</td></tr><tr><td>9</td><td>Final Electrical Measurements at +25 °C, Min. and Max. Operating Temp.</td><td>Per applicable device procurement specification</td><td>X</td><td>X</td><td>X</td></tr><tr><td>10</td><td>Maximum Percent Defective Allowable (PDA)</td><td>Post Burn-in / Final Electrical Measurements @ 25 °C only</td><td>≤5%</td><td>≤10%</td><td></td></tr><tr><td>11</td><td>External Visual</td><td>MIL-STD-883, 2009 (3 to 10X)</td><td>X</td><td>X</td><td>R</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "NASA Standards Update: > Table 2. PLASTIC ENCAPSULATED MICROCIRCUIT SCREENING 1/4/",
+      "content": "Section M5 PEMs Table 2"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "NASA Standards Update: > Table 2. PLASTIC ENCAPSULATED MICROCIRCUIT SCREENING 1/4/",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "NASA Standards Update: > Table 2. PLASTIC ENCAPSULATED MICROCIRCUIT SCREENING 1/4/",
+      "content": "10-Sep-2020"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "NASA Standards Update: > Table 2. PLASTIC ENCAPSULATED MICROCIRCUIT SCREENING 1/4/",
+      "content": "12"
+    },
+    {
+      "block_idx": 109,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "NASA Standards Update: > Questions?",
+      "content": "Questions?"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "NASA Standards Update: > Questions?",
+      "content": "To be presented virtually by P. Majewicz at the Sep 2021 CE-11 & CE-12 Space Subcommittee Meeting"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "NASA Standards Update: > Questions?",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "NASA Standards Update: > Questions?",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "NASA Standards Update: > Questions?",
+      "content": "13"
+    },
+    {
+      "block_idx": 114,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "NASA Standards Update: > 4 Parts Assurance Levels",
+      "content": "4 Parts Assurance Levels"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA Standards Update: > 4 Parts Assurance Levels",
+      "content": "Assurance Level 1: The most stringent set of testing requirements; typically aligns with the highest classes of MIL-SPEC space-grade parts (i.e., Class S). Requirements include screening, lot acceptance testing, DPA, and use of source control drawings for custom test flows."
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA Standards Update: > 4 Parts Assurance Levels",
+      "content": "Assurance Level 2: A substantial set of testing requirements; typically aligns with the second-highest classes of MIL-SPEC parts (i.e., Class B). Requirements include screening, lot acceptance testing, and DPA, but with some tests, sample sizes, and durations reduced from Assurance Level 1. Use of source control drawings is encouraged, but not always required."
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA Standards Update: > 4 Parts Assurance Levels",
+      "content": "Assurance Level 3: Allows MIL-SPEC based designs and an infusion of commercial part-based designs with minimally burdensome piece-part testing requirements. Generally, includes some screening, but does not impose lot acceptance testing. Criteria rely heavily on DPA as an inexpensive test to obtain objective insight into manufacturer workmanship and quality."
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA Standards Update: > 4 Parts Assurance Levels",
+      "content": "Assurance Level 4: Use of commercial parts with no additional screening or qualification. In applications that have low tolerance for risk, it is essential to have detailed information about the manufacturer and part prior histories."
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA Standards Update: > 4 Parts Assurance Levels",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA Standards Update: > 4 Parts Assurance Levels",
+      "content": "14"
+    },
+    {
+      "block_idx": 121,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "NASA Standards Update: > Example from EEE-INST-002",
+      "content": "Example from EEE-INST-002"
+    },
+    {
+      "block_idx": 122,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "NASA Standards Update: > Table 1 MONOLITHIC INTEGRATED CIRCUIT REQUIREMENTS (Page 1 of 2) 1/",
+      "content": "Table 1 MONOLITHIC INTEGRATED CIRCUIT REQUIREMENTS (Page 1 of 2) 1/"
+    },
+    {
+      "block_idx": 123,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "NASA Standards Update: > Table 1 MONOLITHIC INTEGRATED CIRCUIT REQUIREMENTS (Page 1 of 2) 1/",
+      "caption": "",
+      "content": "<table><tr><td>Part Designation</td><td>Use As Is</td><td>Screen To Requirements in Table 2 2/</td><td>Qualify To Requirements in Table 3 2/</td></tr><tr><td colspan=\"4\">Level 1:</td></tr><tr><td>1) Class V or Class S</td><td>X</td><td>X 3/, 4/, 5/</td><td rowspan=\"4\">X</td></tr><tr><td>2) Class Q or Class B</td><td></td><td>X 4/, 5/</td></tr><tr><td>3) SCD</td><td></td><td>X 4/, 5/, 6/</td></tr><tr><td>4) 883-Compliant or Class M 5/</td><td></td><td></td></tr><tr><td colspan=\"4\">Level 2:</td></tr><tr><td>1) Class V or Class S</td><td>X</td><td>X 4/</td><td rowspan=\"6\">X 9/</td></tr><tr><td>2) Class Q or Class B</td><td></td><td>X 4/, 8/</td></tr><tr><td>3) 883-Compliant or Class M 6/</td><td></td><td>X 4/, 8/</td></tr><tr><td>4) SCD</td><td></td><td>X 4/, 8/</td></tr><tr><td>5) Mfr. Hi-Rel 7/</td><td></td><td>X 4/, 8/</td></tr><tr><td>6) Commercial</td><td></td><td></td></tr><tr><td colspan=\"4\">Level 3:</td></tr><tr><td>1) Class V (or S)</td><td>X</td><td>X 4/</td><td></td></tr><tr><td>2) Class Q (or B)</td><td></td><td>X 4/</td><td></td></tr><tr><td>3) 883-Compliant or Class M 4/, 9/</td><td></td><td>X 8/</td><td></td></tr><tr><td>4) SCD 9/</td><td></td><td>X 8/</td><td></td></tr><tr><td>5) Mfr. Hi-Rel 10/</td><td></td><td>X 8/</td><td></td></tr><tr><td>6) Commercial 10/</td><td></td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "NASA Standards Update: > Table 1 MONOLITHIC INTEGRATED CIRCUIT REQUIREMENTS (Page 1 of 2) 1/",
+      "content": "Notes follow on next page."
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "NASA Standards Update: > Table 1 MONOLITHIC INTEGRATED CIRCUIT REQUIREMENTS (Page 1 of 2) 1/",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "NASA Standards Update: > Table 1 MONOLITHIC INTEGRATED CIRCUIT REQUIREMENTS (Page 1 of 2) 1/",
+      "content": "15"
+    },
+    {
+      "block_idx": 127,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "NASA Standards Update: > New Tables from 8739.11",
+      "content": "New Tables from 8739.11"
+    },
+    {
+      "block_idx": 128,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "NASA Standards Update: > Table 1. MONOLITHIC MICROCIRCUIT REQUIREMENTS 1/2/",
+      "content": "Table 1. MONOLITHIC MICROCIRCUIT REQUIREMENTS 1/2/"
+    },
+    {
+      "block_idx": 129,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "NASA Standards Update: > Table 1. MONOLITHIC MICROCIRCUIT REQUIREMENTS 1/2/",
+      "caption": "[Continued Table] NASA Standards Update: > Table 1 MONOLITHIC INTEGRATED CIRCUIT REQUIREMENTS (Page 1 of 2) 1/",
+      "content": "<table><tr><td>Part Designation</td><td>Use As Is</td><td>Screen To Requirements in Table 2 2/</td><td>Qualify To Requirements in Table 3 2/</td></tr><tr><td>Assurance Level</td><td>Monolithic Microcircuit Type</td><td>Specification</td><td>Use As Is</td><td>Screening</td><td>LAT</td><td>DPA</td></tr><tr><td rowspan=\"3\">Level 1</td><td>QML Classes V, Y, S</td><td>MIL-PRF-38535</td><td>X</td><td></td><td></td><td></td></tr><tr><td>QML Classes; Q, B, 3/</td><td>MIL-PRF-38535</td><td></td><td>X 4/</td><td>X</td><td></td></tr><tr><td>All Types</td><td>SCD</td><td></td><td>X</td><td>X</td><td>X</td></tr><tr><td rowspan=\"3\">Level 2</td><td>QML Classes V, Y, S</td><td>MIL-PRF-38535</td><td>X</td><td></td><td></td><td></td></tr><tr><td>QML Classes; Q, B, M</td><td>MIL-PRF-38535</td><td></td><td>X 4/</td><td></td><td></td></tr><tr><td>All Types</td><td>Automotive, Commercial, SCD</td><td></td><td>X</td><td>X</td><td>X</td></tr><tr><td rowspan=\"3\">Level 3</td><td>QML Classes: V, Y, S</td><td>MIL-PRF-38535</td><td>X</td><td></td><td></td><td></td></tr><tr><td>QML Classes; Q, B, M</td><td>MIL-PRF-38535</td><td></td><td>R 4/</td><td></td><td></td></tr><tr><td>All Types</td><td>Automotive, Commercial, SCD</td><td></td><td>X</td><td></td><td>X</td></tr><tr><td rowspan=\"2\">Level 4</td><td>QML Classes: V, Y, S, Q, B, M</td><td>MIL-PRF-38535</td><td>X</td><td></td><td></td><td></td></tr><tr><td>All Types</td><td>Automotive, Commercial, SCD</td><td>X</td><td></td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "NASA Standards Update: > Table 1. MONOLITHIC MICROCIRCUIT REQUIREMENTS 1/2/",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "NASA Standards Update: > Table 1. MONOLITHIC MICROCIRCUIT REQUIREMENTS 1/2/",
+      "content": "16"
+    },
+    {
+      "block_idx": 132,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "NASA Standards Update: > New Tables from 8739.11",
+      "content": "New Tables from 8739.11"
+    },
+    {
+      "block_idx": 133,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "NASA Standards Update: > Table 1. PLASTIC ENCAPSULATED MICROCIRCUIT REQUIREMENTS 1/",
+      "content": "Table 1. PLASTIC ENCAPSULATED MICROCIRCUIT REQUIREMENTS 1/"
+    },
+    {
+      "block_idx": 134,
+      "type": "table",
+      "page": 17,
+      "breadcrumb": "NASA Standards Update: > Table 1. PLASTIC ENCAPSULATED MICROCIRCUIT REQUIREMENTS 1/",
+      "caption": "[Continued Table] [Continued Table] NASA Standards Update: > Table 1 MONOLITHIC INTEGRATED CIRCUIT REQUIREMENTS (Page 1 of 2) 1/",
+      "content": "<table><tr><td>Part Designation</td><td>Use As Is</td><td>Screen To Requirements in Table 2 2/</td><td>Qualify To Requirements in Table 3 2/</td></tr><tr><td>Assurance Level</td><td>Monolithic Microcircuit Type</td><td>Specification</td><td>Use as Is</td><td>Screening 3/</td><td>LAT 3/</td><td>DPA 3/</td></tr><tr><td rowspan=\"2\">Level 1</td><td>QML Class P</td><td>MIL-PRF-38535</td><td></td><td></td><td></td><td>X</td></tr><tr><td>SCD 2/</td><td>SCD</td><td></td><td>X</td><td>X</td><td>X</td></tr><tr><td rowspan=\"2\">Level 2</td><td>QML Class P or N</td><td>MIL-PRF-38535</td><td></td><td></td><td></td><td>X</td></tr><tr><td>Automotive, Commercial, SCD 2/</td><td>AEC-Q100, VICD, SCD</td><td></td><td>X</td><td>X</td><td>X</td></tr><tr><td rowspan=\"2\">Level 3</td><td>QML Class P or N</td><td>MIL-PRF-38535</td><td></td><td></td><td></td><td>X</td></tr><tr><td>Automotive, Commercial, SCD 2/</td><td>AEC-Q100, VICD, SCD</td><td></td><td>X</td><td></td><td>X</td></tr><tr><td rowspan=\"2\">Level 4</td><td>QML Class P or N</td><td>MIL-PRF-38535</td><td>X</td><td></td><td></td><td></td></tr><tr><td>Automotive, Commercial, SCD 2/</td><td>AEC-Q100, VICD, SCD</td><td>X</td><td></td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "NASA Standards Update: > Table 1. PLASTIC ENCAPSULATED MICROCIRCUIT REQUIREMENTS 1/",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "NASA Standards Update: > Table 1. PLASTIC ENCAPSULATED MICROCIRCUIT REQUIREMENTS 1/",
+      "content": "17"
+    },
+    {
+      "block_idx": 137,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "NASA Standards Update: > New Tables from 8739.11",
+      "content": "New Tables from 8739.11"
+    },
+    {
+      "block_idx": 138,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "NASA Standards Update: > Table 2. MONOLITHIC MICROCIRCUITS SCREENING 1/",
+      "content": "Table 2. MONOLITHIC MICROCIRCUITS SCREENING 1/"
+    },
+    {
+      "block_idx": 139,
+      "type": "table",
+      "page": 18,
+      "breadcrumb": "NASA Standards Update: > Table 2. MONOLITHIC MICROCIRCUITS SCREENING 1/",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] NASA Standards Update: > Table 1 MONOLITHIC INTEGRATED CIRCUIT REQUIREMENTS (Page 1 of 2) 1/",
+      "content": "<table><tr><td>Part Designation</td><td>Use As Is</td><td>Screen To Requirements in Table 2 2/</td><td>Qualify To Requirements in Table 3 2/</td></tr><tr><td rowspan=\"2\">Test</td><td rowspan=\"2\">Test Sequence</td><td rowspan=\"2\">Test Methods, Conditions, and Requirements</td><td colspan=\"3\">Quality Level</td></tr><tr><td>Level 1</td><td>Level 2</td><td>Level 3</td></tr><tr><td>1</td><td>Wafer Lot Acceptance</td><td>MIL-STD-883, Methods 5010 Appendix II and 5007</td><td>X</td><td></td><td></td></tr><tr><td>2</td><td>Nondestructive Bond Pull</td><td>MIL-STD-883, Method 2023, 2% PDA</td><td>X</td><td>X</td><td></td></tr><tr><td>3</td><td>Internal Visual</td><td>MIL-STD-883, Method 2010</td><td>Condition A</td><td>Condition B</td><td></td></tr><tr><td>4</td><td>Temperature Cycling</td><td>MIL-STD-883, Method 1010, Condition C, 10 Cycles min.</td><td>X</td><td>X</td><td></td></tr><tr><td>5</td><td>Constant Acceleration</td><td>MIL-STD-883, Method 2001, Condition E, Y $_1$  Orientation Only</td><td>X</td><td></td><td></td></tr><tr><td>7</td><td>PIND</td><td>MIL-STD-883, Method 2020, Condition A</td><td>X</td><td>X</td><td>R</td></tr><tr><td>8</td><td>Serialization</td><td></td><td>X</td><td></td><td></td></tr><tr><td>9</td><td>Radiographic 2/</td><td>MIL-STD-883, Method 2012, Two Views</td><td>X</td><td></td><td></td></tr><tr><td>10.</td><td>Initial Electrical Measurements</td><td>Applicable device specification at +25°C</td><td>X</td><td>X</td><td></td></tr><tr><td>11</td><td>Burn-in</td><td>MIL-STD-883, Method 1015, Condition C or D.</td><td>240 hrs</td><td>160 hrs</td><td></td></tr><tr><td>12</td><td>Final Electrical Measurements</td><td>Applicable device specification at +25°C, Minimum, and Maximum Operating Temperatures</td><td>X</td><td>X</td><td>R</td></tr><tr><td>13</td><td>Calculate Delta</td><td>25°C Pre-Post Burn-in</td><td>X</td><td></td><td></td></tr><tr><td>14</td><td>Calculate PDA</td><td>Pre-Post Burn-in25°C DC Electrical25°C Functional</td><td>5%3%</td><td>10%</td><td></td></tr><tr><td>15</td><td>Seal (Hermetic Types only)a. Fine Leakb. Gross Leak</td><td>MIL-STD-883, Method 1014Condition CH or B (or A as Alternate) for Fine LeakCondition CH, B3, or C4 for Gross Leak</td><td>XX</td><td>XX</td><td></td></tr><tr><td>16</td><td>External Visual</td><td>MIL-STD-883, Method 2009 (3X to 10X)</td><td>X</td><td>X</td><td>X</td></tr></table>",
+      "footnote": "Notes: 1/ The character \"X\" designates a requirement. The character \"R\" designates a recommendation. 2/ Only one view is required for flat packages and leadless chip carriers having lead terminal metal on four sides.",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "NASA Standards Update: > Table 2. MONOLITHIC MICROCIRCUITS SCREENING 1/",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "NASA Standards Update: > Table 2. MONOLITHIC MICROCIRCUITS SCREENING 1/",
+      "content": "18"
+    },
+    {
+      "block_idx": 142,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "NASA Standards Update: > New Tables from 8739.11",
+      "content": "New Tables from 8739.11"
+    },
+    {
+      "block_idx": 143,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "NASA Standards Update: > Table 3. MONOLITHIC MICROCIRCUITS LOT ACCEPTANCE TESTING 1/, 2/",
+      "content": "Table 3. MONOLITHIC MICROCIRCUITS LOT ACCEPTANCE TESTING 1/, 2/"
+    },
+    {
+      "block_idx": 144,
+      "type": "table",
+      "page": 19,
+      "breadcrumb": "NASA Standards Update: > Table 3. MONOLITHIC MICROCIRCUITS LOT ACCEPTANCE TESTING 1/, 2/",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] NASA Standards Update: > Table 1 MONOLITHIC INTEGRATED CIRCUIT REQUIREMENTS (Page 1 of 2) 1/",
+      "content": "<table><tr><td>Part Designation</td><td>Use As Is</td><td>Screen To Requirements in Table 2 2/</td><td>Qualify To Requirements in Table 3 2/</td></tr><tr><td rowspan=\"2\">Inspection/Test</td><td rowspan=\"2\">Test Methods, Conditions, and Requirements</td><td colspan=\"2\">Quantity (Accept Number)</td></tr><tr><td>Level 1</td><td>Level 2</td></tr><tr><td>Group BSolderability</td><td></td><td>3(0)22 leads(0)</td><td>3(0)22 leads(0)</td></tr><tr><td rowspan=\"3\">Group CSteady State Life TestEnd-Point Electrical Parameters</td><td>MIL-STD-883, Method 2003, Soldering temperature of  $245^{\\circ}C \\pm 5^{\\circ}C$ , 3 samples min.</td><td>45(0)X</td><td>22(0) 3/X</td></tr><tr><td>MIL-STD-883, Method 1005, Condition D, 1,000 hours at +125 °C</td><td>X</td><td>X</td></tr><tr><td>Per applicable device procurement specification</td><td>X</td><td>X</td></tr><tr><td>Package Element Evaluation</td><td></td><td></td><td></td></tr><tr><td>Subgroup 1Physical Dimensions</td><td>MIL-STD-883 Method 2016, Acquisition Document</td><td>3(0)X</td><td>3(0)X</td></tr><tr><td>Subgroup 2Visual InspectionDevice Finish</td><td>MIL-STD-883, Method 2009Use a recognized methodology, verify all surface finishes are compliant with specification.</td><td>100%3(0)</td><td>100%3(0)</td></tr><tr><td rowspan=\"6\">Subgroup 3Thermal ShockHigh Temperature BakeLead Integrity</td><td rowspan=\"6\">MIL-STD-883, Method 1011MIL-STD-883, Method 1008MIL-STD-883, Method 2004Condition A1 (braze attached leads, 3 lead min.)Condition B1 (Rigid Leads and terminals only)Condition B2 (Lead Fatigue)Condition D (Pad adhesion of leadless chip carriers)Condition E (Plating integrity of flexible and semi-flexible lead, 3 leads min.)MIL-STD-883, Method 2028 for Pin grid array leads</td><td>3(0)XX</td><td>3(0)XX</td></tr><tr><td>X</td><td>X</td></tr><tr><td>X</td><td>X</td></tr><tr><td>X</td><td>X</td></tr><tr><td>X</td><td>X</td></tr><tr><td>X</td><td>X</td></tr><tr><td>Seal</td><td>MIL-STD-883, Method 1014 Condition A4 Unlidded cases</td><td>X</td><td>X</td></tr><tr><td>Subgroup 4Metal Package Isolation</td><td>MIL-STD-883 Method 1003, Condition E, 100nA max.</td><td>3(0)X</td><td>3(0)X</td></tr><tr><td>Subgroup 5Solderability</td><td>MIL-STD-883, Method 2003, Condition Soldering Temperature +245°C ±5°C</td><td>3(0)</td><td>3(0)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "NASA Standards Update: > Table 3. MONOLITHIC MICROCIRCUITS LOT ACCEPTANCE TESTING 1/, 2/",
+      "content": "NEPP\nNASA Electronic Parts and Packaging Program"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "NASA Standards Update: > Table 3. MONOLITHIC MICROCIRCUITS LOT ACCEPTANCE TESTING 1/, 2/",
+      "content": "19"
+    }
+  ]
+}

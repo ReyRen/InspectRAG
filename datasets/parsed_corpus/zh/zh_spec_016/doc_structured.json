@@ -1,0 +1,2652 @@
+{
+  "doc_id": "zh_spec_016",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "DK2燃气压力开关电连接器详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/DK2燃气压力开关电连接器详细规范.pdf",
+  "total_pages": 19,
+  "num_parts": 1,
+  "size_bytes": 954879,
+  "sha256": "a1114631da5c551836578397f4024638bb4911ed74af448f69075bfcf5592c2d",
+  "num_blocks": 322,
+  "num_vlm_transcribed": 1,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2燃气压力开关电连接器详细规范.pdf",
+      "content": "杨广科下载 20220826"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2燃气压力开关电连接器详细规范.pdf",
+      "content": "(签字)(日期)"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2燃气压力开关电连接器详细规范.pdf",
+      "content": "旧底图登记号"
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "DK2 燃气压力开关电连接器 详细规范"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "Q/Ag 1.090—2001"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "代替 Q/Ag 1.090—96"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "编写乔志新 2001129"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "校对 $n_{1}^{2}$ $20011203$"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "审核 杨宝思 20011205"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "标检 陈3 011226"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "批准 周翠俊 011231"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "杭州电连接器厂"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "受控"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "密别\n阶段标记"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "共 页 第 / 页"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "中国航天科技集团公司"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "九院八二五厂企业军用标准"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "Q/Ag 1.090-2001"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "代替 Q/Ag 1.090-96"
+    },
+    {
+      "block_idx": 19,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 2,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "DK2 燃气压力开关电连接器 详细规范"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "2001-12-31 发布"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "2002-01-10 实施"
+    },
+    {
+      "block_idx": 22,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "caption": "",
+      "content": "<table><tr><td>(签字、日期)</td><td rowspan=\"2\" colspan=\"6\">中国航天科技集团公司九院八二五厂 批准</td></tr><tr><td>旧底图登记号</td></tr><tr><td></td><td></td><td></td><td></td><td rowspan=\"3\" colspan=\"2\"></td><td rowspan=\"4\"></td></tr><tr><td>底图登记号</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td>(签字、日期)</td><td>更改标记</td><td>更改单号</td><td>签字、日期</td><td>共 页</td><td>第 页</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "Q/Ag"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "DK2 燃气压力开关电连接器 详细规范",
+      "content": "第 / 页"
+    },
+    {
+      "block_idx": 25,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 3,
+      "breadcrumb": "中国航天科技集团公司",
+      "content": "中国航天科技集团公司"
+    },
+    {
+      "block_idx": 26,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 3,
+      "breadcrumb": "九院八二五厂企业军用标准",
+      "content": "九院八二五厂企业军用标准"
+    },
+    {
+      "block_idx": 27,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器",
+      "content": "DK2 燃气压力开关电连接器"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器",
+      "content": "Q/Ag1.090-2001"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器",
+      "content": "代替 Q/Ag1.090-96"
+    },
+    {
+      "block_idx": 30,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 31,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.1 主题内容",
+      "content": "1.1 主题内容"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.1 主题内容",
+      "content": "本规范规定了 DK2 燃气压力开关电连接器（以下简称电连接器）的分类、要求、质量保证规定及交货准备。"
+    },
+    {
+      "block_idx": 33,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.2 适用范围",
+      "content": "1.2 适用范围"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.2 适用范围",
+      "content": "本规范适用于电连接器的生产、质量控制、用户验收和订货。"
+    },
+    {
+      "block_idx": 35,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3 分类",
+      "content": "1.3 分类"
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.1 型号命名",
+      "content": "1.3.1 型号命名"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.1 型号命名",
+      "content": "电连接器型号命名由主称代号、设计序号、接触件数目、插头座类别组成。"
+    },
+    {
+      "block_idx": 38,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.1 型号命名",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_016__p00/images/f04ed862c32357edd92362c87268a88eb3d998a2c537c783bae579a614433890.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：该图为DK2系列燃气压力开关电连接器的订货编码（型号命名）结构图，用于通过特定字符组合唯一标识产品型号。\n\n2) 坐标轴名称与单位：无坐标轴，为字符序列结构图。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- 主称代号：DK\n- 设计序号：2\n- 接触件数目：- X（X为数字，表示接触件数量，如1、2、3等）\n- 插头座类别：- X（X为字母，表示插头或插座类别，如A、B、C等）\n\n4) 体现的参数耦合或应力限制关系：该编码结构通过固定顺序的字符组合，将产品的主要属性（主称、设计序号、接触件数、插头座类别）进行编码，实现型号的标准化和唯一性。各部分参数相互独立，无直接的应力或耦合关系，但共同定义了产品的具体规格。"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.1 型号命名",
+      "content": "主称代号 — DK 表示燃气压力开关电连接器"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.1 型号命名",
+      "content": "设计序号 — 2 表示设计序号"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.1 型号命名",
+      "content": "接触件数目 — 2、4"
+    },
+    {
+      "block_idx": 42,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.1 型号命名",
+      "caption": "[Continued Table] DK2 燃气压力开关电连接器 详细规范",
+      "content": "<table><tr><td>(签字、日期)</td><td rowspan=\"2\" colspan=\"6\">中国航天科技集团公司九院八二五厂 批准</td></tr><tr><td>描写</td><td colspan=\"6\"></td></tr><tr><td>(签字、日期)</td><td rowspan=\"4\" colspan=\"6\">中国航天科技集团公司九院八二五厂 2001-12-31 发布 2002-01-10 实施</td></tr><tr><td>描校</td></tr><tr><td>(签字、日期)</td></tr><tr><td>旧底图登记号</td></tr><tr><td></td><td></td><td></td><td></td><td rowspan=\"3\" colspan=\"2\"></td><td rowspan=\"4\">Q/Ag1.090-2001</td></tr><tr><td>底图登记号</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td>(签字、日期)</td><td>更改标记</td><td>更改单号</td><td>签字、日期</td><td>共页</td><td>第页</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.1 型号命名",
+      "content": "第2页"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.1 型号命名",
+      "content": "插头座类别 — T 表示插头、Z 表示插座"
+    },
+    {
+      "block_idx": 45,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.2 型号命名示意",
+      "content": "1.3.2 型号命名示意"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.2 型号命名示意",
+      "content": "DK2-4Z"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.2 型号命名示意",
+      "content": "DK2 型燃气压力开关电连接器 4 芯插座。"
+    },
+    {
+      "block_idx": 48,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.3 接触件排列型谱",
+      "content": "1.3.3 接触件排列型谱"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.3 接触件排列型谱",
+      "content": "接触件排列型谱应符合附录 A 的规定。"
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.4 外形及安装尺寸",
+      "content": "1.3.4 外形及安装尺寸"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 1.3.4 外形及安装尺寸",
+      "content": "外形及安装尺寸应符合附录 B 的规定。未注公差应符合 GB/T 1804 中 IT14 级的规定。"
+    },
+    {
+      "block_idx": 52,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 2 引用文件",
+      "content": "下列标准所包含的条文，通过在本标准中引用而构成为本标准的条文。本标准出版时，所示版本均为有效。所有标准都会被修订，使用本标准的各方应探讨使用下列标准最新版本的可能性。"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 2 引用文件",
+      "content": "GB/T 1804 公差与配合 未注公差尺寸的极限偏差"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 2 引用文件",
+      "content": "GJB 179A 计数抽样检查程序及表"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 2 引用文件",
+      "content": "GJB 1217 电连接器试验方法"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 2 引用文件",
+      "content": "QJ 1508 电连接器试验方法"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 2 引用文件",
+      "content": "QJ 1903 电连接器总规范"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 2 引用文件",
+      "content": "Q/Ag 2.008 产品包装、贮存、运输标准"
+    },
+    {
+      "block_idx": 60,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 61,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.1 合格鉴定",
+      "content": "3.1 合格鉴定"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.1 合格鉴定",
+      "content": "按本规范提交的电连接器应是经鉴定合格（见4.4）或定型批准的产品。"
+    },
+    {
+      "block_idx": 63,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.2 材料",
+      "content": "3.2 材料"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.2 材料",
+      "content": "材料应符合本规范的规定。当未指明确定的材料时，应使用能使电连接器及附件满足本规范的性能要求的材料。任何构成材料的接收和批准，都不应解释为对成品的保证接收。"
+    },
+    {
+      "block_idx": 65,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.2.1 金属材料",
+      "content": "3.2.1 金属材料"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.2.1 金属材料",
+      "content": "采用的金属材料应是抗腐蚀的，或经过表面处理后能耐腐蚀的材料。"
+    },
+    {
+      "block_idx": 67,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.2.1.1 不相容金属",
+      "content": "3.2.1.1 不相容金属"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.2.1.1 不相容金属",
+      "content": "当不相容的金属相互直接接触使用时，应采取防止电解腐蚀的保护措施。能导致活性电解腐蚀的不相容金属，不允许接触使用（特别是黄铜、铜或钢与铝和铝合金的接触使用）。但是，允许对不相容的基体金属进行金属电镀或金属喷涂，以提供相容的或合适的接触表面。也允许用合适的绝缘材料，将不相容的金属隔开使用。"
+    },
+    {
+      "block_idx": 69,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.2.1.1 不相容金属",
+      "caption": "[Continued Table] [Continued Table] DK2 燃气压力开关电连接器 详细规范",
+      "content": "<table><tr><td>(签字、日期)</td><td rowspan=\"2\" colspan=\"6\">中国航天科技集团公司九院八二五厂 批准</td></tr><tr><td></td><td></td><td></td><td></td><td rowspan=\"3\" colspan=\"2\"></td><td rowspan=\"4\">Q/Ag1.090-2001</td></tr><tr><td>底图登记号</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td>(签字、日期)</td><td>更改标记</td><td>更改单号</td><td>签字、日期</td><td>共 页</td><td>第 页</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.2.1.1 不相容金属",
+      "content": "Q/Ag1.090-2001"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.2.1.1 不相容金属",
+      "content": "第3页"
+    },
+    {
+      "block_idx": 72,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.2.1.2 接触件材料",
+      "content": "3.2.1.2 接触件材料"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.2.1.2 接触件材料",
+      "content": "接触件应使用合适的导电铜基合金制造。"
+    },
+    {
+      "block_idx": 74,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.2.2 绝缘材料",
+      "content": "3.2.2 绝缘材料"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.2.2 绝缘材料",
+      "content": "采用的绝缘材料应是防霉或经过处理是防霉的。还应具有自熄性及合适的硬度、绝缘性能和机械性能。"
+    },
+    {
+      "block_idx": 76,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3 设计和结构",
+      "content": "3.3 设计和结构"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3 设计和结构",
+      "content": "电连接器的设计和结构应具有在使用和维护中正常操作的功能，保证电连接器插配的插头、插座在电路闭合之前得到准确的定位。"
+    },
+    {
+      "block_idx": 78,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.1 接触件",
+      "content": "3.3.1 接触件"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.1 接触件",
+      "content": "接触件的设计应保证插针在电连接器的插合过程中不会损坏，接触件的端接形式均为焊接式。"
+    },
+    {
+      "block_idx": 80,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.2 壳体",
+      "content": "3.3.2 壳体"
+    },
+    {
+      "block_idx": 81,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.2.1 电连接器外壳",
+      "content": "3.3.2.1 电连接器外壳"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.2.1 电连接器外壳",
+      "content": "电连接器外壳的设计应能保持和固定绝缘体，要求锁紧、分离机构功能正常。"
+    },
+    {
+      "block_idx": 83,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.2.2尾部外壳附件",
+      "content": "3.3.2.2尾部外壳附件"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.2.2尾部外壳附件",
+      "content": "尾部外壳附件上不许出现损坏导线的任何锐利棱角或毛刺。尾部外壳附件与电连接器外壳之间实现电连续性。"
+    },
+    {
+      "block_idx": 85,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.3 绝缘安装板",
+      "content": "3.3.3 绝缘安装板"
+    },
+    {
+      "block_idx": 86,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.3.1绝缘安装板结构",
+      "content": "3.3.3.1绝缘安装板结构"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.3.1绝缘安装板结构",
+      "content": "绝缘安装板应是能保证插针接触件或插孔接触件有活动间隙的结构件；保证在外壳内不转动，并能把插针接触件或插孔接触件固定在安装板中。应有符合有关图样规定的接触件位置识别代码。"
+    },
+    {
+      "block_idx": 88,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.3.2绝缘安装接触件排列和接点尺寸",
+      "content": "3.3.3.2绝缘安装接触件排列和接点尺寸"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.3.2绝缘安装接触件排列和接点尺寸",
+      "content": "绝缘安装板接触件排列应符合附录 A 的规定。"
+    },
+    {
+      "block_idx": 90,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.4 连接方式",
+      "content": "3.3.4 连接方式"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.4 连接方式",
+      "content": "电连接器的插头、插座采用螺纹连接。在插头、插座定位插合后，按右旋方向转动连接卡帽，直到完全插合；分离时则按左旋方向转动连接卡帽，直到完全分离。"
+    },
+    {
+      "block_idx": 92,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.5 定位",
+      "content": "3.3.5 定位"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.5 定位",
+      "content": "定位应靠相互插配的电连接器壳体上的定位销和定位槽来完成。在接触件未插合前，壳体应先定位。"
+    },
+    {
+      "block_idx": 94,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.6 工作温度",
+      "content": "3.3.6 工作温度"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.6 工作温度",
+      "content": "$-45^{\\circ}\\mathrm{C} \\sim +65^{\\circ}\\mathrm{C}$ 。"
+    },
+    {
+      "block_idx": 96,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.7 允许通过的电流",
+      "content": "3.3.7 允许通过的电流"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.7 允许通过的电流",
+      "content": "a 常开接触对允许通过的电流为 10A（持续时间 5s）；"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.7 允许通过的电流",
+      "content": "b 常闭接触对允许通过的电流为 1A。"
+    },
+    {
+      "block_idx": 99,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.8 未注公差",
+      "content": "3.3.8 未注公差"
+    },
+    {
+      "block_idx": 100,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.8 未注公差",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] DK2 燃气压力开关电连接器 详细规范",
+      "content": "<table><tr><td>(签字、日期)</td><td rowspan=\"2\" colspan=\"6\">中国航天科技集团公司九院八二五厂 批准</td></tr><tr><td></td><td></td><td></td><td></td><td rowspan=\"3\" colspan=\"2\"></td><td rowspan=\"4\">Q/Ag1.090-2001</td></tr><tr><td>底图登记号</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td>(签字、日期)</td><td>更改标记</td><td>更改单号</td><td>签字、日期</td><td>共 页</td><td>第 页</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.8 未注公差",
+      "content": "Q/Ag1.090-2001"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.8 未注公差",
+      "content": "第 4 页"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.8 未注公差",
+      "content": "未注公差应符合 GB/T 1804 中 IT14 级的规定。"
+    },
+    {
+      "block_idx": 104,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.9 适配导线的规格尺寸",
+      "content": "3.3.9 适配导线的规格尺寸"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.3.9 适配导线的规格尺寸",
+      "content": "额定工作电流为 5A 时，适配导线的标称截面为 0.3～0.5mm²。"
+    },
+    {
+      "block_idx": 106,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4 产品检查",
+      "content": "3.4 产品检查"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4 产品检查",
+      "content": "按 4.6.1 方法规定进行试验时，电连接器的加工质量应符合下列规定。"
+    },
+    {
+      "block_idx": 108,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4.1 标记",
+      "content": "3.4.1 标记"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4.1 标记",
+      "content": "电连接器的标记应正确、清晰、牢固。"
+    },
+    {
+      "block_idx": 110,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4.2 金属零件",
+      "content": "3.4.2 金属零件"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4.2 金属零件",
+      "content": "电连接器的金属零件表面应无裂纹、气孔、毛刺、锈蚀和其它机械损伤。"
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4.3 塑压件",
+      "content": "3.4.3 塑压件"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4.3 塑压件",
+      "content": "电连接器的塑压件应无缺损、开裂、破损和疏松等现象。"
+    },
+    {
+      "block_idx": 114,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4.4 金镀层",
+      "content": "3.4.4 金镀层"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4.4 金镀层",
+      "content": "电连接器的金镀层不得起泡、起皮、脱落。"
+    },
+    {
+      "block_idx": 116,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4.5 接触件位置代码",
+      "content": "3.4.5 接触件位置代码"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4.5 接触件位置代码",
+      "content": "电连接器插头和插座绝缘安装板的配合面和接线端面应有对应一致的接触件位置识别代码，并符合附录 A 的规定。"
+    },
+    {
+      "block_idx": 118,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4.6 多余物",
+      "content": "3.4.6 多余物"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.4.6 多余物",
+      "content": "电连接器接触件的接触部位及端接部位不应有污迹、胶迹和其它多余物。"
+    },
+    {
+      "block_idx": 120,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.5 互换性",
+      "content": "3.5 互换性"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.5 互换性",
+      "content": "按 4.6.2 方法规定进行试验时，同一品种规格的电连接器，其插座与插头应具有互换性。"
+    },
+    {
+      "block_idx": 122,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.6 接触电阻",
+      "content": "3.6 接触电阻"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.6 接触电阻",
+      "content": "按 4.6.3 方法规定进行试验，压力开关未工作时，常闭接触对（1、3 接点）的接触电阻不大于 $50 \\, m\\Omega$ ；压力开关工作后，常开接触对（2、4 接点）的接触电阻不大于 $50 \\, m\\Omega$ 。"
+    },
+    {
+      "block_idx": 124,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.7 绝缘电阻",
+      "content": "3.7 绝缘电阻"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.7 绝缘电阻",
+      "content": "按 4.6.4 方法规定进行试验，电连接器中任何相邻接触件之间（压力开关未工作时，1、3 接触件为短接通路状态除外；压力开关工作后，2、4 接触件为短接通路状态除外），以及任一接触件与外壳之间的绝缘电阻，在常温条件下不小于 $100M\\Omega$ ；高温条件下不小于 $50M\\Omega$ ；潮湿条件下不小于 $20M\\Omega$ 。"
+    },
+    {
+      "block_idx": 126,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.8 耐电压",
+      "content": "3.8 耐电压"
+    },
+    {
+      "block_idx": 127,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.8.1 耐电压",
+      "content": "3.8.1 耐电压"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.8.1 耐电压",
+      "content": "按 4.6.5.1 方法规定进行试验，电连接器中任何相邻接触件之间（压力开关未工作时，1、3 接触件为短接通路状态除外；压力开关工作后，2、4 接触件为短接通路状态除外），以及任一接触件与外壳之间，应能承受海平面条件下 1000V AC；湿热条件下 500V AC 的试验电压作用 1min，无飞弧和击穿现象。"
+    },
+    {
+      "block_idx": 129,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.8.2 耐电压（低气压）",
+      "content": "3.8.2 耐电压（低气压）"
+    },
+    {
+      "block_idx": 130,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.8.2 耐电压（低气压）",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] DK2 燃气压力开关电连接器 详细规范",
+      "content": "<table><tr><td>(签字、日期)</td><td rowspan=\"2\" colspan=\"6\">中国航天科技集团公司九院八二五厂 批准</td></tr><tr><td></td><td></td><td></td><td></td><td rowspan=\"3\" colspan=\"2\"></td><td rowspan=\"4\">Q/Ag1.090-2001</td></tr><tr><td>底图登记号</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td>(签字、日期)</td><td>更改标记</td><td>更改单号</td><td>签字、日期</td><td>共 页</td><td>第 页</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.8.2 耐电压（低气压）",
+      "content": "Q/Ag1.090-2001"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.8.2 耐电压（低气压）",
+      "content": "第 七 页"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.8.2 耐电压（低气压）",
+      "content": "按 4.6.5.2 方法规定进行试验，电连接器中任何相邻接触件之间（压力开关未工作时，1、3 接触件为短接通路状态除外；压力开关工作后，2、4 接触件为短接通路状态除外），以及任一接触件与外壳之间，应能承受 200V AC 的试验电压作用 1min，无飞弧和击穿现象。"
+    },
+    {
+      "block_idx": 134,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.9 密封性",
+      "content": "3.9 密封性"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.9 密封性",
+      "content": "按 4.6.6 方法规定进行试验时，电连接器插座的活塞端承受 10MPa 的油压作用 2min，应无泄漏到接触对工作腔内的现象。"
+    },
+    {
+      "block_idx": 136,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.10 低温",
+      "content": "3.10 低温"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.10 低温",
+      "content": "按4.6.7方法规定进行试验后，电连接器外观应符合3.4条的规定。"
+    },
+    {
+      "block_idx": 138,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.11 高温",
+      "content": "3.11 高温"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.11 高温",
+      "content": "按 4.6.8 方法规定进行试验，电连接器在箱内检查绝缘电阻应符合 3.7 条高温条件下的规定，在箱外检查外观应符合 3.4 条的规定。"
+    },
+    {
+      "block_idx": 140,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.12 温度冲击",
+      "content": "3.12 温度冲击"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.12 温度冲击",
+      "content": "按 4.6.9 方法规定进行试验后，电连接器外观应符合 3.4 条的规定，互换性应符合 3.5 条的规定。"
+    },
+    {
+      "block_idx": 142,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.13 稳态湿热",
+      "content": "3.13 稳态湿热"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.13 稳态湿热",
+      "content": "按 4.6.10 方法规定进行试验时，电连接器绝缘电阻应符合 3.7 条潮湿条件下的规定，耐电压应符合 3.8 条潮湿条件下的规定，外观应符合下列要求："
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.13 稳态湿热",
+      "content": "a. 金属保护层允许光泽变暗，不允许锈蚀（边缘棱角除外）；"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.13 稳态湿热",
+      "content": "b. 涂覆层应无气泡、起皱、开裂或剥落；"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.13 稳态湿热",
+      "content": "c. 非金属零件不得变形、起泡、肿胀等。"
+    },
+    {
+      "block_idx": 147,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.14 机械寿命",
+      "content": "3.14 机械寿命"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.14 机械寿命",
+      "content": "按 4.6.11 方法规定进行试验，总插拔寿命为 300 次。试验后，不应发生影响电连接器使用的故障，检查外观应符合下列规定："
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.14 机械寿命",
+      "content": "a. 接触件零件允许有轻微的磨损，电镀层不得有大块剥落及基体金属外露；"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.14 机械寿命",
+      "content": "b. 金属零件允许有轻微的磨损，但不得有松动或碎裂；"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.14 机械寿命",
+      "content": "c. 锁紧装置和分离机构允许有磨损，但仍能锁紧，分离可靠；"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.14 机械寿命",
+      "content": "d. 绝缘体表面允许有轻微的划伤、磨损，但不得碎裂。"
+    },
+    {
+      "block_idx": 153,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.15 正弦振动",
+      "content": "3.15 正弦振动"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.15 正弦振动",
+      "content": "按 4.6.12 方法规定进行试验，试验中，电不连续性应不大于 $10 \\mu s$ ，试验后，电连接器锁紧装置不应松脱，零组件不应损伤，检查常闭接触对的接触电阻应不大于 $100 m \\Omega$ 。"
+    },
+    {
+      "block_idx": 155,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.16 冲击",
+      "content": "3.16 冲击"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.16 冲击",
+      "content": "按 4.6.13 方法规定进行试验，试验中，电不连续性应不大于 $10 \\mu s$ ，试验后，电连接器锁紧装置不应松脱，零组件不应损伤，检查常闭接触对的接触电阻应不大于 $100m \\Omega$ 。"
+    },
+    {
+      "block_idx": 157,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.17 碰撞",
+      "content": "3.17 碰撞"
+    },
+    {
+      "block_idx": 158,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.17 碰撞",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] DK2 燃气压力开关电连接器 详细规范",
+      "content": "<table><tr><td>(签字、日期)</td><td rowspan=\"2\" colspan=\"6\">中国航天科技集团公司九院八二五厂 批准</td></tr><tr><td></td><td></td><td></td><td></td><td rowspan=\"3\" colspan=\"2\"></td><td rowspan=\"4\">Q/Ag1.090-2001</td></tr><tr><td>底图登记号</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td>(签字、日期)</td><td>更改标记</td><td>更改单号</td><td>签字、日期</td><td>共 页</td><td>第 页</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.17 碰撞",
+      "content": "Q/Ag1.090-2001"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.17 碰撞",
+      "content": "第 6 页"
+    },
+    {
+      "block_idx": 161,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.17 碰撞",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] DK2 燃气压力开关电连接器 详细规范",
+      "content": "<table><tr><td>(签字、日期)</td><td rowspan=\"2\" colspan=\"6\">中国航天科技集团公司九院八二五厂 批准</td></tr><tr><td colspan=\"5\">Q/Ag1.090-2001</td></tr><tr><td colspan=\"5\">按4.6.14方法规定进行试验,试验中,电不连续性应不大于 $10\\mu s$ ,试验后,电连接器锁紧装置不应松脱,零组件不应损伤,检查常闭接触对的接触电阻应不大于 $100mΩ$ 。3.18撞击按4.6.15方法规定进行试验,试验后,电连接器锁紧装置不应松脱,零组件不应破碎,活塞体应保原位,检查常闭接触对的接触电阻应不大于 $100mΩ$ 。3.19油压按4.6.16方法规定进行试验,试验中:a油压在不大于 $4MPa$ 时,电连接器常闭、常开接触对不应转换;b油压在 $4MPa \\sim 8MPa$ 时,电连接器常闭、常开接触对应可靠转换。3.20盐雾按4.6.17方法规定进行试验后,电连接器的外观应符合下列要求:a接触件镀金层不允许因腐蚀而暴露出基体金属,其余金属零件边缘棱角允许有轻微的腐蚀,但不能影响产品的性能;b绝缘体应无明显的泛白、肿胀、起泡、皱纹等;c电连接器插合、分离正常,无粘滞现象。3.21长霉电连接器的主要零件材料按4.6.18方法规定进行试验后,检查外观应符合QJ1903表20中2级的规定。3.22功能试验按4.6.19方法规定进行试验,试验后,电连接器常闭、常开接触对应可靠转换;常温条件下绝缘电阻应满足3.7条款要求( $100MΩ$ ),海平面耐电压应满足3.8.1条款要求( $1000V$ );X光照射下常闭、常开接触对连接片与插孔应无焊点脱开现象。4质量保证规定4.1检验责任除合同或订单中另有规定外,承制方应负责完成本规范的所有检验。若合同中无其它规定,承制方可以使用有关主管部门认可的,自己的或其它任何适合完成本规范规定的检验项目的设施。为了保证电连接器符合本规定的要求认为有必要时,有关认证机构有权对本规范的任一检验项目进行检验,用户有权监制并对与产品技术、质量及可靠性有关的任何试验和检验进行按标准要求检查,并为生产方承担保密责任。4.1.1试验设备和检验装置承制方应建立和维护具有足够精度、质量和数量的试验设备、测量设备和检验装置,以便进行所要求的检验。同时,应建立和维持符合规定的计量校准系统,以控制测量和试验设备的精度。4.2检验分类本规范规定的检验分为:a.鉴定检验;b.质量一致性检验。</td></tr><tr><td></td><td></td><td></td><td rowspan=\"2\"></td><td rowspan=\"2\"></td></tr><tr><td></td><td></td><td></td></tr><tr><td>bII</td><td>9A9-2943</td><td>###</td><td rowspan=\"2\">共页</td><td rowspan=\"2\">第页</td></tr><tr><td>更改标记</td><td>更改单号</td><td>签字、日期</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 3.17 碰撞",
+      "content": "第7页"
+    },
+    {
+      "block_idx": 163,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.3 检验条件",
+      "content": "4.3 检验条件"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.3 检验条件",
+      "content": "除另有规定外，所有检验应在符合 GJB1217 中 4.1.1 规定的 “试验的标准大气条件下” 进行。"
+    },
+    {
+      "block_idx": 165,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.4 鉴定检验",
+      "content": "4.4 鉴定检验"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.4 鉴定检验",
+      "content": "鉴定检验应在有关主管部门认可的实验室进行，所有样品应是在生产中用通常使用的设备和工艺生产的产品。"
+    },
+    {
+      "block_idx": 167,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.4.1 鉴定检验样品",
+      "content": "4.4.1 鉴定检验样品"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.4.1 鉴定检验样品",
+      "content": "在提产的检验批中随机抽取5套完整的电连接器，分成四组（1、2、3组各1套，第4组2套），分别经受表1中1、2、3、4组的全部试验项目。判定数组：（Ac Re）为（0 1）。"
+    },
+    {
+      "block_idx": 169,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.4.1 鉴定检验样品",
+      "caption": "表 1 鉴定检验",
+      "content": "<table><tr><td rowspan=\"2\">序号</td><td rowspan=\"2\" colspan=\"2\">检验项目</td><td rowspan=\"2\">要求条款</td><td rowspan=\"2\">试验方法条款</td><td colspan=\"4\">试验组别</td></tr><tr><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td>1</td><td colspan=\"2\">产品检查</td><td>3.4</td><td>4.6.1</td><td>√</td><td>√</td><td>√</td><td>√</td></tr><tr><td>2</td><td colspan=\"2\">互换性</td><td>3.5</td><td>4.6.2</td><td>√</td><td>√</td><td>√</td><td>√</td></tr><tr><td>3</td><td colspan=\"2\">接触电阻(常闭)</td><td>3.6</td><td>4.6.3</td><td>√</td><td>√</td><td>√</td><td>√</td></tr><tr><td>4</td><td colspan=\"2\">绝缘电阻(常温、压力开关未工作时)</td><td>3.7</td><td>4.6.4</td><td>√</td><td>√</td><td>√</td><td>√</td></tr><tr><td>5</td><td colspan=\"2\">耐电压(海平面、压力开关未工作时)</td><td>3.8.1</td><td>4.6.5.1</td><td>√</td><td>√</td><td>√</td><td>√</td></tr><tr><td>6</td><td colspan=\"2\">耐电压(低气压、压力开关未工作时)</td><td>3.8.2</td><td>4.6.5.2</td><td>-</td><td>√</td><td>√</td><td>-</td></tr><tr><td>7</td><td colspan=\"2\">低温</td><td>3.10</td><td>4.6.7</td><td>-</td><td>√</td><td>-</td><td>-</td></tr><tr><td>8</td><td colspan=\"2\">高温</td><td>3.11</td><td>4.6.8</td><td>-</td><td>√</td><td>-</td><td>-</td></tr><tr><td>9</td><td colspan=\"2\">温度冲击</td><td>3.12</td><td>4.6.9</td><td>√</td><td>-</td><td>-</td><td>-</td></tr><tr><td>10</td><td colspan=\"2\">稳态湿热</td><td>3.13</td><td>4.6.10</td><td>-</td><td>√</td><td>-</td><td>-</td></tr><tr><td>11</td><td colspan=\"2\">机械寿命(2/3)</td><td>3.14</td><td>4.6.11</td><td>√</td><td>-</td><td>-</td><td>-</td></tr><tr><td>12</td><td colspan=\"2\">正弦振动</td><td>3.15</td><td>4.6.12</td><td>√</td><td>-</td><td>-</td><td>-</td></tr><tr><td>13</td><td colspan=\"2\">冲击</td><td>3.16</td><td>4.6.13</td><td>√</td><td>-</td><td>-</td><td>-</td></tr><tr><td>14</td><td colspan=\"2\">碰撞</td><td>3.17</td><td>4.6.14</td><td>√</td><td>-</td><td>-</td><td>-</td></tr><tr><td>15</td><td colspan=\"2\">撞击</td><td>3.18</td><td>4.6.15</td><td>√</td><td>-</td><td>-</td><td>-</td></tr><tr><td>16</td><td colspan=\"2\">机械寿命(1/3)</td><td>3.14</td><td>4.6.11</td><td>√</td><td>-</td><td>-</td><td>-</td></tr><tr><td>17</td><td colspan=\"2\">油压</td><td>3.19</td><td>4.6.16</td><td>√</td><td>√</td><td>√</td><td>-</td></tr><tr><td>18</td><td colspan=\"2\">密封性</td><td>3.9</td><td>4.6.6</td><td>√</td><td>√</td><td>√</td><td>-</td></tr><tr><td>19</td><td colspan=\"2\">接触电阻(常开)</td><td>3.6</td><td>4.6.3</td><td>√</td><td>√</td><td>√</td><td>-</td></tr><tr><td>20</td><td colspan=\"2\">绝缘电阻(常温、压力开关工作后)</td><td>3.7</td><td>4.6.4</td><td>√</td><td>√</td><td>√</td><td>-</td></tr><tr><td colspan=\"9\"></td></tr><tr><td></td><td></td><td></td><td rowspan=\"3\" colspan=\"3\"></td><td rowspan=\"5\" colspan=\"3\"></td></tr><tr><td></td><td></td><td></td></tr><tr><td rowspan=\"2\">aI</td><td rowspan=\"2\">909-2943</td><td rowspan=\"2\">### 29120</td></tr><tr><td rowspan=\"2\" colspan=\"2\">共 页</td><td rowspan=\"2\">第 页</td></tr><tr><td>更改标记</td><td>更改单号</td><td>签字、日期</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.4.1 鉴定检验样品",
+      "content": "Q/Ag1.090-2001"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.4.1 鉴定检验样品",
+      "content": "第8页"
+    },
+    {
+      "block_idx": 172,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.4.1 鉴定检验样品",
+      "caption": "[Continued Table] 表 1 鉴定检验",
+      "content": "<table><tr><td rowspan=\"2\">序号</td><td rowspan=\"2\" colspan=\"2\">检验项目</td><td rowspan=\"2\">要求条款</td><td rowspan=\"2\">试验方法条款</td><td colspan=\"4\">试验组别</td></tr><tr><td>21</td><td>耐电压(海平面、压力开关工作后)</td><td>3.8.1</td><td>4.6.5.1</td><td>√</td><td>√</td><td>√</td><td>-</td></tr><tr><td>22</td><td>耐电压(低气压、压力开关工作后)</td><td>3.8.2</td><td>4.6.5.2</td><td>-</td><td>√</td><td>√</td><td>-</td></tr><tr><td>23</td><td>盐雾</td><td>3.20</td><td>4.6.17</td><td>-</td><td>-</td><td>√</td><td>-</td></tr><tr><td>24</td><td>长霉</td><td>3.21</td><td>4.6.18</td><td colspan=\"4\">用主要零件材料做</td></tr><tr><td>25</td><td>功能试验</td><td>3.22</td><td>4.6.19</td><td>-</td><td>-</td><td>-</td><td>√</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.4.1 鉴定检验样品",
+      "content": "第9页"
+    },
+    {
+      "block_idx": 174,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.4.1 鉴定检验样品",
+      "caption": "表 3 B 组检验",
+      "content": "<table><tr><td>序号</td><td>检验项目</td><td>要求条款</td><td>试验方法条款</td><td>合格质量水平(AQL)</td></tr><tr><td>1</td><td>接触电阻(常闭)</td><td>3.6</td><td>4.6.3</td><td>1.0</td></tr><tr><td>2</td><td>绝缘电阻(常温、压力开关未工作时)</td><td>3.7</td><td>4.6.4</td><td>1.0</td></tr><tr><td>3</td><td>耐电压(海平面、压力开关未工作时)</td><td>3.8.1</td><td>4.6.5.1</td><td>1.0</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 175,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.3.1抽样方案",
+      "content": "4.5.3.1抽样方案"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.3.1抽样方案",
+      "content": "抽样方案应符合 GJB179A 的一般检查水平Ⅱ的规定。合格质量水平（AQL）见表 3 的规定。"
+    },
+    {
+      "block_idx": 177,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.3.2 拒收批",
+      "content": "4.5.3.2 拒收批"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.3.2 拒收批",
+      "content": "若检验批被拒收，承制方可采取有效修复措施，以便修复缺陷或筛选掉不合格品，然后再次提交重验。并写出返修报告提交验收部门。重验批应按GJB179A的一次加严检查抽样方案进行重验。重验批应与新批分开，而且清楚地注明为“重验批”。"
+    },
+    {
+      "block_idx": 179,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.3.3 样品处理",
+      "content": "4.5.3.3 样品处理"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.3.3 样品处理",
+      "content": "通过 B 组检验的全部试验样品仍可以作为合格品交货。"
+    },
+    {
+      "block_idx": 181,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4 C组检验",
+      "content": "4.5.4 C组检验"
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4 C组检验",
+      "content": "C 组检验应按表 4 规定的检验项目和试验方法进行。"
+    },
+    {
+      "block_idx": 183,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4 C组检验",
+      "caption": "表 4 C 组检验",
+      "content": "<table><tr><td rowspan=\"13\"></td><td rowspan=\"2\">序号</td><td rowspan=\"2\" colspan=\"2\">检验项目</td><td rowspan=\"2\">要求条款</td><td rowspan=\"2\" colspan=\"2\">试验方法条款</td><td colspan=\"3\">试验组别</td></tr><tr><td>1</td><td>2</td><td>3</td></tr><tr><td>1</td><td colspan=\"2\">产品检查</td><td>3.4</td><td colspan=\"2\">4.6.1</td><td>√</td><td>√</td><td>√</td></tr><tr><td>2</td><td colspan=\"2\">互换性</td><td>3.5</td><td colspan=\"2\">4.6.2</td><td>√</td><td>√</td><td>√</td></tr><tr><td>3</td><td colspan=\"2\">接触电阻(常闭)</td><td>3.6</td><td colspan=\"2\">4.6.3</td><td>√</td><td>√</td><td>√</td></tr><tr><td>4</td><td colspan=\"2\">绝缘电阻(常温、压力开关未工作时)</td><td>3.7</td><td colspan=\"2\">4.6.4</td><td>√</td><td>√</td><td>√</td></tr><tr><td>5</td><td colspan=\"2\">耐电压(海平面、压力开关未工作时)</td><td>3.8.1</td><td colspan=\"2\">4.6.5.1</td><td>√</td><td>√</td><td>√</td></tr><tr><td>6</td><td colspan=\"2\">耐电压(低气压、压力开关未工作时)</td><td>3.8.2</td><td colspan=\"2\">4.6.5.2</td><td>√</td><td>√</td><td>—</td></tr><tr><td>7</td><td colspan=\"2\">温度冲击</td><td>3.12</td><td colspan=\"2\">4.6.9</td><td>√</td><td></td><td>—</td></tr><tr><td>8</td><td colspan=\"2\">稳态湿热</td><td>3.13</td><td colspan=\"2\">4.6.10</td><td>—</td><td>√</td><td>—</td></tr><tr><td>9</td><td colspan=\"2\">机械寿命(2/3)</td><td>3.14</td><td colspan=\"2\">4.6.11</td><td>√</td><td>—</td><td>—</td></tr><tr><td>10</td><td colspan=\"2\">正弦振动</td><td>3.15</td><td colspan=\"2\">4.6.12</td><td>√</td><td>—</td><td>—</td></tr><tr><td>11</td><td colspan=\"2\">碰撞</td><td>3.17</td><td colspan=\"2\">4.6.14</td><td>√</td><td>—</td><td>—</td></tr><tr><td colspan=\"10\">底图登记号</td></tr><tr><td></td><td></td><td></td><td></td><td rowspan=\"3\" colspan=\"3\"></td><td rowspan=\"4\" colspan=\"3\"></td></tr><tr><td>表图登记号</td><td></td><td></td><td></td></tr><tr><td></td><td>aI</td><td>9/45-2943</td><td>### 091210</td></tr><tr><td>签字、日期)</td><td>更改标记</td><td>更改单号</td><td>签字、日期</td><td colspan=\"2\">共 页</td><td>第 页</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4 C组检验",
+      "content": "Q/Ag1.090-2001"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4 C组检验",
+      "content": "第 10 页"
+    },
+    {
+      "block_idx": 186,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4 C组检验",
+      "caption": "[Continued Table] 表 4 C 组检验",
+      "content": "<table><tr><td rowspan=\"13\"></td><td rowspan=\"2\">序号</td><td rowspan=\"2\" colspan=\"2\">检验项目</td><td rowspan=\"2\">要求条款</td><td rowspan=\"2\" colspan=\"2\">试验方法条款</td><td colspan=\"3\">试验组别</td></tr><tr><td colspan=\"7\">Q/Ag1.090-2001</td></tr><tr><td>12</td><td>机械寿命(1/3)</td><td>3.14</td><td>4.6.11</td><td>√</td><td>—</td><td>—</td></tr><tr><td>13</td><td>油压</td><td>3.19</td><td>4.6.16</td><td>√</td><td>√</td><td>—</td></tr><tr><td>14</td><td>密封性</td><td>3.9</td><td>4.6.6</td><td>√</td><td>√</td><td>—</td></tr><tr><td>15</td><td>接触电阻(常开)</td><td>3.6</td><td>4.6.3</td><td>√</td><td>√</td><td>—</td></tr><tr><td>16</td><td>绝缘电阻(常温、压力开关工作后)</td><td>3.7</td><td>4.6.4</td><td>√</td><td>√</td><td>—</td></tr><tr><td>17</td><td>耐电压(海平面、压力开关工作后)</td><td>3.8.1</td><td>4.6.5.1</td><td>√</td><td>√</td><td>—</td></tr><tr><td>18</td><td>耐电压(低气压、压力开关工作后)</td><td>3.8.2</td><td>4.6.5.2</td><td>√</td><td>√</td><td>—</td></tr><tr><td>19</td><td>功能试验</td><td>3.22</td><td>4.6.19</td><td>—</td><td>—</td><td>√</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 187,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4.1 检验周期",
+      "content": "4.5.4.1 检验周期"
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4.1 检验周期",
+      "content": "每一批次产品都应进行 C 组检验。"
+    },
+    {
+      "block_idx": 189,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4.2 试验样品数量及判定数组",
+      "content": "4.5.4.2 试验样品数量及判定数组"
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4.2 试验样品数量及判定数组",
+      "content": "用于 C 组检验的试验样品应在已通过 A 组和 B 组检验的检验批中抽取，每组抽取 2 套试验样品，共 6 套。分别承受表 4 中第 1 组、第 2 组和第 3 组的全部试验项目。判定数组：（Ac Re）为（0 1）。"
+    },
+    {
+      "block_idx": 191,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4.3 失效",
+      "content": "4.5.4.3 失效"
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4.3 失效",
+      "content": "如果有一个或一个以上的试品失效，则判为 C 组检验失效。"
+    },
+    {
+      "block_idx": 193,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4.4 样品处理",
+      "content": "4.5.4.4 样品处理"
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4.4 样品处理",
+      "content": "经C组检验后的试验样品不能作为合格品交货。"
+    },
+    {
+      "block_idx": 195,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4.5 不合格",
+      "content": "4.5.4.5 不合格"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.5.4.5 不合格",
+      "content": "如果试验样品未能通过 C 组检验，对认为与 C 组试验样品有相同失效原因的所有产品，可以采取有效的修复措施，在此期间应停止供货。在采取有效修复措施后，可重复进行 C 组检验（进行全部项目还是原试品失效的项目，可以由认证机构决定）。但只有在 C 组检验表明修复措施是成功时，A 组和 B 组检验才可以重新进行，合格后开始供货。"
+    },
+    {
+      "block_idx": 197,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6 检验方法",
+      "content": "4.6 检验方法"
+    },
+    {
+      "block_idx": 198,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.1 产品检查",
+      "content": "4.6.1 产品检查"
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.1 产品检查",
+      "content": "按 QJ1508 方法 101 的规定进行。"
+    },
+    {
+      "block_idx": 200,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.2 互换性",
+      "content": "4.6.2 互换性"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.2 互换性",
+      "content": "第11页"
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.2 互换性",
+      "content": "进行互换性检验时，将抽取的每只插头（或插座）与任意3只插座（或插头）进行互换性检验。"
+    },
+    {
+      "block_idx": 203,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.3 接触电阻",
+      "content": "4.6.3 接触电阻"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.3 接触电阻",
+      "content": "按GJB1217方法3004的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.3 接触电阻",
+      "content": "a. 试验样品为插合的电连接器；"
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.3 接触电阻",
+      "content": "b. 压力开关未工作时，对常闭接触对（1、3 接点）进行测量并记录数据，压力开关工作后，对常开接触对（2、4 接点）进行测量并记录数据；"
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.3 接触电阻",
+      "content": "c. 试验电流为 1A。"
+    },
+    {
+      "block_idx": 208,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.4 绝缘电阻",
+      "content": "4.6.4 绝缘电阻"
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.4 绝缘电阻",
+      "content": "按 GJB 1217 方法 3003 的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.4 绝缘电阻",
+      "content": "a. 试验样品为插合的电连接器；"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.4 绝缘电阻",
+      "content": "b. 对所有接触点（压力开关未工作时，1、3 接触件为短接通路状态除外；压力开关工作后，2、4 接触件为短接通路状态除外）进行测量并记录数据；"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.4 绝缘电阻",
+      "content": "c. 试验前，如有必要，应清洗试验样品；"
+    },
+    {
+      "block_idx": 213,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.4 绝缘电阻",
+      "content": "d. 测试电压为 500V DC。"
+    },
+    {
+      "block_idx": 214,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.5 耐电压",
+      "content": "4.6.5 耐电压"
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.5 耐电压",
+      "content": "当有必要时，可用合适的溶剂清洗试验样品上的灰尘、油污等脏物，然后放入温度为 $55 \\pm 2^{\\circ}C$ 的空气循环烘箱内处理 6h。从箱内取出后至少恢复 0.5h。"
+    },
+    {
+      "block_idx": 216,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.5.1 耐电压（海平面）",
+      "content": "4.6.5.1 耐电压（海平面）"
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.5.1 耐电压（海平面）",
+      "content": "耐电压试验按 GJB 1217 方法 3001 的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.5.1 耐电压（海平面）",
+      "content": "a. 试验样品为插合的电连接器；"
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.5.1 耐电压（海平面）",
+      "content": "b. 对所有接触点（压力开关未工作时，1、3 接触件为短接通路状态除外；压力开关工作后，2、4 接触件为短接通路状态除外）进行测量；"
+    },
+    {
+      "block_idx": 220,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.5.1 耐电压（海平面）",
+      "content": "c. 试验电压为 1000V AC，作用 1min，漏电流不允许超过 1mA。"
+    },
+    {
+      "block_idx": 221,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.5.2 耐电压（低气压）",
+      "content": "4.6.5.2 耐电压（低气压）"
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.5.2 耐电压（低气压）",
+      "content": "耐电压（低气压）试验按 GJB 1217 方法 3001 的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.5.2 耐电压（低气压）",
+      "content": "a. 试验样品为插合的电连接器;"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.5.2 耐电压（低气压）",
+      "content": "b. 对所有接触点（压力开关未工作时，1、3 接触件为短接通路状态除外；压力开关工作后，2、4 接触件为短接通路状态除外）进行测量；"
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.5.2 耐电压（低气压）",
+      "content": "c. 低气压条件为 70Pa，试验电压为 200V AC，作用 1min，漏电流不允许超过 1mA。"
+    },
+    {
+      "block_idx": 226,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.6 密封性",
+      "content": "4.6.6 密封性"
+    },
+    {
+      "block_idx": 227,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.6 密封性",
+      "content": "试验样品为圆柱销已经剪断的插座，在量程满足0～10MPa的活塞型油压计上，利用金属密封接头一端连接电连接器插座的活塞端，另一端连接油压计；试验时，缓慢地旋转油压计直至油压达到10MPa，自插座绝缘体的观察孔观察接触"
+    },
+    {
+      "block_idx": 228,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.6 密封性",
+      "caption": "[Continued Table] [Continued Table] 表 4 C 组检验",
+      "content": "<table><tr><td rowspan=\"13\"></td><td rowspan=\"2\">序号</td><td rowspan=\"2\" colspan=\"2\">检验项目</td><td rowspan=\"2\">要求条款</td><td rowspan=\"2\" colspan=\"2\">试验方法条款</td><td colspan=\"3\">试验组别</td></tr><tr><td></td><td></td><td></td><td></td><td rowspan=\"3\" colspan=\"2\"></td><td rowspan=\"4\">Q/Ag1.090-2001</td></tr><tr><td>底图登记号</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td>(签字、日期)</td><td>更改标记</td><td>更改单号</td><td>签字、日期</td><td>共 页</td><td>第 页</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 229,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.6 密封性",
+      "content": "Q/Ag1.090-2001"
+    },
+    {
+      "block_idx": 230,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.6 密封性",
+      "content": "第12页"
+    },
+    {
+      "block_idx": 231,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.6 密封性",
+      "content": "对工作腔内有无油泄漏。"
+    },
+    {
+      "block_idx": 232,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.7 低温",
+      "content": "4.6.7 低温"
+    },
+    {
+      "block_idx": 233,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.7 低温",
+      "content": "按 QJ 1508 中方法 305 的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.7 低温",
+      "content": "a. 试验样品为插合的电连接器；"
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.7 低温",
+      "content": "b. 将低温箱温度调至 $-45 \\pm 3^{\\circ} \\mathrm{C}$ 后放入试验样品，开门时间应小于 $1 \\mathrm{~min}$ ，试验时间从恢复到规定温度时算起，并在此温度下保持 $4 \\mathrm{~h}$ ；"
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.7 低温",
+      "content": "c. 试验结束后取出试验样品，在常温下恢复1～2h后，检查外观。"
+    },
+    {
+      "block_idx": 237,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.8 高温",
+      "content": "4.6.8 高温"
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.8 高温",
+      "content": "按 QJ 1508 中方法 307 的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 239,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.8 高温",
+      "content": "a. 试验样品为插合的电连接器；"
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.8 高温",
+      "content": "b. 在试验样品上焊接导线，其长度应能满足箱外检测要求；"
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.8 高温",
+      "content": "c. 试验时，先将箱内温度调至 $+65 \\pm 2^{\\circ} \\mathrm{C}$ ，再将试验样品放入高温箱内，试验时间从恢复到规定温度时算起，并在此温度下保持 $4 \\mathrm{~h}$ 。试验结束时，在箱内测量绝缘电阻；"
+    },
+    {
+      "block_idx": 242,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.8 高温",
+      "content": "d. 试验结束后取出试验样品，在常温下恢复 1h 后检查外观。"
+    },
+    {
+      "block_idx": 243,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.9 温度冲击",
+      "content": "4.6.9 温度冲击"
+    },
+    {
+      "block_idx": 244,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.9 温度冲击",
+      "content": "按 GJB 1217 方法 1003 的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 245,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.9 温度冲击",
+      "content": "a. 试验样品应是插合的电连接器；"
+    },
+    {
+      "block_idx": 246,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.9 温度冲击",
+      "content": "b. 电连接器在 $-45_{-3}^{\\circ}\\mathrm{C}$ 、 $+65^{+2}^{\\circ}\\mathrm{C}$ 的极限温度下各保持 $0.5\\mathrm{h}$ ，温度冲击5次；"
+    },
+    {
+      "block_idx": 247,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.9 温度冲击",
+      "content": "c. 试验结束后，取出试验样品，在正常条件下恢复 $1 \\sim 2\\mathrm{h}$ 检查试验样品的外观和互换性。"
+    },
+    {
+      "block_idx": 248,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.10 稳态湿热",
+      "content": "4.6.10 稳态湿热"
+    },
+    {
+      "block_idx": 249,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.10 稳态湿热",
+      "content": "按 GJB 1217 方法 1002 的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 250,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.10 稳态湿热",
+      "content": "a. 试验样品应是插合的电连接器，并焊接好导线，导线长度应能满足箱外测试的要求；"
+    },
+    {
+      "block_idx": 251,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.10 稳态湿热",
+      "content": "b. 试验导线和接触件端接后，端接处应灌封聚胺酯胶或采取其它有效保护措施；"
+    },
+    {
+      "block_idx": 252,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.10 稳态湿热",
+      "content": "c. 将试验样品放入试验箱内，按试验程序 I 型的试验条件 B（96h）进行试验；"
+    },
+    {
+      "block_idx": 253,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.10 稳态湿热",
+      "content": "d. 当试验样品暴露周期已完成而仍在试验箱内时，应进行潮湿条件下的绝缘电阻和耐电压检查；"
+    },
+    {
+      "block_idx": 254,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.10 稳态湿热",
+      "content": "e. 试验结束后取出试验样品，在正常条件下恢复 2h，检查外观。"
+    },
+    {
+      "block_idx": 255,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.11 机械寿命",
+      "content": "4.6.11 机械寿命"
+    },
+    {
+      "block_idx": 256,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.11 机械寿命",
+      "content": "按 GJB 1217 中方法 2016 的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 257,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.11 机械寿命",
+      "content": "电连接器在无电负荷条件下，按总寿命的2/3（200次）做插拔寿命试验后，进行正弦振动、碰撞试验，然后再做余下的 1/3（100 次）的插拔寿命，在各项试验后，检查电连接器外观。"
+    },
+    {
+      "block_idx": 258,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.11 机械寿命",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] 表 4 C 组检验",
+      "content": "<table><tr><td rowspan=\"13\"></td><td rowspan=\"2\">序号</td><td rowspan=\"2\" colspan=\"2\">检验项目</td><td rowspan=\"2\">要求条款</td><td rowspan=\"2\" colspan=\"2\">试验方法条款</td><td colspan=\"3\">试验组别</td></tr><tr><td></td><td></td><td></td><td></td><td rowspan=\"3\" colspan=\"2\"></td><td rowspan=\"4\">Q/Ag1.090-2001</td></tr><tr><td>底图登记号</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td>(签字、日期)</td><td>更改标记</td><td>更改单号</td><td>签字、日期</td><td>共 页</td><td>第 页</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 259,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.11 机械寿命",
+      "content": "Q/Ag1.090-2001"
+    },
+    {
+      "block_idx": 260,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.11 机械寿命",
+      "content": "第 1 页"
+    },
+    {
+      "block_idx": 261,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.12 正弦振动",
+      "content": "4.6.12 正弦振动"
+    },
+    {
+      "block_idx": 262,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.12 正弦振动",
+      "content": "按 GJB 1217 方法 2005 的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 263,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.12 正弦振动",
+      "content": "a. 试验样品为插合的电连接器，并焊接导线将全部接触件串联连接，串联用导线的长度为 $500\\mathrm{mm}$ ，测量用导线的长度应满足检测的需要；"
+    },
+    {
+      "block_idx": 264,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.12 正弦振动",
+      "content": "b. 振动条件：10～50Hz，单振幅为 3mm，50～500Hz，加速度为 $245m/s^{2}$ ，在 2 个互相垂直的每一方向上扫描 3 次，每次 15min，共计 6 次；"
+    },
+    {
+      "block_idx": 265,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.12 正弦振动",
+      "content": "c. 应采用能检测 $10\\mu \\mathrm{s}$ 不连续性的瞬断仪进行监视。"
+    },
+    {
+      "block_idx": 266,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.13 冲击",
+      "content": "4.6.13 冲击"
+    },
+    {
+      "block_idx": 267,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.13 冲击",
+      "content": "按 GJB 1217 方法 2004 的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 268,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.13 冲击",
+      "content": "a. 试验样品为插合的电连接器；"
+    },
+    {
+      "block_idx": 269,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.13 冲击",
+      "content": "b. 焊接好导线将全部接触件串联，导线长度应符合检测的需要；"
+    },
+    {
+      "block_idx": 270,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.13 冲击",
+      "content": "c. 试验条件：加速度 $490\\mathrm{m / s^2}$ ；脉冲持续时间6ms；试品安装方向：2个方向；冲击次数：每方向3次；"
+    },
+    {
+      "block_idx": 271,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.13 冲击",
+      "content": "d. 应采用能检测 $10 \\mu s$ 不连续性瞬断仪进行监视。"
+    },
+    {
+      "block_idx": 272,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.14 碰撞",
+      "content": "4.6.14 碰撞"
+    },
+    {
+      "block_idx": 273,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.14 碰撞",
+      "content": "碰撞试验按 QJ1508 方法 405 的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 274,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.14 碰撞",
+      "content": "a. 试验样品为插合的电连接器；"
+    },
+    {
+      "block_idx": 275,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.14 碰撞",
+      "content": "b. 焊接好导线将全部接触件串联，导线长度应符合检测的需要；"
+    },
+    {
+      "block_idx": 276,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.14 碰撞",
+      "content": "c. 试验条件：加速度 $245 \\, m/s^{2}$ ，脉冲持续时间 6ms；试品安装方向：2个方向，碰撞次数：每方向2000次；"
+    },
+    {
+      "block_idx": 277,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.14 碰撞",
+      "content": "d. 应采用能检测 $10 \\mu s$ 不连续性瞬断仪进行监视。"
+    },
+    {
+      "block_idx": 278,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.15 撞击",
+      "content": "4.6.15 撞击"
+    },
+    {
+      "block_idx": 279,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.15 撞击",
+      "content": "按 GJB 1217 方法 2015 的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 280,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.15 撞击",
+      "content": "a. 试验样品为插合的电连接器；"
+    },
+    {
+      "block_idx": 281,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.15 撞击",
+      "content": "b. 试验条件：跌落高度为 500mm;"
+    },
+    {
+      "block_idx": 282,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.15 撞击",
+      "content": "c. 撞击次数：6次。"
+    },
+    {
+      "block_idx": 283,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.16 油压",
+      "content": "4.6.16 油压"
+    },
+    {
+      "block_idx": 284,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.16 油压",
+      "content": "在量程满足 0～10MPa 的活塞型油压计上，利用金属密封接头一端连接电连接器插座的活塞端，另一端连接油压计，用 2 块万用表分别监测常闭接触对和常开接触对的通断状态；试验时，缓慢地旋转油压计直至圆柱销剪断，记录剪断时油压计的读数，同时观察万用表的通断情况应符合 3.19 的规定。"
+    },
+    {
+      "block_idx": 285,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.17 盐雾",
+      "content": "4.6.17 盐雾"
+    },
+    {
+      "block_idx": 286,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.17 盐雾",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] 表 4 C 组检验",
+      "content": "<table><tr><td rowspan=\"13\"></td><td rowspan=\"2\">序号</td><td rowspan=\"2\" colspan=\"2\">检验项目</td><td rowspan=\"2\">要求条款</td><td rowspan=\"2\" colspan=\"2\">试验方法条款</td><td colspan=\"3\">试验组别</td></tr><tr><td>旧底图登记号</td><td></td><td></td><td></td><td rowspan=\"2\" colspan=\"2\"></td><td rowspan=\"4\">Q/Ag1.090-2001</td></tr><tr><td>底图登记号</td><td></td><td></td><td></td></tr><tr><td rowspan=\"2\">(签字、日期)</td><td>aI</td><td>GAg-943</td><td>有w-02012</td><td rowspan=\"2\">共 页</td><td rowspan=\"2\">第 页</td></tr><tr><td>更改标记</td><td>更改单号</td><td>签字、日期</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 287,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.17 盐雾",
+      "content": "描写\n(签字、日期)\n描校\n(签字、日期)\n旧底图登记号\n底图登记号\n(签字、日期)"
+    },
+    {
+      "block_idx": 288,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.17 盐雾",
+      "content": "Q/Ag1.090-2001"
+    },
+    {
+      "block_idx": 289,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.17 盐雾",
+      "content": "第 14 页"
+    },
+    {
+      "block_idx": 290,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.17 盐雾",
+      "content": "按GJB 1217方法1001的规定进行，并采用下列细则；"
+    },
+    {
+      "block_idx": 291,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.17 盐雾",
+      "content": "a. 试验样品为插合的电连接器；"
+    },
+    {
+      "block_idx": 292,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.17 盐雾",
+      "content": "b. 当有必要时，试验前可对试验样品进行清洗处理。用合适的溶剂洗净试验样品上的灰尘、油污等，然后放入温度为 $55 \\pm 2^{\\circ}C$ 的烘箱内处理 6h，恢复 0.5h 后进行试验：\nc. 试验样品在试验箱内至少保持 20mm 的间隔距离，不允许与其它金属相碰；"
+    },
+    {
+      "block_idx": 293,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.17 盐雾",
+      "content": "d. 试验时间为 $48\\mathrm{h}$ ;"
+    },
+    {
+      "block_idx": 294,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.17 盐雾",
+      "content": "e. 试验结束后，应立即将试验样品浸入流动的自来水中，最多 $5\\mathrm{min}$ ，水温不高于 $38 \\pm 2^{\\circ}\\mathrm{C}$ ，有必要时，可用毛刷轻轻刷去盐沉积物，然后在温度为 $38 \\pm 2^{\\circ}\\mathrm{C}$ 的烘箱内干烘最多 $12\\mathrm{h}$ ，随后在室温下检查外观。"
+    },
+    {
+      "block_idx": 295,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.18 长霉",
+      "content": "4.6.18 长霉"
+    },
+    {
+      "block_idx": 296,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.18 长霉",
+      "content": "长霉试验按QJB方法313的规定进行，并采用下列细则："
+    },
+    {
+      "block_idx": 297,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.18 长霉",
+      "content": "a. 试验样品为插合的电连接器或按规定的电连接器零件；"
+    },
+    {
+      "block_idx": 298,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.18 长霉",
+      "content": "b. 试验时间为 28d;"
+    },
+    {
+      "block_idx": 299,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.18 长霉",
+      "content": "c. 试验后检查外观质量应符合3.21的规定。"
+    },
+    {
+      "block_idx": 300,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.19 功能试验",
+      "content": "4.6.19 功能试验"
+    },
+    {
+      "block_idx": 301,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 4.6.19 功能试验",
+      "content": "安装在副燃气发生器上进行燃气动压试验。"
+    },
+    {
+      "block_idx": 302,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 5 交货准备",
+      "content": "5 交货准备"
+    },
+    {
+      "block_idx": 303,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 5.1 包装",
+      "content": "5.1 包装"
+    },
+    {
+      "block_idx": 304,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 5.1 包装",
+      "content": "电连接器的包装应符合 Q/Ag2.008 的规定。"
+    },
+    {
+      "block_idx": 305,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 5.2 运输",
+      "content": "5.2 运输"
+    },
+    {
+      "block_idx": 306,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 5.2 运输",
+      "content": "在避免雨、雪直接影响的条件下，装有电连接器的包装箱可用任何运输工具运输。5.3 贮存"
+    },
+    {
+      "block_idx": 307,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 5.2 运输",
+      "content": "5.3.1 包装好的电连接器应保存在温度为 $-10\\sim+40^{\\circ}C$ ，相对湿度不大于80%，周围没有酸、碱或其它腐蚀性气体的库房里。"
+    },
+    {
+      "block_idx": 308,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 5.2 运输",
+      "content": "5.3.2 电连接器的贮存期为 10 年。在此期限内，电连接器的技术性能应符合本规范的规定。"
+    },
+    {
+      "block_idx": 309,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 6. 应用指南",
+      "content": "6. 应用指南"
+    },
+    {
+      "block_idx": 310,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 6. 应用指南",
+      "content": "本章为一般性和解释性的资料，不是强制性的。"
+    },
+    {
+      "block_idx": 311,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 6. 应用指南",
+      "content": "6.1 订货文件内容\n合同或订单中应注明下列内容：\na. 本规范的名称、标准号及发布日期；\nb. 完整的产品型号；\nc. 数量。"
+    },
+    {
+      "block_idx": 312,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 6. 应用指南",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] 表 4 C 组检验",
+      "content": "<table><tr><td rowspan=\"13\"></td><td rowspan=\"2\">序号</td><td rowspan=\"2\" colspan=\"2\">检验项目</td><td rowspan=\"2\">要求条款</td><td rowspan=\"2\" colspan=\"2\">试验方法条款</td><td colspan=\"3\">试验组别</td></tr><tr><td>底图登记号</td><td colspan=\"3\"></td><td colspan=\"2\" rowspan=\"3\"></td><td rowspan=\"4\"></td></tr><tr><td>高图登记号</td><td colspan=\"2\"></td><td></td></tr><tr><td></td><td>aI</td><td>999-2943</td><td>799~91210</td></tr><tr><td>签字、日期)</td><td>更改标记</td><td>更改单号</td><td>签字、日期</td><td>共 页</td><td>第 页</td></tr><tr><td colspan=\"7\">Q/Ag1.090-2001附录A 接触件排列型谱<img src=\"images/d9c1e75d081c00265b779e90c7e96559b55638595598d172d40282f302174530.jpg\"/>2芯<img src=\"images/a6440d91c2acbb2458d026e7ad2a2a3d8f31bebc0dbd6884907c5e64f483927b.jpg\"/>4芯接点直径:ø1mm图示为插针插合面正视图</td></tr><tr><td>描写(签字、日期)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>描校(签字、日期)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>旧底图登记号</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td rowspan=\"4\">Q/Ag1.090-2001</td></tr><tr><td>底图登记号</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>(签字、日期)</td><td>更改标记</td><td>更改单号</td><td>签字、日期</td><td>共 页</td><td>第 页</td></tr><tr><td></td><td colspan=\"6\" rowspan=\"6\">Q/Ag1.090-2001附录B 外形及安装尺寸(补充件)<img src=\"images/6f54e91c6fccb831b073f0b8cca3d641757b48c3ae4cccb8ddb48649b03ffb16.jpg\"/></td></tr><tr><td>描写</td></tr><tr><td>(签字、日期)</td></tr><tr><td>描校</td></tr><tr><td>(签字、日期)</td></tr><tr><td>旧底图登记号</td></tr><tr><td></td><td></td><td></td><td colspan=\"3\"></td><td rowspan=\"4\">Q/Ag1.090-2001</td></tr><tr><td>底图登记号</td><td></td><td></td><td colspan=\"3\"></td></tr><tr><td></td><td></td><td></td><td colspan=\"3\"></td></tr><tr><td>(签字、日期)</td><td>更改标记</td><td>更改单号</td><td>签字、日期</td><td>共 页</td><td>第 页</td></tr><tr><td></td><td colspan=\"6\">附加说明:本规范由研究一室负责起草。本规范主要起草人:齐志新。本规范批准人:周升俊。</td></tr><tr><td>描写(签字、日期)</td><td colspan=\"6\"></td></tr><tr><td>描校(签字、日期)</td><td colspan=\"6\"></td></tr><tr><td>旧底图登记号</td><td colspan=\"6\"></td></tr><tr><td></td><td></td><td></td><td></td><td colspan=\"2\" rowspan=\"3\"></td><td rowspan=\"4\">Q/Ag1.090-2001</td></tr><tr><td>底图登记号</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td>(签字、日期)</td><td>更改标记</td><td>更改单号</td><td>签字、日期</td><td>共 页</td><td>第 页</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 313,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 6. 应用指南",
+      "content": "Q/Ag1.090-2001"
+    },
+    {
+      "block_idx": 314,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 6. 应用指南",
+      "content": "第15页"
+    },
+    {
+      "block_idx": 315,
+      "type": "table",
+      "page": 17,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 6. 应用指南",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] 表 4 C 组检验",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 316,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 6. 应用指南",
+      "content": "第 16 页"
+    },
+    {
+      "block_idx": 317,
+      "type": "table",
+      "page": 18,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 6. 应用指南",
+      "caption": "",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 318,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 6. 应用指南",
+      "content": "第17页"
+    },
+    {
+      "block_idx": 319,
+      "type": "table",
+      "page": 19,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 6. 应用指南",
+      "caption": "",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 320,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 6. 应用指南",
+      "content": "Q/Ag1.090-2001"
+    },
+    {
+      "block_idx": 321,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "DK2 燃气压力开关电连接器 > 6. 应用指南",
+      "content": "第18页"
+    }
+  ]
+}

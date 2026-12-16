@@ -1,0 +1,681 @@
+{
+  "doc_id": "en_manual_018",
+  "lang": "en",
+  "space": "normative_datasheet",
+  "subdir": "datasheets",
+  "filename": "Vishay_RWR_MIL-PRF-39007_Power_Wirewound_Resistor_Datasheet.pdf",
+  "rel_path": "datasets/english_open/datasheets/Vishay_RWR_MIL-PRF-39007_Power_Wirewound_Resistor_Datasheet.pdf",
+  "total_pages": 4,
+  "num_parts": 1,
+  "size_bytes": 171562,
+  "sha256": "fd8cd4feeddbd36582d5bf2f206d5edc62ecbc1a1a6a20f2e98a54b4bb4ac509",
+  "num_blocks": 79,
+  "num_vlm_transcribed": 2,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead",
+      "content": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead"
+    },
+    {
+      "block_idx": 1,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead",
+      "caption": "LINKS TO ADDITIONAL RESOURCES",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_018__p00/images/43477909b1bf6b9dd9c20d5ad18163b76079d0b546b598642a820745e5a5a0c6.jpg",
+      "content": "LINKS TO ADDITIONAL RESOURCES",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of two axial-lead wirewound resistors, illustrating their physical form and lead configuration for design and assembly reference.\n\n2) Axes & units: Not applicable (no axes or plotted data); dimensions are implied by the relative scale and lead length.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, limits, or formulas are present in the image.\n\n4) Parameter coupling or stress constraints shown: No stress constraints, parameter coupling, or technical specifications are depicted. The image is a generic representation of resistor form factors."
+    },
+    {
+      "block_idx": 2,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "FEATURES"
+    },
+    {
+      "block_idx": 3,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_018__p00/images/bc132daa2919a727988c2353763284e2a813b4058f90868534538bcda220a61a.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "• High temperature silicone coated"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "\\- Complete welded construction"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "• Qualified to MIL-PRF-39007"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "• Available in non-inductive styles (type N) with Ayrton-Perry winding for lowest reactive components"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "\\- “S” level failure rate available"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "Note"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "\\- “Terminal Wire and Winding” type “W” and “Z” are not listed below but are available upon request. Please reference MIL-PRF-39007 QPL for approved “failure rate” and “resistance tolerance/ranges”"
+    },
+    {
+      "block_idx": 11,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "caption": "STANDARD ELECTRICAL SPECIFICATIONS",
+      "content": "<table><tr><td>MILITARY MODEL</td><td>VISHAY REFERENCE MODEL</td><td>POWER RATING  $P_{25}{}^{\\circ}\\text{C W}$ </td><td>RESISTANCE RANGE Ω ± 0.1 %</td><td>RESISTANCE RANGE Ω ± 0.5%, ± 1 %</td><td>WEIGHT (typical) g</td></tr><tr><td>RWR81S</td><td>EGS-1-80</td><td>1</td><td>0.499 to 1K</td><td>0.1 to 1K</td><td>0.21</td></tr><tr><td>RWR81N</td><td>EGN-1-80</td><td>1</td><td>0.499 to 499</td><td>0.1 to 499</td><td>0.21</td></tr><tr><td>RWR82S</td><td>EGS-2</td><td>1.5</td><td>0.499 to 1.3K</td><td>0.1 to 1.3K</td><td>0.23</td></tr><tr><td>RWR82N</td><td>EGN-2</td><td>1.5</td><td>0.499 to 649</td><td>0.1 to 649</td><td>0.23</td></tr><tr><td>RWR80S</td><td>EGS-3-80</td><td>2</td><td>0.499 to 3.16K</td><td>0.1 to 3.16K</td><td>0.34</td></tr><tr><td>RWR80N</td><td>EGN-3-80</td><td>2</td><td>0.499 to 1.58K</td><td>0.1 to 1.58K</td><td>0.34</td></tr><tr><td>RWR71S</td><td>ESS-2A</td><td>2</td><td>0.499 to 12.1K</td><td>0.1 to 12.1K</td><td>0.90</td></tr><tr><td>RWR71N</td><td>ESN-2A</td><td>2</td><td>0.499 to 6.04K</td><td>0.1 to 6.04K</td><td>0.90</td></tr><tr><td>RWR89S</td><td>ESS-2B</td><td>3</td><td>0.499 to 4.12K</td><td>0.1 to 4.12K</td><td>0.70</td></tr><tr><td>RWR89N</td><td>ESN-2B</td><td>3</td><td>0.499 to 2.05K</td><td>0.1 to 2.05K</td><td>0.70</td></tr><tr><td>RWR74S</td><td>ESS-5</td><td>5</td><td>0.499 to 12.1K</td><td>0.1 to 12.1K</td><td>4.2</td></tr><tr><td>RWR74N</td><td>ESN-5</td><td>5</td><td>0.499 to 6.04K</td><td>0.1 to 6.04K</td><td>4.2</td></tr><tr><td>RWR84S</td><td>EGS-10-80</td><td>7</td><td>0.499 to 12.4K</td><td>0.1 to 12.4K</td><td>3.6</td></tr><tr><td>RWR84N</td><td>EGN-10-80</td><td>7</td><td>0.499 to 6.19K</td><td>0.1 to 6.19K</td><td>3.6</td></tr><tr><td>RWR78S</td><td>ESS-10</td><td>10</td><td>0.499 to 39.2K</td><td>0.1 to 39.2K</td><td>9.0</td></tr><tr><td>RWR78N</td><td>ESN-10</td><td>10</td><td>0.499 to 19.6K</td><td>0.1 to 19.6K</td><td>9.0</td></tr></table>",
+      "footnote": "Note",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 12,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "caption": "- RWR82S and RWR82N: core consists of beryllium oxide ceramic",
+      "content": "<table><tr><td colspan=\"12\">Global Part Numbering Example: RWR74S49R9FSB12</td></tr><tr><td></td><td>R</td><td>W</td><td>R</td><td>7</td><td>4</td><td>S</td><td>4</td><td>9</td><td>R</td><td>9</td><td>F</td></tr><tr><td>MIL TYPE(5 digits)</td><td colspan=\"3\">TERMINAL WIRE AND WINDING(1 digit)</td><td colspan=\"3\">RESISTANCE VALUE(4 digits)</td><td colspan=\"3\">TOLERANCE CODE(1 digit)</td><td colspan=\"2\">FAILURE RATE(1 digit)</td></tr><tr><td>RWR71</td><td colspan=\"3\">S = solderable, inductive</td><td rowspan=\"3\" colspan=\"3\">3 digit significant figure,followed by a multiplier</td><td colspan=\"3\">B = ± 0.1 %</td><td colspan=\"2\">M = 1.0 %/1000 h</td></tr><tr><td>RWR74</td><td colspan=\"3\">N = solderable, non-inductive</td><td colspan=\"3\">D = ± 0.5 %</td><td colspan=\"2\">P = 0.1 %/1000 h</td></tr><tr><td>RWR78</td><td colspan=\"3\">W = weldable, inductive (1)</td><td colspan=\"3\">F = ± 1.0 %</td><td colspan=\"2\">R = 0.01 %/1000 h</td></tr><tr><td>RWR80</td><td colspan=\"3\">Z = weldable, non-inductive (1)</td><td colspan=\"3\">49R9 = 49.9 Ω</td><td colspan=\"3\"></td><td colspan=\"2\">S = 0.001 %/1000 h</td></tr><tr><td>RWR81</td><td colspan=\"3\"></td><td colspan=\"3\">1000 = 100 Ω</td><td colspan=\"3\"></td><td colspan=\"2\"></td></tr><tr><td>RWR82</td><td colspan=\"3\"></td><td colspan=\"3\">1001 = 1000 Ω</td><td colspan=\"3\"></td><td colspan=\"2\"></td></tr><tr><td>RWR84</td><td colspan=\"3\"></td><td colspan=\"3\"></td><td colspan=\"3\"></td><td colspan=\"2\"></td></tr><tr><td>RWR89</td><td colspan=\"3\"></td><td colspan=\"3\"></td><td colspan=\"3\"></td><td colspan=\"2\"></td></tr></table>",
+      "footnote": "Notes (1) Note that “W” and “Z” are not listed above but are available, see MIL-PRF-39007 QPL for available resistance values (2) Maximum order sizes apply for single lot date code package codes, please see table below",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "RWR Military"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "Vishay Dale"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "Revision: 29-Oct-2025"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "1"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "Document Number: 30203"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "For technical questions, contact: ww2aresistors@vishay.com"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 22,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "caption": "[Continued Table] - RWR82S and RWR82N: core consists of beryllium oxide ceramic",
+      "content": "<table><tr><td colspan=\"12\">Global Part Numbering Example: RWR74S49R9FSB12</td></tr><tr><td colspan=\"2\">MAXIMUM ORDER SIZE FOR SINGLE LOT DATE CODE PACKAGE CODES</td></tr><tr><td>MODEL</td><td>MAXIMUM ORDER SIZE (PIECES)</td></tr><tr><td>RWR81</td><td>1000</td></tr><tr><td>RWR82</td><td>1000</td></tr><tr><td>RWR80</td><td>1000</td></tr><tr><td>RWR71</td><td>500</td></tr><tr><td>RWR89</td><td>1000</td></tr><tr><td>RWR74</td><td>500</td></tr><tr><td>RWR84</td><td>300</td></tr><tr><td>RWR78</td><td>300</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "DIMENSIONS in inches [millimeters]"
+    },
+    {
+      "block_idx": 24,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_018__p00/images/427807e2f96b3f779c86037c3e316cf518f28c9f67d53eab3a0efe1360fda5ba.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a wirewound resistor, specifying critical lead and body dimensions for compliance with MIL-PRF-39007.\n\n2) Axes & units: Not applicable (dimensional drawing, no axes). Dimensions are in inches [millimeters].\n\n3) Exact inflection points, numerical limits, or tolerances:\n- A: Distance from the end of the lead to the start of the body (exact value not specified, but shown as a dimension).\n- B: Lead diameter (exact value not specified, but shown as a dimension).\n- C: Distance from the end of the body to the end of the lead (exact value not specified, but shown as a dimension).\n- Minimum distance from the end of the body to the end of the lead: 1.50 inches [38.10 mm] (minimum value).\n\n4) Parameter coupling or stress constraints shown: The drawing specifies minimum mechanical dimensions for the resistor body and leads, which are critical for ensuring proper mounting, thermal performance, and mechanical reliability. The minimum lead length (1.50 in [38.10 mm]) ensures adequate clearance and mechanical stability, which can affect thermal dissipation and resistance to mechanical stress."
+    },
+    {
+      "block_idx": 25,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "caption": "",
+      "content": "<table><tr><td rowspan=\"2\">MILITARY MODEL</td><td colspan=\"3\">DIMENSIONS in inches [millimeters]</td></tr><tr><td>A</td><td>B</td><td>C</td></tr><tr><td>RWR81</td><td>0.250 ± 0.031 [6.35 ± 0.787]</td><td>0.085 ± 0.020 [2.16 ± 0.508]</td><td>0.020 ± 0.0015 [0.508 ± 0.038]</td></tr><tr><td>RWR82</td><td>0.312 ± 0.016 [7.92 ± 0.406]</td><td>0.078 + 0.016 - 0.031 [1.98 + 0.406 - 0.787]</td><td>0.020 ± 0.0015 [0.508 ± 0.038]</td></tr><tr><td>RWR80</td><td>0.406 ± 0.031 [10.31 ± 0.787]</td><td>0.094 ± 0.031 [2.39 ± 0.787]</td><td>0.020 ± 0.0015 [0.508 ± 0.038]</td></tr><tr><td>RWR71</td><td>0.812 ± 0.062 [20.62 ± 1.58]</td><td>0.187 ± 0.031 [4.75 ± 0.787]</td><td>0.032 ± 0.002 [0.813 ± 0.051]</td></tr><tr><td>RWR89</td><td>0.560 ± 0.062 [14.22 ± 1.58]</td><td>0.187 ± 0.031 [4.75 ± 0.787]</td><td>0.032 ± 0.002 [0.813 ± 0.051]</td></tr><tr><td>RWR74</td><td>0.875 ± 0.062 [22.23 ± 1.58]</td><td>0.312 ± 0.031 [7.92 ± 0.787]</td><td>0.040 ± 0.002 [1.02 ± 0.051]</td></tr><tr><td>RWR84</td><td>0.875 ± 0.062 [22.23 ± 1.58]</td><td>0.312 ± 0.031 [7.92 ± 0.787]</td><td>0.040 ± 0.002 [1.02 ± 0.051]</td></tr><tr><td>RWR78</td><td>1.780 ± 0.062 [45.21 ± 1.58]</td><td>0.375 ± 0.031 [9.525 ± 0.787]</td><td>0.040 ± 0.002 [1.02 ± 0.051]</td></tr></table>",
+      "footnote": "Note",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 26,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "caption": "(1) On some standard reel pack methods, the leads may be trimmed to a shorter length than shown",
+      "content": "<table><tr><td colspan=\"3\">TECHNICAL SPECIFICATIONS</td></tr><tr><td>PARAMETER</td><td>UNIT</td><td>RWR RESISTOR CHARACTERISTICS</td></tr><tr><td>Dielectric withstanding voltage</td><td> $V_{AC}$ </td><td>500 minimum for 2 W and smaller, 1000 minimum for 3 W and larger</td></tr><tr><td>Short time overload</td><td>-</td><td>5 x rated power for 5 s for 3 W size and smaller,10 x rated power for 5 s for 5 W size and greater</td></tr><tr><td>Maximum working voltage</td><td>V</td><td> $(P \\times R)^{1/2}$ </td></tr><tr><td>Insulation resistance</td><td>.</td><td>1000 MΩ minimum dry, 100 MΩ minimum after moisture test</td></tr><tr><td>Terminal strength</td><td>lb</td><td>5 minimum for 2 W and smaller, 10 minimum for 3 W and larger</td></tr><tr><td>Solderability</td><td>-</td><td>Meets requirements of ANSI J-STD-002</td></tr><tr><td>Operating temperature range</td><td>°C</td><td>-55 to +250</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 27,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"9\">RESISTANCE TEMPERATURE COEFFICIENT</td></tr><tr><td rowspan=\"2\">TEMPERATURE COEFFICIENT (ppm/°C)</td><td>RWR71</td><td>RWR74</td><td>RWR78</td><td>RWR80</td><td>RWR81</td><td>RWR82</td><td>RWR84</td><td>RWR89</td></tr><tr><td>RESISTANCE RANGE (Ω)</td><td>RESISTANCE RANGE (Ω)</td><td>RESISTANCE RANGE (Ω)</td><td>RESISTANCE RANGE (Ω)</td><td>RESISTANCE RANGE (Ω)</td><td>RESISTANCE RANGE (Ω)</td><td>RESISTANCE RANGE (Ω)</td><td>RESISTANCE RANGE (Ω)</td></tr><tr><td>+650 max.</td><td>0.1 to 0.499</td><td>0.1 to 0.499</td><td>0.1 to 0.499</td><td>0.1 to 0.499</td><td>0.1 to 0.499</td><td>0.1 to 0.499</td><td>0.1 to 0.499</td><td>0.1 to 0.499</td></tr><tr><td>+400 max.</td><td>0.505 to 1.0</td><td>0.505 to 1.0</td><td>0.505 to 1.0</td><td>0.505 to 1.0</td><td>0.505 to 1.0</td><td>0.505 to 1.0</td><td>0.505 to 1.0</td><td>0.505 to 1.0</td></tr><tr><td>± 50</td><td>1.01 to 10</td><td>1.01 to 10</td><td>1.01 to 10</td><td>1.01 to 10</td><td>1.01 to 10</td><td>1.01 to 10</td><td>1.01 to 10</td><td>1.01 to 10</td></tr><tr><td>± 30</td><td>10.1 to 73.2</td><td>10.1 to 158</td><td>10.1 to 453</td><td>-</td><td>-</td><td>-</td><td>10.1 to 158</td><td>10.1 to 42.2</td></tr><tr><td>± 20</td><td>74.1 and above</td><td>160 and above</td><td>459 and above</td><td>10.1 and above</td><td>10.1 and above</td><td>10.1 and above</td><td>160 and above</td><td>42.7 and above</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "RWR Military"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "Vishay Dale"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "Revision: 29-Oct-2025"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "2"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "For technical questions, contact: ww2aresistors@vishay.com"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "Document Number: 30203"
+    },
+    {
+      "block_idx": 37,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "MATERIAL SPECIFICATIONS"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "Element: copper-nickel alloy or nickel-chrome alloy, depending on resistance value"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "Core: ceramic, beryllium oxide ${}^{(1)}$ , steatite or alumina, depending on power requirement"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "Coating: special high temperature silicone"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "Terminal and Winding: the terminal and the winding are identified by a letter symbol in the military type designation. Military symbol:"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "S = solderable, inductively wound"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "W = weldable, inductively wound"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "N = solderable, non-inductively wound"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "Z = weldable, non-inductively wound"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "Terminals: solderable - tinned Copperweld®"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "Weldable - bare nickel per MIL-STD-1276, Type N-1"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "End Caps: stainless steel"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "Part Marking: source code, JAN, military PIN, date/lot code\nNote"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > MATERIAL SPECIFICATIONS",
+      "content": "(1) RWR82S and RWR82N: core consists of beryllium oxide ceramic"
+    },
+    {
+      "block_idx": 51,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > DERATING",
+      "content": "DERATING"
+    },
+    {
+      "block_idx": 52,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > DERATING",
+      "caption": "[Continued Table] Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > FEATURES",
+      "content": "<table><tr><td colspan=\"9\">RESISTANCE TEMPERATURE COEFFICIENT</td></tr><tr><td>CAGE CODE: 91637</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 53,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > DERATING",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"3\">PERFORMANCE</td></tr><tr><td>TEST</td><td>CONDITIONS OF TEST</td><td>TEST LIMITS</td></tr><tr><td>Thermal shock</td><td>MIL-STD-202, method 107</td><td>± (0.2 % + 0.005 Ω) ΔR</td></tr><tr><td>Short time overload</td><td>5 x rated power (RWR71, RWR80, RWR81, RWR89, RWR82), 10 x rated power (RWR74, RWR78, RWR84) for 5 s</td><td>± (0.2 % + 0.005 Ω) ΔR</td></tr><tr><td>Dielectric withstanding voltage</td><td>500 VRMS (RWR80, RWR81, RWR82), 1000 VRMS (RWR71, RWR74, RWR78, RWR84, RWR89), 1 min duration</td><td>± (0.1 % + 0.005 Ω) ΔR</td></tr><tr><td>Low temperature storage</td><td>-55 °C for 24 h</td><td>± (0.1 % + 0.005 Ω) ΔR</td></tr><tr><td>High temperature exposure</td><td>250 °C for 2000 h</td><td>± (1.0 % + 0.005 Ω) ΔR (1)</td></tr><tr><td>Moisture resistance</td><td>MIL-STD-202, method 106</td><td>± (0.2 % + 0.005 Ω) ΔR</td></tr><tr><td>Shock, specified pulse</td><td>MIL-STD-202, method 213, condition I</td><td>± (0.1 % + 0.005 Ω) ΔR</td></tr><tr><td>Vibration, high frequency</td><td>MIL-STD-202, method 204, condition D</td><td>± (0.1 % + 0.005 Ω) ΔR</td></tr><tr><td>Load life</td><td>2000 h at rated power, +25 °C, 1.5 h “ON”, 0.5 h “OFF”</td><td>± (0.5 % + 0.005 Ω) ΔR</td></tr><tr><td>Extended life</td><td>10 000 h at rated power, +25 °C, 1.5 h “ON”, 0.5 h “OFF”</td><td>± (1.0 % + 0.005 Ω) ΔR</td></tr><tr><td>Terminal strength</td><td>MIL-STD-202, method 211, condition A and C 5 pound (RWR80, RWR81, RWR82), 10 pound (RWR71, RWR74, RWR78, RWR84, RWR89)</td><td>± (0.1 % + 0.005 Ω) ΔR</td></tr></table>",
+      "footnote": "Note (1) For resistance values above 100 Ω, test limit is ± 1.0 %",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > DERATING",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > DERATING",
+      "content": "RWR Military"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > DERATING",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > DERATING",
+      "content": "Vishay Dale"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > DERATING",
+      "content": "Revision: 29-Oct-2025"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > DERATING",
+      "content": "3"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > DERATING",
+      "content": "Document Number: 30203"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Wirewound Resistors, Military/Established Reliability, MIL-PRF-39007 Qualified, Type RWR, Up to S Level, Axial Lead > DERATING",
+      "content": "For technical questions, contact: ww2aresistors@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 62,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Disclaimer"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "ALL PRODUCT, PRODUCT SPECIFICATIONS AND DATA ARE SUBJECT TO CHANGE WITHOUT NOTICE TO IMPROVE RELIABILITY, FUNCTION OR DESIGN OR OTHERWISE."
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay Intertechnology, Inc., its affiliates, agents, and employees, and all persons acting on its or their behalf (collectively, \"Vishay\"), disclaim any and all liability for any errors, inaccuracies or incompleteness contained in any datasheet or in any other disclosure relating to any product."
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay makes no warranty, representation or guarantee regarding the suitability of the products for any particular purpose or the continuing production of any product. To the maximum extent permitted by applicable law, Vishay disclaims (i) any and all liability arising out of the application or use of any product, (ii) any and all liability, including without limitation special, consequential or incidental damages, and (iii) any and all implied warranties, including warranties of fitness for particular purpose, non-infringement and merchantability."
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Statements regarding the suitability of products for certain types of applications are based on Vishay's knowledge of typical requirements that are often placed on Vishay products in generic applications. Such statements are not binding statements about the suitability of products for a particular application. It is the customer's responsibility to validate that a particular product with the properties described in the product specification is suitable for use in a particular application. Parameters provided in datasheets and / or specifications may vary in different applications and performance may vary over time. All operating parameters, including typical parameters, must be validated for each customer application by the customer's technical experts. Product specifications do not expand or otherwise modify Vishay's terms and conditions of purchase, including but not limited to the warranty expressed therein."
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Hyperlinks included in this datasheet may direct users to third-party websites. These links are provided as a convenience and for informational purposes only. Inclusion of these hyperlinks does not constitute an endorsement or an approval by Vishay of any of the products, services or opinions of the corporation, organization or individual associated with the third-party website. Vishay disclaims any and all liability and bears no responsibility for the accuracy, legality or content of the third-party website or for that of subsequent links."
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay products are not designed for use in life-saving or life-sustaining applications or any application in which the failure of the Vishay product could result in personal injury or death unless specifically qualified in writing by Vishay. Customers using or selling Vishay products not expressly indicated for use in such applications do so at their own risk. Please contact authorized Vishay personnel to obtain written terms and conditions regarding products designed for such applications."
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "No license, express or implied, by estoppel or otherwise, to any intellectual property rights is granted by this document or by any conduct of Vishay. Product names and markings noted herein may be trademarks of their respective owners."
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Legal Disclaimer Notice"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "© 2026 VISHAY INTERTECHNOLOGY, INC. ALL RIGHTS RESERVED"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Revision: 01-Jan-2026"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "1"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Document Number: 91000"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    }
+  ]
+}

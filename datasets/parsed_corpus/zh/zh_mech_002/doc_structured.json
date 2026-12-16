@@ -1,0 +1,2638 @@
+{
+  "doc_id": "zh_mech_002",
+  "lang": "zh",
+  "space": "mechanistic_knowledge",
+  "subdir": "pdf1",
+  "filename": "20250322确信可靠性分配—功能耦合法(合肥可靠性茶话会）.pdf",
+  "rel_path": "datasets/original/pdf1/20250322确信可靠性分配—功能耦合法(合肥可靠性茶话会）.pdf",
+  "total_pages": 42,
+  "num_parts": 1,
+  "size_bytes": 3786723,
+  "sha256": "efe2dcae38b73e965668e44cc2f03d6464dd9914f5c22c5d73669d715263dceb",
+  "num_blocks": 318,
+  "num_vlm_transcribed": 5,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "确信可靠性分配——功能耦合法",
+      "content": "确信可靠性分配——功能耦合法"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "确信可靠性分配——功能耦合法",
+      "content": "报告人：李晓阳 教授"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "确信可靠性分配——功能耦合法",
+      "content": "北京航空航天大学可靠性与系统工程学院"
+    },
+    {
+      "block_idx": 3,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "确信可靠性分配——功能耦合法",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/fd349eb9f19f07a5ce321d0e6c99431a9a93cb2402c2ce2de450f29d74385fca.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 4,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 提纲 OUTLINE",
+      "content": "提纲 OUTLINE"
+    },
+    {
+      "block_idx": 5,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 提纲 OUTLINE",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/85a65f3bd14e5d446081ae97fafcc4a083dd7d88d60f1661e2c6f52a795473a6.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 提纲 OUTLINE",
+      "content": "01 现有问题分析\n02 问题解决思路\n03 应用案例分析"
+    },
+    {
+      "block_idx": 7,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 提纲 OUTLINE",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/6c07e974f8df7d354b2778d898e1c0f6d6329f592a9e8e73439906e4bb0b43cf.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 8,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 01 Part 现有问题分析",
+      "content": "01 Part 现有问题分析"
+    },
+    {
+      "block_idx": 9,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 01 Part 现有问题分析",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/70518023cd7afa183268220915a16e5f90006fcc4ea771e7ee0b4544b5c6d076.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 01 Part 现有问题分析",
+      "content": "产品设计：以满足用户需求为目的的、多学科交叉的系统工程"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 01 Part 现有问题分析",
+      "content": "概念设计阶段"
+    },
+    {
+      "block_idx": 12,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 01 Part 现有问题分析",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/b5b2405fdd8a902c61c2648f7be7dc407910a25da353f8769f2cc9b47fa09ca0.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 01 Part 现有问题分析",
+      "content": "\\- 将用户需求转化为产品功能的设计要求初步设计阶段"
+    },
+    {
+      "block_idx": 14,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 01 Part 现有问题分析",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/91f79414a7e4edd496d32aba1982939f5a1268450573ff20a1d5b8ea15ff06bf.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 15,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 01 Part 现有问题分析",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/6e1178526a8ae28c167bd9e1c4e89fcb0b65c25c9689dd77c2d82518d120b338.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 16,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 01 Part 现有问题分析",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/2d41d88ff7f336ea1012ad1fd8bd19ba2312121110df5797411a4e198464e876.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 01 Part 现有问题分析",
+      "content": "\\- 将产品（系统）功能设计要求，依据工作原理，分解、分配至子系统，指导子系统设计"
+    },
+    {
+      "block_idx": 18,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 详细设计阶段",
+      "content": "详细设计阶段"
+    },
+    {
+      "block_idx": 19,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 详细设计阶段",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/c4e728049b5f55f7840e29c16a32b62065123667b2d210769eb8390e2756361d.jpg",
+      "content": "",
+      "vlm_transcription": "该图为功能耦合法在可靠性分配中的应用示意图，展示电池系统中各功能模块的可靠性分配逻辑，涉及SOC（State of Charge）监控、电池管理与保护机制。\n\n1) 图表类型与物理含义：  \n   - 类型：功能耦合可靠性分配框图（功能框图）  \n   - 物理含义：用于在详细设计阶段，通过功能模块间的耦合关系，将系统级可靠性目标分配到各子功能模块，确保电池系统（如电池1、电池2）在高/低SOC状态下的安全与可靠性。\n\n2) 坐标轴名称与单位：  \n   - 无坐标轴，为逻辑框图，不涉及物理量坐标。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 关键阈值边界：  \n     - `high SOC limit`：高SOC限制阈值（具体数值未标注，但为关键控制点）  \n     - `low SOC limit`：低SOC限制阈值（具体数值未标注，但为关键控制点）  \n     - `Vbat = 0`：电池电压为0的初始条件（用于系统启动或故障判断）  \n   - 功能模块：  \n     - `SOC1`, `SOC2`：两个独立的SOC监控模块，分别对应电池1和电池2  \n     - `battery cell 1`, `battery cell 2`：两个电池单元，分别连接至SOC监控模块  \n     - `Visual`, `alert`, `V1`, `V2`, `I1`, `I2`, `P1`, `P2`, `T1`, `T2`, `F1`, `F2`：输出信号或状态指示，包括视觉提示、报警、电压、电流、功率、温度、故障等参数  \n   - 控制逻辑：  \n     - 当SOC超过`high SOC limit`或低于`low SOC limit`时，触发保护机制（如报警、切断等）  \n     - `Vbat = 0`条件可能用于系统初始化或故障检测，触发后续逻辑判断  \n\n4) 体现的参数耦合或应力限制关系：  \n   - SOC与电池电压/电流/温度的耦合：SOC监控模块（SOC1/SOC2）依赖于电池电压（V）、电流（I）、温度（T）等参数进行"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 详细设计阶段",
+      "content": "\\- 子系统规格的详细设计、迭代与改进"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 详细设计阶段",
+      "content": "The image provided is completely blank and contains no text or visible content. Therefore, there is no OCR result to output."
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 详细设计阶段",
+      "content": "产品设计"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 详细设计阶段",
+      "content": ">"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 详细设计阶段",
+      "content": "4"
+    },
+    {
+      "block_idx": 25,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 详细设计阶段",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/0b803e19afe01a219bc8ab059ce8ee0ca8633b195f477af13ea4e6be657d2308.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 26,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的系统可靠性模型",
+      "content": "可靠性分配中的系统可靠性模型"
+    },
+    {
+      "block_idx": 27,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 工程目的：将系统可靠性要求分配至子系统，指导子系统设计",
+      "content": "工程目的：将系统可靠性要求分配至子系统，指导子系统设计"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 工程目的：将系统可靠性要求分配至子系统，指导子系统设计",
+      "content": "数学量化:"
+    },
+    {
+      "block_idx": 29,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 工程目的：将系统可靠性要求分配至子系统，指导子系统设计",
+      "content": "$$\nR _ {\\mathrm{sys}} ^ {*} = f _ {\\mathrm{sys}} (R _ {1}, R _ {2}, \\dots , R _ {n})\n$$"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 工程目的：将系统可靠性要求分配至子系统，指导子系统设计",
+      "content": "其中： $R_{sys}^{*}$ 是系统可靠度； $R_{i}$ 是第 i 个子系统的可靠度； $f_{\\mathrm{sys}}(\\cdot)$ 代表由子系统可靠度计算系统可靠度的函数（系统可靠度函数）；"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 工程目的：将系统可靠性要求分配至子系统，指导子系统设计",
+      "content": "☐ 已知方程左边结果，求取方程右边变量取值，是一个方程逆问题"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 工程目的：将系统可靠性要求分配至子系统，指导子系统设计",
+      "content": "□子系统可靠度取值取决于系统可靠度函数 $f_{\\mathrm{sys}}(\\cdot)$ 和系统可靠度要求 $R_{\\mathrm{sys}}^{*}$"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 工程目的：将系统可靠性要求分配至子系统，指导子系统设计",
+      "content": "来自用户需求"
+    },
+    {
+      "block_idx": 34,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的系统可靠性模型",
+      "content": "可靠性分配中的系统可靠性模型"
+    },
+    {
+      "block_idx": 35,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）",
+      "content": "系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）",
+      "content": "□ 串联系统，"
+    },
+    {
+      "block_idx": 37,
+      "type": "equation",
+      "page": 6,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）",
+      "content": "$$\nR _ {\\tau_ {S}} (\\vec {t}) = \\prod_ {i = 1} ^ {n} R _ {\\tau_ {i}} (\\vec {t})\n$$"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）",
+      "content": "□ 并联系统，"
+    },
+    {
+      "block_idx": 39,
+      "type": "equation",
+      "page": 6,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）",
+      "content": "$$\nR _ {\\tau_ {S}} (\\vec {t}) = 1 - \\prod_ {i = 1} ^ {n} [ 1 - R _ {\\tau_ {i}} (\\vec {t}) ]\n$$"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）",
+      "content": "$f_{\\mathrm{sys}}(\\cdot)$"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）",
+      "content": "□ 旁连系统"
+    },
+    {
+      "block_idx": 42,
+      "type": "equation",
+      "page": 6,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）",
+      "content": "$$\nR _ {\\tau_ {S}} (\\vec {t}) = \\binom {k} {n} R _ {i} ^ {k} (\\vec {t}) \\left(1 - R _ {\\tau_ {i}} (\\vec {t})\\right) ^ {n - k}\n$$"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）",
+      "content": ">"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）",
+      "content": "$\\tau_ {S}$ 代表系统寿命， $\\tau_ {i}$ 代表单元寿命，他们都是随机变量"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）",
+      "content": "6"
+    },
+    {
+      "block_idx": 46,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "可靠性分配中的数学优化问题"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "工程目的：将系统可靠性要求分配至子系统，指导子系统设计"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "数学量化:"
+    },
+    {
+      "block_idx": 49,
+      "type": "equation",
+      "page": 7,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "$$\nR _ {\\mathrm{sys}} ^ {*} = f _ {\\mathrm{sys}} (R _ {1}, R _ {2}, \\dots , R _ {n})\n$$"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "1个方程，n个未知数即子系统可靠度取值有无穷多组解"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "其中： $R_{sys}^{*}$ 是系统可靠度； $R_{i}$ 是第i个子系统的可靠度； $f_{\\mathrm{sys}}(\\cdot)$ 代表由子系统可靠度计算系统可靠度的函数（系统可靠度函数）；"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "☐ 已知方程左边结果，求取方程右边变量取值，是一个方程逆问题"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "□子系统可靠度取值取决于系统可靠度函数 $f_{\\mathrm{sys}}(\\cdot)$ 和系统可靠度要求 $R_{\\mathrm{sys}}^{*}$"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": ">"
+    },
+    {
+      "block_idx": 55,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "可靠性分配中的数学优化问题"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "工程目的：将系统可靠性要求分配至子系统，指导子系统设计数学本质："
+    },
+    {
+      "block_idx": 57,
+      "type": "equation",
+      "page": 8,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "$$\n\\begin{array}{r l} & \\max u _ {\\text {sys}} = g _ {\\text {sys}} \\left(R _ {1}, R _ {2},..., R _ {n}\\right) \\\\ & \\text {s.t.} R _ {\\text {sys}} = f _ {\\text {sys}} \\left(R _ {1}, R _ {2},..., R _ {n}\\right) \\geq R _ {\\text {sys}} ^ {*} \\end{array} \\xrightarrow {\\text {最大化系统效用}} \\begin{array}{r l} & \\text {系统可靠性满足要求} \\end{array}\n$$"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "$u_{sys}$ ：取决于子系统可靠度的效用（性价比、降低风险…）； $R_{i}$ ：第i个子系统的可靠度； $g_{\\mathrm{sys}}(\\cdot)$ ：由子系统可靠度评估 $u_{\\mathrm{sys}}$ 的函数； $R_{\\mathrm{sys}}$ ：系统可靠度； $f_{\\mathrm{sys}}(\\cdot)$ ：由子系统可靠度计算系统可靠度的函数（系统可靠度函数）； $R_{\\mathrm{sys}}^{*}$ ：系统可靠度最低要求"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": ">"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "8"
+    },
+    {
+      "block_idx": 61,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "可靠性分配中的数学优化问题"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "工程目的：将系统可靠性要求分配至子系统，指导子系统设计数学本质："
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "专家主观意见"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "\\- 串联模型"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "\\- 权重设计"
+    },
+    {
+      "block_idx": 66,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "$$\nR _ {\\mathrm{sys}} = f _ {\\mathrm{sys}} \\left(R _ {1}, R _ {2}, \\dots , R _ {n}\\right) = \\prod_ {i = 1} ^ {n} R _ {i}\n$$"
+    },
+    {
+      "block_idx": 67,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "$$\nR _ {\\mathrm{sys}} = f _ {\\mathrm{sys}} \\left(R _ {1}, R _ {2}, \\dots , R _ {n}\\right) = \\prod_ {i = 1} ^ {n} \\left(R _ {i}\\right) ^ {w _ {i}}\n$$"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "$u_{sys}$ ：取决于子系统可靠度的效用（性价比、降低风险...）； $R_{i}$ ：第i个子系统的可靠度； $g_{\\mathrm{sys}}(\\cdot)$ ：由子系统可靠度评估 $u_{\\mathrm{sys}}$ 的函数； $R_{\\mathrm{sys}}$ ：系统可靠度； $f_{\\mathrm{sys}}(\\cdot)$ ：由子系统可靠度计算系统可靠度的函数（系统可靠度函数）； $R_{\\mathrm{sys}}^{*}$ ：系统可靠度最低要求"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": ">"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "9"
+    },
+    {
+      "block_idx": 71,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": "系统可靠性框图模型到底描述了什么？"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": "系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": "☐ 串联系统， $\\tau_{S}=\\min\\{\\tau_{1},\\tau_{2},\\ldots,\\tau_{n}\\}$"
+    },
+    {
+      "block_idx": 74,
+      "type": "equation",
+      "page": 10,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": "$$\nR _ {\\tau_ {S}} (\\vec {t}) = \\prod_ {i = 1} ^ {n} R _ {\\tau_ {i}} (\\vec {t})\n$$"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": "□ 并联系统， $\\tau_{S} = \\max \\{\\tau_{1}, \\tau_{2}, \\dots, \\tau_{n}\\}$"
+    },
+    {
+      "block_idx": 76,
+      "type": "equation",
+      "page": 10,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": "$$\nR _ {\\tau_ {S}} (\\vec {t}) = 1 - \\prod_ {i = 1} ^ {n} [ 1 - R _ {\\tau_ {i}} (\\vec {t}) ]\n$$"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": "$f_{\\mathrm{sys}}(\\cdot) \\rightarrow$ 功能逻辑"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": "□ 旁连系统"
+    },
+    {
+      "block_idx": 79,
+      "type": "equation",
+      "page": 10,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": "$$\nR _ {\\tau_ {S}} (\\vec {t}) = \\binom {k} {n} R _ {i} ^ {k} (\\vec {t}) \\left(1 - R _ {\\tau_ {i}} (\\vec {t})\\right) ^ {n - k}\n$$"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": ">"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": "$\\tau_ {S}$ 代表系统寿命， $\\tau_ {i}$ 代表单元寿命，他们都是随机变量"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": "10"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": "串联、并联、旁连等功能逻辑到底描述了系统的什么能力？"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "content": "11"
+    },
+    {
+      "block_idx": 85,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型到底描述了什么？",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/edad7d430b160b5fc573731c10d16c572a9cc77c737cee2266fdc6c2fe5a9e4c.jpg",
+      "content": "",
+      "vlm_transcription": "该图并非降额曲线/特性曲线、参数表格、外形尺寸公差图、测试电路图、订货编码图或失效机理显微/示意图，而是一个系统可靠性框图模型，用于说明串联系统的构成和功能关系。\n\n1) 图表类型与物理含义：  \n   - 图表类型：系统可靠性框图模型（串联系统）。  \n   - 物理含义：该图展示了串联系统的结构，其中系统由多个组件（1, 2, ..., n）依次连接组成，任一组件失效将导致整个系统失效。图中还以电机驱动系统为例，说明控制器（如PI控制器）与电机构成串联系统。\n\n2) 坐标轴名称与单位：  \n   - 无坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 无关键拐点、阈值边界、斜率趋势或尺寸/公式参数。\n\n4) 体现的参数耦合或应力限制关系：  \n   - 体现的参数耦合关系：在串联系统中，系统的总可靠性等于各组件可靠性的乘积，即 R_system = R_1 × R_2 × ... × R_n。  \n   - 体现的应力限制关系：任一组件的失效将导致整个系统失效，因此系统可靠性受限于最薄弱组件的可靠性。"
+    },
+    {
+      "block_idx": 86,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统为什么需要功能逻辑",
+      "content": "系统为什么需要功能逻辑"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统为什么需要功能逻辑",
+      "content": "通路不能断，需要容错！"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统为什么需要功能逻辑",
+      "content": "串联系统"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统为什么需要功能逻辑",
+      "content": "串联系统例：带控制器的电机"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统为什么需要功能逻辑",
+      "content": "没有余度，不可靠并联系统例：双发动机飞机有余度，更可靠"
+    },
+    {
+      "block_idx": 91,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统为什么需要功能逻辑",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/165304afc9931a49ff1c5efdcbec23cdf2b6be98e781e8224b1c12330913bb95.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 92,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统为什么需要功能逻辑",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/d858cd0f7ed0569a9f9d98ed42526c6f3ef4b5567406a479c729758291aa46f5.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 93,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统为什么需要功能逻辑",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/85ae18b453172f440cf5fb9255ae9508eb290c28c49cc7fad3a8fcdc66064579.jpg",
+      "content": "",
+      "vlm_transcription": "该图仅为无技术信息的公司Logo或纯装饰背景，请仅回复 `SKIP`"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统为什么需要功能逻辑",
+      "content": "n中取k系统"
+    },
+    {
+      "block_idx": 95,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统为什么需要功能逻辑",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/36bc4d9087c3237c575f376ecb66a128c0cda6aee9d46182467936ae1cea50d3.jpg",
+      "content": "",
+      "vlm_transcription": "图(a)为系统功能耦合分析示意图，图(b)为功能耦合的几何关系图。\n\n1) 图表类型与物理含义：  \n   图(a)展示了一个包含多个功能模块（1、2、3、4）的系统装置，其空间布局和坐标系（X、Y、Z）用于定义各功能模块的相对位置与方向。图(b)为该系统在三维空间中的功能耦合几何模型，用于分析各功能模块在空间坐标系中的相互关系与耦合路径。\n\n2) 坐标轴名称与单位：  \n   两图均使用标准三维直角坐标系，坐标轴分别为X、Y、Z，单位为无量纲的几何空间单位（如米或任意长度单位）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 图(b)中，各功能模块（1、2、3、4）在空间中的位置由坐标轴定义，其几何关系通过向量表示。  \n   - 模块1、2、3、4分别位于不同象限，其空间位置由向量从原点指向各模块中心。  \n   - 角度α表示模块1与模块3之间的夹角，其值未明确标注，但可通过向量点积计算。  \n   - 各模块的几何位置关系通过向量表示，如模块1的向量为(1,0,0)，模块2为(0,1,0)，模块3为(0,0,1)，模块4为(-1,-1,-1)（假设单位向量）。\n\n4) 体现的参数耦合或应力限制关系：  \n   - 图(b)中，各功能模块之间的耦合关系通过空间向量和角度α体现，表示功能模块在空间中的相对位置和方向关系。  \n   - 模块1与模块3之间的夹角α反映了功能耦合的几何约束，可能影响系统的功能协调与可靠性。  \n   - 各模块的向量关系表明，功能耦合不仅依赖于物理位置，还受空间方向的影响，需在设计中考虑这些几何约束以确保系统可靠性。"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统为什么需要功能逻辑",
+      "content": "n中取k系统例，冗余飞轮系统有余度，更可靠"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统为什么需要功能逻辑",
+      "content": ">"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统为什么需要功能逻辑",
+      "content": "12"
+    },
+    {
+      "block_idx": 99,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "系统可靠性框图模型与结构容错"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "☐ 串联系统， $\\tau_{S}=\\min\\{\\tau_{1},\\tau_{2},\\ldots,\\tau_{n}\\}$"
+    },
+    {
+      "block_idx": 102,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "$$\nR _ {\\tau_ {S}} (\\vec {t}) = \\prod_ {i = 1} ^ {n} R _ {\\tau_ {i}} (\\vec {t})\n$$"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "□ 并联系统， $\\tau_{S} = \\max \\{\\tau_{1}, \\tau_{2}, \\ldots, \\tau_{n}\\}$"
+    },
+    {
+      "block_idx": 104,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "$$\nR _ {\\tau_ {S}} (\\vec {t}) = 1 - \\prod_ {i = 1} ^ {n} [ 1 - R _ {\\tau_ {i}} (\\vec {t}) ]\n$$"
+    },
+    {
+      "block_idx": 105,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "$$\nf _ {\\mathrm{sys}} (\\cdot)\n$$"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "□ 旁连系统"
+    },
+    {
+      "block_idx": 107,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "$$\nR _ {\\tau_ {S}} (\\vec {t}) = \\binom {k} {n} R _ {i} ^ {k} (\\vec {t}) \\left(1 - R _ {\\tau_ {i}} (\\vec {t})\\right) ^ {n - k}\n$$"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "组成系统的子系统以及子系统之间的连接出现破坏时，系统是否依然有输入输出通路的能力"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": ">"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "$\\tau_{S}$ 代表系统寿命， $\\tau_{i}$ 代表单元寿命，他们都是随机变量"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "13"
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "系统可靠性框图模型与结构容错"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "系统可靠性模型：可靠性框图（Reliability Block Diagram, RBD）"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "☐ 串联系统， $\\tau_{S}=\\min\\{\\tau_{1},\\tau_{2},\\ldots,\\tau_{n}\\}$"
+    },
+    {
+      "block_idx": 115,
+      "type": "equation",
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "$$\nR _ {\\tau_ {S}} (\\vec {t}) = \\prod_ {i = 1} ^ {n} R _ {\\tau_ {i}} (\\vec {t})\n$$"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "□ 并联系统， $\\tau_{S} = \\max \\{\\tau_{1}, \\tau_{2}, \\dots, \\tau_{n}\\}$"
+    },
+    {
+      "block_idx": 117,
+      "type": "equation",
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "$$\nR _ {\\tau_ {S}} (\\vec {t}) = 1 - \\prod_ {i = 1} ^ {n} [ 1 - R _ {\\tau_ {i}} (\\vec {t}) ]\n$$"
+    },
+    {
+      "block_idx": 118,
+      "type": "equation",
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "$$\nf _ {\\mathrm{sys}} (\\cdot)\n$$"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "\\- 将子系统模块化、抽象化"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "\\- 仅描述了与破坏类故障"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "□ 旁连系统"
+    },
+    {
+      "block_idx": 122,
+      "type": "equation",
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "$$\nR _ {\\tau_ {S}} (\\vec {t}) = \\binom {k} {n} R _ {i} ^ {k} (\\vec {t}) \\left(1 - R _ {\\tau_ {i}} (\\vec {t})\\right) ^ {n - k}\n$$"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": ">"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "$\\tau_ {S}$ 代表系统寿命， $\\tau_ {i}$ 代表单元寿命，他们都是随机变量"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性框图模型与结构容错",
+      "content": "14"
+    },
+    {
+      "block_idx": 126,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "content": "基于系统物理结构的子系统"
+    },
+    {
+      "block_idx": 127,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/d794d426658a75928c68dcca811cb54c4232a72b1ade66eee57cf33cdb95a8aa.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "content": "15 $^{15}$"
+    },
+    {
+      "block_idx": 129,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/234493e7040c7a8115065c7dd40a6286680734429c83d215039595461deac5e6.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 130,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"2\">飞行器</td><td colspan=\"2\">相机</td><td>录像分辨率</td><td>广角相机H.264/H</td></tr><tr><td>起飞重量</td><td>720克</td><td rowspan=\"2\">影像传感器</td><td rowspan=\"2\">广角相机有效像素中长焦相有效像素</td><td rowspan=\"7\"></td><td rowspan=\"3\">4K:3840×2100*fpsFHD:1920×1000*/200竖拍2.71</td></tr><tr><td rowspan=\"2\">尺寸</td><td>折叠(宽100展开)</td></tr><tr><td>326 端</td><td rowspan=\"5\">镜头</td><td rowspan=\"3\">广角相机视角:82等效焦距光圈:f/1对焦点:</td></tr><tr><td>最大上升速度</td><td>10米/</td><td rowspan=\"2\">1512×26竖拍FHD1080×19</td></tr><tr><td>最大下降速度</td><td>10米/</td></tr><tr><td>最大水平飞行速度(海平面附近无风)</td><td>21米/欧盟地区</td><td rowspan=\"2\">中长焦相视角:35等效焦距光圈:f/2对焦点:</td><td rowspan=\"2\">中长焦相H.264/H4K:3840×2100*fpsFHD:1920×1000*/200竖拍2.71</td></tr><tr><td>最大起飞海拔高度</td><td>6000:</td></tr><tr><td>最长飞行时间</td><td>46分在无风环相机参数面高度以量测得,</td><td rowspan=\"3\">ISO范围</td><td rowspan=\"3\">视频普通、慢100至64100至16夜景:100至12照片100至64100至32</td><td rowspan=\"3\">视频格式</td><td rowspan=\"2\">1920×1000*/200竖拍2.711512×26竖拍FHD1080×19*帧率数字为J频;4K/100h</td></tr><tr><td>最长悬停时间</td><td>42分在无风环相机参数海平面高时请留意</td></tr><tr><td>最大续航里程</td><td>32公里</td><td>MP4(MH.265)</td></tr><tr><td>最大抗风速度</td><td>12米/</td><td rowspan=\"4\">快门速度</td><td>广角相机1200万折(2.5秒)</td><td>视频最大码率</td><td>H.264/H</td></tr><tr><td>最大可倾斜角度</td><td>35°</td><td>4800万折</td><td>支持文件系统</td><td>exFAT</td></tr><tr><td>工作环境温度</td><td>-10°C</td><td rowspan=\"2\">中长焦相1200万折(2.5秒)4800万折</td><td rowspan=\"2\">色彩模式与采样方式</td><td rowspan=\"2\">广角相机普通:8HLG/D-L</td></tr><tr><td>卫星导航系统</td><td>GPS+</td></tr><tr><td rowspan=\"2\">悬停精度</td><td>垂直:±0.1÷±0.5÷</td><td>最大照片尺寸</td><td>广角相机中长焦相</td><td></td><td>中长焦相普通:8HLG/D-L(H 265&#x27;</td></tr><tr><td>水平:±0.3÷±0.5÷</td><td rowspan=\"2\">照片拍摄模式及参数</td><td>广角相机单张拍摄像素多张连拍</td><td>数字变焦</td><td>广角相机中长焦相</td></tr><tr><td>机载内存</td><td>8GB</td><td>张;4800万像素,3张</td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 131,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/a10da1b9a7fb79cc937fdcf7df60e8feab605302705637870c7d38df28e7208d.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 132,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/a81f4d35c665724634b3cb2ded0b114d80852564f3a9922b8c5e5c786de54dc5.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 133,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/63c18514af4843446cbfe0bf9d5b162d293931cbcea0c290e4ad83298eeae4f1.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 134,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "caption": "",
+      "content": "<table><tr><td>容量</td><td>4241 毫安B</td></tr><tr><td>重量</td><td>约 267 克</td></tr><tr><td>标称电压</td><td>14.76 伏</td></tr><tr><td>充电限制电压</td><td>17 伏</td></tr><tr><td>电池类型</td><td>Li-ion 4S</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "content": "分配的指标只对是否破坏提要求"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "content": "从破坏的角度，尚且可以假设部件之间独立"
+    },
+    {
+      "block_idx": 137,
+      "type": "figure",
+      "page": 17,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/ffa2776886947cecbf27d1ece6060f68d08a09734f2d6f0906656bffd5358a64.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "content": "设计的指标只保证是否正常工作"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于系统物理结构的子系统",
+      "content": "从工作的角度，万万不可假设部件之间独立"
+    },
+    {
+      "block_idx": 140,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 如何向子系统工作提可靠性要求",
+      "content": "如何向子系统工作提可靠性要求"
+    },
+    {
+      "block_idx": 141,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 如何定义子系统",
+      "content": "如何定义子系统"
+    },
+    {
+      "block_idx": 142,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 02 Part | 问题解决思路",
+      "content": "02 Part | 问题解决思路"
+    },
+    {
+      "block_idx": 143,
+      "type": "figure",
+      "page": 19,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 02 Part | 问题解决思路",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/5f4ed3fc6a219fad3b9d25e52202dbc4341dd4988f6c24fb99e299ae45a163de.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 144,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统与功能",
+      "content": "系统与功能"
+    },
+    {
+      "block_idx": 145,
+      "type": "figure",
+      "page": 20,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统与功能",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/5324eba88411308e4a8263a6a2cbc4a4e51f252ef5fc14a2e8f21646d01e38bd.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 146,
+      "type": "figure",
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统与功能",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/e34ae3631ac68ea32a2d52f2b29630ab959d8721bd7ce91c33a56eb760894d8f.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 147,
+      "type": "figure",
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统与功能",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/a0c263a38449c02d41b4f26b598cd567b0d06eefb9b3ce96900bfebac52c78bb.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 148,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "content": "功能子系统"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "content": "使用场景分析\n功能性能裕量分析用户需求"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "content": "产品功能设计要求功能1"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "content": "功能 $n$"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "content": "子系统 1"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "content": "性能裕量 1"
+    },
+    {
+      "block_idx": 154,
+      "type": "figure",
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/488ee4162cf8fc52af28df450852b6ca0b49eb9c75ae1af12850fef10f0274e9.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "content": "子系统 $n$"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "content": "性能裕量 n"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "content": "针对某一功能，明确其功能实现所需部组件，\n将其定义为实现这一功能的子系统"
+    },
+    {
+      "block_idx": 158,
+      "type": "figure",
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/470b1bf7dd554236640c82343088c13fa12aae78d06ba6e1c931eca2462302ee.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "content": "功能子系统"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "content": ">"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统",
+      "content": "21"
+    },
+    {
+      "block_idx": 162,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠与功能子系统可靠",
+      "content": "系统可靠与功能子系统可靠"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠与功能子系统可靠",
+      "content": "系统可靠："
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠与功能子系统可靠",
+      "content": "\\- 系统的n个功能中有1个功能实现不满足要求，即视为系统失效"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠与功能子系统可靠",
+      "content": "\\- 系统各个功能之间并非独立，存在工作原理的联系"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠与功能子系统可靠",
+      "content": "→系统可靠与否，取决于诸功能中的“短板”"
+    },
+    {
+      "block_idx": 167,
+      "type": "equation",
+      "page": 22,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠与功能子系统可靠",
+      "content": "$$\nR _ {\\mathrm{sys}} = \\min _ {\\mathrm{s}} \\left\\{R _ {1}, R _ {2}, \\dots , R _ {n} \\right\\}\n$$"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠与功能子系统可靠",
+      "content": ">"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠与功能子系统可靠",
+      "content": "22"
+    },
+    {
+      "block_idx": 170,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统的可靠性建模",
+      "content": "功能子系统的可靠性建模"
+    },
+    {
+      "block_idx": 171,
+      "type": "figure",
+      "page": 23,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统的可靠性建模",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/18d77ca361e0e0058cd15313bc31157780cd9cf13d8490941965ca87929a9bce.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统的可靠性建模",
+      "content": ">"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统的可靠性建模",
+      "content": "23"
+    },
+    {
+      "block_idx": 174,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统的可靠性建模",
+      "content": "功能子系统的可靠性建模"
+    },
+    {
+      "block_idx": 175,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 某一功能的可靠性:",
+      "content": "某一功能的可靠性:"
+    },
+    {
+      "block_idx": 176,
+      "type": "figure",
+      "page": 24,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 某一功能的可靠性:",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/d858b1ee47795368c93f47c924f9381715618561b590e70c270f21874e80ec83.jpg",
+      "content": "",
+      "vlm_transcription": "该图仅为无技术信息的公司Logo或纯装饰背景，请仅回复 `SKIP`"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 某一功能的可靠性:",
+      "content": "$X_{i}$ ：第 $i$ 个子系统的物理属性； $\\Omega = (\\Omega_1,\\Omega_2,\\dots ,\\Omega_K)$ ： $K$ 种系统工作原理； $\\mathbf{Y}_{\\Omega}$ ：不同工作原理所涉及的外界条件（比如，与工作原理相关的电能传输的涉及的工作条件：输入功率、电压等；信息传递的工作条件：输入指令、信号等；物质传输涉及的工作条件：输入的氧原子、氢原子"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 某一功能的可靠性:",
+      "content": ">"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 某一功能的可靠性:",
+      "content": "等)"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 某一功能的可靠性:",
+      "content": "24"
+    },
+    {
+      "block_idx": 181,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 25,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统的可靠性建模",
+      "content": "功能子系统的可靠性建模"
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统的可靠性建模",
+      "content": "□ 由于子系统正常工作的前提是的外界条件满足特定要求时，其功能才有可能实现"
+    },
+    {
+      "block_idx": 183,
+      "type": "equation",
+      "page": 25,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统的可靠性建模",
+      "content": "$$\n\\begin{array}{r l} & \\overbrace {\\mathbf {Y} _ {\\Omega} ^ {0} \\in \\mathrm{U} _ {i}} ^ {0 / 0} \\\\ & R _ {i} = \\operatorname * {P r} \\left\\{\\left\\{m _ {t} ^ {\\mathrm{r}} \\left(f _ {t} ^ {\\mathrm{r}} \\left(X _ {i} ^ {0}, \\mathbf {Y} _ {\\Omega} ^ {0} \\in \\mathrm{U} _ {i} | \\boldsymbol {\\Omega}\\right), P _ {\\mathrm{th}} ^ {i}\\right) > 0 \\right\\} \\cap \\left\\{\\mathbf {Y} _ {\\Omega} ^ {0} \\in \\mathrm{U} _ {i} \\right\\} \\right\\} \\\\ & \\overbrace {m _ {l} ^ {0} \\text {子系统的性能裕量}} ^ {0 / 0}. \\end{array}\n$$"
+    },
+    {
+      "block_idx": 184,
+      "type": "equation",
+      "page": 25,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统的可靠性建模",
+      "content": "$$\nR _ {i} = \\operatorname * {P r} \\left\\{m _ {i} ^ {0} > 0 \\right\\} \\times \\operatorname * {P r} \\left\\{\\mathbf {Y} _ {\\Omega} ^ {0} \\in \\mathrm{U} _ {i} \\right\\}\n$$"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统的可靠性建模",
+      "content": ">"
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 功能子系统的可靠性建模",
+      "content": "25"
+    },
+    {
+      "block_idx": 187,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 26,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性建模",
+      "content": "系统可靠性建模"
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性建模",
+      "content": "\\- 外界条件中与工作原理有关的工作条件由其他子系统的性能决定的 $\\xrightarrow{\\text{总括为}} \\mathbf{Y}_{\\Omega_k}^{0/0} \\left( \\mathbf{P}_{k}^{0/0} \\right)$"
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性建模",
+      "content": "e.g. 输入功率/电压（对应电能传输原理）取决于供电子系统性能"
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性建模",
+      "content": "\\- 系统第k种工作原理的第i个子系统的外界条件满足功能实现要求的概率："
+    },
+    {
+      "block_idx": 191,
+      "type": "equation",
+      "page": 26,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性建模",
+      "content": "$$\n\\operatorname * {P r} \\left\\{\\mathbf {\\tilde {Y}} _ {\\Omega_ {k}} ^ {0} \\left(\\mathbf {\\tilde {P}} _ {k} ^ {0}\\right) \\in \\mathrm{U} _ {k, i} \\right\\} = \\operatorname * {P r} \\left\\{m _ {t} ^ {\\mathrm{r}} \\left(\\mathbf {\\tilde {Y}} _ {\\Omega_ {k}} ^ {0} \\left(\\mathbf {\\tilde {P}} _ {k} ^ {0}\\right), \\mathbf {Y} _ {\\mathrm{th}} ^ {k, i}\\right) > 0 \\right\\}\n$$"
+    },
+    {
+      "block_idx": 192,
+      "type": "equation",
+      "page": 26,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性建模",
+      "content": "$$\n\\begin{array}{c}R _ {\\mathrm{sys}} = \\min _ {\\mathrm{s}} \\left\\{R _ {1}, R _ {2},..., R _ {n} \\right\\}\\\\R _ {i} = \\operatorname * {P r} \\left\\{\\mathfrak {m} _ {0} > 0 \\right\\} \\times \\operatorname * {P r} \\left\\{\\mathbf {Y} _ {\\Omega} ^ {0} \\in \\mathrm{U} _ {i} \\right\\}\\end{array}\\quad \\rightarrow \\quad\\begin{array}{c}R _ {\\mathrm{sys}} = F _ {\\mathrm{r}} \\left(\\mathbf {m}\\right)\\\\\\hline\\end{array}\n$$"
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性建模",
+      "content": "给定系统可靠度，\n分配子系统裕量可靠性分配"
+    },
+    {
+      "block_idx": 194,
+      "type": "figure",
+      "page": 26,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性建模",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/1a3a2e77ce66dc385942f6c2a64cff0a2014068a19d919ae2b1d36d08b969c6f.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 195,
+      "type": "figure",
+      "page": 26,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性建模",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/652b359087c0883f34a79f7258aced67d75d3001f5bc8aee5f6463f4721315e8.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性建模",
+      "content": "给定子系统裕量，计算系统可靠度可靠性预计"
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性建模",
+      "content": ">"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统可靠性建模",
+      "content": "26"
+    },
+    {
+      "block_idx": 199,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "可靠性分配中的数学优化问题"
+    },
+    {
+      "block_idx": 200,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "工程目的：将系统可靠性要求分配至子系统，指导子系统设计"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "数学本质："
+    },
+    {
+      "block_idx": 202,
+      "type": "equation",
+      "page": 27,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "$$\n\\begin{array}{c} \\max u _ {\\mathrm{sys}} = g _ {\\mathrm{sys}} (R _ {1}, R _ {2}, \\dots , R _ {n}) \\\\ \\text {s.t.} R _ {\\mathrm{sys}} = f _ {\\mathrm{sys}} (R _ {1}, R _ {2}, \\dots , R _ {n}) \\geq R _ {\\mathrm{sys}} ^ {*} \\end{array}\n$$"
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "最大化系统效用"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "系统可靠性满足要求"
+    },
+    {
+      "block_idx": 205,
+      "type": "equation",
+      "page": 27,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "$$\nf _ {\\mathrm{sys}} (\\cdot) = F _ {\\vec {t}} (\\widetilde {\\mathbf {m}})\n$$"
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "数学本质并未改变，解决了可靠性与专业一张皮的问题"
+    },
+    {
+      "block_idx": 207,
+      "type": "equation",
+      "page": 27,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "$$\n\\begin{array}{r l} & {R _ {\\mathrm{sys}} = F _ {\\mathrm{r}} \\left(\\mathbf {m} _ {0}\\right) = \\underset {\\mathrm{s}} {\\min} \\left\\{R _ {1}, R _ {2}, \\dots , R _ {n} \\right\\}} \\\\ & {R _ {i} = \\operatorname * {P r} \\left\\{\\mathbf {m} _ {i} > 0 \\right\\} \\times \\operatorname * {P r} \\left\\{\\mathbf {Y} _ {\\Omega} ^ {0} \\in \\mathrm{U} _ {i} \\right\\}} \\end{array}\n$$"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "基于工作原理的系统可靠性模型"
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "待分配的变量：各子系统裕量 $\\widetilde{m}_1$ 的均值与标准差 $\\rightarrow$ 综合确定性与不确定性"
+    },
+    {
+      "block_idx": 210,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 28,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "可靠性分配中的数学优化问题"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "工程目的：将系统可靠性要求分配至子系统，指导子系统设计"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "数学量化:"
+    },
+    {
+      "block_idx": 213,
+      "type": "equation",
+      "page": 28,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "$$\nR _ {\\mathrm{sys}} ^ {*} = f _ {\\mathrm{sys}} (\\widetilde {m} _ {1}, \\widetilde {m} _ {2}, \\dots , \\widetilde {m} _ {n})\n$$"
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "1个方程，n个未知数即子系统可靠度取值有无穷多组解"
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "其中： $R_{sys}^{*}$ 是系统可靠度； $\\tilde{m}_{i}$ 是第i个子系统的性能裕量； $f_{\\mathrm{sys}}(\\cdot)$ 代表由子系统可靠度计算系统可靠度的函数（系统可靠度函数）；"
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "☐ 已知方程左边结果，求取方程右边变量取值，是一个方程逆问题"
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "□子系统可靠度取值取决于系统可靠度函数 $f_{\\mathrm{sys}}(\\cdot)$ 和系统可靠度要求 $R_{\\mathrm{sys}}^{*}$"
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": ">"
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 可靠性分配中的数学优化问题",
+      "content": "28"
+    },
+    {
+      "block_idx": 220,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 29,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "系统性能裕量分配模型建立与求解"
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 29,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "核心：给定系统可靠性要求，反向优化求解子系统裕量"
+    },
+    {
+      "block_idx": 222,
+      "type": "equation",
+      "page": 29,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "$$\nR _ {i} = \\operatorname * {P r} \\left\\{\\left\\{m _ {t} ^ {\\mathrm{r}} \\left(\\boxed {f _ {t} ^ {\\mathrm{r}} \\left(X _ {i} ^ {0}, \\mathbf {Y} _ {\\Omega} ^ {0} \\in \\mathrm{U} _ {i} \\mid \\boldsymbol {\\Omega}\\right), P _ {\\mathrm{th}} ^ {i}}\\right) > 0 \\right\\} \\cap \\left\\{\\mathbf {Y} _ {\\Omega} ^ {0} \\in \\mathrm{U} _ {i} \\right\\} \\right\\}, \\quad \\mathbf {Y} _ {\\Omega_ {k}} ^ {0} \\left(\\mathbf {P} _ {k} ^ {0}\\right)\n$$"
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 29,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "子系统可靠度取决于系统工作原理！而选择了系统方案，意味着系统工作原理确定且已知"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 29,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "\\- 因果重要度：基于系统可靠性模型，计算某一子系统裕量的均值变小/标准差变大后，其他子系统可靠度较之前的下降程度"
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 29,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "\\- $v_{i}^{\\mathrm{E}}$ ：第 $i$ 个子系统裕量均值的因果重要度； $v_{i}^{\\mathrm{Std}}$ ：第 $i$ 个子系统裕量标准差的因果重要度"
+    },
+    {
+      "block_idx": 226,
+      "type": "text",
+      "heading_level": null,
+      "page": 29,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "优化目标函数： $\\max \\sum_{i = 1}^{n}\\upsilon_i^{\\mathrm{E}}\\cdot \\mathrm{E}_i / \\sum_{i = 1}^{n}\\upsilon_i^{\\mathrm{Std}}\\cdot \\mathrm{Std}_i$"
+    },
+    {
+      "block_idx": 227,
+      "type": "text",
+      "heading_level": null,
+      "page": 29,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": ">"
+    },
+    {
+      "block_idx": 228,
+      "type": "text",
+      "heading_level": null,
+      "page": 29,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "29"
+    },
+    {
+      "block_idx": 229,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 30,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "系统性能裕量分配模型建立与求解"
+    },
+    {
+      "block_idx": 230,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 30,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 核心：给定系统可靠性要求，反向优化求解子系统裕量",
+      "content": "核心：给定系统可靠性要求，反向优化求解子系统裕量"
+    },
+    {
+      "block_idx": 231,
+      "type": "text",
+      "heading_level": null,
+      "page": 30,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 核心：给定系统可靠性要求，反向优化求解子系统裕量",
+      "content": "优化约束条件："
+    },
+    {
+      "block_idx": 232,
+      "type": "text",
+      "heading_level": null,
+      "page": 30,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 核心：给定系统可靠性要求，反向优化求解子系统裕量",
+      "content": "\\- 系统可靠性模型："
+    },
+    {
+      "block_idx": 233,
+      "type": "equation",
+      "page": 30,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 核心：给定系统可靠性要求，反向优化求解子系统裕量",
+      "content": "$$\nR _ {\\mathrm{sys}} = F _ {t} ^ {\\mathrm{r}} \\left(\\mathbf {i} \\mathbf {h}\\right)\n$$"
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 30,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 核心：给定系统可靠性要求，反向优化求解子系统裕量",
+      "content": "\\- 子系统裕量的确定性退化：在特定时刻，考虑不可避免的退化影响，裕量均值不大于某值"
+    },
+    {
+      "block_idx": 235,
+      "type": "equation",
+      "page": 30,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 核心：给定系统可靠性要求，反向优化求解子系统裕量",
+      "content": "$$\n\\mathrm{E} _ {i} \\leq \\mathrm{C} _ {i} ^ {\\mathrm{degradation}}\n$$"
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 30,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 核心：给定系统可靠性要求，反向优化求解子系统裕量",
+      "content": "\\- 子系统裕量的不确定性：在特定时刻，考虑不可避免的不确定性，裕量标准差不小于某值"
+    },
+    {
+      "block_idx": 237,
+      "type": "equation",
+      "page": 30,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 核心：给定系统可靠性要求，反向优化求解子系统裕量",
+      "content": "$$\n\\mathrm{Std} _ {i} \\geq \\mathrm{C} _ {i} ^ {\\text { uncertainty }}\n$$"
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 30,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 核心：给定系统可靠性要求，反向优化求解子系统裕量",
+      "content": "\\- 系统可靠性要求:"
+    },
+    {
+      "block_idx": 239,
+      "type": "equation",
+      "page": 30,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 核心：给定系统可靠性要求，反向优化求解子系统裕量",
+      "content": "$$\nR _ {\\mathrm{th}} ^ {L} <   R _ {\\mathrm{sys}} <   R _ {\\mathrm{th}} ^ {U}\n$$"
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 30,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 核心：给定系统可靠性要求，反向优化求解子系统裕量",
+      "content": ">"
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 30,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 核心：给定系统可靠性要求，反向优化求解子系统裕量",
+      "content": "30"
+    },
+    {
+      "block_idx": 242,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 31,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "系统性能裕量分配模型建立与求解"
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 31,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "核心：给定系统可靠性要求，反向优化求解子系统裕量"
+    },
+    {
+      "block_idx": 244,
+      "type": "text",
+      "heading_level": null,
+      "page": 31,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "优化模型："
+    },
+    {
+      "block_idx": 245,
+      "type": "equation",
+      "page": 31,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "$$\n\\max \\sum_ {i = 1} ^ {n} v _ {i} ^ {\\mathrm{E}} \\cdot \\mathrm{E} _ {i} / \\sum_ {i = 1} ^ {n} v _ {i} ^ {\\mathrm{Std}} \\cdot \\mathrm{Std} _ {i}\n$$"
+    },
+    {
+      "block_idx": 246,
+      "type": "equation",
+      "page": 31,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "$$\nR _ {\\mathrm{sys}} = F \\left(\\mathbf {m}\\right);\n$$"
+    },
+    {
+      "block_idx": 247,
+      "type": "equation",
+      "page": 31,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "$$\n\\mathrm{E} _ {i} \\leq \\mathrm{C} _ {i} ^ {\\mathrm{degradation}};\n$$"
+    },
+    {
+      "block_idx": 248,
+      "type": "equation",
+      "page": 31,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "$$\n\\begin{array}{c} s. t. \\text {Std} _ {i} \\geq C _ {i} ^ {\\text {uncertainty}}; \\\\ i = 1, 2, \\dots , n. \\end{array}\n$$"
+    },
+    {
+      "block_idx": 249,
+      "type": "equation",
+      "page": 31,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "$$\nR _ {\\mathrm{th}} ^ {L} <   R _ {\\mathrm{sys}} <   R _ {\\mathrm{th}} ^ {U}\n$$"
+    },
+    {
+      "block_idx": 250,
+      "type": "text",
+      "heading_level": null,
+      "page": 31,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "\\- 优化模型求解：启发式算法"
+    },
+    {
+      "block_idx": 251,
+      "type": "text",
+      "heading_level": null,
+      "page": 31,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": ">"
+    },
+    {
+      "block_idx": 252,
+      "type": "text",
+      "heading_level": null,
+      "page": 31,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "31"
+    },
+    {
+      "block_idx": 253,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 32,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 03 Part 案例分析",
+      "content": "03 Part 案例分析"
+    },
+    {
+      "block_idx": 254,
+      "type": "figure",
+      "page": 32,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 03 Part 案例分析",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/d0491682cc49797b931d68d8e976b20e917efdeb716b2f8f5e9e33375f2e55ea.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 255,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 33,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 案例分析：某型光伏发动机",
+      "content": "案例分析：某型光伏发动机"
+    },
+    {
+      "block_idx": 256,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 33,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 需求分析与功能定义",
+      "content": "需求分析与功能定义"
+    },
+    {
+      "block_idx": 257,
+      "type": "figure",
+      "page": 33,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 需求分析与功能定义",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/44ed0930748ec866341ef516f949ff18f575c0f6adc69fe7a352f5fb8ceec138.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 258,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 34,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 案例分析：某型光伏发动机",
+      "content": "案例分析：某型光伏发动机"
+    },
+    {
+      "block_idx": 259,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 34,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 需求分析与功能定义",
+      "content": "需求分析与功能定义"
+    },
+    {
+      "block_idx": 260,
+      "type": "figure",
+      "page": 34,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 需求分析与功能定义",
+      "caption": "电能与热能工作原理",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/fb8b21fea4f139b62f5f172552b7ac684d06d99402e401d2f2952cc9cf3e676b.jpg",
+      "content": "电能与热能工作原理",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 261,
+      "type": "figure",
+      "page": 35,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 需求分析与功能定义",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/c104f60e2ed75a2d60c2761f7f7e65a813a4e5a670afb08f12a142e723f4f8c6.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 262,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 35,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 案例分析：某型光伏发动机",
+      "content": "案例分析：某型光伏发动机"
+    },
+    {
+      "block_idx": 263,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 35,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "基于可靠性科学原理的系统可靠性正向建模"
+    },
+    {
+      "block_idx": 264,
+      "type": "text",
+      "heading_level": null,
+      "page": 35,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "\\- 系统可靠： $R_{\\mathrm{sys}} = \\min_{\\mathrm{s}}\\left\\{R_P,R_D,R_H,R_M\\right\\}$"
+    },
+    {
+      "block_idx": 265,
+      "type": "text",
+      "heading_level": null,
+      "page": 35,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "(P: 光伏电池; D: 配电器; H: 散热模块; M: 电机)"
+    },
+    {
+      "block_idx": 266,
+      "type": "equation",
+      "page": 35,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "$$\n\\eta_ {P} = \\eta_ {P} - \\eta_ {P} ^ {\\text {th}}, R _ {P} = \\operatorname * {P r} \\left\\{\\eta_ {P} > 0 \\right\\}\n$$"
+    },
+    {
+      "block_idx": 267,
+      "type": "text",
+      "heading_level": null,
+      "page": 35,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "\\- 光伏电池与配电器的性能不依赖于其他子系统："
+    },
+    {
+      "block_idx": 268,
+      "type": "equation",
+      "page": 35,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "$$\n\\eta_ {0} = \\eta_ {B} - \\eta_ {D} ^ {\\text {th}}, R _ {D} = \\operatorname * {P r} \\left\\{\\eta_ {0} > 0 \\right\\}\n$$"
+    },
+    {
+      "block_idx": 269,
+      "type": "text",
+      "heading_level": null,
+      "page": 35,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "\\- 光伏产生、配电器处理后的，输入散热模块与电机的总功率，须满足两子系统要求："
+    },
+    {
+      "block_idx": 270,
+      "type": "equation",
+      "page": 35,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "$$\nW _ {D} ^ {0} = G ^ {0} A \\cdot \\eta_ {P} \\cdot \\eta_ {D} ^ {0}\n$$"
+    },
+    {
+      "block_idx": 271,
+      "type": "equation",
+      "page": 35,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "$$\n\\operatorname * {P r} \\left\\{W _ {D} ^ {0} \\in \\mathrm{U} _ {\\text {power}} \\right\\} = \\operatorname * {P r} \\left\\{W _ {D} ^ {0} \\geq W ^ {\\text {th}} \\right\\}, W ^ {\\text {th}} = 3 2 0 0 \\mathrm{W}\n$$"
+    },
+    {
+      "block_idx": 272,
+      "type": "text",
+      "heading_level": null,
+      "page": 35,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "$\\widetilde{W}_{D}$ ：总输入功率； $\\tilde{G}$ ：光照强度； $A$ ：光伏电池面积； $\\widetilde{\\eta_P}$ ：光电转化效率； $\\widetilde{\\eta_D}$ ：配电效率；"
+    },
+    {
+      "block_idx": 273,
+      "type": "text",
+      "heading_level": null,
+      "page": 35,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "$\\mathbb{U}_{\\mathrm{power}}$ ：输入功率满足要求的取值空间； $W^{\\mathrm{th}}$ ：散热模块与电机的总功率要求"
+    },
+    {
+      "block_idx": 274,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 36,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 案例分析：某型光伏发动机",
+      "content": "案例分析：某型光伏发动机"
+    },
+    {
+      "block_idx": 275,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 36,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "基于可靠性科学原理的系统可靠性正向建模"
+    },
+    {
+      "block_idx": 276,
+      "type": "text",
+      "heading_level": null,
+      "page": 36,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "\\- 散热模块需要输入功率满足要求:"
+    },
+    {
+      "block_idx": 277,
+      "type": "equation",
+      "page": 36,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "$$\n\\mathfrak {m} _ {H} ^ {\\prime} = T _ {H} ^ {\\text {th}} - \\mathfrak {T} _ {H} ^ {\\prime 0}, R _ {H} = \\operatorname * {P r} \\left\\{\\mathfrak {m} _ {H} ^ {\\prime} > 0 \\right\\} \\times \\operatorname * {P r} \\left\\{\\mathring {W} _ {D} ^ {\\prime 0} \\in U _ {\\text {power}} \\right\\}\n$$"
+    },
+    {
+      "block_idx": 278,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 36,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > - 电机同时需要输入功率与温度满足要求",
+      "content": "- 电机同时需要输入功率与温度满足要求"
+    },
+    {
+      "block_idx": 279,
+      "type": "text",
+      "heading_level": null,
+      "page": 36,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > - 电机同时需要输入功率与温度满足要求",
+      "content": "本案例中，温度满足电机要求等价于散热功能可靠；散热可靠前提是散热模块的输入功率满足要求"
+    },
+    {
+      "block_idx": 280,
+      "type": "equation",
+      "page": 36,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > - 电机同时需要输入功率与温度满足要求",
+      "content": "$$\n\\mathring {m} _ {M} = \\mathring {N} _ {M} ^ {0} - N _ {M} ^ {\\mathrm{th}},\n$$"
+    },
+    {
+      "block_idx": 281,
+      "type": "equation",
+      "page": 36,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > - 电机同时需要输入功率与温度满足要求",
+      "content": "$$\nR _ {M} = \\operatorname * {P r} \\left\\{\\mathring {m} _ {M} ^ {0} > 0 \\right\\} \\times \\operatorname * {P r} \\left\\{\\mathring {W} _ {D} ^ {0} \\in \\mathrm{U} _ {\\text {power}}, \\mathring {T} _ {H} ^ {0} \\in \\mathrm{U} _ {\\text {temp.}} \\right\\} = \\operatorname * {P r} \\left\\{\\mathring {m} _ {M} ^ {0} > 0 \\right\\} \\times R _ {H}\n$$"
+    },
+    {
+      "block_idx": 282,
+      "type": "text",
+      "heading_level": null,
+      "page": 36,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > - 电机同时需要输入功率与温度满足要求",
+      "content": "$\\widetilde{N_M}$ ：转速； $N_{M}^{\\mathrm{th}}$ ：转速阈值； $\\widetilde{T_H}$ ：受散热模块控制的温度； $\\widetilde{\\eta_D}$ ：配电效率； $\\mathbb{U}_{\\mathrm{temp.}}$ ：温度满足要求的取值空间。"
+    },
+    {
+      "block_idx": 283,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 37,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 案例分析：某型光伏发动机",
+      "content": "案例分析：某型光伏发动机"
+    },
+    {
+      "block_idx": 284,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 37,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 基于可靠性科学原理的系统可靠性正向建模",
+      "content": "基于可靠性科学原理的系统可靠性正向建模"
+    },
+    {
+      "block_idx": 285,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 37,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > - 系统可靠性模型",
+      "content": "- 系统可靠性模型"
+    },
+    {
+      "block_idx": 286,
+      "type": "text",
+      "heading_level": null,
+      "page": 37,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > - 系统可靠性模型",
+      "content": "给定各子系统裕量均值与标准差（正态分布假设），考虑电能与热能工作原理，能够计算各子系统与系统的可靠度"
+    },
+    {
+      "block_idx": 287,
+      "type": "figure",
+      "page": 37,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > - 系统可靠性模型",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/dc2dd76d9da3fe3afdae891b7ea9cea346425d8359e382332f0323d5ecd9d9ff.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 288,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 38,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 案例分析：某型光伏发动机",
+      "content": "案例分析：某型光伏发动机"
+    },
+    {
+      "block_idx": 289,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 38,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 系统性能裕量分配模型建立与求解",
+      "content": "系统性能裕量分配模型建立与求解"
+    },
+    {
+      "block_idx": 290,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 38,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > - 分配结果:",
+      "content": "- 分配结果:"
+    },
+    {
+      "block_idx": 291,
+      "type": "table",
+      "page": 38,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > - 分配结果:",
+      "caption": "",
+      "content": "<table><tr><td>子系统</td><td>性能</td><td>裕量均值</td><td>裕量标准差</td><td>可靠度</td></tr><tr><td>光伏电池</td><td>光电转化效率</td><td>4.232%</td><td>2.2565%</td><td>0.9696</td></tr><tr><td>配电器</td><td>配电效率</td><td>4.235%</td><td>2.2255%</td><td>0.9698</td></tr><tr><td>散热模块</td><td>温度</td><td>8.417°C</td><td>4.543°C</td><td>0.8901</td></tr><tr><td>电机</td><td>转速</td><td>166.22 rpm</td><td>91.22 rpm</td><td>0.8597</td></tr><tr><td></td><td></td><td></td><td>系统可靠度</td><td>0.8597</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 292,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 39,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 案例分析：某型光伏发动机",
+      "content": "案例分析：某型光伏发动机"
+    },
+    {
+      "block_idx": 293,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 39,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 设计指导",
+      "content": "设计指导"
+    },
+    {
+      "block_idx": 294,
+      "type": "text",
+      "heading_level": null,
+      "page": 39,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 设计指导",
+      "content": "\\- 性能确定性水平提升："
+    },
+    {
+      "block_idx": 295,
+      "type": "text",
+      "heading_level": null,
+      "page": 39,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 设计指导",
+      "content": "e.g. 电机转速均值由166.22rpm提升至180rpm→系统可靠度由0.8597提升至0.8771"
+    },
+    {
+      "block_idx": 296,
+      "type": "text",
+      "heading_level": null,
+      "page": 39,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 设计指导",
+      "content": "\\- 性能不确定性控制："
+    },
+    {
+      "block_idx": 297,
+      "type": "text",
+      "heading_level": null,
+      "page": 39,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 设计指导",
+      "content": "e.g. 电机转速标准差由91.22rpm控制为70rpm→系统可靠度由0.8597提升至0.8865"
+    },
+    {
+      "block_idx": 298,
+      "type": "text",
+      "heading_level": null,
+      "page": 39,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 设计指导",
+      "content": "\\- 能量供应保障:"
+    },
+    {
+      "block_idx": 299,
+      "type": "text",
+      "heading_level": null,
+      "page": 39,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 设计指导",
+      "content": "e.g. 配电器配电效率均值提升至94.5%→系统可靠度由0.8597提升至0.8681"
+    },
+    {
+      "block_idx": 300,
+      "type": "text",
+      "heading_level": null,
+      "page": 39,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 设计指导",
+      "content": "\\- 散热功能保障:"
+    },
+    {
+      "block_idx": 301,
+      "type": "text",
+      "heading_level": null,
+      "page": 39,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 设计指导",
+      "content": "e.g. 散热模块控制温度的标准差降低至 $4^{\\circ} \\mathrm{C} \\rightarrow$ 系统可靠度由0.8597提升至0.8765"
+    },
+    {
+      "block_idx": 302,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 40,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 案例分析：某型光伏发动机",
+      "content": "案例分析：某型光伏发动机"
+    },
+    {
+      "block_idx": 303,
+      "type": "text",
+      "heading_level": null,
+      "page": 40,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 案例分析：某型光伏发动机",
+      "content": "“分配-设计改进”迭代"
+    },
+    {
+      "block_idx": 304,
+      "type": "figure",
+      "page": 40,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 案例分析：某型光伏发动机",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_002__p00/images/afaef715522732127055c9be7d814be4491dddde57230c44e904667216506cf1.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 305,
+      "type": "table",
+      "page": 40,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 案例分析：某型光伏发动机",
+      "caption": "",
+      "content": "<table><tr><td>子系统</td><td>裕量均值</td><td>裕量标准差</td><td>可靠度</td></tr><tr><td>光伏电池</td><td>4.2415%</td><td>2.2252%</td><td>0.9702</td></tr><tr><td>配电器</td><td>4.242%</td><td>2.22585%</td><td>0.9698</td></tr><tr><td>散热模块</td><td>8.428°C</td><td>4.518°C</td><td>0.8904</td></tr><tr><td>电机</td><td>178.4 rpm</td><td>80.1 rpm</td><td>0.8788</td></tr><tr><td></td><td></td><td>系统可靠度</td><td>0.8788</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 306,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 41,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 成果转化",
+      "content": "成果转化"
+    },
+    {
+      "block_idx": 307,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 41,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 已授权国家发明专利6项：",
+      "content": "已授权国家发明专利6项："
+    },
+    {
+      "block_idx": 308,
+      "type": "text",
+      "heading_level": null,
+      "page": 41,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 已授权国家发明专利6项：",
+      "content": "[1] 一种基于系统能量-信息关联的确信可靠性分配方法. 国家发明专利, 已授权, 专利号: 202410692320.1."
+    },
+    {
+      "block_idx": 309,
+      "type": "text",
+      "heading_level": null,
+      "page": 41,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 已授权国家发明专利6项：",
+      "content": "[2] 能量信息物质关联的系统性能裕量分配建模方法及应用. 国家发明专利, 已授权, 专利号: 202410692786.1."
+    },
+    {
+      "block_idx": 310,
+      "type": "text",
+      "heading_level": null,
+      "page": 41,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 已授权国家发明专利6项：",
+      "content": "[3] 一种电动机的系统性能裕量分配模型构建方法. 国家发明专利, 已授权, 专利号: 202410692415.3."
+    },
+    {
+      "block_idx": 311,
+      "type": "text",
+      "heading_level": null,
+      "page": 41,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 已授权国家发明专利6项：",
+      "content": "[4] 一种电动机可靠性分配的能量网络模型及可靠度计算方法. 国家发明专利, 已授权, 专利号: 202410692553.1."
+    },
+    {
+      "block_idx": 312,
+      "type": "text",
+      "heading_level": null,
+      "page": 41,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 已授权国家发明专利6项：",
+      "content": "[5] 一种电动机可靠性分配的信息网络模型及可靠度计算方法. 国家发明专利, 已授权, 专利号: 202410692663.8."
+    },
+    {
+      "block_idx": 313,
+      "type": "text",
+      "heading_level": null,
+      "page": 41,
+      "breadcrumb": "确信可靠性分配——功能耦合法 > 已授权国家发明专利6项：",
+      "content": "[6] 一种系统可靠性分配的物质网络模型及可靠度计算方法. 国家发明专利, 已授权, 专利号: 202410692893.4."
+    },
+    {
+      "block_idx": 314,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 42,
+      "breadcrumb": "敬请批评指正",
+      "content": "敬请批评指正"
+    },
+    {
+      "block_idx": 315,
+      "type": "text",
+      "heading_level": null,
+      "page": 42,
+      "breadcrumb": "敬请批评指正",
+      "content": "报告人：李晓阳"
+    },
+    {
+      "block_idx": 316,
+      "type": "text",
+      "heading_level": null,
+      "page": 42,
+      "breadcrumb": "敬请批评指正",
+      "content": "leexy@buaa.edu.cn"
+    },
+    {
+      "block_idx": 317,
+      "type": "text",
+      "heading_level": null,
+      "page": 42,
+      "breadcrumb": "敬请批评指正",
+      "content": "北京航空航天大学 可靠性与系统工程学院"
+    }
+  ]
+}

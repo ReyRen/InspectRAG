@@ -1,0 +1,1083 @@
+{
+  "doc_id": "en_mech_010",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_IRPS2022_Infant_Mortality_and_WearOut_Failures_in_Polymer_and_MnO2_Tantalum_Capacitors.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_IRPS2022_Infant_Mortality_and_WearOut_Failures_in_Polymer_and_MnO2_Tantalum_Capacitors.pdf",
+  "total_pages": 8,
+  "num_parts": 1,
+  "size_bytes": 926139,
+  "sha256": "c30ad891bb02050a8fad3fa61d92fc92c30bc5c0b09f45ebc4d5ea0d6ca5e5ba",
+  "num_blocks": 133,
+  "num_vlm_transcribed": 2,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors",
+      "content": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors",
+      "content": "Alexander Teverovsky"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors",
+      "content": "Jacobs Technology Inc."
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors",
+      "content": "Work performed for NASA/GSFC Code 562, Greenbelt, MD 2077, USA"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors",
+      "content": "Abstract—Reliability testing of modern tantalum capacitors shows the presence of both types, infant mortality (IM) and wear-out (WO) failures. To assure reliable operation, the probability of IM failures should be reduced to below the specified level, and the time of WO inception should be greater than the required useful life of the parts at operation conditions. In this work, several types of MnO2 and polymer cathode tantalum capacitors have been tested at highly accelerated conditions to assess voltage acceleration factors, determine adequate burn-in conditions, and assess the useful life. A modified time dependent dielectric breakdown (TDDB) model has been suggested to explain both types of failure, and a physical mechanism of degradation that is based on migration and reactions of oxygen vacancies explains increase of the defect related, IM failures with the level of stress."
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors",
+      "content": "Keywords—tantalum capacitors, failures, reliability, accelerated testing"
+    },
+    {
+      "block_idx": 6,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > I. INTRODUCTION",
+      "content": "I. INTRODUCTION"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > I. INTRODUCTION",
+      "content": "Tantalum capacitors are typically used in power supply lines of electronic systems and their reliability is critical for the success of space or military missions. Failures of first solid tantalum capacitors manufactured with MnO2 cathodes were mostly due to defects in a thin Ta2O5 dielectric resulting in predominantly infant mortality (IM) failures. To remove defective parts, a special screening procedure, called Weibull grading test (WGT), had been developed. The reliability voltage acceleration factor (AFv) used for WGT calculations as described in MIL-PRF-55365 is an exponential function of the test voltage and can be presented as:"
+    },
+    {
+      "block_idx": 8,
+      "type": "equation",
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > I. INTRODUCTION",
+      "content": "$$\nA F _ {V} = e x p [ B _ {W G T} \\times (u - 1) ],\\tag{1}\n$$"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > I. INTRODUCTION",
+      "content": "where $B_{WGT}$ is the voltage acceleration constant that is assumed to be 18.77 for all types of capacitors, and u is the test voltage normalized to the rated voltage, $u = V_{test}/VR$ ."
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > I. INTRODUCTION",
+      "content": "Until recently, it was assumed that MnO2 capacitors do not have wear-out (WO) failures. However, improvements in materials and technology have reduced concentration of defects in the dielectric and for high quality capacitors this presumption had been proven wrong $[1]$ . Also, analysis showed that using the same voltage acceleration constant for different types of capacitors can cause errors in the calculations of the failure rates (FR) up to 3 orders of magnitude $[2]$ ."
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > I. INTRODUCTION",
+      "content": "Introduction of conductive polymers as a replacement of MnO2 cathodes has reduced IM failures to the level that WGT became not applicable. Highly accelerated life tests (HALT) of polymer capacitors showed that failures in a substantial portion of the parts were due to WO processes $[3, 4]$ . These changes are in line with general trends in development of new technology electronic components $[5]$ . Improvements in manufacturing processes and materials have reduced the probability of IM failures, but reduction of the size of active elements might intensify degradation processes resulting in acceleration of WO failures. This might limit the useful life of components as schematically shown in Fig.1. In this figure, the useful life is determined not by the random failures, the presence of which is difficult to prove, but by the specified maximum failure rate, $FR_{sp}$ ."
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > I. INTRODUCTION",
+      "content": "Reliability assurance for contemporary tantalum capacitors requires methods that would allow assessments of the time to WO inception and selection of burn-in (BI) conditions that would decrease the probability of IM failures to below $FR_{sp}$ without significant reduction of the useful life. These methods can be developed based on HALT at stress levels that exceed the specified voltage and temperature conditions. Modeling of the HALT results allows for assessments of the acceleration factors and prediction of reliability at the use conditions. Contrary to low-voltage ceramic capacitors where breakdown voltage is dozens and even hundreds of times greater than the rated voltage [6], breakdown in tantalum capacitors occurs at voltages that exceed VR only 2 to 3 times [7]. This limits stress voltages for HALT in tantalum capacitors typically to below 2.5 times the rated voltage."
+    },
+    {
+      "block_idx": 13,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > I. INTRODUCTION",
+      "caption": "time Fig. 1. Changes in the reliability bathtub curve for new technology components.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_010__p00/images/9edf1e83d14a85ad46049166278abd21e9d8dddcec32967cba9900ffb37fddfb.jpg",
+      "content": "time Fig. 1. Changes in the reliability bathtub curve for new technology components.",
+      "vlm_transcription": "1) Figure type & purpose: This is a reliability bathtub curve illustrating the failure rate of electronic components over time, specifically showing the transition from infant mortality (IM) to wear-out (WO) failures due to new technology.\n\n2) Axes & units: The vertical axis is \"failure rate\" (unitless, typically in FITs or failures per billion hours). The horizontal axis is \"time\" (unitless, representing the operational lifetime of the component).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The curve shows three distinct regions:\n- Infant Mortality (IM) failures: High initial failure rate that decreases over time.\n- Useful life: A period of low, relatively constant failure rate, bounded by the \"FR_spec\" (specified failure rate) line.\n- Wear-Out (WO) failures: Failure rate increases with time due to aging and degradation.\nThe \"new technology\" arrow indicates a shift in the curve, suggesting a reduction in IM failures and a delay in the onset of WO failures. The \"FR_spec\" is a horizontal dashed line indicating the maximum acceptable failure rate.\n\n4) Parameter coupling or stress constraints shown: The curve implies that the failure rate is a function of time and is influenced by the technology used. The \"new technology\" is shown to improve reliability by reducing early failures and extending the useful life. The \"FR_spec\" represents a design or specification constraint on the acceptable failure rate."
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > I. INTRODUCTION",
+      "content": "Two models, an exponential [8] and a power [3, 4] had been suggested for calculations of reliability acceleration factors in polymer tantalum capacitors. Analysis shows that both models well describe variations of the times to failure (TTF) with the stress voltage at accelerated conditions. However, the power model gives much more optimistic predictions for reliability at the use conditions [9], so selection of the model requires additional considerations."
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > I. INTRODUCTION",
+      "content": "To be published in the proceedings of the International Reliability Physics Symposium (IRPS), March 27-31, 2022."
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > I. INTRODUCTION",
+      "content": "1"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > I. INTRODUCTION",
+      "content": "This work was sponsored by the NASA Electronic Parts and Packaging (NEPP) program."
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > I. INTRODUCTION",
+      "content": "This work describes results of HALT with monitoring of leakage currents for different types of polymer and MnO2 tantalum capacitors. A modified TDDB model was suggested to describe both IM and WO failures and assess voltage acceleration constants. A physical mechanism of degradation and failures that explains the increase of the proportion of IM failures with the level of stress and selection of adequate BI conditions are discussed."
+    },
+    {
+      "block_idx": 19,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > II. EXPERIMENT",
+      "content": "II. EXPERIMENT"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > II. EXPERIMENT",
+      "content": "High reliability commercial MnO2 and polymer tantalum capacitors in the range from 22 $\\mu$ F to 330 $\\mu$ F and rated voltages from 10 V to 35 V produced by different manufacturers (see Table 1) were used in this study. Polymer tantalum capacitors were manufactured using poly(3,4-ethylenedioxythiophene) polystyrene sulfonate (PEDOT:PSS) cathodes. The parts were tested at 85 °C and voltages exceeding the rated from 1.7 to 2.4 times for up to 2000 hours. During HALT, each part type was tested at two or three voltage levels using groups of 40 to 50 capacitors. Manganese oxide capacitors were also tested at 85 °C for 1000 hours at 1.1 VR as a part of a regular life testing procedure. All parts were screened and passed BI at 1.3VR, 85 °C for 40 hours."
+    },
+    {
+      "block_idx": 21,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > II. EXPERIMENT",
+      "caption": "TABLE 1. PART TYPES",
+      "content": "<table><tr><td>Manufact.</td><td>Part</td><td>Cathode</td><td>C, μF</td><td>VR, V</td></tr><tr><td rowspan=\"5\">A</td><td>M 22-35</td><td>MnO2</td><td>22</td><td>35</td></tr><tr><td>M 47-25</td><td>MnO2</td><td>47</td><td>25</td></tr><tr><td>M 68-25</td><td>MnO2</td><td>68</td><td>25</td></tr><tr><td>M 100-20</td><td>MnO2</td><td>100</td><td>20</td></tr><tr><td>M 220-10</td><td>MnO2</td><td>220</td><td>10</td></tr><tr><td rowspan=\"4\">B</td><td>P 330-16</td><td>polymer</td><td>330</td><td>16</td></tr><tr><td>P 150-30</td><td>polymer</td><td>150</td><td>30</td></tr><tr><td>P 47-35</td><td>polymer</td><td>47</td><td>35</td></tr><tr><td>P 22-25</td><td>polymer</td><td>22</td><td>25</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > II. EXPERIMENT",
+      "content": "Each capacitor had a 62 mA fast acting fuse connected in series. Blow of the fuse indicated the moment of failure. These fuses were selected because of a relatively large DC resistance (7 ohm) that allowed for monitoring of leakage currents by scanning voltages across the fuses. Leakage currents in capacitors during HALT typically increased gradually, and the rate of degradation in the currents, $\\alpha$ , was determined at the initial, linear portion of the I-t curve."
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > II. EXPERIMENT",
+      "content": "Breakdown voltages of the capacitors ( $V_{BR}$ ) were measured using a constant current stress (CCS) technique that is described in [7]. A capacitor was charged at a current typically in the range from 0.3 to 3 mA and reached breakdown conditions within a few seconds. The voltage across the part was monitored, and $V_{BR}$ was detected at a moment when the voltage dropped sharply."
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > II. EXPERIMENT",
+      "content": "Distributions of $\\alpha$ , $V_{BR}$ , and TTF variables were approximated with Weibull functions:"
+    },
+    {
+      "block_idx": 25,
+      "type": "equation",
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > II. EXPERIMENT",
+      "content": "$$\nP (\\tau) = 1 - e x p \\left[ - \\left(\\frac {\\tau}{\\eta}\\right) ^ {\\beta} \\right],\\tag{2}\n$$"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > II. EXPERIMENT",
+      "content": "where $\\tau$ is the variable, $\\beta$ is the shape and $\\eta$ is the scale factor that was calculated using a Weibull 7++ and ALTA PRO software available from ReliaSoft."
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > II. EXPERIMENT",
+      "content": "Assessments of $\\beta$ for TTF distributions allow to discriminate between WO and IM failures that can be defined as failures at the increasing or decreasing failure rate of the bathtub curve (Fig.1). Variations of the failure rate with time, $\\lambda(t)$ , for the Weibull distribution can be presented as:"
+    },
+    {
+      "block_idx": 28,
+      "type": "equation",
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > II. EXPERIMENT",
+      "content": "$$\n\\lambda (t) = \\frac {\\beta}{\\eta} \\left(\\frac {t}{\\eta}\\right) ^ {\\beta - 1}.\\tag{3}\n$$"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > II. EXPERIMENT",
+      "content": "At $\\beta<1$ , $\\lambda(t)$ is decreasing with time indicating IM failures, whereas at $\\beta>1$ $\\lambda(t)$ is increasing, which is the major characteristic of WO failures. At $\\beta=1$ , the failure rate does not depend on time thus indicating random failures. Obviously, experimental confirmation that $\\beta$ is exactly equal to one is practically impossible. However, in practice we need to be sure that $\\lambda$ is below the specified limit, $FR_{sp}$ , and for this reason the bottom of the bathtub curve is determined by $FR_{sp}$ as shown in Fig.1 rather than by random failures that cannot be revealed by testing."
+    },
+    {
+      "block_idx": 30,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "III. RESULTS OF HALT"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "Examples of variations in the currents during HALT for polymer and MnO2 capacitors are shown in Fig.2. Before failure, the currents increased with time almost exponentially, and this increase was characterized by the rate of degradation $\\alpha$ , determined at the initial, linear portion of the I-t curve as shown on the charts."
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "Distributions of the degradation rates for M 47-25 type capacitors at different voltages are shown in Weibull coordinates in Fig.3. The distributions had similar slopes ( $\\beta = 1.73$ ) that allowed for approximation of the characteristic rate of the distributions, $\\alpha_{c}$ , with a general log-linear model:"
+    },
+    {
+      "block_idx": 33,
+      "type": "equation",
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "$$\n\\alpha_ {c} = \\exp (\\alpha_ {0} + \\alpha_ {1} u),\\tag{4}\n$$"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "where $\\alpha_{0}$ is the scale constant and $\\alpha_{1}$ is the voltage acceleration constant for current degradation. This model allows for predictions of the degradation rates at the use conditions as shown in Fig.3. A similar analysis was carried out for all parts used in this study, and results of $\\alpha_{l}$ calculation are presented in Table 2. On average, $\\alpha_{l}$ is $6.9 \\pm 0.9$ for MnO2 and $10.1 \\pm 1.7$ for polymer capacitors."
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "2"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "To be published in the proceedings of the International Reliability Physics Symposium (IRPS), March 27-31, 2022."
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "Examples of TTF distributions for polymer and MnO2 tantalum capacitors are shown in Fig. 4. In most cases, both part types had bimodal distributions with the shape factors $\\beta$ clearly indicating IM and WO failures. Note that the time of failures that happened before $\\sim0.1$ hour of testing (initial failures) could not be determined accurately, so these failures were not used for calculations. The intersection of lines corresponding to IM and WO failures indicates the proportion of IM failures in the group."
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "All tested polymer capacitors had bimodal distributions similar to Fig.4a, but for one type of MnO2 capacitors, M 22-35, the WO region had not been reached even after 2000 hours of testing at u = 1.9 and 1000 hours at u = 2.1 (see Fig. 4c). For this part type up to 85% of failures were due to infant mortality."
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "Average values of the shape factors calculated at different stress levels for IM failures, $\\beta_{IM}$ , and for WO failures, $\\beta_{WO}$ , are shown in Table 2. For MnO2 capacitors, $\\beta_{IM\\_MnO2} = 0.19 \\pm 0.07$ , which is smaller than for polymer capacitors, $\\beta_{IM\\_polym} = 0.34 \\pm 0.15$ . The shape factors for WO failures were almost two times greater for polymer, $3.5 \\pm 1.4$ , than for MnO2 capacitors, $1.9 \\pm 0.4$ ."
+    },
+    {
+      "block_idx": 40,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "caption": "TABLE 2. CHARACTERISTICS OF TTF DISTRIBUTIONS",
+      "content": "<table><tr><td>PART</td><td> $\\alpha l$ </td><td> $\\beta_{\\text{IM}}$ </td><td> $\\beta_{\\text{WO}}$ </td><td> $B_{wo}$ </td><td> $TTF_{wo}, \\text{hr}$ </td><td> $TTF_{i}, \\text{yr}$  $85C, u=0.8$ </td></tr><tr><td>M 22-35</td><td>7.2</td><td>0.14</td><td>2.5</td><td>9.3</td><td></td><td></td></tr><tr><td>M 47-25</td><td>5.5</td><td>0.13</td><td>1.5</td><td>7.4</td><td> $3.5E+5$ </td><td>1.8</td></tr><tr><td>M 68-25</td><td>6.7</td><td>0.21</td><td>1.8</td><td>12</td><td> $6.2E+6$ </td><td>168</td></tr><tr><td>M 100-20</td><td>7.3</td><td>0.3</td><td>2.3</td><td>10.6</td><td> $4.4E+6$ </td><td>208</td></tr><tr><td>M 220-10</td><td>7.8</td><td>0.19</td><td>2.2</td><td>7.2</td><td> $4.4E+5$ </td><td>9.2</td></tr><tr><td>P 330-16</td><td>12</td><td>0.53</td><td>2.2</td><td>11.5</td><td> $1.7E+8$ </td><td>8381</td></tr><tr><td>P 150-30</td><td>8.7</td><td>0.37</td><td>5.4</td><td>11.4</td><td> $8.5E+5$ </td><td>264</td></tr><tr><td>P 47-35</td><td>9.5</td><td>0.21</td><td>3.8</td><td>11.1</td><td> $1.5E+7$ </td><td>2560</td></tr><tr><td>P 22-25*</td><td></td><td>0.23</td><td>3.6</td><td>9.5</td><td> $1.5E+6$ </td><td>68</td></tr></table>",
+      "footnote": "\\*HALT was carried out at 105 °C",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "The characteristic times of WO failures, $TTF_{WO}$ , are plotted against the stress voltage in Fig.5a. The results were approximated with exponential functions, $TTF_{WO} \\sim \\exp(-Bu)$ and the values of the voltage acceleration constants $B_{WO}$ and $TTF_{WO}$ calculated for the rated voltages are also shown in Table 2. For polymer capacitors, the values of $B_{WO}$ were similar for different part types averaging at $10.8 \\pm 1.1$ . For MnO2 capacitors the spread of data was larger and the average value somewhat smaller, $9.3 \\pm 2.4$ . These values were close to the voltage acceleration constant for current degradation $\\alpha1$ thus indicating that the same mechanism is responsible for both processes. Our previous studies using other types of MnO2 tantalum capacitors showed that the current degradation is reversible, had similar values of $\\alpha1$ (9.8 ±0.5), and can be explained by migration of oxygen vacancies that have activation energy $\\sim1.1$ eV [10]."
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "Characteristic times of WO failures at the rated conditions (see Table 2) were rather large for both types of capacitors: from 40 to 700 years for MnO2 and from 100 to 20,000 years for polymer capacitors. However, $TTF_{WO}$ corresponds to the time when most of the parts (63%) fail whereas the useful time is determined by the time of failure inception, $TTF_{i}$ . Assuming that $TTF_{i}$ corresponds to the probability of failure of 0.1 %, this time for operation at the stress level u can be calculated as:"
+    },
+    {
+      "block_idx": 43,
+      "type": "equation",
+      "page": 3,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "$$\nT T F _ {i} (u) = T T F _ {W O} \\times \\exp [ B (1 - u) ] \\times [ - \\ln (0. 9 9 9) ] ^ {1 / \\beta}\\tag{5}\n$$"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "Calculations for the use conditions at $u = 0.8$ and $85^{\\circ}\\mathrm{C}$ are presented in Table 2. For MnO2 capacitors the useful life is in the range from a few to hundreds of years, whereas for polymer capacitors it is larger, from dozens to thousands of years. Additional voltage and/or temperature derating can further increase these values. For example, voltage derating to 0.5VR will increase $TTF_{i}$ in 9 to 30 times, and at the range of activation energies of WO failures from 0.9 to 1.3 eV [8, 10], reduction of temperature from 85 °C to 65 °C will increase the useful life by a factor of 6 to 12 times."
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "3"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "To be published in the proceedings of the International Reliability Physics Symposium (IRPS), March 27-31, 2022."
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "The proportion of IM failures increases substantially with the stress voltage for all part types as shown in Fig.5b. Similar dependencies can be obtained for polymer tantalum capacitors based on data presented in [4]. Overall, this proportion is greater for MnO2 than for polymer capacitors. Most likely, MnO2 capacitors have a larger proportion of defects compared to polymer capacitors. This difference is likely due to lower temperatures ( $\\geq 180\\ ^{\\circ}C$ ) required to form polymer compared to MnO2 cathodes that are formed by pyrolysis of manganese nitrate at temperatures from 250 to 350 ${}^{\\circ}C$ ."
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > III. RESULTS OF HALT",
+      "content": "Due to small values of $\\beta_{IM}$ , the errors of calculations of the characteristic times for IM failures, $TTF_{IM}$ , are too large for accurate reliability predictions. For example, at the average value of $\\beta = 0.1$ , a 20% variation would result in two orders of magnitude error of $TTF_{IM}$ , whereas a similar variation at $\\beta = 4$ will cause 12% error. For this reason, only rough estimations of the voltage acceleration constant and $TTF_{IM}$ at the use conditions were made. Assessments show that the voltage acceleration constant for IM failures might be 1.5 to 2 times greater than for WO failures. In most cases, $TTF_{IM}$ calculated for the rated conditions (85 °C, u = 1) exceeded 1E10 hours."
+    },
+    {
+      "block_idx": 49,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "IV. TDDB MODEL FOR TANTALUM CAPACITORS"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "Failures of tantalum capacitors can be explained using a thermochemical time dependent dielectric breakdown (TDDB) model developed for oxide films by McPherson and co-workers $[11, 12]$ . According to this model, TTF is an exponential function of electric field, E, in the oxide:"
+    },
+    {
+      "block_idx": 51,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "$$\nT T F = t _ {0} \\times e x p \\left(- \\gamma E + \\frac {\\Delta H}{k T}\\right),\\tag{6}\n$$"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "where $\\Delta H$ is the energy required for displacement of ions from their normal bonding environment, $\\gamma$ is the field acceleration parameter, and $t_{0}$ is a time constant. For Ta2O5 dielectric $\\Delta H$ is in the range from 1.7 eV to 2 eV and $\\gamma = 13.6$ cm/MV [11]. At the maximum electrical strength of Ta2O5 ( $\\sim 290 \\pm 80$ V/ $\\mu$ m [12]), breakdown occurs instantaneously ( $t_{0} \\sim 1$ msec), and the theoretical breakdown field can be determined at a condition $\\gamma E_{BR} = \\Delta H / kT$ . This allows presenting Eq.(6) as a function of applied and breakdown voltages:"
+    },
+    {
+      "block_idx": 53,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "$$\nT T F = t _ {0} \\times e x p [ B \\times (u _ {B R} - u) ],\\tag{7}\n$$"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "where $u_{BR} = (E_{BR} \\times d)/VR$ is the normalized breakdown voltage, d is the thickness of the dielectric, and B is the voltage acceleration constant, $B = \\Delta H / kT u_{BR}$ ."
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "Assuming that the breakdown voltage is not a constant, but varies from sample to sample, and its value can be determined experimentally, we can use Eq.(7) to calculate TTF distributions based on distributions of $u_{BR}$ . During CCS measurements of $V_{BR}$ , the voltage across the capacitor is gradually increasing, so for a few seconds the part is stressed at voltages close to $V_{BR}$ . In this case, we can assume $t_{0} \\sim 0.001$ hour. Considering that the degradation processes leading to breakdown are due to migration of positively charged oxygen vacancies, $V_{O}^{++}$ , rather than to accumulation of the broken ionic bond, the activation energy, $\\Delta H$ , can be reduced to $\\sim 1$ eV."
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "The voltage acceleration factor of operations at the stress $u_{1}$ compared to the stress at $u_{2}$ can be presented as"
+    },
+    {
+      "block_idx": 57,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "$$\nA F _ {V} = \\left. ^ {T T F (u _ {1})} \\right/ _ {T T F (u _ {2})} = \\exp \\left[ B \\times (u _ {2} - u _ {1}) \\right],\\tag{8}\n$$"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "This equation is similar to the empirical equation used for WGT, Eq.(1). The values of B calculated at $85\\ ^{\\circ}C$ are in the range from 9.3 to 21.6, which is in the range of results of this study and previous works for MnO2 tantalum capacitors [2]."
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "Distributions of $V_{BR}$ for two types of MnO2 and two types of polymer capacitors are shown in Fig. 6a. The distributions are bimodal with the characteristic values for the low-voltage group in the range from 2 to 2.3 and for the high-voltage group in the range from 2.4 to 2.8. The low-voltage group are samples with more significant defects in the dielectric that are expected to fail in the IM region, whereas high-voltage samples result mostly in WO failures. Respectively, the proportion of samples in the low-voltage group, is expected to correspond to the proportion of IM failures."
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "According to Eq.(7), the value of B depends on the breakdown voltage that varies for different samples in the group. However, these variations are not large and are typically within 20% for the high-voltage and low-voltage groups. Respectively, with the accuracy of $\\sim20\\%$ , the values of B can be considered constants for WO and IM failures, and these constants are larger for IM than for WO failures."
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "To increase the number of samples for TTF simulations, the experimental distribution of $V_{BR}$ for P 150-30 capacitors that was obtained using 20 samples was approximated by a 100-point bimodal Monte-Carlo simulation with parameters close to the experimental data. Results of this simulation are shown in Fig. 6a. Using the simulated data, the TTF values at stress voltages of 1.8, 2, and 2.2 were calculated per Eq.(7) and plotted together with experimental results in Fig. 6.b."
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "4"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "To be published in the proceedings of the International Reliability Physics Symposium (IRPS), March 27-31, 2022."
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "Despite significant simplifications of the modified TDDB model, experimental data and results of the simulation are in a reasonable agreement. All simulated TTF distributions were bimodal with the slopes of IM failures in the range from 0.3 to 0.36 and slopes of WO failures varying from 1.3 to 1.6. The characteristic times of WO failures decreased exponentially with the stress voltage and the voltage acceleration constant $B_{WO} = 11.4$ is the same as for the experimental data (see Table 2). This simulation also allowed for assessments of the constant B for IM failures. Modeling yielded $B_{IM} = 14.7$ , which is $\\sim30\\%$ greater than for WO failures and is close to assessments based on the experimental data."
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > IV. TDDB MODEL FOR TANTALUM CAPACITORS",
+      "content": "Results show that the presence of IM and WO failures in tantalum capacitors can be explained using the same model that also validates exponential dependence of the acceleration factor on the stress voltage. However, the model predicts the same percentage of IM failures for all stress levels (17.5%). This percentage is close to the proportion of the low-voltage group in $V_{BR}$ distribution ( $\\sim20\\%$ ). However, the HALT data indicate a substantial increase of IM failures with the stress voltage (see Fig.5b). To explain this inconsistency, we need to consider physical mechanisms of failures."
+    },
+    {
+      "block_idx": 66,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > V. DISCUSSION",
+      "content": "V. DISCUSSION"
+    },
+    {
+      "block_idx": 67,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > A Mechanisms of degradation and failures.",
+      "content": "A Mechanisms of degradation and failures."
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > A Mechanisms of degradation and failures.",
+      "content": "Two mechanisms have been suggested to explain failures in tantalum capacitors. One is the field-induced crystallization of the amorphous anodic Ta2O5 dielectric, and another based on migration and accumulation of oxygen vacancies."
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > A Mechanisms of degradation and failures.",
+      "content": "According to the field-induced crystallization model [13], the crystals are growing with time of operation under the amorphous anodic oxide and eventually disrupt the dielectric layer, causing failure. The useful life of capacitors is determined by the rate of the crystal growth that was described using equations similar to the TDDB model with activation energy of $\\sim1.2$ eV [14]. However, evidence of crystal formation can be observed practically on any normal quality capacitor. Also, this model does not explain degradation of leakage currents during HALT and their reversibility during annealing. Most likely, field induced crystallization can cause failures if multiple crystals grow on a relatively small area of the dielectric. Special technological processes of sintering, anodization, and screening allow for a substantial reduction of failures caused by the field-induced crystallization [15]."
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > A Mechanisms of degradation and failures.",
+      "content": "In this work, processes in anodic tantalum oxide dielectrics leading to failures are explained by migration of positively charged oxygen vacancies, $V_{O}^{++}$ , and formation of conductive filaments at the defect sites of the dielectric as was suggested in [7]. Accumulation of $V_{O}^{++}$ charges at the cathode/Ta2O5 interface and formation of conductive filaments, result in increase of leakage currents in capacitors before breakdown. Positive charges reduce the Schottky barrier at the cathode/Ta2O5 interface and formation of the filaments increases electric field in the dielectric. Both processes result in increasing of electron injection and therefore leakage currents in the part. This also explains the similarity of the voltage acceleration constants for TTF and the rate of current degradation during HALT."
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > A Mechanisms of degradation and failures.",
+      "content": "A schematic of the degradation and breakdown processes is shown in Fig.7. When a filament grows large enough, it can be ruptured by the joule heating during a micro-scintillation event. Due to a small size (nanometers) and short duration (nanoseconds) of such event, the discharge of the capacitor is negligible, and the released energy is not sufficient to cause physical damage to the oxide."
+    },
+    {
+      "block_idx": 72,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > A Mechanisms of degradation and failures.",
+      "caption": "Fig. 7. A schematic showing migration of oxygen vacancies, formation and growth of conductive filaments, and compensation of the vacancies by oxygen containing species generated in the cathode (a). Fig. (b) illustrates a scintillation event at the defect area resulting in local overheating and damage to the dielectric (red shaded area).",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_010__p00/images/742e3e1cc35b5c48a6092cc7c684178e791b9baeac197eee217dbb30e41390ea.jpg",
+      "content": "Fig. 7. A schematic showing migration of oxygen vacancies, formation and growth of conductive filaments, and compensation of the vacancies by oxygen containing species generated in the cathode (a). Fig. (b) illustrates a scintillation event at the defect area resulting in local overheating and damage to the dielectric (red shaded area).",
+      "vlm_transcription": "1) Figure type & purpose: Schematic diagram illustrating the mechanisms of degradation and failure in tantalum capacitors, specifically focusing on oxygen vacancy migration, conductive filament formation, and breakdown events.\n\n2) Axes & units: Not applicable (schematic, no axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data or curves).\n\n4) Parameter coupling or stress constraints shown: \n- Oxygen vacancies (V_O^++) migrate from the cathode (positive terminal) toward the anode (negative terminal) through the Ta2O5 dielectric.\n- At defect sites, these vacancies facilitate the formation and growth of conductive filaments (filament growth/compensation).\n- The process is compensated by oxygen-containing species (O2, H2O) generated in the cathode.\n- In the breakdown scenario (b), a scintillation event at a defect leads to local overheating and damage to the dielectric, indicated by a red shaded area.\n- The presence of MnO2 or PEDOT:PSS as the cathode material is shown to influence the failure mechanism."
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > A Mechanisms of degradation and failures.",
+      "content": "5"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > A Mechanisms of degradation and failures.",
+      "content": "To be published in the proceedings of the International Reliability Physics Symposium (IRPS), March 27-31, 2022."
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > A Mechanisms of degradation and failures.",
+      "content": "For a substantial internal discharge that can provide sufficient energy to damage the dielectric, multiple micro-scintillations should occur simultaneously at the same area, which is possible in the presence of a relatively large defect on the surface of the tantalum slug. Failures due to damage to the dielectric from small size defects are unlikely due to a relatively large restriction resistance of the cathode layer. This resistance is inversely proportional to the size of the defect, and as estimations show, might be large enough to reduce the voltage across the dielectric and prevent breakdown $[7]$ . Note, that Fig.7 presents a defect as a thinning of the dielectric. However, any area that enhances migration and accumulation of oxygen vacancies might serve as a seeding point for filament formations."
+    },
+    {
+      "block_idx": 76,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > B Self-healing in tantalum capacitors.",
+      "content": "B Self-healing in tantalum capacitors."
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > B Self-healing in tantalum capacitors.",
+      "content": "Thermal destruction of the conductive filaments is a self-healing process that occurs in both MnO2 and polymer capacitors. A specific characteristic of self-healing in manganese dioxide capacitors is related to the ability of MnO2 to generate oxygen either by thermal decomposition caused by breakdown or by solid-state anodic oxidation of tantalum $[16]$ . In the first case, the oxygen can be used to compensate vacancies in the filaments, and in the second, to mend the defect or increase the thickness of the oxide. Both processes occur at the expense of the local oxygen content in MnO2 that result in a depletion of oxygen and converting MnO2 into high-resistive oxides that isolate the defective area of the dielectric. Finally, a micro-explosion during breakdown creates a void in the cathode layers thus further isolating the damaged site in both types of capacitors."
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > B Self-healing in tantalum capacitors.",
+      "content": "Moisture has an important role in the anodic oxidation process and increases its efficiency in MnO2 cathode layers $[16]$ . Although conductive polymers cannot generate oxygen, the solid-state anodic oxidation can also happen in capacitors with polymer cathodes $[17]$ . The source of oxygen in these parts is moisture absorbed in conductive polymers that are highly hygroscopic. Even at room conditions, PEDOT:PSS compositions that are currently used in most polymer tantalum capacitors can absorb up to 25% of moisture $[18]$ . Out-diffusion at high temperatures during HALT will reduce moisture content with time, but substantial amount of water molecules can be retained in the polymer."
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > B Self-healing in tantalum capacitors.",
+      "content": "Reactions of water molecules with oxygen vacancies can form neutral oxygen anions in normal lattice sites and interstitial protons, or partially fill the vacancies forming movable protonic species $[19]$ . According to this mechanism, moisture absorbed in polymer cathodes can provide oxygen containing species to compensate oxygen vacancies in the filaments and thus increase breakdown voltages in polymer tantalum capacitors. Measurements of breakdown voltages in several types of polymer tantalum capacitors confirm this effect. After a one-week exposure to 85% RH at 85 °C, the values of $V_{BR}$ measured using CCS technique increased by 20 to 40% compared to dry capacitors."
+    },
+    {
+      "block_idx": 80,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > C Proportion of IM failures.",
+      "content": "C Proportion of IM failures."
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > C Proportion of IM failures.",
+      "content": "The rate of $V_{o}^{++}$ migration or filament growth increases exponentially with electric field. However, the rate of compensation of oxygen vacancies by oxygen containing species from MnO2 or polymer cathode layers depends mostly on temperature and for this reason, the rate of the compensation processes during HALT remains the same at different voltages."
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > C Proportion of IM failures.",
+      "content": "The probability that degradation processes at a defect site of the Ta2O5 dielectric will cause failure depends on the balance between the rate of the $V_{0}^{++}$ migration and filaments' growth and the rate of the compensation processes. Slow degradation at low stress voltages can provide sufficient time for the compensation processes to destroy filaments or neutralize accumulated positive charges at the cathode area thus preventing breakdown. However, a failure at the same defect site might happen at higher voltages when the rate of degradation is high. According to this model, the proportion of defect related IM failures will increase with the stress voltage during HALT, which agrees with the test results. Also, IM failures revealed during HALT might never happen at operating conditions if a proper voltage derating is used."
+    },
+    {
+      "block_idx": 83,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > D Effect of HALT on breakdown voltages.",
+      "content": "D Effect of HALT on breakdown voltages."
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > D Effect of HALT on breakdown voltages.",
+      "content": "During breakdown, the energy stored in a tantalum capacitor is released at a relatively small, flawed area of the dielectric resulting in a substantial local overheating, physical damage, and short circuit of the part. The damage occurs along with the self-healing processes that isolate the breakdown area and might reduce leakage currents through the capacitor. The internal discharge of a capacitor during breakdown occurs within $\\sim0.1$ msec for MnO2 and $\\sim1$ msec for polymer capacitors, whereas self-healing takes more than several milliseconds [7]. This type of breakdown appears as a scintillation that often can be observed and detected as a current spike that might be sufficient to blow a fuse connected in series to the part thus indicating a failure. Due to self-healing, some capacitors that appeared as failures during the testing might have acceptable characteristics after the test. Note that power supplies used for stress testing might have a relatively slow transient response to activate the fuse. In this case, only permanently damaged capacitors would blow the fuse and be recognized as failures. However, even with slow acting power supplies, the necessary current can be provided by a fast discharging of tantalum capacitors connected and tested in parallel with the failed part. In this case, a blown fuse indicates just a powerful enough scintillation event."
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > D Effect of HALT on breakdown voltages.",
+      "content": "Testing of the parts after HALT in this study showed that a substantial portion of capacitors had acceptable characteristics and breakdown voltages for 40% to 90% of the parts exceeded the rated voltage. As an example, distributions of breakdown voltages for virgin MnO2 22 $\\mu$ F, 35V capacitors, after life testing, and after HALT are shown in Fig.8. Life testing at u = 1.1 and 85 °C for 1000 hours did not change the distribution of $V_{BR}$ substantially. However, HALT at stress levels from u = 1.8 to 2 resulted in a substantial increase of the low-voltage group and raised up $V_{BR}$ in the high-voltage group. Note, that the high-voltage group was comprised mostly of the parts that passed HALT without failures. The increase of the low-voltage group was expected and was obviously related to degradation of the dielectric. However, a substantial increase of breakdown voltages from \\~90 V to more than 100 V was difficult to predict. Apparently, this increase is a manifestation of the solid-state oxidation of the dielectric at the defect sites in MnO2 tantalum capacitors."
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > D Effect of HALT on breakdown voltages.",
+      "content": "6"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > D Effect of HALT on breakdown voltages.",
+      "content": "To be published in the proceedings of the International Reliability Physics Symposium (IRPS), March 27-31, 2022."
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > D Effect of HALT on breakdown voltages.",
+      "content": "Other types of MnO2 capacitors in this study had similar variations of VBR distributions. However, in polymer capacitors no significant increase of breakdown voltages after HALT was detected. This is consistent with a more efficient solid-state anodization and better self-healing capability of capacitors with MnO2 cathodes $[7]$ ."
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > D Effect of HALT on breakdown voltages.",
+      "content": "Increasing $V_{BR}$ in the process of HALT explains lower values of the WO shape factors for MnO2 than for polymer capacitors (see Table 2). The compensatory processes shift $V_{BR}$ to higher levels during HALT thus increasing time to failure and decreasing the slope of TTF distributions in the WO region."
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > D Effect of HALT on breakdown voltages.",
+      "content": "In some cases, a relatively small portion of polymer capacitors deviates from the TTF distributions and fails after substantially larger periods of time than majority of WO failures. These failures that were branded as anti-wear-out failures in $[4]$ appear to indicate a slowing or stopping of the degradation process. This slowing was explained by de-doping of the polymer and formation of an insulative layer at the interface with the dielectric that reduces local electric field. However, a tendency to form anti-WO failures can be also observed in MnO2 capacitors, so the solid-state oxidation of the dielectric provides a better explanation of this phenomena."
+    },
+    {
+      "block_idx": 91,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > E Selection of burn-in conditions.",
+      "content": "E Selection of burn-in conditions."
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > E Selection of burn-in conditions.",
+      "content": "Selection of adequate BI conditions that would reduce the probability of failures during applications to below the required limit is one of the most difficult problems for all types of electronic components. An ideal solution would be to monitor the failure rate in the process of BI and stop the test when the necessary FR is reached. This approach is realized for hi-rel MnO2 capacitors as a WGT procedure that is described in MIL-PRF-55365. During WGT, the parts are stressed at 85 °C for 40 hours or more at voltages typically in the range from $u_{BI}=1.2$ to 1.5. Despite drawbacks associated with the implementation of this test [2], it allows for a substantial reduction of failures in tantalum capacitors. Unfortunately, the test is effective only when most of the parts are failing due to IM, the proportion of failures is large, and the risk of WO failures is small."
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > E Selection of burn-in conditions.",
+      "content": "For new technology tantalum capacitors, and in particular polymer capacitors, the proportion of parts failing WGT is relatively small to allow for FR estimations. For applications where a very low IM failure rate is required, the WGT has to be replaced with a regular BI screening. The efficiency of BI can be assessed as a conditional probability of a failure during operation for the parts that passed BI. This probability can be calculated as [20]:"
+    },
+    {
+      "block_idx": 94,
+      "type": "equation",
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > E Selection of burn-in conditions.",
+      "content": "$$\nP _ {B I} = \\frac {P (t + A F \\times t _ {B I}) - P (A F \\times t _ {B I})}{1 - P (t + A F \\times t _ {B I})},\\tag{9}\n$$"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > E Selection of burn-in conditions.",
+      "content": "where $t_{BI}$ is the duration of BI, typically between 40 and 160 hours at 85 °C, t is the operational life, AF is the acceleration factor of BI compared to operating conditions that can be calculated using Eq.(8), and $P(t)$ is the Weibull probability function, Eq.(2)."
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > E Selection of burn-in conditions.",
+      "content": "Assuming that the required operational life is 10 years at 85 °C and voltage acceleration constant for IM failures $B_{IM} = 15$ , we can calculate $P_{BI}$ for different stress and use voltages. Although accurate predictions for $TTF_{IM}$ at the rated conditions are difficult to make, for rough estimations and assessments of the BI efficiency we can assume $TTF_{IM} = 1E10$ hours. Results of calculations at 85 °C and different shape factors, $\\beta_{IM}$ , are shown in Fig.9. The efficiency of BI reduces substantially at $\\beta_{IM} > \\sim0.5$ , and as expected BI is not efficient at $\\beta_{IM} = 1$ ."
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > E Selection of burn-in conditions.",
+      "content": "Without voltage derating, the probability of IM failures during the mission for the values of $\\beta_{IM}$ in the range of interest, from 0.1 to 0.5, is relatively large and exceeds 0.1% for BI stress voltages up to $u_{BI} = 1.7$ . Increasing duration of BI at $u_{BI} = 1.3$ from 40 to 160 hours decreased $P_{BI}$ by 15 to 50% only, whereas increasing $u_{BI}$ from 1.3 to 1.7 at $t_{BI} = 40$ hours might reduce $P_{BI}$ in 2 to 4 times. The most significant reliability improvement can be achieved by voltage derating at operations. Derating from $u_{use} = 1$ to 0.75 and 0.5 decreases the probability of failure by one to three orders of magnitude. Reduction of temperature during operation can further increase reliability of capacitors during the mission."
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > E Selection of burn-in conditions.",
+      "content": "Considering a substantial improvement in the efficiency of BI at higher stress voltages, there might be a temptation to rise the stress level during BI. However, this might increase the proportion of failures to the level that is not acceptable practically. Another reason for limiting $u_{BI}$ is to avoid significant reduction of the useful life of capacitors. This limit can be assessed by analysis of WO failures during HALT."
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > E Selection of burn-in conditions.",
+      "content": "As an example, results of HALT for WO failures in P 150-30 capacitors are shown in Fig.10. Modeling using a general log-linear Weibull distribution allows for predictions of WO failures at BI and use conditions. The time of failure inception at 85 °C and rated conditions, $u_{use} = 1$ , is more than 18 years. Reliability predictions at $u_{BI} = 1.3$ indicate useful life of more than 6000 hours. Apparently, BI at 85°C and 1.3VR for 40 hours will not reduce useful life of the parts thus confirming that this condition is acceptable for BI screening."
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > E Selection of burn-in conditions.",
+      "content": "7"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > E Selection of burn-in conditions.",
+      "content": "To be published in the proceedings of the International Reliability Physics Symposium (IRPS), March 27-31, 2022."
+    },
+    {
+      "block_idx": 102,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VI. CONCLUSION",
+      "content": "VI. CONCLUSION"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VI. CONCLUSION",
+      "content": "Distributions of time to failure in MnO2 and polymer tantalum capacitors during HALT are bimodal and indicate the presence of both IM and WO failures. The proportion of IM failures increases substantially with the level of stress."
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VI. CONCLUSION",
+      "content": "Variations of the characteristic times of failures with stress voltage have been approximated with the exponential model. The approximation yielded voltage acceleration constants for WO failures of $10.8 \\pm 1.1$ for polymer and $9.3 \\pm 2.4$ for MnO2 capacitors. Times of the inception of WO failures at the use conditions ( $85^{\\circ}C$ and 0.8VR) were from a few to hundreds of years for MnO2 and from dozens to thousands of years for polymer capacitors."
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VI. CONCLUSION",
+      "content": "The mechanism of degradation and failures in tantalum capacitors has been attributed to migration of oxygen vacancies and formation of conductive filaments in the dielectric. For this mechanism, the time dependent dielectric breakdown (TDDB) model was modified to allow calculations of TTF based on distributions of breakdown voltages. The model agrees with the experimental data, explains the presence of IM and WO failures in the parts, and predicts higher values of the voltage acceleration constant for IM compared to WO failures."
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VI. CONCLUSION",
+      "content": "A decrease in the proportion of IM failures at low levels of stress has been explained by the compensatory mechanisms that retard accumulation of positive charges at the cathode interface and formation of conductive filaments. One of the compensation processes is the solid-state oxidation of tantalum that is associated with the releasing of oxygen from MnO2 but can occur also in polymer cathode capacitors due to the presence of moisture. The solid-state oxidation explains the increase of breakdown voltages in MnO2 capacitors that passed HALT."
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VI. CONCLUSION",
+      "content": "The TDDB model and results of HALT were used for selection of adequate burn-in screening conditions to reduce IM failures during applications and avoid consumption of the useful life of tantalum capacitors."
+    },
+    {
+      "block_idx": 108,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VII. ACKNOWLEDGMENT",
+      "content": "VII. ACKNOWLEDGMENT"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VII. ACKNOWLEDGMENT",
+      "content": "The author is thankful to Susana Douglas, NASA Deputy EEE Parts Manager for a review and discussions and to Peter Majewicz, NEPP program manager, for support of this study. This work could not have been done without help of GSFC projects parts engineers, PA Lab specialists, and manufacturers of capacitors who provided samples for this study."
+    },
+    {
+      "block_idx": 110,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "VIII. REFERENCES"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[1] J. L. Paulsen, \"Reliability Characterization of Tantalum Capacitors with MnO2 Counter-Electrode,\" in CARTS Europe: 24th Annual Capacitor and Resistor Technology Symposium, Bad Homburg, Germany, 2006, 25-28 September 2006."
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[2] A. Teverovsky, \"Analysis of Weibull Grading Test for Solid Tantalum Capacitors,\" in CARTS Europe, Munich, Germany, 2010, November 10-11, pp. 103-120."
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[3] J. L. Paulsen, E. K. Reed, and J. N. Kelly, \"Reliability of Tantalum Polymer Capacitors,\" in CARTS 2004: 24th Annual Capacitor and Resistor Technology Symposium, 2004, 29 March – 1 April, 2004, pp. 114-121."
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[4] E. Reed and G. Haddox, \"Reliability of High-Voltage Tantalum Polymer Capacitors,\" in CARTS International, Jacksonville, FL, 2011, March 28-31, p. 3.3."
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[5] A. Gaonkar, R. B. Patil, S. Kyeong, D. Das, and M. G. Pecht, \"An Assessment of Validity of the Bathtub Model Hazard Rate Trends in Electronics,\" IEEE Access, vol. 9, pp. 10282-10290, 2021"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[6] A. Teverovsky, \"Breakdown voltages in ceramic capacitors with cracks,\" IEEE Transactions on Dielectrics and Electrical Insulation, vol. 19, pp. 1448-1455, 2012"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[7] A. Teverovsky, \"Breakdown and Self-healing in Tantalum Capacitors,\" IEEE Transactions on Dielectrics and Electrical Insulation, vol. 28, pp. 663-671, 2021"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[8] A. Eidelman, S. Zlatopolsky, and A. Teverovsky, \"Acceleration Factors for Reliability Assessment of Polymer Tantalum Capacitors,\" in 3rd PCNS Passive Components Networking Symposium, Milan, Italy, 2021, September 7-10, pp. 119-129."
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[9] J. W. McPherson, Reliability Physics and Engineering: Time-To-Failure Modeling. New York, NY: Springer, 2010."
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[10] A. Teverovsky, \"Degradation of leakage currents and reliability prediction for tantalum capacitors,\" in 2016 Annual Reliability and Maintainability Symposium (RAMS), Tucson, AZ, 2016, 25-28 Jan., pp. 1-7."
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[11] L. W. McPherson, J. Kim, A. Shanware, H. Mogul, and J. Rodriguez, \"Proposed universal relationship between dielectric breakdown and dielectric constant,\" in Digest. International Electron Devices Meeting, IEDM '02, 2002, 8-11 Dec., pp. 633 - 636."
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[12] J. W. McPherson, J. Kim, A. Shanware, H. Mogul, and J. Rodriguez, \"Trends in the Ultimate Breakdown Strength of High Dielectric-Constant Materials,\" IEEE transactions on electron devices, vol. 50, pp. 1771-1778, August 2003"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[13] Y. Freeman, Tantalum and Niobium-Based Capacitors: Science, Technology, and Applications: Springer, 2017."
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[14] B. Goudswaard and F. J. J. Dreisens, \"Failure mechanism of solid tantalum capacitors,\" Electrocomponent Science and Technology, vol. 3, pp. 171-179, 1976"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[15] Y. Freeman and P. Lessner, \"High Reliability Principles and Verifications in Solid Tantalum Capacitors. Capacitor Manufacturing Processes,\" in CARTS International, Santa Clara, CA, 2014, March 31- April 3."
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[16] D. Smith, \"Solid-State Anodic Oxidation of Tantalum,\" Journal of the Electrochemical Society, vol. 113, pp. 19-25, 1966"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[17] S. Yoshimura and M. Murakami, \"Solid-state anodic oxidation of aluminum with organic-conductor counterelectrode,\" Bulletin of the Chemical Society of Japan, vol. 50, pp. 3153-3157, 1977"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[18] J. Zhou, D. H. Anjum, L. Chen, X. Z. Xu, I. A. Ventura, L. Jiang, et al., \"The temperature-dependent microstructure of PEDOT/PSS films: insights from morphological, mechanical and electrical analyses,\" Journal of Materials Chemistry C, vol. 2, pp. 9903-9910, 2014"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[19] T. Norby, M. Wideroe, R. Glockner, and Y. Larring, \"Hydrogen in oxides,\" Dalton Transactions, pp. 3012-3018, 2004"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "[20] P. A. Tobias and D. C. Trindade, Applied reliability, 2nd ed. New York: Van Nostrand Reinhold, 1995."
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "8"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Infant Mortality and Wear-Out Failures in Polymer and MnO2 Tantalum Capacitors > VIII. REFERENCES",
+      "content": "To be published in the proceedings of the International Reliability Physics Symposium (IRPS), March 27-31, 2022."
+    }
+  ]
+}

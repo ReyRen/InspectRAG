@@ -1,0 +1,75 @@
+# Unified Experiment Configuration for InspectRAG (Bi-Bridge RAG vs. 2025 SOTA Baselines)
+# Note: Populate environment variables or create `configs/experiment_config.local.yaml` for private credentials.
+project:
+  name: "InspectRAG"
+  seed: 42
+  local_root: "."
+  remote_root: "/path/to/InspectRAG"
+
+corpus:
+  zh_dir: "datasets/original"
+  en_dir: "datasets/english_open"
+  parsed_dir: "datasets/parsed_corpus"
+  max_pages_per_mineru_split: 80
+  max_mb_per_mineru_split: 120
+
+endpoints:
+  mineru:
+    base_url: "https://mineru.net/api/v4"
+    api_key: "${MINERU_API_KEY}"
+    model_version: "vlm"
+
+  vlm:
+    base_url: "${VLM_BASE_URL}"
+    api_key: "${VLM_API_KEY}"
+    model: "Qwen3-VL-30B-A3B-Instruct"
+    max_concurrency: 20
+
+  backbone_llm:
+    base_urls:
+      - "${BACKBONE_BASE_URL_1}"
+      - "${BACKBONE_BASE_URL_2}"
+    api_key: "${BACKBONE_API_KEY}"
+    model: "Qwen3.8-27B"
+    temperature: 0.0
+    max_tokens: 4096
+    max_context_len: 65536
+    max_concurrency: 44
+
+  embedding:
+    base_url: "${EMBEDDING_BASE_URL}"
+    api_key: "EMPTY"
+    model: "bge-m3:latest"
+    dimension: 1024
+    max_tokens: 8192
+    batch_size: 32
+
+  reranker:
+    base_url: "${RERANKER_BASE_URL}"
+    api_key: "EMPTY"
+    model: "bge-reranker-v2-m3"
+    max_tokens: 8192
+
+  judge_llm:
+    base_url: "${JUDGE_BASE_URL}"
+    api_key: "${JUDGE_API_KEY}"
+    model: "deepseek-v4.1-flash-1214"
+    temperature: 0.0
+    max_tokens: 2048
+    max_concurrency: 12
+
+retrieval:
+  chunk_size_tokens: 512
+  chunk_overlap_tokens: 64
+  top_k_per_hop: 10
+  final_context_token_budget: 12000
+  max_hops: 3
+  closure_gain_epsilon: 0.05
+
+benchmark:
+  zh_samples: 300
+  en_samples: 150
+  tier_ratios:
+    tier1_compliance: 0.25
+    tier2_attribution: 0.35
+    tier3_coupled_closure: 0.40

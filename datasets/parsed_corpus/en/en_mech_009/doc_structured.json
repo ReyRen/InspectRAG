@@ -1,0 +1,1168 @@
+{
+  "doc_id": "en_mech_009",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_GSFC_EEE_Parts_DPA_and_Failure_Analysis_Historical_Statistics.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_GSFC_EEE_Parts_DPA_and_Failure_Analysis_Historical_Statistics.pdf",
+  "total_pages": 17,
+  "num_parts": 1,
+  "size_bytes": 3982670,
+  "sha256": "d60c8b712abe02e646e1a8e8474d67d73eb6e267983c5086f8b227dca49e985d",
+  "num_blocks": 135,
+  "num_vlm_transcribed": 19,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA_GSFC_EEE_Parts_DPA_and_Failure_Analysis_Historical_Statistics.pdf",
+      "content": "10 μm EHT = 15.00 kV Signal A = SE2 Stage at Y = 60.368 mm WD = 15.7 mm Mag = 5.13 KX Stage at T = 60.2° Stage at X = 65.063 mm Date : 2 Jun 2018"
+    },
+    {
+      "block_idx": 1,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary",
+      "content": "NASA GSFC EEE Parts: DPA and FA Summary"
+    },
+    {
+      "block_idx": 2,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_009__p00/images/95195694d8835371b63a0395aab3921091c6a379385d1eec9124071fed4e8f56.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Destructive Physical Analysis (DPA) micrograph from a failure analysis, showing a cross-section of a semiconductor device to examine internal structure and potential defects.\n\n2) Axes & units: Not applicable (image is a 2D micrograph, not a plot). Scale bar: 10 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- EHT = 15.00 kV (Accelerating voltage)\n- WD = 15.7 mm (Working distance)\n- Mag = 5.13 KX (Magnification)\n- Signal A = SE2 (Secondary Electron signal)\n- Stage at X = 65.063 mm, Y = 60.368 mm (Stage position)\n- Date: 2 Jun 2018\n- No numerical limits, slopes, or formulas are present.\n\n4) Parameter coupling or stress constraints shown: No explicit parameter coupling or stress constraints are shown. The image is a static micrograph used for visual inspection of physical structure and defects."
+    },
+    {
+      "block_idx": 3,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_009__p00/images/3434cb832f014bc6897bd6bc63872a9f8867e6a002531bc016f81089e5e48c26.jpg",
+      "content": "",
+      "vlm_transcription": "Failure Analysis\n\n1) Figure type & purpose: This is a failure analysis micrograph showing a damaged electronic component, likely a semiconductor die or integrated circuit, after failure. The purpose is to visually document the physical evidence of a failure mechanism.\n\n2) Axes & units: Not applicable. This is a 2D micrograph without plotted axes or units.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. This is a qualitative image, not a quantitative plot.\n\n4) Parameter coupling or stress constraints shown: The image shows two distinct areas of damage on the die surface, each appearing as a dark, irregularly shaped region within a square pattern. These are likely sites of die-level failure, such as die-attach degradation, wire bond failure, or localized thermal damage. The presence of a metallic-looking blob on the left suggests a potential short circuit or melted material. The overall dark, charred appearance indicates thermal overstress or electrical overstress (EOS) as the failure mechanism. The gold-colored ring around the die suggests a leadframe or package structure. The damage is localized, indicating a specific point of failure rather than a widespread issue."
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary",
+      "content": "Lyudmyla (Panashchenko) Ochs"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary",
+      "content": "Failure Analysis Engineer"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary",
+      "content": "NASA GSFC Code 562 EEE Parts, Photonics and Assembly Branch"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary",
+      "content": "June 16, 2021"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary",
+      "content": "1"
+    },
+    {
+      "block_idx": 10,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Acronyms",
+      "content": "Acronyms"
+    },
+    {
+      "block_idx": 11,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Acronyms",
+      "caption": "",
+      "content": "<table><tr><td>CSAM</td><td>C-Mode Scanning Acoustic Microscopy</td></tr><tr><td>DPA</td><td>Destructive Physical Analysis</td></tr><tr><td>EOS</td><td>Electrical Over Stress</td></tr><tr><td>EEE Parts</td><td>Electrical, Electronic and Electromechanical Parts</td></tr><tr><td>ESD</td><td>Electro Static Discharge</td></tr><tr><td>FA</td><td>Failure Analysis</td></tr><tr><td>GSFC</td><td>Goddard Space Flight Center</td></tr><tr><td>IGA</td><td>Internal Gas Analysis</td></tr><tr><td>NASA</td><td>National Aeronautics and Space Administration</td></tr><tr><td>PIND</td><td>Particle Impact Noise Detection</td></tr><tr><td>PEM</td><td>Plastic Encapsulated Microcircuit</td></tr><tr><td>PMA</td><td>Prohibited Materials Analysis</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Acronyms",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Acronyms",
+      "content": "2"
+    },
+    {
+      "block_idx": 14,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "content": "Selection of Parts for DPA"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "content": "• NASA GSFC projects follow EEE-INST-002 for selection and testing of EEE parts"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "content": "\\- EEE-INST-002 defines when DPA should be performed based on combination of factors that includes commodity type, quality level of part type selected and project level (risk tolerance)"
+    },
+    {
+      "block_idx": 17,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "caption": "Table 2 SCREENING REQUIREMENTS FOR HYBRID MICROCIRCUITS (Page 2 of 2)",
+      "content": "<table><tr><td rowspan=\"2\">Screen</td><td rowspan=\"2\">Test Methods and Conditions</td><td colspan=\"3\">Level 1</td><td colspan=\"3\">Level 2</td><td colspan=\"2\">Level 3</td></tr><tr><td>K</td><td>H</td><td>Non-QML 5/</td><td>K</td><td>H</td><td>Non-QML 6/</td><td>H</td><td>Non-QML 6/</td></tr><tr><td>12. Radiographic 7/</td><td>MIL-STD-883, Method 2012</td><td></td><td>X</td><td>X</td><td></td><td>X</td><td>X</td><td>X</td><td>X</td></tr><tr><td>13. External Visual 1/</td><td>MIL-STD-883, Method 2009</td><td></td><td></td><td>X</td><td></td><td></td><td>X</td><td>X</td><td>X</td></tr><tr><td>14. Destructive Physical Analysis (DPA)</td><td>MIL-STD-883, Method 5009</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 18,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "caption": "Table 3A CERAMIC CAPACITOR QUALIFICATION REQUIREMENTS 1/ (Page 2 of 3)",
+      "content": "<table><tr><td rowspan=\"3\">Inspection/Test</td><td rowspan=\"3\">Test Methods, Conditions, and Requirements</td><td colspan=\"3\">Quantity (Accept Number)</td></tr><tr><td colspan=\"3\">Level</td></tr><tr><td>1</td><td>2</td><td>3</td></tr><tr><td>Group 4Humidity Steady State, Low Voltage 6/</td><td>MIL-STD-202, Method 103, Condition A and MIL-PRF-123, Group B</td><td>12(0)X</td><td>5(0)X</td><td>N/A</td></tr><tr><td rowspan=\"3\">Group 5SolderabilityDestructive Physical Analysis</td><td rowspan=\"3\">MIL-STD-202, Method 208EIA-469</td><td>5(0)X</td><td>3(0)X 5/</td><td>N/A</td></tr><tr><td>X</td><td></td><td></td></tr><tr><td>X</td><td></td><td></td></tr></table>",
+      "footnote": "NEPP ETW 2021",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "content": "3"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "content": "\\- DPA commonly performed per MIL-STD-1580:"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "content": "Destructive Physical Analysis for Electronic, Electromagnetic, and Electromechanical Parts"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "content": "• NASA GSFC uses an internal S-311-M-70 document based on MIL-STD-1580 with several amendments:"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "content": "\\- Sample size"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "content": "• Prohibited Materials Analysis (PMA)"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "content": "\\- Capacitors"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "content": "\\- Ferrite beads"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Selection of Parts for DPA",
+      "content": "https://landandmaritimeapps.dla.mil/programs/milspec/ListDocs.aspx?BasicDoc=MIL-STD-1580\nMETRIC"
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > DEPARTMENT OF DEFENSE TEST METHOD STANDARD",
+      "content": "DEPARTMENT OF DEFENSE TEST METHOD STANDARD"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > DEPARTMENT OF DEFENSE TEST METHOD STANDARD",
+      "content": "DESTRUCTIVE PHYSICAL ANALYSIS FOR ELECTRONIC, ELECTROMAGNETIC, AND ELECTROMECHANICAL PARTS"
+    },
+    {
+      "block_idx": 30,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > DEPARTMENT OF DEFENSE TEST METHOD STANDARD",
+      "caption": "https://nepp.nasa.gov/index.cfm/21612",
+      "content": "<table><tr><td>ORIGINATOR:Bruce Meinhold, MEI Technologies Inc.</td><td>DATE</td><td>FSC: 59GP</td></tr><tr><td>REVIEWED:Alix Duvalsaint, QSS Group Inc.</td><td></td><td rowspan=\"3\">Specification for the Performance of Destructive Physical Analyses (DPA)</td></tr><tr><td>CODE 562 APPROVAL:Marcellus Proctor, NASA GSFC</td><td></td></tr><tr><td>ADDITIONAL APPROVAL:Dr. Henning Leidecker, NASA GSFC</td><td></td></tr><tr><td>ADDITIONAL APPROVAL:</td><td></td><td>S-311-M-70</td></tr><tr><td colspan=\"3\">NATIONAL AERONAUTICS AND SPACE ADMINISTRATION GODDARD SPACE FLIGHT CENTER GREENBELT, MARYLAND 20771CAGE CODE: 25306</td></tr><tr><td colspan=\"3\"></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 31,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > DEPARTMENT OF DEFENSE TEST METHOD STANDARD",
+      "caption": "",
+      "content": "<table><tr><td>S-311-M-70</td><td>Page 1 of 18</td><td>REV D</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > DEPARTMENT OF DEFENSE TEST METHOD STANDARD",
+      "content": "About S-311-M-70"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > DEPARTMENT OF DEFENSE TEST METHOD STANDARD",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > DEPARTMENT OF DEFENSE TEST METHOD STANDARD",
+      "content": "4"
+    },
+    {
+      "block_idx": 35,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "Tests Most Commonly Performed During DPA"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "External Visual\nExternal Prohibited Materials Analysis (PMA)\nX-Ray\nPIND\nHermeticity\nInternal Gas Analysis (IGA)\nInternal Visual\nWire Pull\nDie Shear"
+    },
+    {
+      "block_idx": 37,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "caption": "Wire necking above the gold ball bond – reduced wire pull strength",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_009__p00/images/0768505a58c2cca7c9626bad835f333c0f74b539aadded002a7e57698566ea02.jpg",
+      "content": "Wire necking above the gold ball bond – reduced wire pull strength",
+      "vlm_transcription": "1) Figure type & purpose: Scanning electron microscope (SEM) micrograph showing a failure mode in a wire bond, specifically wire necking above the gold ball bond, which leads to reduced wire pull strength.\n\n2) Axes & units: Not applicable (image is a 2D micrograph, not a plot). Scale bar is present: 20 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Scale bar: 20 µm.\n- View field: 100 µm.\n- Working distance (WD): 24.59 mm.\n- SEM HV: 10.0 kV.\n- Detector: SE (Secondary Electron).\n- Instrument: MIRA3 TESCAN.\n\n4) Parameter coupling or stress constraints shown: \n- The image illustrates a mechanical failure (necking) in a wire bond, indicating stress concentration at the interface between the wire and the ball bond.\n- This failure mode suggests that the wire is subjected to mechanical stress (e.g., during handling or thermal cycling), leading to a reduction in cross-sectional area and ultimately reduced pull strength.\n- The failure is localized at the base of the ball bond, indicating a potential issue with bond quality, material fatigue, or excessive stress."
+    },
+    {
+      "block_idx": 38,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "caption": "",
+      "footnote": "Gross Leak failure of diode – red dye penetrated through a crack to the die NEPP ETW 2021",
+      "img_rel_path": "parts/en_mech_009__p00/images/36a6b57b8fcde5e2eaaa7f463792ec6e9aa124c51c15f4beeeb34b2e62a2fab4.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph from a DPA (Destructive Physical Analysis) showing a cross-section of a capacitor, likely a tantalum or aluminum electrolytic capacitor, to inspect internal construction and identify potential failure mechanisms such as voids, cracks, or dielectric breakdown.\n\n2) Axes & units: Not applicable; this is a micrograph, not a plot. The image is a magnified visual representation of a physical structure.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable; no quantitative data or mathematical relationships are present.\n\n4) Parameter coupling or stress constraints shown: The image shows the internal structure of a capacitor, including the anode (red cylindrical component), dielectric layer, and cathode (metallic layer). The presence of a visible crack or void in the dielectric layer suggests a potential failure mode related to mechanical stress or manufacturing defects. This could indicate a risk of electrical shorting or reduced capacitance under operational stress."
+    },
+    {
+      "block_idx": 39,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "caption": "",
+      "footnote": "Corrosion of aluminum pad due to moisture ingress and elevated temperature exposure during screening",
+      "img_rel_path": "parts/en_mech_009__p00/images/5a4b2d66eef3bc30beeba091ae704427372d67e23183a49c99f5cf6efaebf22c.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Scanning electron microscope (SEM) micrograph of a failure site, likely from a die attach or wire bond interface, used for failure analysis (FA) to identify material defects or degradation mechanisms.\n\n2) Axes & units: Not applicable (image is a 2D micrograph, not a plot). Scale bar: 10 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative plot). The image shows a large, irregularly shaped blob of material (likely solder or epoxy) with smaller spherical droplets and debris on a patterned substrate. The scale bar provides a size reference.\n\n4) Parameter coupling or stress constraints shown: The image shows a physical failure morphology. The presence of molten material and debris suggests a thermal or mechanical stress event (e.g., overheating, thermal cycling, or mechanical shock) that caused material flow, delamination, or bond failure. The substrate pattern indicates a microelectronic device, and the failure is localized to a specific interconnect region. The stage temperature is noted as 60.0°C, which may be the imaging condition, not a stress condition."
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "5"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "Statistics of DPAs for 2017-2021\\*"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "(\\*) stats for 2021 are incomplete"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "6"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "DPA Failures for 2017-2021\\*"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "(\\*) stats for 2021 are incomplete"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "7"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "DPA Failure Rate by Part Type (2017-2021 Lumped)"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "Failure Rate by Part Type 2017-2021\\*"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "(\\*) stats for 2021 are incomplete"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "8"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "\\- DPA failures per S-311-M-70 (based on MIL-STD-1580) are dispositioned by a Failure Review Board to assess risk to the flight project"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "\\- Through review of data and/or performing additional testing, a lot may be deemed acceptable for use"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "• Examples of lots that failed DPA but were accepted for use"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "\\- Failure of a transistor for external prohibited materials analysis (PMA) accepted as-is after solder dip is performed on the entire lot"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "\\- Failure of a hybrid for internal prohibited materials analysis (PMA) accepted as-is for some vendors with known use of Pb-free materials inside the part"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "\\- Failure of a hybrid for Internal Gas Analysis (IGA) showing fluorocarbon is accepted as-is after manufacturer demonstrates the fluorocarbon came from cleaning solution used prior to lid seal"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "Disposition of DPAs for 2017-2021\\*"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "(\\*) stats for 2021 are incomplete"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "9"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "\\- Perform \\~20 failure analyses (FA) a year, mostly for NASA GSFC projects"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "\\- FA is usually requested when EEE part has been identified as suspect or faulty during assembly inspection or testing"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "\\- Most common EEE parts submitted for FA:"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "\\- Microcircuits - 25%"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "\\- Capacitors - 25%"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "\\- Hybrids - 10%"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "\\- Most common failure categories:"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "• Electrical Over Stress (EOS) – 32%"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "• Manufacturing Defects – 27%"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "Statistics of FAs for 2017-2021\\*"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "(\\*) stats for 2021 are incomplete"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Tests Most Commonly Performed During DPA",
+      "content": "10"
+    },
+    {
+      "block_idx": 77,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of DPA: Commercial Hybrid with Gold Ribbons",
+      "content": "Example of DPA: Commercial Hybrid with Gold Ribbons"
+    },
+    {
+      "block_idx": 78,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of DPA: Commercial Hybrid with Gold Ribbons",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_009__p00/images/e8dfd7edf84d7ec9b6c6fa195b584674b9aef7106349781de56e85caf217b357.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing a cross-section of a commercial hybrid circuit, highlighting gold ribbon bonds and a specific diode for failure analysis.\n\n2) Axes & units: Not applicable (no axes or units).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data or curves).\n\n4) Parameter coupling or stress constraints shown: The image shows gold ribbon bonds connecting components on a substrate. The red box and arrow highlight \"Diode #2,\" indicating a specific component of interest for analysis. The structure suggests potential failure modes related to bond integrity, such as bond lift-off or cracking, which are common in hybrid circuits. The gold ribbons are likely under mechanical stress due to thermal cycling or vibration, which can lead to fatigue and failure."
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of DPA: Commercial Hybrid with Gold Ribbons",
+      "content": "\\- Commercial hybrid with gold ribbon bonds that had pull strengths <1g-f to 5g-f instead of 15g-f requirement"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of DPA: Commercial Hybrid with Gold Ribbons",
+      "content": "\\- Close-up examination of the ribbons show a crack in the ribbon near the stich, most likely a result of improper tooling setting"
+    },
+    {
+      "block_idx": 81,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of DPA: Commercial Hybrid with Gold Ribbons",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_009__p00/images/83e2f223e7185f4b2ae4f58767c06a3d34d4f689cd8f33466f31243ef5d398e1.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a failure physics micrograph from a bond pull test, showing the results of tensile strength testing on gold ribbon bonds in a commercial hybrid device. The purpose is to assess bond strength and identify failures.\n\n2) Axes & units: The image is a 2D micrograph with no explicit axes. The scale bar indicates 300 µm. The vertical dimension is the bond pull force, measured in gram-force (gf).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Measured bond pull forces: 5.08 gf, 1.81 gf, 1.395 gf, 3.765 gf, 3.325 gf.\n- Touch force set at 1 gf.\n- One bond did not measure a force (Force < 1 gf), indicating a failure to establish a measurable bond or a bond that failed at a force below the measurement threshold.\n\n4) Parameter coupling or stress constraints shown: The test applies a tensile stress to the bond. The force required to pull the bond off is a direct measure of bond strength. The \"Touch force set at 1 gf\" indicates the initial contact force before the pull test begins. The result \"Force < 1 gf\" suggests that the bond failed at a force less than the minimum detectable threshold, implying a weak or non-existent bond. The variation in measured forces (e.g., 5.08 gf vs. 1.395 gf) indicates inconsistency in bond quality."
+    },
+    {
+      "block_idx": 82,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of DPA: Commercial Hybrid with Gold Ribbons",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_009__p00/images/8180beee01f904f8b324473e5b090f49029a94090aa82c238692bfdc55709e81.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph from a DPA (Destructive Physical Analysis) of a commercial hybrid device, showing gold ribbon bond failures at the die attach interface.\n\n2) Axes & units: Not applicable (micrograph, no axes). Scale bar: 100 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no curve or plot). The image shows three bond pads with gold ribbons. The red arrows point to areas of ribbon delamination and cracking at the interface between the ribbon and the die or substrate. The scale bar indicates 100 µm.\n\n4) Parameter coupling or stress constraints shown: The image illustrates a failure mode where gold ribbons are detached or cracked at the bond site, indicating potential issues with bond strength, thermal cycling stress, or mechanical shock. The failure is localized at the interface, suggesting a lack of adhesion or material fatigue. The scale and magnification (520x) provide context for the size of the failure."
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of DPA: Commercial Hybrid with Gold Ribbons",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of DPA: Commercial Hybrid with Gold Ribbons",
+      "content": "11"
+    },
+    {
+      "block_idx": 85,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Examples of FA for Electrical Overstress",
+      "content": "Examples of FA for Electrical Overstress"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Examples of FA for Electrical Overstress",
+      "content": "Resistor overstressed by excessive overvoltage (EOS)"
+    },
+    {
+      "block_idx": 87,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Examples of FA for Electrical Overstress",
+      "caption": "",
+      "footnote": "Microcircuits overstressed by excessive overvoltage (EOS)",
+      "img_rel_path": "parts/en_mech_009__p00/images/9ece93935690db073864f10dfb52545d786133165edef71e4ae8f1b8a2561c77.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure analysis micrograph showing physical damage to an electronic component (a resistor) due to electrical overstress (EOS), illustrating the failure mechanism.\n\n2) Axes & units: Not applicable (no axes or units; this is a direct visual micrograph).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data or plots).\n\n4) Parameter coupling or stress constraints shown: The image shows a resistor with a white ceramic body and colored bands (red, purple, black, gold). The red arrows point to specific damage sites: a crater-like hole and a darkened, cracked area on the body, and a melted, broken wire connection on the metallic end cap. This indicates failure due to excessive current/energy, causing localized overheating, material degradation, and wire bond failure. The damage is consistent with electrical overstress, where the component's power rating was exceeded, leading to thermal failure."
+    },
+    {
+      "block_idx": 88,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Examples of FA for Electrical Overstress",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_009__p00/images/ac5ae6a47c227ada85cd1054849fd34d43a725f55e4f3226b103544c98a3332e.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure analysis micrograph showing internal damage to a semiconductor device, likely a die, due to electrical overstress (EOS). The purpose is to illustrate the physical evidence of a failure mechanism.\n\n2) Axes & units: Not applicable. This is a micrograph, not a plot with axes.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. The image is a qualitative visual representation of damage, not a quantitative measurement.\n\n4) Parameter coupling or stress constraints shown: The image shows localized damage, including melted or fused metal traces and a burnt-out area, which are indicative of a high-current event (electrical overstress). This suggests a failure due to excessive voltage or current, likely exceeding the device's rated limits. The damage is concentrated in a specific region, implying a failure in a particular circuit path or component within the die."
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Examples of FA for Electrical Overstress",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Examples of FA for Electrical Overstress",
+      "content": "12"
+    },
+    {
+      "block_idx": 91,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of FA: Capacitor lot with thinning dielectric",
+      "content": "Example of FA: Capacitor lot with thinning dielectric"
+    },
+    {
+      "block_idx": 92,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Part overview",
+      "content": "Part overview"
+    },
+    {
+      "block_idx": 93,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Part overview",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_009__p00/images/7abdbef381e1991f002885c69cbab23acd2efdd220e2b7a6047d764218f014b9.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing a cross-section of a surface-mount electronic component, likely a capacitor or resistor, illustrating a failure mechanism such as delamination or cracking at the interface between the dielectric and the electrode.\n\n2) Axes & units: Not applicable (no axes or units present).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data or scales provided).\n\n4) Parameter coupling or stress constraints shown: The image shows a physical defect (crack or delamination) at the interface between the silver-colored electrode and the tan dielectric material, indicating a potential failure due to mechanical stress, thermal cycling, or manufacturing defect. The presence of the defect suggests a loss of electrical continuity or increased resistance, which could lead to component failure."
+    },
+    {
+      "block_idx": 94,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Part overview",
+      "caption": "Exemplar Failure Site in Capacitor 1",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_009__p00/images/e3a22a0e5f22a28d6f15b03ea37c270e11786ec0f828aa0d3024941a828c53ff.jpg",
+      "content": "Exemplar Failure Site in Capacitor 1",
+      "vlm_transcription": "1) Figure type & purpose: This is a scanning electron microscope (SEM) micrograph of a failure site in a capacitor, used for failure analysis and defect characterization.\n\n2) Axes & units: The image has a scale bar indicating 100.00 µm. The field of view (FOV) is 320.30 µm. The lens used is MXB-2500REZ at High-Range x1000 magnification. The resolution is 0.17 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Length measurements of various features (L1 to L13) are provided:\n  - L1: 13.1254 µm\n  - L2: 13.8069 µm\n  - L3: 15.3543 µm\n  - L4: 13.3626 µm\n  - L5: 15.5845 µm\n  - L6: 0.2921 µm\n  - L7: 7.5627 µm\n  - L8: 12.6806 µm\n  - L9: 12.7098 µm\n  - L10: 13.5756 µm\n  - L11: 13.7926 µm\n  - L12: 13.3755 µm\n  - L13: 14.2981 µm\n- The red dashed line highlights a specific region of interest, possibly indicating a crack or defect path.\n\n4) Parameter coupling or stress constraints shown: The image shows a detailed view of a failure site, with various lengths of features measured, likely indicating the extent of damage or defect propagation. The presence of a very small feature (L6 = 0.2921 µm) suggests a micro-crack or a small defect, which could be a point of failure initiation. The larger features (L3, L5, L13) may represent the extent of the damage or the path of the failure. The red line may indicate the path of the failure or the area of interest for further analysis."
+    },
+    {
+      "block_idx": 95,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Part overview",
+      "caption": "Exemplar Failure Site in Capacitor 2",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_009__p00/images/444fd7d3c95c400a9eaae27cb223267421caaa1e4dedd2596b76a923a850cb0d.jpg",
+      "content": "Exemplar Failure Site in Capacitor 2",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing a cross-section of a capacitor's internal structure, highlighting a failure site.  \n2) Axes & units: No explicit axes; scale bar indicates 25.40 µm.  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data or formulas present; only a scale bar (25.40 µm) is provided.  \n4) Parameter coupling or stress constraints shown: The red dashed box indicates a region of interest (failure site) within the capacitor's layered structure, suggesting a defect or crack in the dielectric or electrode layers, but no specific stress or parameter constraints are quantified."
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Part overview",
+      "content": "\\- Observed electrical leakage failures during life test of feedthrough capacitors"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Part overview",
+      "content": "\\- Cross-section of several capacitors found thinning dielectric at the location of failure (5-9μm instead of 13μm)"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Part overview",
+      "content": "\\- At the failure site a melt spot and cracks are a result of internal electrical short"
+    },
+    {
+      "block_idx": 99,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Part overview",
+      "caption": "SEM of Failure Site in Capacitor 1",
+      "footnote": "NEPP ETW 2021",
+      "img_rel_path": "parts/en_mech_009__p00/images/cc5156c63e56dcc5beeb38e8b776645875b0de37df9600c6ef3ab92b04f50435.jpg",
+      "content": "SEM of Failure Site in Capacitor 1",
+      "vlm_transcription": "1) Figure type & purpose: Scanning Electron Microscope (SEM) micrograph of a failure site in a capacitor, used for failure analysis to identify physical defects.\n\n2) Axes & units: The image is a 2D grayscale micrograph with a scale bar indicating 10 µm. No explicit x- and y-axes are labeled, but the scale bar provides spatial reference.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Magnification: 5000x\n- Accelerating voltage (HV): 20.00 kV\n- Working distance (WD): 7.3 mm\n- Dwell time: 5.00 µs\n- Spot size: 10.0\n- Field of view (FW): 82.9 µm\n- Date and time: 11/25/2020, 11:59:06 AM\n- Instrument: OptiPlan\n- Detector: ETD\n- Scale: 10 µm (indicated by scale bar)\n- Green annotations indicate dimensions: 12.0 µm and 12.0 µm (likely measuring features in the failure site).\n\n4) Parameter coupling or stress constraints shown: The image shows a physical defect (likely a crack or void) in the capacitor structure, which may be related to manufacturing flaws or operational stress. The presence of cracks and voids suggests potential failure mechanisms such as mechanical stress, thermal cycling, or dielectric breakdown. The high magnification and detailed imaging allow for the identification of microstructural defects that could lead to electrical failure."
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Part overview",
+      "content": "13"
+    },
+    {
+      "block_idx": 101,
+      "type": "figure",
+      "page": 14,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Part overview",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_009__p00/images/ce48ca57edb38eb1c41a8fe63c993e6974e36cb72709d7915b12fa491e512bae.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a failure analysis micrograph comparing two cylindrical electronic components (likely capacitors or connectors) to demonstrate the effect of a roll-pin on mechanical integrity. The purpose is to show that the presence of a roll-pin (a mechanical feature) prevents the outer barrel from being cinched or deformed during assembly, while its absence leads to failure.\n\n2) Axes & units: The image contains no traditional axes or units. It is a comparative photograph with a scale bar indicating 0.010 inches.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The scale bar provides a dimensional reference of 0.010 inches. The components are labeled 38C and 38D. The component labeled 38C shows evidence of roll-pin use, while 38D shows no roll-pin. The text explicitly states \"No roll-pin here\" for 38C and \"Evidence of roll-pin here\" for 38D, indicating a direct correlation between the presence of the roll-pin and the structural integrity of the component.\n\n4) Parameter coupling or stress constraints shown: The image illustrates a mechanical stress constraint. The roll-pin is designed to cinch the outer barrels in place, preventing deformation. The absence of the roll-pin (38C) leads to a failure mode where the barrel is deformed, indicating that the roll-pin is critical for maintaining structural integrity under mechanical stress. The X-ray images above show the internal structure, with the roll-pin visible as a dark band, confirming its presence or absence."
+    },
+    {
+      "block_idx": 102,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of FA: PCB Socket Connector with Damaged Contact",
+      "content": "Example of FA: PCB Socket Connector with Damaged Contact"
+    },
+    {
+      "block_idx": 103,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Close-Up of the Damaged Contact in a Connector",
+      "content": "Close-Up of the Damaged Contact in a Connector"
+    },
+    {
+      "block_idx": 104,
+      "type": "figure",
+      "page": 14,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Close-Up of the Damaged Contact in a Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_009__p00/images/9235bdc8cdb8911abd2ff213241ff3b239c4319f207e5ccc15bbb650a3feb287.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing a close-up of a damaged contact in an electrical connector, illustrating a failure mode for reliability analysis.\n\n2) Axes & units: Not applicable (no axes or units; this is a magnified optical image).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data or curves).\n\n4) Parameter coupling or stress constraints shown: The image shows a damaged contact with visible deformation and material transfer (indicated by red and blue arrows), suggesting mechanical wear, fretting, or arcing. The gold-plated ring and central contact indicate a high-reliability connector, and the damage implies failure due to repeated mating cycles, vibration, or electrical stress. The scale bar indicates 0.010 inches, providing a size reference for the damage."
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Close-Up of the Damaged Contact in a Connector",
+      "content": "\\- Observed damaged contact during post-assembly visual inspection"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Close-Up of the Damaged Contact in a Connector",
+      "content": "\\- One of the five wires inside the contact was broken"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Close-Up of the Damaged Contact in a Connector",
+      "content": "\\- Contact suffered a manufacturing defect that misplaced an essential cinching roll-pinch securing the two outer barrel pieces to the contact assembly. The mishap resulted in cutting one of contact wires"
+    },
+    {
+      "block_idx": 108,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > X-Ray and Optical Images of damaged and 'good' contact",
+      "content": "X-Ray and Optical Images of damaged and 'good' contact"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > X-Ray and Optical Images of damaged and 'good' contact",
+      "content": "Designed roll-pinch used to cinch the outer barrels in place"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > X-Ray and Optical Images of damaged and 'good' contact",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > X-Ray and Optical Images of damaged and 'good' contact",
+      "content": "No roll-pinch here"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > X-Ray and Optical Images of damaged and 'good' contact",
+      "content": "Evidence of roll-pinch here"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > X-Ray and Optical Images of damaged and 'good' contact",
+      "content": "14"
+    },
+    {
+      "block_idx": 114,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of FA: Temperature Sensor With a Short",
+      "content": "Example of FA: Temperature Sensor With a Short"
+    },
+    {
+      "block_idx": 115,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of FA: Temperature Sensor With a Short",
+      "caption": "",
+      "footnote": "Temperature Sensor damaged during board assembly – internal solder reflowed when a component next to the sensor was touched up with soldering iron",
+      "img_rel_path": "parts/en_mech_009__p00/images/bb94f45825f9c29febc3a9b6fb4174ac72c8ca85ecc9436f17b3dcb7cbc8c3b6.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a temperature sensor component for failure analysis, showing physical layout and scale.\n\n2) Axes & units: Linear scale in millimeters (mm) along the bottom edge.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The component's lead wires extend from a sensor head, with a total length of approximately 25 mm. The sensor head is approximately 5 mm in length and 3 mm in width. The leads are 1 mm in diameter. The component is positioned above a ruler, allowing for precise measurement.\n\n4) Parameter coupling or stress constraints shown: The image shows the physical dimensions of the sensor, which are critical for mechanical stress analysis and integration into a system. The close proximity of the leads to the sensor head may indicate potential for mechanical stress or short-circuiting, which is relevant to failure analysis."
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of FA: Temperature Sensor With a Short",
+      "content": "X-Ray of the failed temperature sensor showing solder bridging the wires"
+    },
+    {
+      "block_idx": 117,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of FA: Temperature Sensor With a Short",
+      "caption": "",
+      "footnote": "500 μm 90 kV 30 μA Z0",
+      "img_rel_path": "parts/en_mech_009__p00/images/50cba38af7884da022ade14b7cf400b35b13c25b029820df4db10ebd65cb87d9.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure analysis micrograph (likely X-ray or CT scan) showing a short circuit in a temperature sensor component.  \n2) Axes & units: Not applicable (no plotted axes).  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data).  \n4) Parameter coupling or stress constraints shown: A short circuit is indicated by the red arrow, suggesting a conductive path between adjacent conductive elements (e.g., leads or internal traces), likely due to material migration, contamination, or manufacturing defect. No stress or operational parameters are quantified."
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of FA: Temperature Sensor With a Short",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Example of FA: Temperature Sensor With a Short",
+      "content": "15"
+    },
+    {
+      "block_idx": 120,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Summary",
+      "content": "Summary"
+    },
+    {
+      "block_idx": 121,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > - DPA based on MIL-STD-1580 is a key element of GSFC Parts Selection/Screening Protocols per EEE-INST-002",
+      "content": "- DPA based on MIL-STD-1580 is a key element of GSFC Parts Selection/Screening Protocols per EEE-INST-002"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > - DPA based on MIL-STD-1580 is a key element of GSFC Parts Selection/Screening Protocols per EEE-INST-002",
+      "content": "\\- Overall rate of non-conformances found during DPA for the past 5 years has been $42\\%$"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > - DPA based on MIL-STD-1580 is a key element of GSFC Parts Selection/Screening Protocols per EEE-INST-002",
+      "content": "\\- GSFC employs a DPA Failure Review Board to review/disposition lots that do not pass DPA"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > - DPA based on MIL-STD-1580 is a key element of GSFC Parts Selection/Screening Protocols per EEE-INST-002",
+      "content": "\\- Options include reject lot, use as-is or screen/reprocess for the observed condition to provide assurance for the intended application"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > - DPA based on MIL-STD-1580 is a key element of GSFC Parts Selection/Screening Protocols per EEE-INST-002",
+      "content": "• 4% of all lots are rejected for flight use"
+    },
+    {
+      "block_idx": 126,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > • FA in support of NASA programs",
+      "content": "• FA in support of NASA programs"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > • FA in support of NASA programs",
+      "content": "\\- Microcircuits and Capacitors make up 50% of all FAs"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > • FA in support of NASA programs",
+      "content": "\\- EOS and Manufacturing defects account for 59% of FA findings"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > • FA in support of NASA programs",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > • FA in support of NASA programs",
+      "content": "16"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Questions?",
+      "content": "Questions?"
+    },
+    {
+      "block_idx": 132,
+      "type": "figure",
+      "page": 17,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Questions?",
+      "caption": "",
+      "footnote": "Multilayer ceramic chip capacitor with a cone-shaped piece of top plate separated after internal electrical short",
+      "img_rel_path": "parts/en_mech_009__p00/images/7c0a6dafab05e2e74d2330e1ac3b351a74295dea536355b90098eaae1525976c.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph from a failure analysis (FA) of an electronic component, showing a cross-section of a die attached to a substrate, likely a semiconductor package. The purpose is to illustrate a failure mode, specifically a void or delamination in the die attach material.\n\n2) Axes & units: The image is a 2D micrograph with a scale bar indicating 500µm. There are no explicit axes.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The scale bar indicates 500µm. The magnification is X100.0. The image shows a rectangular die with a circular void or delamination on the right side, which appears to be a defect in the die attach material (e.g., epoxy or solder). The void is approximately 100-150µm in diameter. The die is mounted on a green substrate with a white border, likely a solder mask or underfill.\n\n4) Parameter coupling or stress constraints shown: The void in the die attach material suggests a potential failure due to thermal cycling or mechanical stress, which can lead to delamination. This defect can cause increased thermal resistance, leading to overheating and potential failure of the component. The presence of the void indicates a possible manufacturing defect or degradation over time due to thermal stress."
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Questions?",
+      "content": "NEPP ETW 2021"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "NASA GSFC EEE Parts: DPA and FA Summary > Questions?",
+      "content": "17"
+    }
+  ]
+}

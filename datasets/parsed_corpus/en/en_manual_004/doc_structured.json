@@ -1,0 +1,481 @@
+{
+  "doc_id": "en_manual_004",
+  "lang": "en",
+  "space": "normative_datasheet",
+  "subdir": "datasheets",
+  "filename": "TT_Electronics_PFC_Series_Precision_Thin_Film_Resistor_Datasheet.pdf",
+  "rel_path": "datasets/english_open/datasheets/TT_Electronics_PFC_Series_Precision_Thin_Film_Resistor_Datasheet.pdf",
+  "total_pages": 3,
+  "num_parts": 1,
+  "size_bytes": 428936,
+  "sha256": "26ebb45e35f53aee375eaddef968df2c3499a60fcb0ec769a444f058266498d9",
+  "num_blocks": 54,
+  "num_vlm_transcribed": 0,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "PFC Series",
+      "content": "PFC Series"
+    },
+    {
+      "block_idx": 1,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "PFC Series > Features:",
+      "content": "Features:"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Features:",
+      "content": "• High stability tantalum nitride film"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Features:",
+      "content": "• Available in 0402, 0603, 0805 and 1206"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Features:",
+      "content": "• TCR to ±10ppm/°C"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Features:",
+      "content": "• Sulfur resistant to ASTM B809-95"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Features:",
+      "content": "• Both Pb-free and SnPb finish available"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Features:",
+      "content": "AEC-Q200 qualified"
+    },
+    {
+      "block_idx": 8,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "PFC Series > Features:",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_004__p00/images/55ff29e9310bb5f4d902d2f492e1f82722b0c506e53746c3a563487384b961f8.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 9,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "PFC Series > Features:",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_004__p00/images/23684d8de712f92af3266a41909e1596caa8d32c1e475cb9f33411063cb83524.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Features:",
+      "content": "All Pb-free parts comply with EU Directive 2011/65/EU amended by (EU) 2015/863"
+    },
+    {
+      "block_idx": 11,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "PFC Series > Electrical Data",
+      "content": "Electrical Data"
+    },
+    {
+      "block_idx": 12,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "PFC Series > Electrical Data",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"2\"></td><td>PFC0402</td><td>PFC0603</td><td>PFC0805</td><td>PFC1206</td></tr><tr><td>Power rating (@70°C)</td><td>mW</td><td>50</td><td>100</td><td>250</td><td>333</td></tr><tr><td>Rated operating voltage (not to exceed V(PxR))</td><td>V</td><td colspan=\"2\">75</td><td>100</td><td>200</td></tr><tr><td>Resistance range</td><td>ohms</td><td>40R to 35K</td><td>40R to 100K</td><td>10R to 267K</td><td>10R to 1M0</td></tr><tr><td>Tolerance</td><td>%</td><td colspan=\"4\">0.05, 0.1, 0.25, 0.5, 1, 2, 5</td></tr><tr><td>TCR</td><td>ppm/°C</td><td colspan=\"4\">10, 15, 25, 50, 100</td></tr><tr><td>ESD withstand $^{1}$ (HBM)</td><td>kV</td><td>0.5</td><td>1</td><td>1.5</td><td>2</td></tr><tr><td>Noise</td><td>dB</td><td colspan=\"4\">&lt;-25</td></tr><tr><td>Operating temperature</td><td>°C</td><td colspan=\"4\">-65 to 150</td></tr><tr><td colspan=\"2\">Values</td><td colspan=\"4\">E24 or E192</td></tr></table>",
+      "footnote": "Note 1: This product is not considered ESD-sensitive for packaging and handling purposes.",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 13,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "PFC Series > Physical Data",
+      "content": "Physical Data"
+    },
+    {
+      "block_idx": 14,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "PFC Series > Physical Data",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"7\">Dimensions in inches / (mm) and weight in mg</td><td rowspan=\"6\"></td></tr><tr><td>Size</td><td>L</td><td>W</td><td>H</td><td>a</td><td>b</td><td>Wt. nom.</td></tr><tr><td>0402</td><td> $0.04 \\pm 0.003$  $(1.02 \\pm 0.08)$ </td><td> $0.021 \\pm 0.005$  $(0.53 \\pm 0.13)$ </td><td> $0.012 \\pm 0.003$  $(0.3 \\pm 0.08)$ </td><td colspan=\"2\"> $0.01 \\pm 0.006$  $(0.25 \\pm 0.15)$ </td><td>0.55</td></tr><tr><td>0603</td><td> $0.063 \\pm 0.004$  $(1.6 \\pm 0.1)$ </td><td> $0.031 \\pm 0.004$  $(0.79 \\pm 0.1)$ </td><td rowspan=\"2\"> $0.02 \\pm 0.006$  $(0.51 \\pm 0.15)$ </td><td> $0.012 \\pm 0.008$  $(0.3 \\pm 0.2)$ </td><td> $0.015 \\pm 0.009$  $(0.38 \\pm 0.23)$ </td><td>1.97</td></tr><tr><td>0805</td><td> $0.081 \\pm 0.006$  $(2.06 \\pm 0.15)$ </td><td> $0.05 \\pm 0.007$  $(1.27 \\pm 0.18)$ </td><td> $0.015 \\pm 0.009$  $(0.38 \\pm 0.23)$ </td><td> $0.016 \\pm 0.008$  $(0.41 \\pm 0.2)$ </td><td>4.48</td></tr><tr><td>1206</td><td> $0.126 \\pm 0.008$  $(3.2 \\pm 0.2)$ </td><td> $0.063 \\pm 0.005$  $(1.6 \\pm 0.13)$ </td><td> $0.024 \\pm 0.006$  $(0.61 \\pm 0.15)$ </td><td colspan=\"2\"> $0.025 \\pm 0.017$  $(0.64 \\pm 0.43)$ </td><td>8.93</td></tr></table>",
+      "footnote": "Note: For PCB mounting pad recommendations see: https://www.ttelectronics.com/TTElectronics/media/ProductFiles/Application-Note/TN006-Recommended-Layouts-for-SMD-Resistors.pdf",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 15,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "PFC Series > Construction",
+      "content": "Construction"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Construction",
+      "content": "Conductors and tantalum nitride resistive element are applied to an alumina substrate. The product is laser trimmed to value, and a protective epoxy coat is applied. The product is then metallized and plated to provide a wrap-around solderable termination with a 100% matte tin or an SnPb finish on a nickel barrier layer. It is 100% tested then packed in carrier tape. Pb-free parts use paper carrier tape, whilst SnPb parts use plastic carrier tape."
+    },
+    {
+      "block_idx": 17,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "PFC Series > Marking",
+      "content": "Marking"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Marking",
+      "content": "0402 size and values which are neither E24 nor E96 are not marked. 0603 is marked with three characters and 0805 and 1206 with four characters. See https://www.ttelectronics.com/TTElectronics/media/ProductFiles/Application-Note/TN004-Methods-for-Marking-Values-on-Resistors.pdf."
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Marking",
+      "content": "Precision Thin Film Chip Resistors"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Marking",
+      "content": "TT Electronics"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Marking",
+      "content": "07.26"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Marking",
+      "content": "General Note"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Marking",
+      "content": "TT Electronics reserves the right to make changes in product specification without notice or liability. All information is subject to TT Electronics' own data and is considered accurate at time of going to print."
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Marking",
+      "content": "BI Technologies IRC Welwyn"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Marking",
+      "content": "© TT Electronics plc"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "PFC Series > Marking",
+      "content": "www.ttelectronics.com/resistors"
+    },
+    {
+      "block_idx": 27,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "PFC Series > Marking",
+      "caption": "Performance Data",
+      "content": "<table><tr><td rowspan=\"2\">Test per MIL-PRF-55342</td><td colspan=\"2\">±ΔR/R%</td></tr><tr><td>Typical</td><td>Maximum</td></tr><tr><td>Thermal shock</td><td>0.02</td><td>0.1</td></tr><tr><td>Low temperature operation</td><td>0.01</td><td>0.05</td></tr><tr><td>Short-time overload</td><td>0.01</td><td>0.05</td></tr><tr><td>High temperature exposure</td><td>0.03</td><td>0.1</td></tr><tr><td>Effects of solder</td><td>0.01</td><td>0.1</td></tr><tr><td>Moisture resistance</td><td>0.03</td><td>0.1</td></tr><tr><td>Life</td><td>0.03</td><td>0.1</td></tr><tr><td>Sulfuration test: ASTM B809 (modified) 105°C, dry, 1000 hours</td><td>0.02</td><td>0.05</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "PFC Series > Ordering Procedure",
+      "content": "Ordering Procedure"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "PFC Series > Ordering Procedure",
+      "content": "Global Part Number Example: PFC0402LFD1002BT10 (0402, 25ppm/°C at 10 kilohms ±0.1%, Pb-free)"
+    },
+    {
+      "block_idx": 30,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "PFC Series > Ordering Procedure",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_004__p00/images/b2f004199b36859d6c633cb97d2ee213c6467ca9bfe014487adfba381dcede9a.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 31,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "PFC Series > Ordering Procedure",
+      "caption": "",
+      "content": "<table><tr><td>1 Series</td><td>2 Size</td><td>3 Termination $^{1}$ </td><td>4 TCR (ppm/°C)</td><td>5 Value</td><td>6 Tolerance</td><td colspan=\"3\">7 Packing</td></tr><tr><td rowspan=\"6\">PFC</td><td>0402</td><td>LF = Pb-free (100%Sn)</td><td>T = ±10</td><td rowspan=\"3\">3 digits + multiplier R = ohms for values &lt;100 ohms</td><td>A = ±0.05%</td><td colspan=\"3\">Pb-free (LF) product</td></tr><tr><td>0603</td><td rowspan=\"2\">PB = SnPb (60/40) (0603, 0805, 1206 only)</td><td>Y = ±15</td><td>B = ±0.1%</td><td>T10</td><td>0402</td><td>10,000/reel</td></tr><tr><td>0805</td><td>D = ±25</td><td>C = ±0.25%</td><td>T5</td><td>0603, 0805, 1206</td><td>5000/reel</td></tr><tr><td rowspan=\"3\">1206</td><td rowspan=\"3\"></td><td>C = ±50</td><td rowspan=\"3\"></td><td>D = ±0.5%</td><td>T1</td><td>All sizes $^{2}$ </td><td>1000/reel</td></tr><tr><td rowspan=\"2\">Z = ±100</td><td>F = ±1%</td><td colspan=\"3\">SnPb (PB) product</td></tr><tr><td>G = ±2%</td><td>T1</td><td>0603, 0805, 1206</td><td>1000/reel</td></tr></table>",
+      "footnote": "Note 1: Terminations are anti-sulfur as standard. Note 2: Non-standard packing option – consult factory for availability.",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "PFC Series > Ordering Procedure",
+      "content": "Precision Thin Film Chip Resistors\nPFC Series"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "PFC Series > Ordering Procedure",
+      "content": "TT Electronics"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "PFC Series > Ordering Procedure",
+      "content": "General Note"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "PFC Series > Ordering Procedure",
+      "content": "TT Electronics reserves the right to make changes in product specification without notice or liability. All information is subject to TT Electronics' own data and is considered accurate at time of going to print."
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "PFC Series > Ordering Procedure",
+      "content": "BI Technologies IRC Welwyn"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "PFC Series > Ordering Procedure",
+      "content": "© TT Electronics plc"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "PFC Series > Ordering Procedure",
+      "content": "www.ttelectronics.com/resistors\n07.26"
+    },
+    {
+      "block_idx": 39,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "content": "Legacy Part Numbers"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "content": "This product has two legacy part number formats. These are still available for ordering, but for new designs use of the Global Part Number is recommended."
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "content": "European Legacy Part Number: W1206R-01-1K0BI (1206, 100ppm/°C, 1 kilohm ±0.1%, Pb-free)"
+    },
+    {
+      "block_idx": 42,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_004__p00/images/f696c703625e7e7fac2b4de7465effab2eb3781e5ebf06b8fadbf8d65cc68f93.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 43,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "caption": "Note 1: Terminations are anti-sulfur as standard.",
+      "content": "<table><tr><td>1 Series</td><td>2 Size</td><td colspan=\"2\">3 Option 1</td><td>4 TCR (ppm/°C)</td><td>5 Value</td><td>6 Tolerance</td><td colspan=\"3\">7 Termination &amp; Packing</td></tr><tr><td rowspan=\"5\">W = PFC</td><td>0402</td><td>R</td><td rowspan=\"2\">Anti-sulfur</td><td>-12 = ±10</td><td rowspan=\"5\">E24/E96 = 3/4 characters</td><td>A = ±0.05%</td><td>I</td><td>All sizes</td><td>Pb-free, Standard pack</td></tr><tr><td>0603</td><td>AS</td><td>-11 = ±15</td><td>B = ±0.1%</td><td>PB</td><td>0603, 0805, 1206</td><td>SnPb finish, 1000/reel</td></tr><tr><td>0805</td><td rowspan=\"3\" colspan=\"2\"></td><td>Blank = ±25</td><td>C = ±0.25%</td><td colspan=\"3\">Standard Pack</td></tr><tr><td rowspan=\"2\">1206</td><td>-02 = ±50</td><td>D = ±0.5%</td><td colspan=\"2\">0402</td><td>10,000/reel</td></tr><tr><td>-01 = ±100</td><td>F = ±1%</td><td colspan=\"2\">0603, 0805, 1206</td><td>5000/reel</td></tr><tr><td rowspan=\"2\" colspan=\"6\"></td><td>G = ±2%</td><td rowspan=\"2\" colspan=\"3\"></td></tr><tr><td>J = ±5%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "content": "USA Legacy Part Number: PFC-W1206LF-01-1001-B (1206, 100ppm/°C, 1 kilohm ±0.1%, Pb-free)"
+    },
+    {
+      "block_idx": 45,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_004__p00/images/96e59c0ea8d1bdf398472edeea98ff4d5a12aaa93cd0fdafe17f716bbe6c7245.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 46,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "caption": "Note 1: Terminations are anti-sulfur as standard.",
+      "content": "<table><tr><td>1 Series</td><td>2 Model</td><td colspan=\"3\">3 Termination $^{1}$ </td><td>4 TCR (ppm/°C)</td><td>5 Value</td><td>6 Tolerance</td><td colspan=\"3\">Standard Packing</td></tr><tr><td rowspan=\"7\">PFC</td><td>W0402</td><td>LF</td><td rowspan=\"2\">All sizes</td><td rowspan=\"2\">Anti-sulfur &amp; Pb-free (100%Sn)</td><td>12 = ±10</td><td rowspan=\"7\">3 digits + multiplier R = ohms for values &lt;100 ohms</td><td>A = ±0.05%</td><td>0402</td><td colspan=\"2\">10,000/reel</td></tr><tr><td>W0603</td><td>ASLF</td><td>11 = ±15</td><td>B = ±0.1%</td><td rowspan=\"2\">0603, 0805, 1206</td><td>Pb-free</td><td>5000/reel</td></tr><tr><td>W0805</td><td>R</td><td rowspan=\"2\">0603, 0805, 1206</td><td rowspan=\"2\">Anti-sulfur &amp; SnPb (60/40)</td><td>03 = ±25</td><td>C = ±0.25%</td><td>SnPb</td><td>1000/reel</td></tr><tr><td>W1206</td><td>AS</td><td>02 = ±50</td><td>D = ±0.5%</td><td rowspan=\"4\" colspan=\"3\"></td></tr><tr><td rowspan=\"3\" colspan=\"4\"></td><td>01 = ±100</td><td>F = ±1%</td></tr><tr><td rowspan=\"2\"></td><td>G = ±2%</td></tr><tr><td>J = ±5%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "content": "Precision Thin Film Chip Resistors\nPFC Series"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "content": "TT Electronics"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "content": "General Note"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "content": "TT Electronics reserves the right to make changes in product specification without notice or liability. All information is subject to TT Electronics' own data and is considered accurate at time of going to print."
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "content": "BI Technologies IRC Welwyn"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "content": "© TT Electronics plc"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "PFC Series > Legacy Part Numbers",
+      "content": "www.ttelectronics.com/resistors\n07.26"
+    }
+  ]
+}

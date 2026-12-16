@@ -1,0 +1,1791 @@
+{
+  "doc_id": "zh_spec_021",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "G RIG5-25W-1.5Ω-J 北京七一八友晟电子有限公司  QRV-20505-2013 RIG5散热器安装玻璃釉膜固定电阻器详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/G RIG5-25W-1.5Ω-J 北京七一八友晟电子有限公司  QRV-20505-2013 RIG5散热器安装玻璃釉膜固定电阻器详细规范.pdf",
+  "total_pages": 13,
+  "num_parts": 1,
+  "size_bytes": 7523562,
+  "sha256": "863c5aada8bce08ff5ef5efb6827887dbbfd828875a94af0177363b9b6ca786f",
+  "num_blocks": 216,
+  "num_vlm_transcribed": 3,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "北京七一八友晟电子有限公司企业军用标准",
+      "content": "北京七一八友晟电子有限公司企业军用标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "北京七一八友晟电子有限公司企业军用标准",
+      "content": "FL6101"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "北京七一八友晟电子有限公司企业军用标准",
+      "content": "Q/RV20505-2013"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "北京七一八友晟电子有限公司企业军用标准",
+      "content": "代替Q/RV20505-2008"
+    },
+    {
+      "block_idx": 4,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范",
+      "content": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范"
+    },
+    {
+      "block_idx": 5,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_021__p00/images/bc44f03c6e11d267ba9c991f9465c8040186a5fb692b0ae418afa9dfd5085e14.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范",
+      "content": "2013-10-15 发布"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范",
+      "content": "2013-11-15 实施"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范",
+      "content": "北京七一八友晟电子有限公司批准"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范",
+      "content": "标准化室"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范",
+      "content": "Q/RV"
+    },
+    {
+      "block_idx": 11,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范 > 前言",
+      "content": "本规范于 2008 年首次发布，此次修订目的是在原规范的基础上扩展 RIG5 型产品范围。"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范 > 前言",
+      "content": "主要变更如下："
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范 > 前言",
+      "content": "1. 阻值由原来的 $10 \\Omega \\leq R \\leq 10 k \\Omega$ 变更为 $0.5 \\Omega \\leq R \\leq 10 k \\Omega$ ;"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范 > 前言",
+      "content": "2. 电阻温度特性由原来的±250×10 $^{-6}$ /℃变更为±250×10 $^{-6}$ /℃(10Ω≤R≤10kΩ), ±750×10 $^{-6}$ /℃(0.5Ω≤R≤10kΩ);"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范 > 前言",
+      "content": "3. 对需要鉴定的更低或更高阻值的电阻器样本等进行规定。"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范 > 前言",
+      "content": "本规范是 GJB4154-2001 散热器安装功率线绕电阻器总规范的相关详细规范。"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范 > 前言",
+      "content": "本规范的附录 A 是规范性附录。"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范 > 前言",
+      "content": "本规范起草单位：北京七一八友晟电子有限公司。"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范 > 前言",
+      "content": "本规范主要起草人：孟秋玉、王晓磊、周向辉、谭立月。"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范 > 前言",
+      "content": "Q/RV20505-2013"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RIG5 型散热器安装玻璃釉膜固定电阻器 详细规范 > 前言",
+      "content": "1"
+    },
+    {
+      "block_idx": 23,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范",
+      "content": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范"
+    },
+    {
+      "block_idx": 24,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 1 范围",
+      "content": "本规范规定了 RIG5 型散热器安装玻璃釉膜固定电阻器的详细要求。"
+    },
+    {
+      "block_idx": 26,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 2 引用文件",
+      "content": "下列文件中的有关条款通过引用而成为本规范的条款。凡注日期或版次的引用文件，其后的任何修改单（不包括勘误的内容）或修订版本都不适用于本规范，但提倡使用本规范的各方探讨使用最新版本的可能性。凡不注日期或版次的引用文件，其最新版本适用于本规范。"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 2 引用文件",
+      "content": "GB/T 2471—1995"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 2 引用文件",
+      "content": "电阻器和电容器优先数系"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 2 引用文件",
+      "content": "电阻器和电容器的标志代码"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 2 引用文件",
+      "content": "电子及电器元器件试验方法"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 2 引用文件",
+      "content": "GJB 4154—2001 散热器安装功率线绕电阻器总规范"
+    },
+    {
+      "block_idx": 33,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 34,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.1 总则",
+      "content": "3.1 总则"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.1 总则",
+      "content": "RIG5散热器安装玻璃釉膜固定电阻器应符合本规范和GJB4154-2001散热器安装功率线绕电阻器总规范的要求。本规范的要求与总规范不一致时，应以本规范为准。"
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.2 标称阻值及阻值允许偏差",
+      "content": "3.2 标称阻值及阻值允许偏差"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.2 标称阻值及阻值允许偏差",
+      "content": "电阻器的阻值应符合GB/T 2471—1995《电阻器和电容器优先数系》E24数系的规定，阻值范围见表2；标称阻值以欧姆（Ω）为单位，阻值允许偏差应符合表2的规定。"
+    },
+    {
+      "block_idx": 38,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.3 材料",
+      "content": "3.3 材料"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.3 材料",
+      "content": "材料应符合本规范规定。当未明确规定某种材料时，应用能使电阻器满足本规范规定性能要求的材料。"
+    },
+    {
+      "block_idx": 40,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4 设计、结构和外形尺寸",
+      "content": "3.4 设计、结构和外形尺寸"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4 设计、结构和外形尺寸",
+      "content": "本规范电阻器内部为玻璃釉膜电阻器，金属外壳封装，电阻与外壳之间空隙由绝缘且导热性能良好的材料填充。其设计、结构和外形尺寸应符合图1、表1的规定。"
+    },
+    {
+      "block_idx": 42,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4.1 外壳",
+      "content": "3.4.1 外壳"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4.1 外壳",
+      "content": "外壳应进行保护处理以防腐蚀。"
+    },
+    {
+      "block_idx": 44,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4.2 引出端",
+      "content": "3.4.2 引出端"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4.2 引出端",
+      "content": "电阻器与引出端的连接应使电气稳定并且连接牢固。"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4.2 引出端",
+      "content": "Q/RV20505-2013"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4.2 引出端",
+      "content": "2"
+    },
+    {
+      "block_idx": 48,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4.2 引出端",
+      "caption": "A和B品种",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_021__p00/images/417332158a9a1e81fa75781b6b165c09b286ff9673c88517f954603abdc04259.jpg",
+      "content": "A和B品种",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，展示RIG5型散热器安装玻璃釉膜固定电阻器的引出端结构及关键尺寸。\n\n2) 坐标轴名称与单位：无坐标轴，为二维工程图，尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- H：电阻器整体高度。\n- D1：引出端直径。\n- D2：引出端安装孔直径。\n- D：散热器安装孔直径。\n- L：电阻器总长度。\n- L1：从引出端到散热器安装孔中心的距离。\n- L2：从引出端到散热器安装孔边缘的距离。\n- L3：从引出端到电阻器端面的距离。\n- B：引出端宽度。\n\n4) 体现的参数耦合或应力限制关系：\n- 引出端直径D1与安装孔直径D2需匹配，确保引出端能顺利安装。\n- L1和L2决定了引出端与散热器安装孔的相对位置，影响散热效果和机械稳定性。\n- L3决定了引出端的伸出长度，影响安装空间和电气连接。\n- H和B决定了电阻器的整体尺寸，影响安装空间和散热面积。"
+    },
+    {
+      "block_idx": 49,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4.2 引出端",
+      "caption": "C品种",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_021__p00/images/1272edec2793680c8b6a2331c02d4ef61a0917cb9a5f67e8b9a9916cf928565c.jpg",
+      "content": "C品种",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，展示RIG5型散热器安装玻璃釉膜固定电阻器的引出端结构与关键安装尺寸。\n\n2) 坐标轴名称与单位：无坐标轴，为二维工程图，尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- H：引出端安装高度，具体数值未标注。\n- φD1：引出端齿轮部分的直径，具体数值未标注。\n- M4：安装螺钉规格，表示使用M4螺钉。\n- L1：电阻器主体长度，具体数值未标注。\n- L2：总长度，具体数值未标注。\n- L：安装孔中心距，具体数值未标注。\n- H1：安装孔到边缘的距离，具体数值未标注。\n- φD：安装孔直径，具体数值未标注。\n\n4) 体现的参数耦合或应力限制关系：图中尺寸参数（如L1、L2、H1、φD等）共同定义了电阻器的机械安装接口，确保其在电路板上的正确安装与固定。M4螺钉规格表明了安装时的机械连接强度要求，φD1和φD尺寸则限制了安装孔的加工精度，以保证连接的可靠性。"
+    },
+    {
+      "block_idx": 50,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4.2 引出端",
+      "caption": "图1",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_021__p00/images/05c61dc3c10c44f57f6e4533c868de474bd6dfdab01c46b3ac407dc37208ea8f.jpg",
+      "content": "图1",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，展示D品种散热器安装玻璃釉膜固定电阻器的机械结构和关键尺寸。\n\n2) 坐标轴名称与单位：无坐标轴，为二维工程图，尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- L1：电阻器主体长度\n- L：电阻器总长度\n- L2：安装孔中心距\n- H：电阻器总高度\n- H1：散热片高度\n- φD：安装孔直径\n- φD1：电阻器引出端直径\n- M6：安装螺钉规格\n\n4) 体现的参数耦合或应力限制关系：各尺寸参数相互关联，确保电阻器与散热器的正确安装和机械稳定性。例如，L1、L、L2决定了电阻器的安装位置和空间占用，H和H1影响散热效率，φD和φD1确保安装孔与螺钉的匹配，M6规格保证连接强度。"
+    },
+    {
+      "block_idx": 51,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4.2 引出端",
+      "caption": "表1 规定尺寸",
+      "content": "<table><tr><td rowspan=\"2\">品种</td><td rowspan=\"2\">型号</td><td colspan=\"10\">尺寸mm</td></tr><tr><td>L</td><td>W</td><td>W1</td><td>H</td><td>L1</td><td>L2</td><td>L3</td><td>D</td><td>D1</td><td>D2</td></tr><tr><td>A</td><td>RIG5/25</td><td>27±0.5</td><td>27±0.5</td><td>20±0.5</td><td>14±0.5</td><td>18±0.5</td><td>8±0.5</td><td>11±1</td><td>3.5±0.3</td><td>1±0.2</td><td>2+0.1-0.2</td></tr><tr><td>B</td><td>RIG5/50</td><td>50±0.5</td><td>29±0.5</td><td>22±0.5</td><td>15±0.5</td><td>40±0.5</td><td>10±0.5</td><td>11±1</td><td>3.5±0.3</td><td>1±0.2</td><td>2+0.1-0.2</td></tr><tr><td>C</td><td>RIG5/100</td><td>65.5±0.5</td><td>48±0.5</td><td>38±0.5</td><td>26±0.5</td><td>46±0.5</td><td>74±0.5</td><td></td><td>4.2±0.2</td><td>20o+0.1</td><td></td></tr><tr><td>D</td><td>RIG5/200</td><td>90±0.5</td><td>71.5±0.5</td><td>57.5±0.5</td><td>44.5±0.5</td><td>69.5±0.5</td><td>102±1</td><td></td><td>5.5±0.2</td><td>35o+0.1</td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4.2 引出端",
+      "content": "Q/RV20505-2013"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4.2 引出端",
+      "content": "3"
+    },
+    {
+      "block_idx": 54,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.4.2 引出端",
+      "caption": "表2 性能汇总表",
+      "content": "<table><tr><td>型号</td><td>RIG5/25</td><td>RIG5/50</td><td>RIG5/100</td><td>RIG5/200</td></tr><tr><td>阻值Ω</td><td colspan=\"4\">0.5≤R≤10k</td></tr><tr><td>阻值偏差</td><td colspan=\"4\">F(±1%) J(±5%) K(±10%)</td></tr><tr><td>额定功耗W</td><td>25</td><td>50</td><td>100</td><td>200</td></tr><tr><td>最大工作电压(直流或交流有效值)V</td><td>500</td><td>800</td><td>1200</td><td>1500</td></tr><tr><td>电阻温度特性</td><td colspan=\"4\">±150×10-6/°C (10Ω≤R≤10kΩ)±250×10-6/°C (10Ω≤R≤10kΩ)±750×10-6/°C (0.5Ω≤R≤10kΩ)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 55,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.5 额定功耗",
+      "content": "3.5 额定功耗"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.5 额定功耗",
+      "content": "本规范电阻器在 $25^{\\circ}$ C 的环境温度下，按满负荷连续工作而确定的额定功耗见表 2，这个额定功耗值取决于电阻器满足寿命要求的能力。当电阻器在高于 $25^{\\circ}$ C（额定温度）的环境下工作时，应按图 2 中的曲线降额。"
+    },
+    {
+      "block_idx": 57,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.6 直流电阻",
+      "content": "3.6 直流电阻"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.6 直流电阻",
+      "content": "当按GJB4154-2001的方法4.6.1条规定测试时，直流电阻应在标称阻值允许偏差之内。"
+    },
+    {
+      "block_idx": 59,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.7 可焊性（适用时）",
+      "content": "3.7 可焊性（适用时）"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.7 可焊性（适用时）",
+      "content": "当按4.3.2条规定试验时，作为焊接区的引出端的扁平部分应完全可焊。本条款不适用于C、D品种。"
+    },
+    {
+      "block_idx": 61,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.8 电阻温度特性",
+      "content": "3.8 电阻温度特性"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.8 电阻温度特性",
+      "content": "当按4.3.4的规定试验时，表中每个温度下相对于室温的电阻温度特性不应超过表2中的规定值。"
+    },
+    {
+      "block_idx": 63,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.9 焊接",
+      "content": "3.9 焊接"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 3.9 焊接",
+      "content": "当采用焊接时，除非能证明焊接后腐蚀性成分已被有效去除，否则只能使用无腐蚀性的焊剂。"
+    },
+    {
+      "block_idx": 65,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 66,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.1 鉴定检验",
+      "content": "4.1 鉴定检验"
+    },
+    {
+      "block_idx": 67,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.1.1 检验程序",
+      "content": "4.1.1 检验程序"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.1.1 检验程序",
+      "content": "鉴定检验应按表3规定的项目和顺序进行。8只有包封壳的样品中，除1A组的任意阻值2只外，其余6只应经受1组的检验，然后将其均匀分成三组，每组2只，进行2组～4组的检验。2只（最高阻值和最低阻值）无包封壳的样品用来进行5组检验。"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.1.1 检验程序",
+      "content": "Q/RV20505-2013"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.1.1 检验程序",
+      "content": "4"
+    },
+    {
+      "block_idx": 71,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.1.2 不合格",
+      "content": "4.1.2 不合格"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.1.2 不合格",
+      "content": "不合格品数超过表3规定的允许不合格品数时，鉴定检验不合格。"
+    },
+    {
+      "block_idx": 73,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.1.2 不合格",
+      "caption": "表3 鉴定检验",
+      "content": "<table><tr><td>组别</td><td>检验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>检验样品数</td><td>允许不合格品数a</td></tr><tr><td>1组</td><td>直流电阻b外观和机械检查c</td><td>3.63.3, 3.4~3.4.23.20f</td><td>4.6.1f4.3.1</td><td>全部样品</td><td rowspan=\"11\">0</td></tr><tr><td>1A组d</td><td>可焊性e引出端强度</td><td>3.73.10f</td><td>4.3.24.3.3</td><td>2(任意阻值)</td></tr><tr><td rowspan=\"6\">2组</td><td>电阻温度特性</td><td>3.8</td><td>4.3.4</td><td rowspan=\"6\">2(最高阻值最低阻值各一只)</td></tr><tr><td>介质耐电压</td><td>3.12f</td><td>4.3.5</td></tr><tr><td>绝缘电阻</td><td>3.13f</td><td>4.3.6</td></tr><tr><td>温度冲击</td><td>3.14f</td><td>4.6.8f</td></tr><tr><td>短时间过载</td><td>3.15f</td><td>4.3.7</td></tr><tr><td>耐湿</td><td>3.16f</td><td>4.3.8</td></tr><tr><td>3组</td><td>寿命</td><td>3.17f</td><td>4.3.9</td><td>2(最高阻值最低阻值各一只)</td></tr><tr><td>4组</td><td>冲击(规定脉冲)高频振动</td><td>3.18f3.19f</td><td>4.3.104.3.11</td><td>2(最高阻值最低阻值各一只)</td></tr><tr><td>5组</td><td>外观和机械检查</td><td>3.3, 3.4, 3.4.23.9, 3.21f</td><td>4.3.1</td><td>2(最高阻值最低阻值各一只)</td></tr><tr><td colspan=\"6\">a .一只电阻器在一项或多项试验中不合格算作一只不合格;b .非破坏性试验;c .只有当标志不清晰或局部不清晰时才算作不合格。所有试验完成后标志仍应保持清晰;d .本组样品只经受1A组检验;e .适用时(见3.7);f .本条款号为GJB4154-2001的条款号,其它均为本规范的条款号。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 74,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2 质量一致性检验",
+      "content": "4.2 质量一致性检验"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2 质量一致性检验",
+      "content": "Q/RV20505-2013"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2 质量一致性检验",
+      "content": "5"
+    },
+    {
+      "block_idx": 77,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.1 检验批",
+      "content": "4.2.1 检验批"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.1 检验批",
+      "content": "一个检验批是由在基本相同条件下、同一次提交检验的同一型号、同一额定功耗的电阻器组成。"
+    },
+    {
+      "block_idx": 79,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.1.1 生产批",
+      "content": "4.2.1.1 生产批"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.1.1 生产批",
+      "content": "一个生产批应由同一型号规格的所有电阻器组成。"
+    },
+    {
+      "block_idx": 81,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.2 A组检验",
+      "content": "4.2.2 A组检验"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.2 A组检验",
+      "content": "A组检验应按表4规定的项目和顺序进行。"
+    },
+    {
+      "block_idx": 83,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.2 A组检验",
+      "caption": "表 4 A 组检验",
+      "content": "<table><tr><td>组别</td><td>检验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>允许不合格品数</td></tr><tr><td>A1分组</td><td>直流电阻</td><td>3.6</td><td>4.6.1b</td><td>4.5.1.2.1b</td></tr><tr><td rowspan=\"7\">A2分组</td><td>外观和机械检查</td><td></td><td>4.3.1</td><td>4.5.1.2.2b</td></tr><tr><td>材料</td><td>3.3</td><td></td><td></td></tr><tr><td>尺寸</td><td>3.4</td><td></td><td></td></tr><tr><td>设计和结构(除尺寸外)</td><td>3.4.1~3.4.2</td><td></td><td></td></tr><tr><td>标志</td><td>3.20b</td><td></td><td></td></tr><tr><td>加工质量</td><td>3.21b</td><td></td><td></td></tr><tr><td>焊接</td><td>3.9</td><td></td><td></td></tr><tr><td>A3分组</td><td>可焊性a</td><td>3.7</td><td>4.3.2</td><td>4.2.1.1.1.a)</td></tr><tr><td colspan=\"5\">a.适用时;b.本条款号为GJB4154-2001的条款号,其它均为本规范的条款号。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 84,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.2.1 A3分组检验",
+      "content": "4.2.2.1 A3分组检验"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.2.1 A3分组检验",
+      "content": "a) 抽样方案：应从每个检验批中随机抽取5只样品经受A3分组的可焊性试验，如果一只或多只样品不合格，则该批应被拒收。"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.2.1 A3分组检验",
+      "content": "b) 样品处理: 经A3分组检验的样品可按合同交货。"
+    },
+    {
+      "block_idx": 87,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.3 B组检验",
+      "content": "4.2.3 B组检验"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.3 B组检验",
+      "content": "B组检验应按表5规定的项目和顺序进行。除非鉴定机构认为从批中抽取样品进行B组检验更符合实际，否则，应通过A组检验并合格的样品进行。"
+    },
+    {
+      "block_idx": 89,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.3 B组检验",
+      "caption": "表 5 B 组检验",
+      "content": "<table><tr><td>检验项目</td><td>要求章条号</td><td>方法章条号</td><td>检验的样品数</td><td>允许不合格品数</td></tr><tr><td>电阻温度特性</td><td>3.8</td><td>4.3.4</td><td>5</td><td>0</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 90,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.3.1 抽样方案",
+      "content": "4.2.3.1 抽样方案"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.3.1 抽样方案",
+      "content": "随机抽取5只任意阻值的样品，如果发现一只或多只样品不合格，该批应重新筛选并剔除不合格品后，再随机抽取5只样品组成一个新的样本进行试验，如果在第二个样本中又发现一只或多只样品不合格，则该批应拒收且不得再次按本规范提交。"
+    },
+    {
+      "block_idx": 92,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.3.2 样品处理",
+      "content": "4.2.3.2 样品处理"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.2.3.2 样品处理",
+      "content": "通过B组检验的样品可按合同交货。"
+    },
+    {
+      "block_idx": 94,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3 检验方法",
+      "content": "4.3 检验方法"
+    },
+    {
+      "block_idx": 95,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.1 外观和机械检查",
+      "content": "4.3.1 外观和机械检查"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.1 外观和机械检查",
+      "content": "应检查电阻器，以证实其材料、设计、结构、外形尺寸标志和加工质量是否符合相应的要求。"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.1 外观和机械检查",
+      "content": "Q/RV20505-2013"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.1 外观和机械检查",
+      "content": "6"
+    },
+    {
+      "block_idx": 99,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.2 可焊性",
+      "content": "4.3.2 可焊性"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.2 可焊性",
+      "content": "应按GJB4154-2001的4.6.3条及下列规定进行试验："
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.2 可焊性",
+      "content": "a）试验方法：焊槽法；"
+    },
+    {
+      "block_idx": 102,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.3 引出端强度",
+      "content": "4.3.3 引出端强度"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.3 引出端强度",
+      "content": "应按GJB360A-1996的方法211以及下列规定进行测试:"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.3 引出端强度",
+      "content": "a) 试验条件: A (适用于A、B品种) 和E (适用于C、D品种);"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.3 引出端强度",
+      "content": "b）固定方法："
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.3 引出端强度",
+      "content": "一试验条件A: 将电阻器主体牢固安装, 并对引出端施加5N的拉力, 每次一个引出端; 一试验条件E: 将电阻器主体牢固安装, 并对C、D品种分别施加1.2N.m及2.5N.m的转矩。"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.3 引出端强度",
+      "content": "c) 试验前后的测量: 应按GJB4154-2001的方法4.6.1的规定进行;"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.3 引出端强度",
+      "content": "d）试验后的检查：应检查电阻器有无机械损伤。"
+    },
+    {
+      "block_idx": 109,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.4 电阻一温度特性（见3.9）",
+      "content": "4.3.4 电阻一温度特性（见3.9）"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.4 电阻一温度特性（见3.9）",
+      "content": "应按GJB360A-1996的方法304及表6的规定进行测试:"
+    },
+    {
+      "block_idx": 111,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.4 电阻一温度特性（见3.9）",
+      "caption": "表6 电阻一温度特性测试",
+      "content": "<table><tr><td rowspan=\"2\">顺序</td><td colspan=\"2\">测试温度(°C)</td></tr><tr><td>鉴定检验</td><td>B组检验b</td></tr><tr><td>1</td><td>25a</td><td>25a</td></tr><tr><td>2</td><td>-55</td><td>-55</td></tr><tr><td>3</td><td>25a</td><td>25a</td></tr><tr><td>4</td><td>125</td><td>125</td></tr><tr><td>5</td><td>150</td><td>—</td></tr><tr><td colspan=\"3\">a):此温度应作为此后测试温度的基准温度。b):承制方可选择相反的温度顺序:顺序1:25°C;2:125°C;3:25°C;4:-55°C。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5 介质耐电压（见3.10）",
+      "content": "4.3.5 介质耐电压（见3.10）"
+    },
+    {
+      "block_idx": 113,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5.1 正常大气压下",
+      "content": "4.3.5.1 正常大气压下"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5.1 正常大气压下",
+      "content": "应按GJB360A的方法301以及下列规定进行试验:"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5.1 正常大气压下",
+      "content": "a) 试验电压值: A品种600V、B品种1200V、C品种1500V、D品种2100V (直流);"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5.1 正常大气压下",
+      "content": "b) 试验电压持续时间: $1 \\mathrm{~min}$ ;"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5.1 正常大气压下",
+      "content": "c) 试验电压的施加点: 连接在一起的引出端与金属外壳之间;"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5.1 正常大气压下",
+      "content": "d) 测量和检查: 应按GJB4154-2001的方法4.6.6.1e) 的规定进行。"
+    },
+    {
+      "block_idx": 119,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5.2 低气压下",
+      "content": "4.3.5.2 低气压下"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5.2 低气压下",
+      "content": "应按GJB360A的方法105以及下列规定进行试验:"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5.2 低气压下",
+      "content": "a) 试验电压值: A品种300V、B品种600V、C品种750V、D品种1100V(直流);"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5.2 低气压下",
+      "content": "b) 试验条件: $F$ ;"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5.2 低气压下",
+      "content": "c) 试验电压持续时间: $5 \\mathrm{~min}$ ;"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5.2 低气压下",
+      "content": "d) 试验电压的施加点: 连接在一起的引出端与金属外壳之间。"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.5.2 低气压下",
+      "content": "e) 测量和检查：应按GJB4154-2001的方法4.6.6.2f）的规定进行。"
+    },
+    {
+      "block_idx": 126,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.6 绝缘电阻",
+      "content": "4.3.6 绝缘电阻"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.6 绝缘电阻",
+      "content": "应按GJB4154-2001的方法4.6.7以及下列规定进行测试："
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.6 绝缘电阻",
+      "content": "a) 测量点: 联接在一起的引出端与金属外壳之间。"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.6 绝缘电阻",
+      "content": "Q/RV20505-2013"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.6 绝缘电阻",
+      "content": "7"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.7 短时间过载",
+      "content": "4.3.7 短时间过载"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.7 短时间过载",
+      "content": "应按GJB4154-2001的方法4.6.9以及下列规定进行。"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.7 短时间过载",
+      "content": "a）电压：应施加直流电压。"
+    },
+    {
+      "block_idx": 134,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.8 耐湿",
+      "content": "4.3.8 耐湿"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.8 耐湿",
+      "content": "应按GJB360A-1996的方法106以及下列规定进行试验:"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.8 耐湿",
+      "content": "a) 初始测量: 应按GJB4154-2001的方法4.6.1的规定进行;"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.8 耐湿",
+      "content": "b) 负荷与极化: 电阻器低阻经受负荷, 高阻经受极化:"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.8 耐湿",
+      "content": "一负荷: 在步骤1和步骤4的2h之内, 将0.1倍额定功率施加到电阻器上应根据在2h结束时所达到的温度来进行降额;"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.8 耐湿",
+      "content": "一极化：在步骤1和步骤4期间，施加100V直流电压，电压的正极接到连接在一起的引出端上负极接到安装板上；"
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.8 耐湿",
+      "content": "c) 最后测量和检查: 应按GJB4154-2001的方法4.6.10d) 的规定进行。"
+    },
+    {
+      "block_idx": 141,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.9 寿命（见3.15）",
+      "content": "4.3.9 寿命（见3.15）"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.9 寿命（见3.15）",
+      "content": "寿命试验应在环境温度为 $25 \\pm 5^{\\circ} \\mathrm{C}$ 的条件下进行。"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.9 寿命（见3.15）",
+      "content": "a) 安装: 应采用正常的安装方法将电阻器安装在表9规定的散热器上;"
+    },
+    {
+      "block_idx": 144,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.9 寿命（见3.15）",
+      "caption": "表9",
+      "content": "<table><tr><td>功率(W)</td><td>25</td><td>50</td><td>100</td><td>200</td></tr><tr><td>表面积(cm2)</td><td>707</td><td>1414</td><td>2896</td><td>5792</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.9 寿命（见3.15）",
+      "content": "b) 初始测量: 应按GJB4154-2001的方法4.6.1的规定进行;"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.9 寿命（见3.15）",
+      "content": "c) 试验步骤: 应按GJB4154-2001的方法4.6.1的规定测量直流电阻, 应持续地施加直流额定电压, 历时 $96_{0}^{+2} \\mathrm{~h}$ 。"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.9 寿命（见3.15）",
+      "content": "d) 最后测量和检查：应按GJB4154-2001的方法4.6.1及本规范4.3.6的规定进行，并检查电阻器有无机械损伤。"
+    },
+    {
+      "block_idx": 148,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.10 冲击（规定脉冲）（见3.16）",
+      "content": "4.3.10 冲击（规定脉冲）（见3.16）"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.10 冲击（规定脉冲）（见3.16）",
+      "content": "应按GJB4154-2001的方法4.6.12以及下列规定进行测试："
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.10 冲击（规定脉冲）（见3.16）",
+      "content": "a) 安装：应采取正常的安装方法将电阻器牢固的安装在测试台上，不必加装散热器。"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.10 冲击（规定脉冲）（见3.16）",
+      "content": "b) 冲击次数和方向：应在互相垂直的两个方向的每个方向上冲击3次，总共冲击6次；一个方向与电阻器的底平面垂直，另一个方向与电阻器两个距离最近的安装孔中心线的垂直连线方向平行；"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.10 冲击（规定脉冲）（见3.16）",
+      "content": "c) 工作状态和性能检查: 实验中电阻器不工作, 不进行性能检查;"
+    },
+    {
+      "block_idx": 153,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.11 高频振动（见3.17）",
+      "content": "4.3.11 高频振动（见3.17）"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.11 高频振动（见3.17）",
+      "content": "应按GJB4154-2001的方法4.6.13以及下列规定进行试验："
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.11 高频振动（见3.17）",
+      "content": "a) 安装：应采取正常的安装方法将电阻器牢固的安装在测试台上，不必加装散热器。"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.11 高频振动（见3.17）",
+      "content": "b) 振动方向：应在互相垂直的两个方向的每个方向上振动 $2 \\mathrm{~h}$ , 共振动 $4 \\mathrm{~h}$ 。一个方向与电阻器的底平面垂直, 另一个方向与电阻器两个距离最近的安装孔中心线的垂直连线方向平行;"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 4.3.11 高频振动（见3.17）",
+      "content": "c) 工作状态和性能检查: 实验中电阻器不工作, 不进行性能检查;"
+    },
+    {
+      "block_idx": 158,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 5 交货准备",
+      "content": "5 交货准备"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 5 交货准备",
+      "content": "应符合GJB4154-2001的规定。"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 5 交货准备",
+      "content": "Q/RV20505-2013"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 5 交货准备",
+      "content": "8"
+    },
+    {
+      "block_idx": 162,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6 说明事项",
+      "content": "6 说明事项"
+    },
+    {
+      "block_idx": 163,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.1 用法",
+      "content": "6.1 用法"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.1 用法",
+      "content": "该电阻器使用时应当安装散热器，且正常工作时散热器安装面最高温度不应高于 $70^{\\circ} \\mathrm{C}$ 。由于实际应用中散热器的材质和类型种类繁多，因此本规范采用 $\\mathrm{E_T}$ （ $\\mathrm{W/^\\circ C}$ ）值表示散热器的散热能力。该数值可由实验测试得出，对各种类型散热系统通用。测试时将任一功率器件安装在散热器的安装面上，施加功率 $\\mathfrak{p}$ ，通过下式进行计算。"
+    },
+    {
+      "block_idx": 165,
+      "type": "equation",
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.1 用法",
+      "content": "$$\n\\mathrm{E} _ {\\mathrm{T}} = \\mathrm{P} / (\\mathrm{T} - \\mathrm{t})\n$$"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.1 用法",
+      "content": "P: 表示被测试散热器安装面上安装的功率器件的功率大小, 单位为瓦特(W);"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.1 用法",
+      "content": "T:表示热平衡时散热器安装面上的最高温度，单位为摄氏度(℃);"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.1 用法",
+      "content": "t: 表示测试时的环境温度，单位为摄氏度(℃);"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.1 用法",
+      "content": "ET: 表示散热器安装面温度为 T，环境温度为 t 时的散热能力，单位为瓦每摄氏度（W/℃）。"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.1 用法",
+      "content": "用户使用时可通过咨询散热器生产厂家或简单试验估测 $\\mathbf{E}_{\\mathrm{T}}$ 来选择散热器, 或参考表 10 中列出的在强制风冷条件下对应的铝制散热器的散热面积来选择散热器。"
+    },
+    {
+      "block_idx": 171,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.1 用法",
+      "caption": "表 10 散热器规格（仅供参考）",
+      "content": "<table><tr><td>型号</td><td>RIG5/25</td><td>RIG5/50</td><td>RIG5/100</td><td>RIG5/200</td></tr><tr><td>ET(W/°C)</td><td>≥0.6</td><td>≥1.1</td><td>≥2.2</td><td>≥4.4</td></tr><tr><td>散热面积(cm2)</td><td>350</td><td>710</td><td>1420</td><td>2900</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 172,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.2 型号规格",
+      "content": "6.2 型号规格"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.2 型号规格",
+      "content": "本规范所涉及的电阻器其型号规格的组成应符合下述示例所示:"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.2 型号规格",
+      "content": "RIG5 — 25W — 100Ω — J\n型号 额定功耗 标称阻值 阻值准许偏差"
+    },
+    {
+      "block_idx": 175,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.2.1 型号",
+      "content": "6.2.1 型号"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.2.1 型号",
+      "content": "型号由三个字母加上一位数字组成。三个字母表示大功率玻璃釉膜固定电阻器，其中第一个字母用R表示电阻器，第二个字母用I表示电阻膜层为玻璃釉膜；第三个字母用G表示大功率。一位数字表示电阻器的序号，数字5为序号。"
+    },
+    {
+      "block_idx": 177,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.2.2 标称阻值",
+      "content": "6.2.2 标称阻值"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.2.2 标称阻值",
+      "content": "标称阻值以欧姆为单位，用四个字符来表示，其中包括三位数字和一个字母，数字表示电阻器的标称阻值，字母R表示阻值的倍率（×1），字母K表示阻值的倍率（×1000），并代表小数点。电阻值的表示方法应符合GB/T 2691—1994文字符号法的规定。"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.2.2 标称阻值",
+      "content": "Q/RV20505-2013"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RIG5型散热器安装玻璃釉膜固定电阻器详细规范 > 6.2.2 标称阻值",
+      "content": "9"
+    },
+    {
+      "block_idx": 181,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 11,
+      "breadcrumb": "附录 A",
+      "content": "附录 A"
+    },
+    {
+      "block_idx": 182,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 11,
+      "breadcrumb": "鉴定检验程序",
+      "content": "鉴定检验程序"
+    },
+    {
+      "block_idx": 183,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "鉴定检验程序 > (规范性附录)",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 184,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "鉴定检验程序 > A1 范围",
+      "content": "A1 范围"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "鉴定检验程序 > A1 范围",
+      "content": "本附录详述了 RIG5 型电阻器鉴定检验的样本及有关资料的提交程序。"
+    },
+    {
+      "block_idx": 186,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "鉴定检验程序 > A2 提交",
+      "content": "A2 提交"
+    },
+    {
+      "block_idx": 187,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "鉴定检验程序 > A2. 1 样本",
+      "content": "A2. 1 样本"
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "鉴定检验程序 > A2. 1 样本",
+      "content": "对于申请鉴定的产品，应将该品种的最高和最低阻值各提交4只样品共8只（含无包封壳样品2只）；任意阻值2只；按表3进行鉴定检验，此时鉴定合格的范围应按表A1、表A2的规定。当需要鉴定更低或更高阻值的电阻器时，则应按表3的规定追加提交更低或更高阻值的样品，按表3的1组的直流电阻、2组的电阻温度特性和3组进行检验。"
+    },
+    {
+      "block_idx": 189,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "A3 鉴定合格的范围"
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "任何一个电阻器型号鉴定合格所包括的阻值范围应为通过鉴定检验的样品最低和最高阻值所包括的范围。按照表 A1 的规定阻值准许偏差较小的可以替代较大的，温度特性较小的可以替代较大的；按表 A2 的规定额定功耗较大的电阻器鉴定合格可代表额定功耗较小的电阻器合格。在同一详细规范、同一品种中，设计结构相同的情况下鉴定合格资格扩展的必要条件是和原来提交鉴定合格产品所用的生产线、工艺必须相同。"
+    },
+    {
+      "block_idx": 191,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "caption": "表 A1 阻值允许偏差和电阻温度特性鉴定合格的范围",
+      "content": "<table><tr><td>提交的阻值允许偏差</td><td>合格的阻值允许偏差</td><td>提交的电阻温度特性 $10^{-6}/K$ </td><td>合格的电阻温度特性 $10^{-6}/K$ </td></tr><tr><td>F</td><td>F、J、K</td><td>150</td><td>150、250、600</td></tr><tr><td>J</td><td>J、K</td><td>250</td><td>250、600</td></tr><tr><td>K</td><td>K</td><td>600</td><td>600</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 192,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "caption": "表 A2 品种鉴定合格的范围",
+      "content": "<table><tr><td>提交的品种</td><td>合格的品种</td></tr><tr><td>A</td><td>A</td></tr><tr><td>B</td><td>A、B</td></tr><tr><td>C</td><td>C</td></tr><tr><td>D</td><td>C、D</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "Q/RV20505-2013"
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "10"
+    },
+    {
+      "block_idx": 195,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > 附录 A",
+      "content": "附录 A"
+    },
+    {
+      "block_idx": 196,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > 鉴定检验程序",
+      "content": "鉴定检验程序"
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > 鉴定检验程序",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 198,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > A1 范围",
+      "content": "A1 范围"
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > A1 范围",
+      "content": "本附录详述了RIG5型电阻器鉴定检验的样本及有关资料的提交程序。"
+    },
+    {
+      "block_idx": 200,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > A2 提交",
+      "content": "A2 提交"
+    },
+    {
+      "block_idx": 201,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > A2.1 样本",
+      "content": "A2.1 样本"
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > A2.1 样本",
+      "content": "对于申请鉴定的产品，应将该品种的最高和最低阻值各提交4只样品共8只（含无包封壳样品2只）；任意阻值2只；按表3进行鉴定检验，此时鉴定合格的范围应按表A1、表A2的规定。当需要鉴定更低或更高阻值的电阻器时，则应按表3的规定追加提交更低或更高阻值的样品，按表3的1组的直流电阻、2组的电阻温度特性、3组进行检验。"
+    },
+    {
+      "block_idx": 203,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "A3 鉴定合格的范围"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "任何一个电阻器型号鉴定合格所包括的阻值范围应为通过鉴定检验的样品最低和最高阻值所包括的范围。按照表 A1 的规定阻值准许偏差较小的可以替代较大的，温度特性较小的可以替代较大的；按表 A2 的规定额定功耗较大的电阻器鉴定合格可代表额定功耗较小的电阻器合格。在同一详细规范、同一品种中，设计结构相同的情况下鉴定合格资格扩展的必要条件是和原来提交鉴定合格产品所用的生产线、工艺必须相同。"
+    },
+    {
+      "block_idx": 205,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "caption": "表 A1 阻值允许偏差和电阻温度特性鉴定合格的范围",
+      "content": "<table><tr><td>提交的阻值允许偏差</td><td>合格的阻值允许偏差</td><td>提交的电阻温度特性 $10^{-6}/K$ </td><td>合格的电阻温度特性 $10^{-6}/K$ </td></tr><tr><td>F</td><td>F、J、K</td><td>150</td><td>150、250、750</td></tr><tr><td>J</td><td>J、K</td><td>250</td><td>250、750</td></tr><tr><td>K</td><td>K</td><td>750</td><td>750</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 206,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "caption": "表 A2 品种鉴定合格的范围",
+      "content": "<table><tr><td>提交的品种</td><td>合格的品种</td></tr><tr><td>A</td><td>A</td></tr><tr><td>B</td><td>A、B</td></tr><tr><td>C</td><td>C</td></tr><tr><td>D</td><td>C、D</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "Q/RV20505-2013"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "10"
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "拟制：高秋生 2013.10.15"
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "审核： $\\sqrt{3}$ 2013.10.15"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "会签：韩素芝 2013.10.15"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "标准化：张文辉 2013.10.15"
+    },
+    {
+      "block_idx": 213,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "批准：李生徒 2013.10.15"
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "Q/RV20505-2013"
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "11"
+    }
+  ]
+}

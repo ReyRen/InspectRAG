@@ -1,0 +1,129 @@
+{
+  "doc_id": "zh_manual_008",
+  "lang": "zh",
+  "space": "normative_datasheet",
+  "subdir": "产品手册",
+  "filename": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+  "rel_path": "datasets/original/产品手册/玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+  "total_pages": 1,
+  "num_parts": 1,
+  "size_bytes": 167941,
+  "sha256": "005b42e0d8539e9beac029283696fa3efbb5131056aba7f8197f48a42f14856c",
+  "num_blocks": 13,
+  "num_vlm_transcribed": 2,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+      "caption": "低频矩形电连接器外形图 尊敬的 \\_\\_\\_\\_ 您好！ 以下是您需要的产品，请核实后签字确认回传。如有其它要求，请来电！",
+      "content": "<table><tr><td>产品型号</td><td colspan=\"6\">JBZ-597</td></tr><tr><td>执行标准</td><td colspan=\"6\">GJB 976A-2009</td></tr><tr><td></td><td colspan=\"3\"></td><td>未注公差</td><td colspan=\"2\">IT13级</td></tr><tr><td colspan=\"4\">性能指标</td><td colspan=\"3\">材料镀层</td></tr><tr><td>特性阻抗</td><td>50Ω</td><td>频率范围</td><td>DC~40GHz</td><td></td><td>材料</td><td>镀层</td></tr><tr><td>温度范围</td><td>-55°C~+125°C</td><td>使用寿命</td><td></td><td>内导体</td><td>可伐合金</td><td>金</td></tr><tr><td>绝缘电阻</td><td>≥750MΩ</td><td>介质耐压</td><td>250V</td><td>绝缘介质</td><td>玻璃</td><td></td></tr><tr><td>盐雾</td><td>96小时</td><td></td><td></td><td>外壳</td><td>可伐合金</td><td>金</td></tr><tr><td>密封性</td><td colspan=\"6\">漏率≤ $1.013 \\times 10^{-3}$  Pa.cm3/s</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 1,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+      "caption": "",
+      "footnote": "推荐安装开孔尺寸",
+      "img_rel_path": "parts/zh_manual_008__p00/images/0e4cba5a1842c2cc2cd6f3c350d9ea3a88688b8cc27897bfd0e706a2d02020f4.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸公差图，用于定义玻璃绝缘子JBZ-597的几何尺寸及其制造公差。\n\n2) 坐标轴名称与单位：无传统坐标轴，为二维工程图，所有尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- 总长度：5 mm\n- 直径：φ0.3±0.02 mm\n- 中心孔直径：φ2.1±0.03 mm\n- 左侧矩形段宽度：2±0.05 mm\n- 右侧矩形段宽度：1.5±0.1 mm\n- 圆角半径：R0.15 mm\n\n4) 体现的参数耦合或应力限制关系：各尺寸参数间存在严格的公差配合关系，如中心孔直径与整体长度、矩形段宽度等尺寸需协同控制以确保装配精度和结构强度。圆角半径R0.15 mm的设计可降低应力集中，提高抗机械冲击能力。"
+    },
+    {
+      "block_idx": 2,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_manual_008__p00/images/89683f559f135e6dbbea08c34278d04b2ee7dd475ba0e3bacb0f0e2b76b747ac.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸公差图，展示玻璃绝缘子JBZ-597的局部截面尺寸及其公差要求。\n\n2) 坐标轴名称与单位：无坐标轴，为二维尺寸标注图，单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- φ2.8：外径尺寸，公差为+0.05/0。\n- φ2.15+0.05/0：内孔直径尺寸，公差为+0.05/0。\n- φ0.69±0.02：另一处外径尺寸，公差为±0.02。\n- φ1.7±0.03：另一处外径尺寸，公差为±0.03。\n- 0.6：轴向距离尺寸，无公差标注。\n- 2+0.1/+0.05：轴向长度尺寸，公差为+0.1/+0.05。\n- 0.15±0.02：轴向距离尺寸，公差为±0.02。\n\n4) 体现的参数耦合或应力限制关系：\n- 尺寸间存在几何约束关系，如内孔φ2.15与外径φ2.8的配合关系，影响装配间隙。\n- 多个尺寸公差叠加，可能影响绝缘子的机械强度和电气性能，如φ0.69和φ1.7的公差控制对绝缘子的电气间隙和爬电距离有直接影响。\n- 尺寸公差的严格控制（如±0.02）确保了绝缘子在高电压环境下的可靠性和安全性。"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+      "content": "设计: 孙亚辉 2018.4.24 审核: 苗勇 2018.4.24 批准: 姚军 2018.4.24"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+      "content": "用户确认:"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+      "content": "西安金波科技有限责任公司"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+      "content": "电话: 029-68064592"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+      "content": "029-68064593(市场部)"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+      "content": "网址：www.xiangoldwave.com"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+      "content": "029-68064588-816 029-68064589-816（技术部）"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+      "content": "E-mail: sales@xiangoldwave.com"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+      "content": "传真: 029-68064590"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "玻璃绝缘子_JBZ-597_技术规格说明书（产品手册）.pdf",
+      "content": "029-68064591"
+    }
+  ]
+}

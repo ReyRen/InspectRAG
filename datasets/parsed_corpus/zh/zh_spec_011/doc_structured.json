@@ -1,0 +1,463 @@
+{
+  "doc_id": "zh_spec_011",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "CASTRJ24-0.25W-24Ω-F北京七一八友晟电子有限公司 详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/CASTRJ24-0.25W-24Ω-F北京七一八友晟电子有限公司 详细规范.pdf",
+  "total_pages": 5,
+  "num_parts": 1,
+  "size_bytes": 1581446,
+  "sha256": "382d4499a0d66b0e9d913b5f1f1312dbb36cbf7569d5b0940e939a983d051bc2",
+  "num_blocks": 54,
+  "num_vlm_transcribed": 1,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CASTRJ24-0.25W-24Ω-F北京七一八友晟电子有限公司 详细规范.pdf",
+      "content": "北京七一八友晟电子有限公司企业军用标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CASTRJ24-0.25W-24Ω-F北京七一八友晟电子有限公司 详细规范.pdf",
+      "content": "ZZR-Q/RV20020A-2010"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CASTRJ24-0.25W-24Ω-F北京七一八友晟电子有限公司 详细规范.pdf",
+      "content": "替代ZZR-Q/RV20020-1994"
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范",
+      "content": "RJ24 型高稳定金属膜固定电阻器 详细规范"
+    },
+    {
+      "block_idx": 4,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_011__p00/images/2d7250ce97e9778f53854abf3ea82d3a2ae1c37292f9f6ea45032c57165ec6d0.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 5,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_011__p00/images/fe563cff3d22d0d8a7951a6ddfc89651dc34594ba274634532cc0c1fe5ab2f4d.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范",
+      "content": "2010-07-01 发布"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范",
+      "content": "2010-07-10 实施"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范",
+      "content": "标准化室"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范",
+      "content": "Q/RV"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范",
+      "content": "北京七一八友晟电子有限公司 批准"
+    },
+    {
+      "block_idx": 11,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范 > 前言",
+      "content": "本规范是GJB1929-1994《高稳定薄膜固定电阻器总规范》的相关详细规范。"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范 > 前言",
+      "content": "本规范起草单位：北京七一八友晟电子有限公司。"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范 > 前言",
+      "content": "本规范主要起草人：张一波、肖建华、谭立月。"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范 > 前言",
+      "content": "ZZR-Q/RV20020A—2010"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RJ24 型高稳定金属膜固定电阻器 详细规范 > 前言",
+      "content": "I"
+    },
+    {
+      "block_idx": 17,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范",
+      "content": "RJ24型高稳定金属膜固定电阻器详细规范"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范",
+      "content": "本规范规定的 RJ24 型高稳定金属膜固定电阻器，其全部要求由本规范和 GJB1929-1994《高稳定薄膜固定电阻器》作出规定。"
+    },
+    {
+      "block_idx": 19,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 20,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 1.1 主题内容",
+      "content": "1.1 主题内容"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 1.1 主题内容",
+      "content": "本规范规定了RJ24型高稳定金属膜固定电阻器的详细要求。"
+    },
+    {
+      "block_idx": 22,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 1.2 适用范围",
+      "content": "1.2 适用范围"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 1.2 适用范围",
+      "content": "本规范适用于RJ24型高稳定金属膜固定电阻器。该电阻器包括B和C特性。"
+    },
+    {
+      "block_idx": 24,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 2 引用文件",
+      "content": "下列文件中的条款通过本规范的引用而成为本规范的条款。凡是注日期的引用文件，其随后所有的修改单（不包括勘误的内容）或修订版均不适用于本规范，然而，鼓励根据本标准达成协议的各方研究是否可使用这些文件的最新版本。凡是不注日期的引用文件，其最新版本适用于本规范。"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 2 引用文件",
+      "content": "GJB1929-1994 高稳定薄膜规定电阻器总规范。"
+    },
+    {
+      "block_idx": 27,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.1 设计和结构",
+      "content": "3.1 设计和结构"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.1 设计和结构",
+      "content": "电阻器为涂漆型，其设计、结构和外形尺寸应符合图1的规定。"
+    },
+    {
+      "block_idx": 30,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.1 设计和结构",
+      "caption": "注：1）引出线根部涂层长度",
+      "footnote": "单位：mm",
+      "img_rel_path": "parts/zh_spec_011__p00/images/9f878b199c8daf65325ae432d0d2e2aef59fa61124def890e75da17fee4354cb.jpg",
+      "content": "注：1）引出线根部涂层长度",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸公差图，展示RJ24型高稳定金属膜固定电阻器的物理结构和关键尺寸公差。\n\n2) 坐标轴名称与单位：无坐标轴，为二维工程图，尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- 总长度：56±4 mm（28±2 mm + 7 mm + 28±2 mm）\n- 电阻体长度：7 mm，最大值为7 mm\n- 引出线根部涂层长度：1 mm，最大值为1 mm\n- 引出线直径：Φ 0.6±0.05 mm\n- 电阻体最大直径：Φ 2.5 mm，最大值为2.5 mm\n\n4) 体现的参数耦合或应力限制关系：\n- 引出线根部涂层长度（1 mm max）与引出线直径（Φ 0.6±0.05 mm）共同限制了引出线与电阻体连接处的机械强度和电气连接可靠性。\n- 电阻体长度（7 mm）与总长度（56±4 mm）的组合关系，确保了电阻器在电路板上的安装尺寸和热分布特性。\n- 电阻体最大直径（Φ 2.5 mm）与引出线直径（Φ 0.6±0.05 mm）的差异，反映了电阻体与引出线之间的过渡设计，以减少应力集中和提高可靠性。"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.1 设计和结构",
+      "content": "图1"
+    },
+    {
+      "block_idx": 32,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.2 额定功耗",
+      "content": "3.2 额定功耗"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.2 额定功耗",
+      "content": "$70^{\\circ} \\mathrm{C}$ 额定功耗为 $0.25 \\mathrm{~W}$ 。"
+    },
+    {
+      "block_idx": 34,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.3 元件极限电压",
+      "content": "3.3 元件极限电压"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.3 元件极限电压",
+      "content": "元件极限电压为 250V 直流或交流有效值。"
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "3.4 介质耐电压"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "试验时施加的试验电压如下："
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "ZZR-Q/RV20020A—2010"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "1"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "a、在正常大气压下为：350V 交流有效值；"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "b、在低气压下为：150V 交流有效值。"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "3.5 引出端强度"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "施加的拉力为 10N。"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "3.6 阻值范围"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "阻值范围为 $1\\Omega \\sim 22.1M\\Omega$ 。"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "3.7 阻值允许偏差"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "阻值允许偏差为±0.5%和±1%。"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "3.8 临界阻值"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "临界阻值为 $249k\\Omega$ 。"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "ZZR-Q/RV20020A-2010"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "content": "2"
+    },
+    {
+      "block_idx": 52,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "caption": "军用电子元器件质量认证企业军用标准产品详细规范更改单",
+      "content": "<table><tr><td colspan=\"2\">更改次数</td><td colspan=\"2\">1</td><td rowspan=\"4\">标准机构(更改确认章)(0000.3AC)</td></tr><tr><td colspan=\"2\">标准编号(标准修订版编号)</td><td colspan=\"2\">ZZR-Q/RV20020A-2010</td></tr><tr><td colspan=\"2\">标准确认号(标准修订版确认号)</td><td colspan=\"2\">JLCH 10000.3A</td></tr><tr><td colspan=\"2\">标准名称</td><td colspan=\"2\">RJ24型高稳定金属膜固定电阻器详细规范</td></tr><tr><td colspan=\"5\">更改理由:总规范GJB1929-1994中条款3.22规定“......当电阻器的外形尺寸不能标出上述全部内容时,必要的最少标志内容应符合详细规范的要求......”。在编制详细规范时,编制人员不够认真,未按要求明确电阻器上的标志内容。</td></tr><tr><td>标准章条号(或图表号)</td><td colspan=\"2\">更改前内容</td><td colspan=\"2\">更改后内容</td></tr><tr><td>2引用文件3.9</td><td colspan=\"2\">无条款</td><td colspan=\"2\">增加:GB 2691/T-1994电阻器和电容器的标志代码3.9标志电阻器上应按GB 2691/T-1994中2.4.2的规定标识标称阻值和阻值允许偏差,为避免混淆,最后一条色带(阻值允许偏差环)的宽度应是其他色带的1.5~2倍或与其他色带拉开明显距离。</td></tr><tr><td>拟制:肖建华</td><td rowspan=\"4\" colspan=\"2\">贯标单位(公章)2012年5月16日</td><td rowspan=\"4\" colspan=\"2\"><img src=\"images/398075f4f7dcade56d7984320158099485f734116ff4322644a1e8d9e8954cac.jpg\"/></td></tr><tr><td>标准化审查:谭润</td></tr><tr><td>审核:方均</td></tr><tr><td>批准:李东</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 53,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "RJ24型高稳定金属膜固定电阻器详细规范 > 3.4 介质耐电压",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_011__p00/images/1eb96b20db213451e95334007ec98dccb239aa880247c4c82be10767c152d7a9.jpg",
+      "content": "",
+      "vlm_transcription": null
+    }
+  ]
+}

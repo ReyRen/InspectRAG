@@ -1,0 +1,770 @@
+{
+  "doc_id": "en_manual_017",
+  "lang": "en",
+  "space": "normative_datasheet",
+  "subdir": "datasheets",
+  "filename": "Vishay_PTF_High_Precision_Metal_Film_Resistor_Datasheet.pdf",
+  "rel_path": "datasets/english_open/datasheets/Vishay_PTF_High_Precision_Metal_Film_Resistor_Datasheet.pdf",
+  "total_pages": 4,
+  "num_parts": 1,
+  "size_bytes": 159865,
+  "sha256": "59087c451f7eb0c0cd546dc1b3c3cf49746c2b0c6525dba2cd5ae3111a63b4ef",
+  "num_blocks": 89,
+  "num_vlm_transcribed": 1,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability",
+      "content": "Metal Film Resistors, Axial, High Precision, High Stability"
+    },
+    {
+      "block_idx": 1,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_017__p00/images/47515c7aea81f52b56f53ada1c2473b246e7376f77397ecb675e6446f7981f56.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 2,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > FEATURES",
+      "content": "FEATURES"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > FEATURES",
+      "content": "\\- Extremely low temperature coefficient of resistance"
+    },
+    {
+      "block_idx": 4,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > FEATURES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_017__p00/images/7527f1128dafcd4dd9702bbea549a85b409c3d8a598966a36de0354b6a1be9e2.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > FEATURES",
+      "content": "• Very low noise and voltage coefficient"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > FEATURES",
+      "content": "• Very good high frequency characteristics"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > FEATURES",
+      "content": "\\- Can replace wirewound bobbins"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > FEATURES",
+      "content": "\\- Proprietary epoxy coating provides superior moisture protection"
+    },
+    {
+      "block_idx": 9,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > FEATURES",
+      "caption": "",
+      "footnote": "RoHS\\* Available",
+      "img_rel_path": "parts/en_manual_017__p00/images/670209da0c83b0a495e2e1d3188ce85101484b86bf9cfba4c158abe4799b53ef.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > FEATURES",
+      "content": "\\- For surface mount product, see Vishay Dale's PSF datasheet (www.vishay.com/doc?30162)"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > FEATURES",
+      "content": "\\- Material categorization: for definitions of compliance please see www.vishay.com/doc?99912"
+    },
+    {
+      "block_idx": 12,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "content": "Note"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "content": "\\* This datasheet provides information about parts that are RoHS-compliant and/or parts that are non-RoHS-compliant. For example, parts with lead (Pb) terminations are not RoHS-compliant. Please see the information / tables in this datasheet for details."
+    },
+    {
+      "block_idx": 14,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "caption": "STANDARD ELECTRICAL SPECIFICATIONS",
+      "content": "<table><tr><td>GLOBAL MODEL</td><td>HISTORICAL MODEL</td><td>POWER RATING (3) $P_{85} \\, ^{\\circ}\\text{C}$ W</td><td>LIMITING ELEMENT VOLTAGE MAX. (1)V</td><td>TEMPERATURE COEFFICIENT ± ppm/°C</td><td>TOLERANCE ± %</td><td>RESISTANCE RANGE Ω</td></tr><tr><td>PTF51</td><td>PTF-51</td><td>0.05</td><td>200</td><td>5, 10, 15</td><td>0.02, 0.05, 0.1, 0.25, 0.5, 1</td><td>15 to 100K</td></tr><tr><td>PTF56</td><td>PTF-56</td><td>0.125</td><td>300</td><td>5, 10, 15</td><td>0.01, 0.02, 0.05, 0.1, 0.25, 0.5, 1</td><td>15 to 500K</td></tr><tr><td>PTF65</td><td>PTF-65</td><td>0.25</td><td>500</td><td>5, 10, 15</td><td>0.05, 0.1, 0.25, 0.5, 1</td><td>15 to 1M</td></tr></table>",
+      "footnote": "Notes - DSCC has created a drawing to support the need for a precision axial-leaded product. Vishay Dale is listed as a resource on this drawing as follows:",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 15,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "caption": "",
+      "content": "<table><tr><td>DSCC DRAWING NUMBER</td><td>VISHAY DALE MODEL</td><td>POWER RATING  $P_{85°C}$ W</td><td>RESISTANCE RANGE Ω</td><td>TOLERANCE ± %</td><td>TEMPERATURE COEFFICIENT ± ppm/°C</td><td>MAXIMUM WORKING VOLTAGE (1)V</td></tr><tr><td>89088</td><td>PTF56..31, PTF56..32 (2)</td><td>0.100</td><td>15 to 100K</td><td>0.01, 0.05, 0.1, 0.5, 1</td><td>5, 10</td><td>200</td></tr><tr><td>90038</td><td>PTF65..16, PTF65..14 (2)</td><td>0.250</td><td>15 to 100K</td><td>0.05, 0.1, 0.5, 1</td><td>5, 10</td><td>200</td></tr></table>",
+      "footnote": "This drawing can be viewed at: www.landandmaritime.dla.mil/Programs/MilSpec/ListDwgs.aspx?DocTYPE=DSCCdwg (1) Continuous working voltage shall be $\\sqrt{P \\times R}$ or maximum working voltage, whichever is less. (2) Hot solder dipped leads. (3) For operation of the PTF resistors at higher power ratings, see the Load Life Shift Due to Power and Derating table. This table gives a summary of the effects of using the PTF product at the more common combinations of power rating and case size, as well as quantifies the load life stability under those conditions.",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 16,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "caption": "TEMPERATURE COEFFICIENT CODES",
+      "content": "<table><tr><td>GLOBAL TC CODE</td><td>HISTORICAL TC CODE</td><td>TEMPERATURE COEFFICIENT</td></tr><tr><td>Z</td><td>T-16</td><td>5 ppm/°C</td></tr><tr><td>Y</td><td>T-13</td><td>10 ppm/°C</td></tr><tr><td>X</td><td>T-10</td><td>15 ppm/°C</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 17,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > GLOBAL PART NUMBER INFORMATION",
+      "content": "GLOBAL PART NUMBER INFORMATION"
+    },
+    {
+      "block_idx": 18,
+      "type": "equation",
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > GLOBAL PART NUMBER INFORMATION",
+      "content": "$$\n\\mathbf {A} = \\pm 0. 05 \\%\n$$"
+    },
+    {
+      "block_idx": 19,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > GLOBAL PART NUMBER INFORMATION",
+      "caption": "New Global Part Numbering: PTF5620K500BYRE (preferred part numbering format)",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_017__p00/images/02fbf5104e6a54f6cbc91d37c8bd4c196245283204c4e8a2d1fac6d88fcd17a7.jpg",
+      "content": "New Global Part Numbering: PTF5620K500BYRE (preferred part numbering format)",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 20,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > GLOBAL PART NUMBER INFORMATION",
+      "caption": "Historical Part Number example: PTF-5620K5BT-13R36 (will continue to be accepted)",
+      "content": "<table><tr><td>PTF-56</td><td>20K5</td><td>B</td><td>T-13</td><td>R36</td></tr><tr><td>HISTORICAL MODEL</td><td>RESISTANCE VALUE</td><td>TOLERANCE CODE</td><td>TEMP. COEFFICIENT</td><td>PACKAGING</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 21,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Notes",
+      "content": "Notes"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Notes",
+      "content": "\\- For additional information on packaging, refer to the Through-Hole Resistor Packaging document (www.vishay.com/doc?31544).\n(1) Historical tolerance codes were BB for 0.01 % and BC for 0.02 %."
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Notes",
+      "content": "PTF"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Notes",
+      "content": "Vishay Dale"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Notes",
+      "content": "Revision: 16-Sep-16"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Notes",
+      "content": "1"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Notes",
+      "content": "Document Number: 31019"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Notes",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Notes",
+      "content": "For technical questions, contact: ff2aresistors@vishay.com"
+    },
+    {
+      "block_idx": 32,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Notes",
+      "caption": "TECHNICAL SPECIFICATIONS",
+      "content": "<table><tr><td>PARAMETER</td><td>UNIT</td><td>PTF51</td><td>PTF56</td><td>PTF65</td></tr><tr><td>Rated Dissipation at 85 °C</td><td>W</td><td>0.05</td><td>0.125</td><td>0.25</td></tr><tr><td>Limiting Element Voltage</td><td> $V_{\\cong}$ </td><td>200</td><td>300</td><td>500</td></tr><tr><td>Insulation Voltage (1 Min)</td><td> $V_{\\text{eff}}$ </td><td>&gt;500</td><td>&gt;500</td><td>&gt;500</td></tr><tr><td>Thermal Resistance</td><td>K/W</td><td>&lt;1300</td><td>&lt;520</td><td>260</td></tr><tr><td>Terminal Strength, Axial</td><td>N</td><td>&gt;150</td><td>&gt;50</td><td>&gt;50</td></tr><tr><td>Insulation Resistance</td><td>Ω</td><td> $\\geq 10^{11}$ </td><td> $\\geq 10^{11}$ </td><td> $\\geq 10^{11}$ </td></tr><tr><td>Category Temperature Range</td><td>°C</td><td>-55 to +150</td><td>-55 to +150</td><td>-55 to +150</td></tr><tr><td>Failure Rate</td><td> $10^{-9}/h$ </td><td>&lt;1</td><td>&lt;1</td><td>&lt;1</td></tr><tr><td>Weight (Max.)</td><td>g</td><td>0.11</td><td>0.35</td><td>0.75</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 33,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > DIMENSIONS",
+      "content": "DIMENSIONS"
+    },
+    {
+      "block_idx": 34,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > DIMENSIONS",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_017__p00/images/64d1819244f04a908eef2aaaecbda018b3bb78c1173d7a87c0566930f10a73aa.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a high-precision metal film resistor, specifying critical physical dimensions and tolerances for manufacturing and design.\n\n2) Axes & units: The drawing is a 2D schematic with no axes. Dimensions are in inches (in) and millimeters (mm), as indicated by the dual-unit labeling.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: L (not specified numerically, only labeled).\n- Central body length: L₁ max. (not specified numerically, only labeled).\n- Central body diameter: D (not specified numerically, only labeled).\n- Lead diameter: d (not specified numerically, only labeled).\n- Central body width: 1.50 ± 0.125 in (38.10 ± 3.18 mm).\n- The tolerance for the central body width is ±0.125 in (±3.18 mm).\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical geometry of the resistor, including the central body and leads. The tolerance on the central body width (1.50 ± 0.125 in) indicates a manufacturing constraint. The \"L₁ max.\" label implies a maximum allowable length for the central body, which may relate to thermal or electrical performance, but no explicit stress constraints (e.g., power derating) are shown. The dimensions are interdependent, with the central body width and lead diameter being critical for mechanical and electrical integration."
+    },
+    {
+      "block_idx": 35,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > DIMENSIONS",
+      "caption": "",
+      "content": "<table><tr><td rowspan=\"2\">GLOBAL MODEL</td><td colspan=\"4\">DIMENSIONS in inches (millimeters)</td></tr><tr><td>L</td><td>D</td><td> $L_{1\\ max.}$ </td><td>d</td></tr><tr><td>PTF51</td><td>0.150 ± 0.020(3.81 ± 0.51)</td><td>0.070 ± 0.010(1.78 ± 0.25)</td><td>0.200(5.08)</td><td>0.016(0.41)</td></tr><tr><td>PTF56</td><td>0.250 ± 0.031(6.35 ± 0.79)</td><td>0.091 ± 0.009(2.31 ± 0.23)</td><td>0.300(7.62)</td><td>0.025(0.64)</td></tr><tr><td>PTF65</td><td>0.375 ± 0.062(9.53 ± 1.57)</td><td>0.145 ± 0.016(3.68 ± 0.41)</td><td>0.475(12.07)</td><td>0.025(0.64)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "content": "Note"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "content": "(1) Lead length for product in bulk pack. For product supplied in tape and reel, the actual lead length would be based on the body size, tape spacing and lead trim."
+    },
+    {
+      "block_idx": 38,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"3\">PERFORMANCE</td></tr><tr><td>TEST</td><td>CONDITIONS OF TEST</td><td>TEST RESULTS (TYPICAL TEST LOTS)</td></tr><tr><td>Life (at Standard Power Ratings)</td><td>MIL-PRF-55182 Paragraph 4.8.181000 h rated power at +85 °C</td><td> $\\le \\pm 0.04 \\%$ </td></tr><tr><td>Thermal Shock</td><td>Mil-STD-202, Method 107-55 °C to +85 °C</td><td> $\\le \\pm 0.02 \\%$ </td></tr><tr><td>Short Time Overload</td><td>MIL-R-10509, Paragraph 4.7.6</td><td> $\\le \\pm 0.01 \\%$ </td></tr><tr><td>Low Temperature Operation</td><td>MIL-PRF-55182, Methods 4.8.10</td><td> $\\le \\pm 0.02 \\%$ </td></tr><tr><td>Moisture</td><td>MIL-PRF-55182, Paragraph 4.8.15</td><td> $\\le \\pm 0.08 \\%$ </td></tr><tr><td>Resistance to Soldering Heat</td><td>MIL-STD-202, Methods 210</td><td> $\\le \\pm 0.02 \\%$ </td></tr><tr><td>Damp Heat IEC 60068-2-3</td><td>56 days at 40 °C and 92 % RH</td><td> $\\le \\pm 0.08 \\%$ </td></tr><tr><td>Dielectric Withstanding Voltage</td><td>MIL-STD-202, Methods 301 and 105</td><td> $\\le \\pm 0.01 \\%$ </td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 39,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"2\">MATERIAL SPECIFICATIONS</td></tr><tr><td>Element</td><td>Precision deposited nickel chrome alloy with controlled annealing</td></tr><tr><td>Encapsulation</td><td>Specially formulated epoxy compounds. Coated construction</td></tr><tr><td>Core</td><td>Fire-cleanded high purity ceramic</td></tr><tr><td>Termination</td><td>Standard lead material is solder-coated copper. Solderable and weldable per MIL-STD-1276, Type C.</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 40,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"4\">MARKING</td></tr><tr><td colspan=\"4\">Temperature coefficient: T10 = 15 ppm, T13 = 10 ppm, T16 = 5 ppmTolerance: F = 1 %, D = 0.5 %, C = 0.25 %, B = 0.1 %, A = 0.05 %, BC = 0.02 %, BB = 0.01 %</td></tr><tr><td colspan=\"2\">PTF51: (3 lines)</td><td colspan=\"2\">PTF56, PTF65: (4 lines)</td></tr><tr><td>PTF51</td><td>Style and size</td><td>PTF56</td><td>Style and size</td></tr><tr><td>37K4</td><td>Value</td><td>49K9</td><td>Value</td></tr><tr><td>BC T13</td><td>Tolerance and TC</td><td>BB T16</td><td>Tolerance and TC</td></tr><tr><td></td><td></td><td>1211</td><td>4-digit date code</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "content": "PTF"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "content": "Vishay Dale"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "content": "Revision: 16-Sep-16"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "content": "2"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "content": "Document Number: 31019"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > Note",
+      "content": "For technical questions, contact: ff2aresistors@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 49,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > LOAD LIFE SHIFT DUE TO POWER AND DERATING (AT 85 °C)",
+      "content": "LOAD LIFE SHIFT DUE TO POWER AND DERATING (AT 85 °C)"
+    },
+    {
+      "block_idx": 50,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > LOAD LIFE SHIFT DUE TO POWER AND DERATING (AT 85 °C)",
+      "caption": "The power rating for the PTF parts is tied to the derating temperature, the heat rise of the parts, and the $\\Delta R$ for the load life performance. When the tables/graphs below are used together they show that when the parts are run at higher power ratings, the parts will run hotter, which has the potential of causing the resistance of the parts to shift more over the life of the part.",
+      "content": "<table><tr><td colspan=\"6\">LOAD LIFE SHIFT VS. POWER RATING</td></tr><tr><td rowspan=\"2\">LOAD LIFE</td><td>CONDITIONS OF TEST</td><td colspan=\"4\">MAXIMUM ΔR (TYPICAL TEST LOTS)</td></tr><tr><td>MIL-PRF-55182 Paragraph 4.8.18 1000 h rated power at +85 °C</td><td>≤ ± 0.04 %</td><td>≤ ± 0.15 %</td><td>≤ ± 0.5 %</td><td>≤ ± 1.0 %</td></tr><tr><td colspan=\"2\">MODEL</td><td colspan=\"4\">POWER RATING AT + 85 °C</td></tr><tr><td colspan=\"2\">PTF51</td><td>1/20 W</td><td>1/10 W</td><td>1/8 W</td><td>1/4 W</td></tr><tr><td colspan=\"2\">PTF56</td><td>1/8 W</td><td>-</td><td>1/4 W</td><td>1/2 W</td></tr><tr><td colspan=\"2\">PTF65</td><td>1/4 W</td><td>-</td><td>1/2 W</td><td>3/4 W</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 51,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > DERATING",
+      "content": "DERATING"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > DERATING",
+      "content": "APPLIED POWER IN W"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > DERATING",
+      "content": "THERMAL RESISTANCE"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > DERATING",
+      "content": "Example: When a PTF56 part is run at 1/8 W in a 70 °C ambient environment, the resistor will generate enough heat that the surface temperature of the part will reach about 17 °C over the ambient temperature, and over the life of the part this could cause the resistance value to shift up to ± 0.04 %."
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > DERATING",
+      "content": "If the same resistor was instead run at 1/4 W in a 70 °C environment, the element will heat up to about 30 °C over ambient, and over the life of the part the resistance value could shift roughly ± 0.5 %."
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > DERATING",
+      "content": "And if the resistor was run at its maximum power rating of 1/2 W in a 70 °C environment, it will heat up to about 61°C over ambient, and you could see the resistance value shift roughly ± 1 % over the life of the part."
+    },
+    {
+      "block_idx": 57,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "TEMPERATURE COEFFICIENT OF RESISTANCE"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "Temperature coefficient (TC) of resistance is normally stated as the maximum amount of resistance change from the original +25 °C value as the ambient temperature increases or decreases. This is most commonly expressed in parts per million per degree centigrade (ppm/°C). The resistance curve over the operating temperature range is usually a non-linear curve within predictable maximum limits. PTF resistors have a very uniform resistance temperature characteristic when measured over the operating range of -20 °C to +85 °C. The standard temperature coefficients available are"
+    },
+    {
+      "block_idx": 59,
+      "type": "equation",
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "$$\nX = \\pm\n$$"
+    },
+    {
+      "block_idx": 60,
+      "type": "equation",
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "$$\nZ = \\pm 5 \\mathrm{ppm} / ^ {\\circ} \\mathrm{C}.\n$$"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "Some applications of the PTF require operation beyond the specifications of $-20^{\\circ}\\mathrm{C}$ to $+85^{\\circ}\\mathrm{C}$ . The change in temperature coefficient of resistance is very small (less than $\\pm 0.05\\mathrm{ppm} / ^{\\circ}\\mathrm{C}$ ) over the expanded temperature range of $-55^{\\circ}\\mathrm{C}$ to $+150^{\\circ}\\mathrm{C}$ . Therefore, when operating outside the range $-20^{\\circ}\\mathrm{C}$ to $+85^{\\circ}\\mathrm{C}$ , the designer can plan for a worst case addition of $\\pm 0.05\\mathrm{ppm} / ^{\\circ}\\mathrm{C}$ for each degree centigrade beyond either $-20^{\\circ}\\mathrm{C}$ or $+85^{\\circ}\\mathrm{C}$ as indicated in the graph. This applies to all three temperature coefficient codes."
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "Example: Assume the operating characteristics demand a temperature range from $-55\\ ^{\\circ}C$ to $+125\\ ^{\\circ}C$ . This requires a $\\pm35\\ ^{\\circ}C\\ \\Delta$ below $-20\\ ^{\\circ}C$ and a $\\pm40\\ ^{\\circ}C\\ \\Delta$ above $+85\\ ^{\\circ}C$ . The extreme $\\Delta$ being $\\pm40\\ ^{\\circ}C$ means that the worst case addition to the specified TC limit of $\\pm0.05\\ ppm/^{\\circ}C$ times $\\pm40\\ ^{\\circ}C$ or $\\pm2\\ ppm/^{\\circ}C$ . Therefore, a Z which is characterized by a base TC limit of $\\pm5\\ ppm/^{\\circ}C$ over the temperature range of $-20\\ ^{\\circ}C$ to $+85\\ ^{\\circ}C$ will exhibit a maximum temperature coefficient of $\\pm7\\ ppm/^{\\circ}C$ over the expanded portion of the temperature range of $-55\\ ^{\\circ}C$ to $+125\\ ^{\\circ}C$ ."
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "PTF"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "Vishay Dale"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "Revision: 16-Sep-16"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "3"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "For technical questions, contact: ff2aresistors@vishay.com"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Metal Film Resistors, Axial, High Precision, High Stability > TEMPERATURE COEFFICIENT OF RESISTANCE",
+      "content": "Document Number: 31019"
+    },
+    {
+      "block_idx": 72,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Disclaimer"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "ALL PRODUCT, PRODUCT SPECIFICATIONS AND DATA ARE SUBJECT TO CHANGE WITHOUT NOTICE TO IMPROVE RELIABILITY, FUNCTION OR DESIGN OR OTHERWISE."
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay Intertechnology, Inc., its affiliates, agents, and employees, and all persons acting on its or their behalf (collectively, \"Vishay\"), disclaim any and all liability for any errors, inaccuracies or incompleteness contained in any datasheet or in any other disclosure relating to any product."
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay makes no warranty, representation or guarantee regarding the suitability of the products for any particular purpose or the continuing production of any product. To the maximum extent permitted by applicable law, Vishay disclaims (i) any and all liability arising out of the application or use of any product, (ii) any and all liability, including without limitation special, consequential or incidental damages, and (iii) any and all implied warranties, including warranties of fitness for particular purpose, non-infringement and merchantability."
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Statements regarding the suitability of products for certain types of applications are based on Vishay's knowledge of typical requirements that are often placed on Vishay products in generic applications. Such statements are not binding statements about the suitability of products for a particular application. It is the customer's responsibility to validate that a particular product with the properties described in the product specification is suitable for use in a particular application. Parameters provided in datasheets and / or specifications may vary in different applications and performance may vary over time. All operating parameters, including typical parameters, must be validated for each customer application by the customer's technical experts. Product specifications do not expand or otherwise modify Vishay's terms and conditions of purchase, including but not limited to the warranty expressed therein."
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Hyperlinks included in this datasheet may direct users to third-party websites. These links are provided as a convenience and for informational purposes only. Inclusion of these hyperlinks does not constitute an endorsement or an approval by Vishay of any of the products, services or opinions of the corporation, organization or individual associated with the third-party website. Vishay disclaims any and all liability and bears no responsibility for the accuracy, legality or content of the third-party website or for that of subsequent links."
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay products are not designed for use in life-saving or life-sustaining applications or any application in which the failure of the Vishay product could result in personal injury or death unless specifically qualified in writing by Vishay. Customers using or selling Vishay products not expressly indicated for use in such applications do so at their own risk. Please contact authorized Vishay personnel to obtain written terms and conditions regarding products designed for such applications."
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "No license, express or implied, by estoppel or otherwise, to any intellectual property rights is granted by this document or by any conduct of Vishay. Product names and markings noted herein may be trademarks of their respective owners."
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Legal Disclaimer Notice"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "© 2026 VISHAY INTERTECHNOLOGY, INC. ALL RIGHTS RESERVED"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Revision: 01-Jan-2026"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "1"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "Document Number: 91000"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Disclaimer",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    }
+  ]
+}

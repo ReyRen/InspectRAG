@@ -1,0 +1,274 @@
+{
+  "doc_id": "zh_manual_001",
+  "lang": "zh",
+  "space": "normative_datasheet",
+  "subdir": "产品手册",
+  "filename": "(G)2CZ32C产品手册.pdf",
+  "rel_path": "datasets/original/产品手册/(G)2CZ32C产品手册.pdf",
+  "total_pages": 3,
+  "num_parts": 1,
+  "size_bytes": 381612,
+  "sha256": "0f2b4c8e94edf59bcefa016cb9c647f8b3e1722faaa0ea85c510f4e1c587b6f7",
+  "num_blocks": 30,
+  "num_vlm_transcribed": 2,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "永光电子有限公司\n(国营第八七三厂)"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "产品结构：硅扩散台面型，玻璃钝化实体封装。"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "特点：◆体积小，重量轻。"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "2CZ32 为国标型号名\nBZ15 为企标型号名"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "◆实体封装，密封性好，可靠性高。"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "◆耐温度冲击。"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "质量等级及执行标准："
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "整流二极管"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "◆国军标 JP、JT、JCT 级\nGJB33A-97 ZZR-Q/FR20087-1999(2CZ32B (BZ15B) \\~ 2CZ32K (BZ15K))"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "1.5A\n50V～1000V"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "◆LMS “JCT/K” 级:"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "◆CAST B CAST C:\nGJB33A-97 CASTPS10/006-2006(BZ15)"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "◆SAST 级“SY”：\nGJB33A-97 SASTYPS0201/0003-2015(BZ15)"
+    },
+    {
+      "block_idx": 13,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_manual_001__p00/images/6927aa588a7eb25bb55bda41b618efdbf6844421bb80fa033ce27b92700ec834.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：该图为电子元器件的外形尺寸图，展示了一个二极管的物理外观和关键尺寸标注。\n\n2) 坐标轴名称与单位：无坐标轴，为二维平面示意图。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- 元件型号：D2-10A\n- 外形：圆柱形，中间有环状结构，两端为引脚。\n- 引脚长度：未标注具体数值，但引脚从两端延伸，中间环状部分为元件主体。\n- 主体直径：未标注具体数值。\n- 引脚直径：未标注具体数值。\n\n4) 体现的参数耦合或应力限制关系：无明确参数耦合或应力限制关系，仅为外形尺寸示意。"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "QZJ840611 Q/FRQZJ9-89"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "◆国标Ⅱ类"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "印章上色环为负极标识"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "GB4936.1-85 Q/FR25-87"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "静电放电敏感度等级：3A级。"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "主要用途：各种电器、电子仪器电路中作整流用。"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "最大额定值"
+    },
+    {
+      "block_idx": 21,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "caption": "",
+      "content": "<table><tr><td rowspan=\"2\">型号\\参数</td><td>反向不重复峰值电压 $V_{RSM}$ </td><td>反向工作峰值电压 $V_{RWM}$ </td><td>整流输出平均电流 $I_{O}^{a}$ </td><td>正向不重复浪涌电流 $I_{FSM}$ </td><td>工作结温 $T_{jm}$ </td><td>贮存温度 $T_{stg}$ </td><td>低气压</td></tr><tr><td>V</td><td>V</td><td>A</td><td>A</td><td>°C</td><td>°C</td><td>Pa</td></tr><tr><td>2CZ32B (BZ15B)</td><td>75</td><td>50</td><td rowspan=\"11\">1.5</td><td rowspan=\"11\">30</td><td rowspan=\"11\">-55~150</td><td rowspan=\"11\">-55~150</td><td rowspan=\"3\">—</td></tr><tr><td>2CZ32C (BZ15C)</td><td>150</td><td>100</td></tr><tr><td>2CZ32D (BZ15D)</td><td>300</td><td>200</td></tr><tr><td>2CZ32E (BZ15E)</td><td>450</td><td>300</td><td rowspan=\"4\"> $1\\times 10^3$ </td></tr><tr><td>2CZ32F (BZ15F)</td><td>600</td><td>400</td></tr><tr><td>2CZ32G (BZ15G)</td><td>750</td><td>500</td></tr><tr><td>2CZ32H (BZ15H)</td><td>900</td><td>600</td></tr><tr><td>2CZ32J (BZ15J)</td><td>1050</td><td>700</td><td rowspan=\"4\"> $4\\times 10^3$ </td></tr><tr><td>2CZ32K (BZ15K)</td><td>1200</td><td>800</td></tr><tr><td>2CZ32L (BZ15L)</td><td>1350</td><td>900</td></tr><tr><td>2CZ32M (BZ15M)</td><td>1500</td><td>1000</td></tr><tr><td>试验条件</td><td></td><td></td><td>阻性负载单相50Hz $T_L\\leqslant 40°C$ </td><td> $I_F=I_O$  $t_P=10ms$  $T_A=25°C$ </td><td></td><td></td><td></td></tr></table>",
+      "footnote": "$^{a}$ $T_{L}>40^{\\circ}C$ 时，按17.6mA/℃线性降额。",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "中光"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "content": "2CZ32 (BZ15)"
+    },
+    {
+      "block_idx": 24,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "caption": "电特性（ $\\mathrm{T_A} = 25^{\\circ}\\mathrm{C}$ ，除非另有规定）",
+      "content": "<table><tr><td rowspan=\"2\">参数名称</td><td rowspan=\"2\">符号</td><td rowspan=\"2\">测试条件</td><td colspan=\"2\">规范值</td><td rowspan=\"2\">单位</td></tr><tr><td>典型</td><td>最大</td></tr><tr><td rowspan=\"2\">反向电流</td><td> $I_{R1}$ </td><td> $V_R=V_{RWM}$ </td><td>—</td><td>10</td><td>μA</td></tr><tr><td> $I_{R2}$ </td><td> $V_R=V_{RWM} \\quad T_A=125°C$ </td><td>—</td><td>150</td><td>μA</td></tr><tr><td>正向电压</td><td> $V_F$ </td><td> $I_F=I_O$ </td><td>0.97</td><td>1.2</td><td>V</td></tr><tr><td>正向电压</td><td> $V_{F}^a$ </td><td> $I_F=3I_O$ </td><td>—</td><td>2</td><td>V</td></tr></table>",
+      "footnote": "$^{a}$ 脉冲法：脉宽 $300\\mu s$ ，占空比 $\\leqslant2\\%$ .",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 25,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "(G)2CZ32C产品手册.pdf",
+      "caption": "型号与印章标志对照",
+      "content": "<table><tr><td>国标型号</td><td>2CZ32B</td><td>2CZ32C</td><td>2CZ32D</td><td>2CZ32E</td><td>2CZ32F</td><td>2CZ32G</td><td>2CZ32H</td><td>2CZ32J</td><td>2CZ32K</td><td>2CZ32L</td><td>2CZ32M</td></tr><tr><td>印章标志</td><td>Z32B</td><td>Z32C</td><td>Z32D</td><td>Z32E</td><td>Z32F</td><td>Z32G</td><td>Z32H</td><td>Z32J</td><td>Z32K</td><td>Z32L</td><td>Z32M</td></tr><tr><td>企标型号</td><td>BZ15B</td><td>BZ15C</td><td>BZ15D</td><td>BZ15E</td><td>BZ15F</td><td>BZ15G</td><td>BZ15H</td><td>BZ15J</td><td>BZ15K</td><td>BZ15L</td><td>BZ15M</td></tr><tr><td>印章标志</td><td>Z15B</td><td>Z15C</td><td>Z15D</td><td>Z15E</td><td>Z15F</td><td>Z15G</td><td>Z15H</td><td>Z15J</td><td>Z15K</td><td>Z15L</td><td>Z15M</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 26,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "特性曲线",
+      "content": "特性曲线"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "特性曲线",
+      "content": "2CZ32 (BZ15)"
+    },
+    {
+      "block_idx": 28,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "特性曲线",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_manual_001__p00/images/e2a9a77560d3986d3edc9b2cf25be7b36cc54ae1a79205edf090139711a0e552.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，展示G2CZ32C型电子元器件的三维结构与关键尺寸参数。\n\n2) 坐标轴名称与单位：无坐标轴，为二维工程制图。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- L：引脚长度（单位：mm，具体数值未标注）\n- G：球形主体部分的直径（单位：mm，具体数值未标注）\n- Φb：引脚直径（单位：mm，具体数值未标注）\n- ΦD：球形主体部分的直径（单位：mm，具体数值未标注）\n\n4) 体现的参数耦合或应力限制关系：无明确的参数耦合或应力限制关系，仅提供物理尺寸信息。"
+    },
+    {
+      "block_idx": 29,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "特性曲线",
+      "caption": "[Continued Table] 型号与印章标志对照",
+      "content": "<table><tr><td>国标型号</td><td>2CZ32B</td><td>2CZ32C</td><td>2CZ32D</td><td>2CZ32E</td><td>2CZ32F</td><td>2CZ32G</td><td>2CZ32H</td><td>2CZ32J</td><td>2CZ32K</td><td>2CZ32L</td><td>2CZ32M</td></tr><tr><td rowspan=\"2\">符号\\尺寸</td><td colspan=\"3\">D2-10A</td></tr><tr><td>min</td><td>nom</td><td>max</td></tr><tr><td>Φb</td><td>0.72</td><td>0.8</td><td>0.87</td></tr><tr><td>ΦD</td><td>—</td><td>—</td><td>3.5</td></tr><tr><td>G</td><td>—</td><td>—</td><td>5.0</td></tr><tr><td>L</td><td>25</td><td>—</td><td>—</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    }
+  ]
+}

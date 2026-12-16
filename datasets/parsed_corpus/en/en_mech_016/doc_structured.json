@@ -1,0 +1,545 @@
+{
+  "doc_id": "en_mech_016",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_SPCD2024_Evaluation_of_HighRel_Resistors_for_Space_Flight.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_SPCD2024_Evaluation_of_HighRel_Resistors_for_Space_Flight.pdf",
+  "total_pages": 7,
+  "num_parts": 1,
+  "size_bytes": 1599518,
+  "sha256": "19329e017480f5bef5ce3bf7a829f3fa51983cb733db07f8ca56c77bcb5950e5",
+  "num_blocks": 64,
+  "num_vlm_transcribed": 3,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight",
+      "content": "Evaluation of Automotive Grade Resistors for Space Flight"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight",
+      "content": "Zainab Abdullahi $^{(1)}$ , Tristan Epp Schmidt $^{(1)}$ , Susana Douglas $^{(1)}$ , Timothy Mondy $^{(1)}$ , Christopher Tiu $^{(1)}$ , Linh Le $^{(2)}$"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight",
+      "content": "$^{(1)}$ NASA Goddard Space Flight Center Code 562 Greenbelt, MD 20771 USA"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight",
+      "content": "Email: zainab.m.abdullahi@nasa.gov"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight",
+      "content": "Email: tristan.t.eppschmidt@nasa.gov"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight",
+      "content": "Email:susana.p.douglas@nasa.gov"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight",
+      "content": "Email: timothy.mondy@nasa.gov"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight",
+      "content": "Email: christopher.p.tiu@nasa.gov"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight",
+      "content": "(2) Previously with SSAI, now with Blue Origin, 21218 76th Avenue S., Kent, WA 98032, USA. Email: lle3@blueorigin.com"
+    },
+    {
+      "block_idx": 9,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > ABSTRACT",
+      "content": "ABSTRACT"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > ABSTRACT",
+      "content": "Over the past decade, electronic, electrical, and electromechanical (EEE) parts for space applications have undergone significant changes, largely driven by CubeSat and commercial space developers pushing the boundaries on the utilization of commercial parts in space. Global product shortages and shipping delays are still impacting space flight project deadlines. Many projects have turned to automotive grade resistors as an alternate to their MIL-SPEC counterparts to fulfill requirements. In addition, automotive grade resistors may offer designers a wider range of parts to consider."
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > ABSTRACT",
+      "content": "A recent NASA study recommended the use of high-volume manufactured commercial components for space applications provided these components show evidence of stringent fabrication controls and thorough reliability monitoring practices $[1]$ . Automotive grade components have stringent qualification requirements per the Automotive Electronic Council (AEC). However, the end user usually does not have insight into the practices the manufacturer may use to reduce/eliminate infant mortality nor for compliance to all datasheet specifications."
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > ABSTRACT",
+      "content": "Screening, Life and Accelerated Life testing on a set of standard automotive-grade chip resistors is proposed to evaluate the reliability of these components. Requirements from both the AEC-Q (Automotive Electronic Council Qualification) and EEE-INST-002 (Instructions for EEE Parts Selection, Screening, Qualification, and Derating) for resistors is compared and discussed. The resistors have been tested by using a modified methodology from EEE-INST-002 to evaluate their reliability for space flight projects."
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > ABSTRACT",
+      "content": "The findings of this study indicate that the underlying degradation mechanisms at rated temperature and power are best represented by power law models with a fitted exponent between 0 and 1. A linear model is more conservative which compensates for potential model uncertainty given the wide range of design and materials used in automotive resistors, while still providing useful long-term resistance drift estimates. No electrical anomalies or failures were observed throughout the 1000-hour Life Tests other than small in tolerance resistance drift aging. Degradation models were utilized to quantify and extrapolate the long-term resistance drift under operating conditions for the components. The models demonstrated that some automotive-grade resistors are likely to operate 10 years at nominal usage conditions while others might fail earlier."
+    },
+    {
+      "block_idx": 14,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > INTRODUCTION",
+      "content": "INTRODUCTION"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > INTRODUCTION",
+      "content": "The methodology for using EEE components in NASA space applications is based on military standards established during the 1960's and 1970's [1]. The NASA EEE-INST-002 document was released in the early 2000's and establishes the baseline criteria for the selection, screening, qualification, and derating of EEE parts for use on NASA Goddard Space Flight Center (GSFC) space flight projects [2]. The AEC-Q200 document applies to passive components and outlines the minimum requirements for stress test driven qualification and details the test conditions required for qualifying these components $[3]$ . The NASA Electronic Parts and Packaging (NEPP) Program has funded a study to assess the reliability of automotive grade chip resistors that have been qualified to the AEC-Q200 set of standards. A comparative study between the AEC-Q200 and EEE-INST-002 standards was conducted as shown in Figure 1 and a test plan for this study was developed consisting of a Screening, Life and an Accelerated Life Test."
+    },
+    {
+      "block_idx": 16,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > INTRODUCTION",
+      "caption": "Figure 1. Evaluation test flow used to assess reliability of Automotive Grade Chip Resistors",
+      "content": "<table><tr><td>NEPP StudyEvaluation of Automotive GradeResistors for Space</td><td>Test 1Screening to EEE-INST-002, Table 2A</td><td>Test 2Life Test (shall be from 100% screened samples)</td><td>Test 3Accelerated Life Test (shall be from 100% screened samples)</td><td colspan=\"8\"></td></tr><tr><td>EEE-INST-002Table 3A : Fixed ResistorQualification Requirements</td><td>Group 1Screening to Table 2A</td><td>Group 2Solderability Resistance to Solvents</td><td>Group 3Thermal ShockResistance Temperature CharacteristicLow Temperature StorageLow Temperature OperationShort-time OverloadTerminal Strength Hermetic Seal</td><td>Group 4Dielectric Withstanding Voltage Insulation Resistance Moisture Resistance Terminal Strength Hermetic Seal</td><td>Group 5Shock Vibration, High Frequency Hermetic Seal</td><td>Group 6Life</td><td>Group 7AResistance to Bonding Moisture Resistance</td><td>Group 8Adhesion</td><td>Group 9Voltage Coefficient</td><td>Group 10High Temperature Exposure</td><td>Group 10Thermal Outgassing</td></tr><tr><td>AEC-Q200 (Rev E)Table 7B-5: Acceptance Criteria for SMD Chip Resistors</td><td>Test 1Initial Limits (Pre- and Post Stress Electrical Test)</td><td>Test 3High Temperature Exposure (storage)</td><td>Test 4Temperature Cycling</td><td>Test 7Biased Humidity</td><td>Test 8Operational Life</td><td>Test 9External Visual</td><td>Test 10Physical Dimensions</td><td>Test 12Resistance to Solvents</td><td>Test 13Mechanical Shock</td><td>Test 14Vibration</td><td>Test 15Resistance to Soldering Heat</td></tr><tr><td>AEC-Q200 (Rev E) continuedTable 7B-5: Acceptance Criteria for SMD Chip Resistors</td><td>Test 17ESD</td><td>Test 18Solderability</td><td>Test 19aElec. Char. @25°C</td><td>Test 19bElec. Char. @Min. operating temp</td><td>Test 19cElec. Char. @Max operating temp.</td><td>Test 20Flammability</td><td>Test 21Board Flex (SMD)</td><td>Test 22Terminal Strength (SMD)</td><td>Test 23Flame Retardance</td><td colspan=\"2\"></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 17,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "content": "TEST DATA COLLECTION AND RESULTS"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "content": "The Screening test flow was performed on all 9 resistor groups followed by the Life and Accelerated Life test flows performed on a sub-selection of the resistor groups that already completed Screening shown in Table 1."
+    },
+    {
+      "block_idx": 19,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "caption": "Table 1. Summary of Resistor types evaluated and tests performed",
+      "content": "<table><tr><td colspan=\"7\">Resistors Evaluated</td><td colspan=\"3\">Testing Performed</td></tr><tr><td>Group ID (Part Number)</td><td>Manufacturer</td><td>Resistance (Ω)</td><td>Tolerance (%)</td><td>Wattage (W)</td><td>Chip Size</td><td>Resistor Technology</td><td>Screening</td><td>Life</td><td>Accelerated Life</td></tr><tr><td>A</td><td>A</td><td>0.1</td><td>0.5%</td><td>1</td><td>2512</td><td>Metal Strip</td><td>Yes</td><td>Yes</td><td>No</td></tr><tr><td>B</td><td>A</td><td>49.9</td><td>1%</td><td>0.25</td><td>1206</td><td>Thick Film</td><td>Yes</td><td>Yes</td><td>No</td></tr><tr><td>C</td><td>B</td><td>49.9</td><td>1%</td><td>0.1</td><td>0603</td><td>Thick Film</td><td>Yes</td><td>Yes</td><td>No</td></tr><tr><td>D</td><td>A</td><td>1,000</td><td>1%</td><td>0.25</td><td>1206</td><td>Thick Film</td><td>Yes</td><td>No</td><td>No</td></tr><tr><td>E</td><td>B</td><td>1,000</td><td>1%</td><td>0.1</td><td>0603</td><td>Thin Film</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td>F</td><td>A</td><td>10,000</td><td>1%</td><td>0.25</td><td>1206</td><td>Thin Film</td><td>Yes</td><td>Yes</td><td>No</td></tr><tr><td>G</td><td>B</td><td>10,000</td><td>1%</td><td>0.1</td><td>0603</td><td>Thin Film</td><td>Yes</td><td>Yes</td><td>No</td></tr><tr><td>H</td><td>A</td><td>100,000</td><td>1%</td><td>0.25</td><td>1206</td><td>Thick Film</td><td>Yes</td><td>No</td><td>No</td></tr><tr><td>I</td><td>C</td><td>100,000</td><td>1%</td><td>0.1</td><td>0603</td><td>Thick Film</td><td>Yes</td><td>No</td><td>Yes</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "content": "The Screening test consisted of both an initial and final external visual examination and Direct Current Resistance (DCR) measurements before and after thermal shock. The thermal shock test (per MIL-STD-202 Method 107) was performed utilizing the following conditions: [4]"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "content": "■ 100 cycles"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "content": "-55°C to +125°C"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "content": "■ 30-minute dwell time in air at temperature extremes"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "content": "DCR measurements (per MIL-STD-202, Method 303) were taken before and after thermal shock utilizing a Nano Volt Micro Ohm Meter [5]. A four-wire Kelvin measurement method was utilized so that the voltage drop in the test leads was eliminated and measured at the Device Under Test (DUT) shown in Figure 4."
+    },
+    {
+      "block_idx": 25,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "caption": "Figure 3. Test fixture used for obtaining DCR measurements",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_016__p00/images/d0046d7d183524a2681923325f63d52fff95a04c0e06dd62335eb1adfb11ccc3.jpg",
+      "content": "Figure 3. Test fixture used for obtaining DCR measurements",
+      "vlm_transcription": "1) Figure type & purpose: Test fixture used for measuring DC resistance (DCR) of resistors under test.  \n2) Axes & units: Not applicable (no plot).  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no plot).  \n4) Parameter coupling or stress constraints shown: The fixture includes two adjustable clamps with threaded knobs for securing resistors, and a four-wire (Kelvin) connection setup (red and black wires for current, white and green for voltage) to enable precise DCR measurement by eliminating lead resistance. The fixture is mounted on a metallic base plate, likely for thermal stability. No explicit stress constraints or tolerances are visible."
+    },
+    {
+      "block_idx": 26,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "caption": "Figure 4. DUT in test fixture",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_016__p00/images/101f16d8e5e071517e7c05672bd2fb79e756e17917d96cb313b18fd9409a97f4.jpg",
+      "content": "Figure 4. DUT in test fixture",
+      "vlm_transcription": "1) Figure type & purpose: Test fixture setup for evaluating a Device Under Test (DUT), specifically a resistor, in a mechanical and electrical test environment.  \n2) Axes & units: Not applicable (no graph or plot).  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no curve or table).  \n4) Parameter coupling or stress constraints shown: The DUT (resistor) is mounted in a fixture with metallic clamps, likely for mechanical stability and electrical contact. A thin wire bond connects the resistor to the fixture. The presence of a green and red wire suggests electrical connections for testing. The fixture appears to be designed for controlled thermal or mechanical stress testing, possibly for reliability evaluation. The label \"CH1\" and \"CH2\" on the cable suggests channel identification for data acquisition. The resistor is likely subjected to electrical current and temperature cycling, though specific values are not provided."
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "content": "The second test flow (Life Test) was performed on twenty samples from groups A, B, C, E, F and G. The twenty samples were mounted on Printed Circuit Boards (PCB) as shown in Figure 5. The samples were subjected to a"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "content": "1,000-hour Life Test at $70^{\\circ}$ C and 1X rated power (90 minutes on, 30 minutes off). The samples were biased at the maximum working voltage Vmax per the datasheet or the calculated voltage Vrms, whichever was less severe:"
+    },
+    {
+      "block_idx": 29,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "content": "$$\nV r m s = \\sqrt {P R}\\tag{1}\n$$"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "content": "where P is the maximum rated power and R is the nominal DC resistance value $[6]$ . Various parameters were monitored during the 1,000-hour Life Test such as ambient temperature and the DCR measurements were obtained at 0, 100-, 250-, 500- and 1,000-hour increments."
+    },
+    {
+      "block_idx": 31,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "caption": "Figure 5. Life Test PCB used for Group F samples",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_016__p00/images/2761ba777102474ca9ac9ad977fc07ead5c83a01057e053f0013b02021a9da7f.jpg",
+      "content": "Figure 5. Life Test PCB used for Group F samples",
+      "vlm_transcription": "1) Figure type & purpose: This is a test circuit board (PCB) used for a life test evaluation of high-reliability resistors for space flight. Its purpose is to provide a standardized platform for testing the performance and reliability of resistor samples (Group F) under controlled conditions.\n\n2) Axes & units: Not applicable. This is a physical board layout, not a graph.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. This is a physical board layout, not a graph.\n\n4) Parameter coupling or stress constraints shown: The board features a grid of resistor footprints (R1–R20, R11–R20B) arranged in two rows, each with a corresponding label. The board includes a connector labeled \"RETURN\" and a \"SENSE\" terminal, indicating a four-wire (Kelvin) measurement setup for precise resistance measurement. The board is labeled \"NEPP NEC-0 Resistor,\" indicating the test is for a specific resistor type. The presence of multiple identical resistor footprints suggests a comparative test of different resistor samples. The board is designed for life testing, implying that the resistors are subjected to prolonged operational stress, likely including thermal cycling and electrical load, to evaluate long-term reliability. The \"NASA\" logo indicates the test is conducted under NASA's standards and requirements."
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "content": "The third test flow performed was an Accelerated Life Test. This test was performed on samples from Group E and Group I. This test flow consisted of various Life Test conditions including a test at $70^{\\circ}$ C at 0%, 70%, 120% and 150% applied power and an unbiased test at $155^{\\circ}$ C (Long-Term High Temperature Exposure Test)."
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > TEST DATA COLLECTION AND RESULTS",
+      "content": "A single electrical failure was observed during the Screening Test (Group A, Serial Number 51) after the thermal shock test. This sample had an out of tolerance DCR and failed per the datasheet specifications. All remaining samples passed DCR measurements per the datasheet specification limits during the Screening Tests. No electrical failures were observed during the Life Tests or Accelerated Life Tests, and all resistance drifts were within the datasheet specifications."
+    },
+    {
+      "block_idx": 34,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > DEGRADATION MODELS",
+      "content": "DEGRADATION MODELS"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > DEGRADATION MODELS",
+      "content": "Film resistors have generally been found to change in resistance as a function of time and temperature according to:"
+    },
+    {
+      "block_idx": 36,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > DEGRADATION MODELS",
+      "content": "$$\n\\frac {\\Delta R}{R} = \\sum_ {i} a _ {i} t ^ {b _ {i}} e x p \\left(- \\frac {E _ {A}}{k T}\\right)\\tag{2}\n$$"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > DEGRADATION MODELS",
+      "content": "where $a_{i}$ and $b_{i}$ relate to a particular aging mechanism. [7]"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > DEGRADATION MODELS",
+      "content": "The resistance data at the 0-, 100-, 250-, 500-, and 1000-hour inspection points during the Life Test were preprocessed for analysis using the following:"
+    },
+    {
+      "block_idx": 39,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > DEGRADATION MODELS",
+      "content": "$$\nR _ {s h i f t} = 100\\% \\cdot \\frac {R _ {i} - R _ {0}}{R _ {0}}\\tag{3}\n$$"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > DEGRADATION MODELS",
+      "content": "Where $R_{0}$ is the initial resistance and $R_{i}$ are the resistances at each inspection interval. This results in the data being a percent shift from initial measurements."
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > DEGRADATION MODELS",
+      "content": "The models considered were assessed for their predictive power using the Mean Square Error (MSE):"
+    },
+    {
+      "block_idx": 42,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > DEGRADATION MODELS",
+      "content": "$$\nM S E = \\frac {(y _ {i} - \\widehat {y _ {i}}) ^ {2}}{n}\\tag{4}\n$$"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > DEGRADATION MODELS",
+      "content": "where $y_{i}$ is each measured percent resistance shift, $\\widehat{y}_{i}$ is the predicted percent resistance shift of the model and $n$ is the number of data points. To assess the degradation model's ability to predict future resistance drifts, the measured data was separated into a training data set and a testing data set. The training data set was chosen to be the 0-, 100-, 250-, and 500-hour inspection data while the testing data was chosen to be the 1000-hour inspection data. The models were fit by regression on the testing data without having access to the 1000-hour inspection data. The various resistance degradation models were assessed against their ability to predict the 1000-hour data using the MSE as shown in Table 2. The power law model performed the best across most of the groups (lowest testing data MSE). This confirms that resistance drift found in automotive grade resistors generally conform to the power law dependence degradation model."
+    },
+    {
+      "block_idx": 44,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > DEGRADATION MODELS",
+      "caption": "Table 2: Various model performance predicting the 1000th hour resistance measurements when fit to the 0 to 500-hour resistance shift data",
+      "content": "<table><tr><td></td><td colspan=\"2\"> $f(t) = \\bar{y}$ </td><td colspan=\"2\"> $f(t) = mt + b$ </td><td colspan=\"2\"> $f(t) = mt$ </td><td colspan=\"2\"> $f(t) = at^b$ </td></tr><tr><td>Group ID</td><td>MSE training</td><td>MSE Testing</td><td>MSE training</td><td>MSE Testing</td><td>MSE training</td><td>MSE Testing</td><td>MSE training</td><td>MSE Testing</td></tr><tr><td>A</td><td>5.62E-05</td><td>1.97E-04</td><td>3.14E-05</td><td>5.45E-05</td><td>5.00E-05</td><td>3.05E-04</td><td>1.07E-05</td><td>3.70E-05</td></tr><tr><td>B</td><td>1.25E-06</td><td>2.35E-06</td><td>6.84E-07</td><td>3.66E-06</td><td>9.57E-07</td><td>8.48E-06</td><td>6.85E-06</td><td>1.22E-05</td></tr><tr><td>C</td><td>5.50E-05</td><td>1.47E-04</td><td>1.94E-05</td><td>1.71E-04</td><td>3.26E-05</td><td>4.59E-04</td><td>2.70E-06</td><td>9.73E-06</td></tr><tr><td>E</td><td>9.44E-06</td><td>5.01E-05</td><td>3.26E-06</td><td>1.34E-05</td><td>5.61E-06</td><td>2.27E-05</td><td>7.53E-06</td><td>7.86E-06</td></tr><tr><td>F</td><td>7.20E-08</td><td>3.13E-07</td><td>4.65E-08</td><td>1.30E-07</td><td>5.15E-08</td><td>2.34E-07</td><td>1.27E-07</td><td>8.93E-08</td></tr><tr><td>G</td><td>9.49E-07</td><td>1.10E-05</td><td>6.42E-07</td><td>1.45E-06</td><td>6.53E-07</td><td>1.32E-06</td><td>7.07E-07</td><td>4.50E-06</td></tr><tr><td>Total</td><td>2.02E-05</td><td>7.62E-05</td><td>9.16E-06</td><td>3.95E-05</td><td>1.48E-05</td><td>1.30E-04</td><td>4.79E-06</td><td>1.19E-05</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > DEGRADATION MODELS",
+      "content": "Out of 120 resistors that underwent Life Testing, only six (6) had a fit to the power law exponent greater than 1 with a maximum value of 1.12 (see Figure 6). All other 114 resistors had a fitted power law exponent less than 1. While the power law model may be better at prediction and a better fit to the data, the linear model in general is more conservative since the fitted power law exponent is less than 1 for almost all resistors in the dataset. This means that the linear model will grow more rapidly in general and reach earlier projected times to failure than the associated power law models."
+    },
+    {
+      "block_idx": 46,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > MODEL PROJECTED FAILURE TIMES",
+      "content": "MODEL PROJECTED FAILURE TIMES"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > MODEL PROJECTED FAILURE TIMES",
+      "content": "Using a threshold for failure of a 1% resistance drift, we can project the degradation model forward in time until the threshold is met. These times are the projected times to failure for the resistor. Note that these are projected failure times and do not represent actual observed failures due to resistance drift. Reality in application may not conform to these laboratory test-based models. Using the linear resistance drift degradation model, we find the sudo-failure times shown in Figure 7 from our Life Test data."
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > MODEL PROJECTED FAILURE TIMES",
+      "content": "The parameters of the Weibull distribution fitted to the projected times to failure are given in Table 3."
+    },
+    {
+      "block_idx": 49,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > MODEL PROJECTED FAILURE TIMES",
+      "caption": "Table 3: Weibull distribution fitted parameters to the projected times to failure using the linear degradation model.",
+      "content": "<table><tr><td></td><td>Scale (α)</td><td>Shape (β)</td><td>Earliest Projected Failure (yrs)</td><td>Projected TTF 50% (yrs)</td></tr><tr><td>A</td><td>10.1</td><td>3.2</td><td>5.3</td><td>9</td></tr><tr><td>B</td><td>157</td><td>1.2</td><td>28</td><td>116</td></tr><tr><td>C</td><td>10.3</td><td>2.9</td><td>1.8</td><td>9</td></tr><tr><td>E</td><td>18.6</td><td>4.8</td><td>8.5</td><td>17</td></tr><tr><td>F</td><td>2296</td><td>0.4</td><td>145</td><td>918</td></tr><tr><td>G</td><td>96.4</td><td>3.2</td><td>32</td><td>86</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > SUMMARY AND CONCLUSIONS",
+      "content": "SUMMARY AND CONCLUSIONS"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > SUMMARY AND CONCLUSIONS",
+      "content": "Rigorous stress testing of 9 different automotive grade chip resistors demonstrated their durability under thermal shock, Life and Accelerated Life Test conditions. A single electrical failure was observed during the Screening Test (Group A, Serial Number 51) after the thermal shock test, with an out of tolerance DCR per the datasheet specifications. All remaining samples passed DCR measurements per the datasheet specification limits. However, the Life Test for this group revealed no failures. Life Test based models show that some automotive grade resistors are likely to last 10 years at nominal usage conditions while others might fail earlier. The extension of Life Tests is recommended to ensure that the proposed degradation models accurately reflect real long-term operating behavior."
+    },
+    {
+      "block_idx": 52,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > ACKNOWLEDGEMENTS",
+      "content": "ACKNOWLEDGEMENTS"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > ACKNOWLEDGEMENTS",
+      "content": "The selection of parts for testing, formulation of test plans, execution of tests, and the subsequent data collection and analysis was performed at the NASA Goddard Space Flight Center (GSFC) Parts Analysis Laboratory, with support from EEE parts engineers in the GSFC Code 562 Parts, Packaging, and Assembly Branch. Significant contributors to this work include Jay Brusse, Lang Hua, Linh Le, Dr. Henning Leidecker, Lyudmyla Ochs, and Eugene Tayo. This study was funded by the NEPP Program, under the Mission Assurance Standards and Capabilities Division (MASCD) of the NASA Office of Safety and Mission Assurance (OSMA)."
+    },
+    {
+      "block_idx": 54,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > REFERENCES",
+      "content": "REFERENCES"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > REFERENCES",
+      "content": "[1] NASA Engineering and Safety Center. “Recommendations on the Use of COTS EEE Parts for NASA Missions Phase II.” NASA/TM-20220018183, 22 November 2022,"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > REFERENCES",
+      "content": "https://ntrs.nasa.gov/api/citations/20220018183/downloads/20220018183.pdf"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > REFERENCES",
+      "content": "[2] Instructions for EEE Parts Selection, Screening, Qualification, and Derating. EEE-INST-002. NASA/TP—2003–212242. NASA Goddard Space Flight Center. April 2008."
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > REFERENCES",
+      "content": "[3] Stress Test Qualification for Passive Components. AEC-Q200 Rev. E. Automotive Electronics Council. March 2023."
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > REFERENCES",
+      "content": "[4] Department of Defense Test Method Standard, Method 107, Thermal Shock. MIL-STD-202-107 Rev. H. Defense Logistics Agency. April 2015."
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > REFERENCES",
+      "content": "[5] Department of Defense Test Method Standard, Method 303, DC Resistance. MIL-STD-202-303 Rev. H. Defense Logistics Agency. April 2015."
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > REFERENCES",
+      "content": "[6] General Specification for Resistor, Chip, Fixed, Film, Nonestablished Reliability, Established Reliability, Space Level. MIL-PRF-55342 Rev. J. Defense Logistics Agency. May 2021."
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > REFERENCES",
+      "content": "[7] R. W. Kuehl, \"Stability of thin film resistors - Prediction and differences base on time-dependent Arrhenius law,\" Microelectronics Reliability 49, pp. 51-58, 2009."
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Evaluation of Automotive Grade Resistors for Space Flight > REFERENCES",
+      "content": "[8] Reid, M. (2022). Reliability – a Python library for reliability engineering (Version 0.8.2) [Computer software]. Zenodo. https://doi.org/10.5281/ZENODO.3938000"
+    }
+  ]
+}

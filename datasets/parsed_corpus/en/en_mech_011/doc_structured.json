@@ -1,0 +1,1772 @@
+{
+  "doc_id": "en_mech_011",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_Inductance_and_Surge_Current_Testing_Requirements_for_Tantalum_Capacitors.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_Inductance_and_Surge_Current_Testing_Requirements_for_Tantalum_Capacitors.pdf",
+  "total_pages": 15,
+  "num_parts": 1,
+  "size_bytes": 1479212,
+  "sha256": "882bdaec7aeea51c072d117ca440d5ba8ece9d38f685f8bcb8190feb6fca2818",
+  "num_blocks": 222,
+  "num_vlm_transcribed": 3,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors",
+      "content": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors",
+      "content": "Alexander Teverovsky"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors",
+      "content": "QSS Group, Inc.\nCode 562, NASA GSFC, Greenbelt, MD 20771\nAlexander.A.Teverovsky.1@gsfc.nasa.gov"
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > Abstract.",
+      "content": "Abstract."
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > Abstract.",
+      "content": "Surge current testing is considered one of the most important techniques to evaluate reliability and/or screen out potentially defective tantalum capacitors for low-impedance applications. Analysis of this test, as it is described in the MIL-PRF-55365 document, shows that it does not address several issues that are important to assure adequate and reproducible testing. This work investigates the effect of inductance of the test circuit on voltage and current transients and analyzes requirements for the elements of the circuit, in particular, resistance of the circuit, inductance of wires and resistors, type of switching devices, and characteristics of energy storage bank capacitors. Simple equations to estimate maximum inductance of the circuit to prevent voltage overshooting and minimum duration of charging/discharging cycles to avoid decreasing of the effective voltage and overheating of the parts during surge current testing are suggested."
+    },
+    {
+      "block_idx": 5,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "I. Introduction."
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "High current spikes caused by power supply transients might result in short-circuit failures of tantalum capacitors and cause catastrophic consequences for electronic systems, including igniting the system. The probability of this type of failure is especially high for low-impedance circuits when inrush currents are limited mostly by the impedance of the capacitor itself [1]. Recently, these problems have gained yet more importance due to proliferation of distributed-power architecture systems and low-voltage DC-DC converters."
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "Failures due to surge currents always have been a serious concern for manufacturers of tantalum capacitors and for design engineers. To bound inrush currents, application of limiting resistors was strongly recommended. First, in the 1960s, the requirement was 3 Ohms per each volt of operating voltage, but by the 1980s, due to improvement in reliability of the parts and strong commercial need to increase the efficiency of power supply systems, this requirement was reduced to 1 Ohm and in the 1990s even to 0.1 Ohm per volt [2, 3]. To further assure reliable operation of tantalum capacitors in low-impedance applications, derating of the voltage to $50\\%$ and even $25\\%$ of the capacitor's rated voltage is recommended [1]. However, in [4, 5] the authors argue that this rule for derating is not necessarily correct for new high-quality products."
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "These trends clearly indicate a tendency of both designers and manufacturers to further decrease minimal values of limiting resistors and to relax requirements for derating, thus increasing operating voltages of tantalum capacitors in low-impedance applications. In this situation, it is important to have a clearly understood and proven methodology allowing reproducible and reliable evaluation of performance of the capacitors under high surge current stress conditions."
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "The capability of tantalum capacitors to withstand high current transients is evaluated during surge current testing described for chip tantalum capacitors in the MIL-PRF-55365 standard. For hermetically sealed tantalum capacitors, similar test (with some minor variations) is described in MIL-PRF-39003. Surge current testing according to these standards is also recommended to screen out potentially weak parts for high-reliability space applications [6]."
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "According to MIL-PRF-55365, the part is subjected to 10 surge cycles in a circuit similar to the one shown in Figure 1. Each cycle includes charging a bank energy storage capacitor, $C_{B}$ , to the rated voltage for 4 seconds and then discharging it to the device under test for 4 seconds and changing the switch to the upper position. The purpose of capacitor $C_{B}$ , which is required to be not less than 50,000 $\\mu$ F, is to simulate a power supply with low impedance. The standard requires that the total DC resistance of the circuit, $R_{C}$ , including the wiring, fixturing, and output impedance of the power supply, shall be a maximum of 1.2 Ohms."
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "Source of Acquisition\nNASA Goddard Space Flight Center"
+    },
+    {
+      "block_idx": 12,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "caption": "Figure 1. A simplified schematic of the surge current test per MIL-PRF-55365.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_011__p00/images/abd9d01240052a38ecbe7d1baf4eb99b23899b7843b080a2a3d8e8b8f6117fad.jpg",
+      "content": "Figure 1. A simplified schematic of the surge current test per MIL-PRF-55365.",
+      "vlm_transcription": "1) Figure type & purpose: Test circuit schematic for measuring surge current in tantalum capacitors, as defined by MIL-PRF-55365.\n\n2) Axes & units: Not applicable (schematic, not a plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (schematic, not a plot).\n\n4) Parameter coupling or stress constraints shown: The circuit includes a power supply (PS), series resistance (R_PS), a test capacitor (C) with equivalent series resistance (ESR) and inductance (L), a discharge resistor (R_d), and a current-limiting resistor (R_C). The test simulates a surge current event by discharging the capacitor through the circuit, with R_PS and R_C limiting the current. The voltage at the positive terminal (V+) is monitored. The circuit is designed to test the capacitor's ability to withstand high surge currents without failure."
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "Some authors $[2, 7, 8]$ have indicated that inductance of the circuit might increase the probability of failures during surge current testing. However, no analyses of conditions that would cause failures and/or requirements to limit the value of the inductance have been given."
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "Note that in spite of obvious importance of the surge current testing, this test is optional per MIL-PRF-55365, which probably reflects a degree of uncertainty in the value of this test. This uncertainty might be due to a not fully understood mechanism of surge current failures and ambiguity about the types of flaws in the parts this testing reveals. Another possible reason might be related to problems with reproducibility of the test results in different laboratories."
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "The purpose of this work is to address issues of reproducibility of the testing by evaluating effects of inductance of circuit elements, discussing requirements for components used, and analyzing test conditions to assure more adequate and repeatable results. Analysis of failure mechanisms in tantalum capacitors caused by high current spikes is out of the scope of this work and will be discussed in a separate paper."
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "Content of this paper:"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "I. Introduction."
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "II. Inductance of elements of the test circuit.\nII.1. Inductance of capacitors.\nII.2. Inductance of wires and resistors."
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "III. Transients during surge testing.\nIII.1. Overdamped conditions.\nIII.2. Underdamped conditions.\nIII.3. Critical damping conditions.\nIII.4. R-C model.\nIII.5. Comparison with experiment."
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "IV. Analysis of transients.\nIV.1. Effect of inductance.\nIV.2. Effect of resistance.\nIV.3. Effect of capacitance."
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "V. Requirements for surge current testing.\nV.1. External resistance of the circuit.\nV.2. External inductance of the circuit.\nV.3. Type of switch."
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > I. Introduction.",
+      "content": "V.4. Energy storage bank capacitor.\nV.5. Charging time.\nV.6. Discharging time.\nV.7. Number of surge cycles.\nVI. Conclusions.\nVII. Acknowledgments\nVIII. References."
+    },
+    {
+      "block_idx": 23,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II. Inductance of elements of the test circuit.",
+      "content": "II. Inductance of elements of the test circuit."
+    },
+    {
+      "block_idx": 24,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "II.1. Inductance of capacitors."
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "Frequency dependencies of impedance, Z, of tantalum capacitors have a so-called self-resonance frequency, $f_{r}$ , at which the impedance reaches minimum. The value of $f_{r}$ for these parts is considered to be in the range from 0.2 to 1 MHz [9]; however, recent data indicate that $f_{r}$ might be as high as 2 to 3 MHz [10]."
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "The behavior of Z-f characteristics can be explained assuming that the equivalent circuit of a tantalum capacitor can be represented as a capacitor, inductor, and resistor connected in series. For this circuit the impedance Z and its modulus $|Z|$ can be calculated as:"
+    },
+    {
+      "block_idx": 27,
+      "type": "equation",
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "$$\n\\begin{array}{c} Z = (E S R) + j \\omega (E S L) - \\frac {j}{\\omega C} \\\\ | Z | = \\sqrt {(E S R) ^ {2} + (\\omega \\times (E S L) - \\frac {1}{\\omega \\times C}) ^ {2}}, \\end{array}\n$$"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "where $\\omega$ is the radian frequency and ESR and ESL are the effective series resistance and inductance of the capacitor, respectively. The self-resonant frequency can be defined as:"
+    },
+    {
+      "block_idx": 29,
+      "type": "equation",
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "$$\nf _ {r} = \\frac {1}{2 \\pi \\times \\sqrt {C \\times (E S L)}}\n$$"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "At relatively low frequencies, $f < f_{r}$ , the part behaves as a capacitor, and at $f > f_{r}$ as an inductor."
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "Ceramic capacitors show similar characteristics and also have self-resonant frequencies, which are typically greater compared to tantalum capacitors. This is due to both lower C and lower ESL values of ceramic parts. An overview of inductive properties of different types of low-voltage capacitors is given by Ewell [11]. An increasing need for decoupling of signals in advanced high-frequency microcircuits and processors stimulated multiple theoretical and experimental studies of inductance characteristics of chip ceramic capacitors. Typically, the inductance of these parts varies from 4 to 5 nanohenries (nH) for leaded [12] to 1.1 to 1.7 nH for 2225-style chip capacitors [13], to 0.18 nH for 1206-style capacitors [14], and to 0.4 – 0.9 nH for 0805-style capacitors [11]. Special-design, small-value ceramic capacitors might have inductance as low as 50 pH [15]."
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "2"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "Much less is known about the inductance of tantalum capacitors. According to Derksen at al. [16], both chip ceramic and tantalum capacitors have similar inductance in the order of 1-3 nH depending on their size. However, Martin [17], using a fast edge rate current pulse technique, has shown that 0.1 μF ceramic capacitors have 2.5 times less inductance compared to the same nominal tantalum capacitors, which had L \\~ 12.5 nH. This value is consistent with 10.9 nH for 5.6 □F low ESR tantalum capacitors reported in [11]. Similar results were obtained in [18], where ceramic capacitors had lower ESL compared to tantalum parts of similar size. For example, 10 uF/25V X5R MLCC/1206 had inductance of 2.5 nH, whereas 10 uF 35 V tantalum capacitor with a size of 7.3 X 4.3 mm had ESL = 6 nH."
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "ESL values of tantalum capacitors do not correlate with values of capacitance and/or rated voltage and remain within relatively narrow limits for a given size of the parts [19]. However, inductive characteristics of tantalum chip capacitors have not been studied properly yet and there are no specifications for ESL measurements."
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "The inductance of a capacitor consisting of two parallel plates of width W, length l, and distance between the plates d, can be calculated as [20]:"
+    },
+    {
+      "block_idx": 36,
+      "type": "equation",
+      "page": 3,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "$$\nL = \\mu \\mu_ {0} \\frac {d \\times l}{W},\n$$"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "where $\\mu_{o}=1.26\\times10^{-6}$ H/m is the permeability of free space and $\\mu$ is the permeability of the dielectric."
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "Note that according to this equation, for a given value of the capacitor diminishing of the length l (the size along the current flow) and increasing of the width, W would reduce L. This is an effective means for reduction of inductance in application of ceramic capacitors [11], which can not be used for tantalum parts."
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "Considering that for a tantalum pentoxide dielectric $\\mu \\approx 1$ and the effective area typically is $\\sim 100~\\mathrm{cm}^2$ and $d\\sim 0.1~{\\mu\\mathrm{m}}$ , for rough estimations it is possible to assume $l = 1,000~\\mathrm{mm}$ and $W = 10~\\mathrm{mm}$ . At these conditions calculations yield $L\\approx 13~\\mathrm{pH}$ . This is an extremely small value, and even considering inductance of the terminals, which typically does not exceed one nanohenry, the discrepancy between the calculations and experimental data remains rather significant. It is quite possible that the heterogeneity of the cathode and, in particular, micro-irregularities in the conductivity of the manganese layer, do not allow for identical distribution of the current density in tantalum and manganese electrodes, so that the magnetic field outside the capacitor is not compensated completely. This might increase the inductance and cause higher ESL values of tantalum capacitors compared to ceramic parts of a similar size."
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "A simple method for ESL evaluation would be direct measurements of frequency dependencies of active and reactive resistances of the part. In our experiments these measurements were carried out in the range of frequencies from 0.1 kHz to 10 MHz on several CWR09-style capacitors using an impedance analyzer HP4192A with a direct coupled test fixture. Calculations based on these experiments showed that the inductance increases with frequency and levels off at f above \\~ 2 MHz resulting in ESL varying from 80 nH to 110 nH. However, during discussion with Erik Reed (JPL), he has indicated that these values are not consistent with the data obtained by direct measurements of high-frequency impedance for these parts and suggested a simple technique for ESL assessment."
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "Figure 2 shows a schematic for Z-f measurements using a high-frequency generator with the output limited by a 50-Ohm resistor and oscilloscope connected directly to the terminals of the capacitor with short coaxial cables."
+    },
+    {
+      "block_idx": 42,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "caption": "Figure 2. A set-up for measurements of high- frequency characteristics of tantalum capacitors.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_011__p00/images/835c4aab95b1586dfd47cf09769b1b575b4f1d133cab3b73462bde854a42a5ed.jpg",
+      "content": "Figure 2. A set-up for measurements of high- frequency characteristics of tantalum capacitors.",
+      "vlm_transcription": "1) Figure type & purpose: Test circuit for measuring high-frequency characteristics of tantalum capacitors, specifically to assess the effect of inductance.\n\n2) Axes & units: Not applicable (no plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no plot).\n\n4) Parameter coupling or stress constraints shown: The circuit includes an AC source, a 50 Ohm resistor (likely a source impedance), a tantalum capacitor (Ta cap), and an oscilloscope (OSC). The 50 Ohm resistor is used to simulate a standard source impedance, and the oscilloscope is used to measure the voltage across the capacitor. The setup is designed to evaluate the capacitor's performance under high-frequency conditions, where inductance becomes a significant factor. The inductance of the capacitor and the connecting leads affects the high-frequency response, and this circuit allows for the measurement of these effects."
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "Measurements of the input and output signals allowed for the phase shift and impedance calculations. Results of these calculations for two T495X156M050AS capacitors in the rage of frequencies from 1 kHz to 20 MHz are shown in Figure 3. Assuming that in the range from 3 to 6 MHz the impedance is mostly related to the inductance of the part and the skin effect is negligible, so that $|Z| = \\omega \\times L$ , the calculated ESL values are in the range from 2.5 to 3 nH. These values are far below those obtained with hp4192A measurements and match the data reported by the manufacturer [10]."
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "The discrepancy compared to the results obtained using the impedance analyzer is presumably due to parasitic inductance and inadequate compensation of the fixture used for HP4192A measurements. Based on the available data, ESL of chip tantalum capacitors are likely in the range from 2 to 15 nH."
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.1. Inductance of capacitors.",
+      "content": "3"
+    },
+    {
+      "block_idx": 46,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.2. Inductance of wires and resistors.",
+      "content": "II.2. Inductance of wires and resistors."
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.2. Inductance of wires and resistors.",
+      "content": "Wires connecting elements of the circuit also have inductance, which can be calculated as [21]:"
+    },
+    {
+      "block_idx": 48,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.2. Inductance of wires and resistors.",
+      "content": "$$\nL _ {W} = 2 \\times l \\times \\left[ \\ln \\left(\\frac {2 l}{r}\\right) - 0. 7 5 \\right],\n$$"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.2. Inductance of wires and resistors.",
+      "content": "where $L_{w}$ is the low-frequency inductance of a straight piece of wire in nanohenries, l is the length of the wire in cm, and r is the radius of the wire in cm. Figure 4 shows variations of the $L_{w}$ with the length for different wire diameters (AWG)."
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.2. Inductance of wires and resistors.",
+      "content": "A total effective length of all wires used should be taken into account when the inductance of the testing circuit is estimated. A total effective length of the wire in a typical surge current test circuit can vary from 6 inches to \\~1.5 feet, which would result in inductance varying from \\~150 nH to \\~600 nH. Testing of the parts in temperature chambers might require even longer wires, up to 2 to 2.5 feet, and would result in higher inductances, up to 900 or 1,200 nH."
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.2. Inductance of wires and resistors.",
+      "content": "Power wire-wound resistors, which might be used to limit inrush currents during the surge testing, also have relatively high inductances. Measurements of several power resistors of 1 Ohm nominal gave inductances varying from 150 to 300 nH."
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > II.2. Inductance of wires and resistors.",
+      "content": "Estimations show that the total inductance of the external circuit used for surge current testing, $L_{c}$ , can vary from $\\sim150$ nH to $\\sim1,500$ nH."
+    },
+    {
+      "block_idx": 53,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III. Transients during surge testing.",
+      "content": "III. Transients during surge testing."
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III. Transients during surge testing.",
+      "content": "The rise time of transients during surge current testing is in the microsecond range, which corresponds to the megahertz range in the frequency domain. For this reason, the inductance of capacitors cannot be neglected, and the equivalent circuit of the part should be represented as a capacitor, resistor, and inductor connected in series. Considering also inductance of external elements of the circuit, the schematic of the test shown in Figure 1 should be replaced with the circuit shown in Figure 5."
+    },
+    {
+      "block_idx": 55,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III. Transients during surge testing.",
+      "caption": "Figure 5. A schematic of the surge current test with consideration of inductance.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_011__p00/images/19977493058009806a3cabddfd512ae63a291bdccf43b569ce69166a5c2e5935.jpg",
+      "content": "Figure 5. A schematic of the surge current test with consideration of inductance.",
+      "vlm_transcription": "1) Figure type & purpose: Test circuit schematic for measuring surge current in tantalum capacitors, accounting for parasitic inductance during transient testing.\n\n2) Axes & units: Not applicable (schematic, not a plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (schematic, not a plot).\n\n4) Parameter coupling or stress constraints shown: The circuit includes parasitic inductance (Lc) and resistance (Rc) in series with the capacitor (Ta cap), and a series resistor (Rps) and capacitor (Cb) from the power supply (PS). The voltage across the capacitor (v+) is monitored. The inductance (Lc) and resistance (Rc) represent the lead and internal inductance/resistance of the capacitor, which affect the surge current response. The test setup is designed to evaluate the capacitor's performance under high surge current conditions, where the inductance and resistance can limit the current rise and affect the voltage drop across the capacitor. The power supply (PS) is connected through a series resistor (Rps) and capacitor (Cb) to filter the input and simulate real-world conditions. The capacitor under test (Ta cap) is connected in parallel with a resistor (Rd) to measure the voltage across it. The overall circuit is designed to test the capacitor's ability to handle surge currents without failure, considering the parasitic elements."
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III. Transients during surge testing.",
+      "content": "Transients in a circuit consisting of a capacitor C, inductor L, and resistor R, connected in series to a power supply $V_{0}$ are described thoroughly in many handbooks on electrical circuits and can be calculated using the following differential equations:"
+    },
+    {
+      "block_idx": 57,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III. Transients during surge testing.",
+      "content": "$$\nL C \\frac {d ^ {2} u}{d t ^ {2}} + R C \\frac {d u}{d t} + u = V _ {0}\\tag{1}\n$$"
+    },
+    {
+      "block_idx": 58,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III. Transients during surge testing.",
+      "content": "$$\ni (t) = C \\frac {d u}{d t},\\tag{2}\n$$"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III. Transients during surge testing.",
+      "content": "where $u(t)$ is the voltage across the capacitor C and $i(t)$ is the current through the part. For the circuit shown in Figure 5, $R = ESR + R_{c}$ and $L = ESL + L_{c}$ . Because the bank energy storage capacitor $C_{B}$ is much larger than the capacitance of device under test, C, the total capacitance of the circuit is equal to C with sufficient accuracy."
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III. Transients during surge testing.",
+      "content": "4"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III. Transients during surge testing.",
+      "content": "When a switch in Figure 5 is turned to charge an initially discharged tantalum capacitor at t = 0, the initial conditions are: $u(0) = 0$ , because the voltage across a capacitor cannot change instantaneously, and $i(0) = 0$ , because the current through an inductor cannot change instantaneously either."
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III. Transients during surge testing.",
+      "content": "Solutions to this R-C-L model, Eq. (1) and (2), at different conditions were obtained based on Heviside's operational method [22] and are analyzed below."
+    },
+    {
+      "block_idx": 63,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.1. Overdamped conditions.",
+      "content": "III.1. Overdamped conditions."
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.1. Overdamped conditions.",
+      "content": "These conditions occur at relatively low L and high R and C, when parameter b is a real number:"
+    },
+    {
+      "block_idx": 65,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.1. Overdamped conditions.",
+      "content": "$$\nb ^ {2} = \\left(\\frac {R}{2 L}\\right) ^ {2} - \\frac {1}{L C} > 0\\tag{3}\n$$"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.1. Overdamped conditions.",
+      "content": "In this case the voltage $u(t)$ changes with time smoothly from 0 to $V_{0}$ and the solution to (1) can be expressed using hyperbolic functions:"
+    },
+    {
+      "block_idx": 67,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.1. Overdamped conditions.",
+      "content": "$$\nu = V _ {0} \\left[ 1 - e ^ {- a t} \\left\\{\\cosh (b t) + \\frac {a}{b} \\sinh (b t) \\right\\} \\right]\\tag{4}\n$$"
+    },
+    {
+      "block_idx": 68,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.1. Overdamped conditions.",
+      "content": "$$\ni = \\frac {V _ {0}}{L b} e ^ {- a t} \\sinh (b t),\\tag{5}\n$$"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.1. Overdamped conditions.",
+      "content": "where $a = R/(2L)$ is the so-called damping coefficient."
+    },
+    {
+      "block_idx": 70,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.2. Underdamped conditions.",
+      "content": "III.2. Underdamped conditions."
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.2. Underdamped conditions.",
+      "content": "These conditions occur at relatively high L and low resistance and capacitance of the circuit when a self-resonance frequency, $\\omega_{0} = (1/LC)^{0.5}$ , exceeds the damping coefficient and parameter $\\omega$ is a real number:"
+    },
+    {
+      "block_idx": 72,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.2. Underdamped conditions.",
+      "content": "$$\n\\omega^ {2} = \\frac {1}{L C} - \\left(\\frac {R}{2 L}\\right) ^ {2} > 0.\\tag{6}\n$$"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.2. Underdamped conditions.",
+      "content": "In this case the voltage and current exhibit oscillations as they settle with time to steady-state conditions passing through extreme values. The solution to (1) gives attenuated oscillations and can be expressed through trigonometric functions:"
+    },
+    {
+      "block_idx": 74,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.2. Underdamped conditions.",
+      "content": "$$\nu = V _ {0} \\left[ 1 - e ^ {- a t} \\left\\{\\cos (\\omega t) + \\frac {a}{\\omega} \\sin (\\omega t) \\right\\} \\right]\\tag{7}\n$$"
+    },
+    {
+      "block_idx": 75,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.2. Underdamped conditions.",
+      "content": "$$\ni = \\frac {V _ {0}}{L \\omega} e ^ {- a t} \\sin (\\omega t).\\tag{8}\n$$"
+    },
+    {
+      "block_idx": 76,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.3. Critical damping condition.",
+      "content": "III.3. Critical damping condition."
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.3. Critical damping condition.",
+      "content": "If parameters b and $\\omega$ are equal to zero, the solution is simplified and can be written as follows:"
+    },
+    {
+      "block_idx": 78,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.3. Critical damping condition.",
+      "content": "$$\nu = V _ {0} \\left[ 1 - e ^ {- a t} (1 + a t) \\right]\\tag{9}\n$$"
+    },
+    {
+      "block_idx": 79,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.3. Critical damping condition.",
+      "content": "$$\ni = \\frac {V _ {0} t}{L} e ^ {- a t}.\\tag{10}\n$$"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.3. Critical damping condition.",
+      "content": "This condition occurs only rarely and is not very important from a practical perspective."
+    },
+    {
+      "block_idx": 81,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.4. R-C model.",
+      "content": "III.4. R-C model."
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.4. R-C model.",
+      "content": "Transients in cases when both inductances of the capacitor and of the circuit are negligibly small can be calculated using a simple R-C model:"
+    },
+    {
+      "block_idx": 83,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.4. R-C model.",
+      "content": "$$\nu = V _ {0} \\left(1 - e ^ {- t / \\tau}\\right)\\tag{11}\n$$"
+    },
+    {
+      "block_idx": 84,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.4. R-C model.",
+      "content": "$$\ni = \\frac {V _ {0}}{\\left(E S R + R _ {c}\\right)} \\times e ^ {- t / \\tau},\\tag{12}\n$$"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.4. R-C model.",
+      "content": "where the time constant $\\tau = (ESR + R_{c})\\times C$"
+    },
+    {
+      "block_idx": 86,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.5. Comparison with experiment.",
+      "content": "III.5. Comparison with experiment."
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.5. Comparison with experiment.",
+      "content": "To evaluate how close the results of theoretical simulations are to the real transients, a current spike through a 15 $\\mu$ F/50 V tantalum capacitor with ESR = 0.08 Ohm was measured using a Tektronix AM503 current probe amplifier during surge current testing in a circuit with the effective length of the wires \\~9 inches. The estimated inductance of this circuit $L_{c} \\approx 250$ nH and resistance $R_{c} \\approx 0.2$ Ohm. Interestingly, a slight variation of characteristics of the circuit used for simulations resulted in changes between overdamped, Eq. (5), and underdamped, Eq. (8), conditions; however, results of these calculations were similar. Current transients calculated according to R-C-L and R-C models together with experimental measurements are shown in Figure 6. It is seen that the R-C-L model displays much better agreement with the experimental data compared to the R-C model."
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > III.5. Comparison with experiment.",
+      "content": "5"
+    },
+    {
+      "block_idx": 89,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV. Analysis of transients.",
+      "content": "IV. Analysis of transients."
+    },
+    {
+      "block_idx": 90,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "IV.1. Effect of inductance."
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "As an example of the effect of inductance on transients, Figure 7 shows results of a simulation of surge current testing calculated according to Eq. (4), (5), (7), and (8) for a capacitor under test having C = 1 μF, ESR = 0.1 Ohm, and ESL = 10 nH. The external resistance of the circuit, Rc = 0.6 Ohm, and inductance is assumed to vary from 0 to 2 μH. The charts show also transients calculated using a simple R-C model."
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "It is seen that increasing inductance in the circuit has three major effects:"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "1. A decrease in the amplitude of current spike, $I_{sp}$ . The value of $I_{sp}$ decreases more than 40% as the circuit inductance increases from 0 to 500 nH and more than 60% at $L_{c} = 2{,}000$ nH."
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "2. An increase in the time to maximum, $\\tau_{max}$ , and duration of the current spike, $\\tau_{sp}$ . The value of $\\tau_{sp}$ can be estimated as the width of the I(t) curve at I = 0.5×I $_{sp}$ . For the 1 $\\mu$ F capacitor, an increase of L $_{c}$ from 0 to 1,000 nH increases $\\tau_{sp}$ from 0.5 $\\mu$ s to 2.2 $\\mu$ s and $\\tau_{max}$ from 0.05 $\\mu$ s to 1.5 $\\mu$ s."
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "3. An increase of the possibility of voltage overshooting. As inductance of the circuit increases, the voltage transient transforms from the overdamped to underdamped condition, which results in oscillations and increase of the voltage across the capacitor to values above the nominal (or applied) voltage, $V_{0}$ ."
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "This overshooting might be rather substantial and, for the considered case, the voltage amplitude increases more than 20% at $L_{c}$ above \\~500 nH and more than 45% above 2,000 nH. This might result in breakdown of the capacitor. Overshooting up to 70% has been observed experimentally in a set-up used by H. Holland [8] and increased the rate of failures during surge current testing significantly."
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "A decrease of $I_{sp}$ with increasing inductance goes along with increase of $\\tau_{sp}$ , so that the total energy dissipated in the capacitor remains constant. However, instantaneous rise of the current might result in adiabatic local overheating, causing damage to the electrodes and dielectric and failure of the part. It is quite possible that at lower and wider current spikes this condition would not have been reached. The effect of inductance-induced variations of the shape of current spikes on the results of surge current testing requires additional analysis. However, the implications of overshooting are quite obvious: increased probability of capacitors' breakdown and failures. In any case, different test laboratories using different surge current test set-ups might have different failure rates due to uncontrolled inductance of the circuits."
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "6"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "A simple Visual Basic program was developed to calculate variation of the three major parameters characterizing surge current testing: $I_{sp}$ , $\\tau_{sp}$ , and overshooting ( $V_{max}/V_{0}$ ), versus parameters of the circuit ( $L_{c}$ , $R_{c}$ ) and of the part (C, ESR, ESL). Results of these calculations for two types of capacitors are shown in Figure 8. One capacitor had C = 1 $\\mu$ F, ESR = 0.05 Ohm, and ESL = 5 nH, and another had C = 15 $\\mu$ F, ESR = 0.1 Ohm, and ESL = 10 nH. Note that the current spike amplitudes shown in Figures 8a and 8b are normalized to 1 V of applied voltage."
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "7"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "It is seen that the effect of inductance is especially significant for circuits with low resistances. At $R_{c}=0$ an increase of $L_{c}$ from 0 to 500 nH almost five times decreases $I_{sp}$ for a 1 $\\mu$ F capacitor, whereas at $R_{c}=1.2$ Ohms (maximum external resistance per MIL-PRF-55365) this decrease was $\\sim40\\%$ only."
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "Contrary to the R-C model, in which the amplitude of current spike depends on ESR and $R_{c}$ only, see Eq. (12), for the R-C-L model $I_{sp}$ depends also on the value of the capacitor. For example, at $L_{c} = 500$ nH and $R_{c}$ in the range from 0.2 Ohm to 1 Ohm, $I_{sp}$ for a 15 $\\mu$ F capacitor is 2.1 to 1.3 times greater than for a 1 $\\mu$ F capacitor."
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "The pulse width increases virtually linearly with the external inductance and has a relatively weak dependence on $R_{c}$ for 1 $\\mu$ F capacitors but varies much more significantly for 15 $\\mu$ F parts."
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "As expected, overshooting increases with an increase of inductance and decrease of resistance of the circuit. For example, for 1 $\\mu$ F parts at $R_{c} = 0.1$ Ohm, the overshooting increases from 5% at $L_{c} = 0$ to \\~85% at $L_{c} = 1$ $\\mu$ H. Theoretically, at large enough $L_{c}$ , the voltage would oscillate with amplitude of $V_{0}$ around an average value of $V_{0}$ , thus resulting in voltage across the capacitor rising up to $2\\times V_{0}$ . These results indicate that the inductance-induced overshooting might be a major reason for failures during surge current testing and that the value of external inductance of the circuit should be limited to assure adequate and reproducible results of testing."
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.1. Effect of inductance.",
+      "content": "It is quite possible that in practice, when a low-impedance circuit operates with a load having a large enough inductance, overvoltage conditions on a tantalum capacitor would occur. For these cases it is reasonable to evaluate the capability of the part to withstand short, microsecond-level voltage spikes up to two times the rated voltage. This might necessitate development of a special “surge voltage” testing, which would require different test conditions compared to the existing surge current testing."
+    },
+    {
+      "block_idx": 106,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.2. Effect of resistance.",
+      "content": "IV.2. Effect of resistance."
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.2. Effect of resistance.",
+      "content": "The effect of external resistance in the circuit on results of surge current testing of tantalum capacitors has been shown experimentally by Holland [8] and Reed and Paulsen [3]. According to [3], the dependence of breakdown voltage on the circuit resistance follows a power law, $V_{B} = \\alpha R_{c}^{\\beta}$ with an exponent $\\beta \\sim 0.2$ . Interestingly, simulations of surge testing at underdamped conditions for 1 $\\mu$ F and 15 $\\mu$ F capacitors gave variations of maximum voltage values with $R_{c}$ that can be approximated with a power law also (see Figure 9). The exponent, calculated for voltage overshooting using the least-square-fit method, varied from 0.23 to 0.26 for 1 $\\mu$ F capacitors and from 0.13 to 0.15 for 15 $\\mu$ F parts, which is reasonably close to the results of Reed and Paulsen."
+    },
+    {
+      "block_idx": 108,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.3. Effect of capacitance.",
+      "content": "IV.3. Effect of capacitance."
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.3. Effect of capacitance.",
+      "content": "According to a simplified R-C model, see Eq. (11), the voltage across a tantalum capacitor during the test gradually increases to $V_{0}$ and no voltage overshooting occurs. The amplitude of a current spike is inversely proportional to the total resistance of the circuit and does not depend on the value of capacitance. However, the R-C-L model predicts significant variations of $I_{sp}$ and overshooting with capacitance. Figure 10 shows calculated dependence of the overshooting and current spike amplitude on the value of the capacitor under test. It was assumed that all capacitors have ESR = 0.1 Ohm and ESL = 10 nH. Inductance of the circuit, $L_{c}$ , varied from 300 nH to 900 nH and resistance, $R_{c}$ , from 0.1 to 0.6 Ohm."
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.3. Effect of capacitance.",
+      "content": "Figure 10 shows that for a circuit with $R_{c} = 0.3$ Ohm and $L_{c} = 600$ nH, an increase in capacitance from 1 $\\mu$ F to 20 $\\mu$ F decreases overvoltage from 42% to 0. The amplitude of current spikes at these conditions increases more than two times. A decrease in $R_{c}$ to 0.1 Ohm makes these variations even more significant: overvoltage decreases from 67% to 10 % and $I_{sp}$ increases approximately 2.8 times."
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > IV.3. Effect of capacitance.",
+      "content": "This simulation shows that results of surge current testing carried out on the same set-up on capacitors rated to the same voltage, $V_{0}$ , depend on the value of the capacitor under test. Capacitors of greater values would experience less voltage overshooting but higher current spikes compared to lower value parts. This might result in variations of failure mechanisms and the probability of breakdown depending on the value of a capacitor. For example, low-value capacitors might fail predominantly due to electrical breakdown of tantalum pentoxide, whereas high-value capacitors more likely would fail due to local overheating of the manganese cathode layer or high electromagnetically-induced stresses in the oxide."
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V. Requirements for surge current testing.",
+      "content": "V. Requirements for surge current testing."
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V. Requirements for surge current testing.",
+      "content": "For surge current testing of tantalum capacitors MIL-PRF-55365 standard specifies only the number of stress cycles (10), value of the bank capacitor, $C_{B}$ (50,000 $\\mu$ F minimum), the sum of DC resistance of wiring, fixturing, and output impedance of the power supply, $R_{c}$ (1.2 Ohms maximum). The charging cycle is required to be 4 seconds $\\pm$ 1 second, and the discharging time should be also 4 seconds $\\pm$ 1 second to a voltage below 1 percent of the rated voltage."
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V. Requirements for surge current testing.",
+      "content": "Below is a brief analysis of these requirements and other factors that have not been addressed in the standard, but might affect results of the testing and are important to assure reproducible results."
+    },
+    {
+      "block_idx": 115,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.1. External resistance of the circuit.",
+      "content": "V.1. External resistance of the circuit."
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.1. External resistance of the circuit.",
+      "content": "The MIL-PRF-55365 standard defines resistance of the circuit, $R_{c}$ , as a sum of DC resistance of circuit elements and impedance of power supply, which is ambiguous because impedance is a function of frequency, and the frequency is not specified. It is assumed to be likely that impedance of the capacitor $C_{B}$ is considered when impedance of the regulated power supply is calculated; however, it is not clearly stated in the document. To avoid uncertainty, it is reasonable to replace the words “output impedance of the regulated power supply” in the standard with “ESR of the energy storage bank capacitor.”"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.1. External resistance of the circuit.",
+      "content": "As was shown above, variations of $R_{c}$ within the permissible range of 0 Ohm to 1.2 Ohm significantly change the level of overshooting and shape and amplitude of current spikes. These variations affect also the proportion of energy, Q, which is dissipated in the capacitor."
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.1. External resistance of the circuit.",
+      "content": "The energy dissipated in a tantalum capacitor does not depend on inductance of the circuit, so for simplicity, the R-C model, see Eq. (11) and (12), is used for calculations. For a circuit with an external resistor $R_{c}$ , the energy dissipated during surge current testing of a capacitor C with resistance ESR can be expressed as follows:"
+    },
+    {
+      "block_idx": 119,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.1. External resistance of the circuit.",
+      "content": "$$\nQ = \\int_ {0} ^ {\\infty} i ^ {2} \\times (E S R) \\times d t = \\frac {V ^ {2} \\times (E S R)}{\\left[ R _ {c} + (E S R) \\right] ^ {2}} \\int_ {0} ^ {\\infty} \\exp \\left(- 2 t / \\tau\\right) \\times d \\tau ,\\tag{13}\n$$"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.1. External resistance of the circuit.",
+      "content": "The integration yields:"
+    },
+    {
+      "block_idx": 121,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.1. External resistance of the circuit.",
+      "content": "$$\nQ = \\frac {C \\times V ^ {2}}{2} \\times \\frac {(E S R)}{\\left[ R _ {c} + (E S R) \\right]} = \\alpha \\times \\frac {C \\times V ^ {2}}{2},\\tag{14}\n$$"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.1. External resistance of the circuit.",
+      "content": "where $\\alpha = (ESR)/[R_{c}+(ESR)]$ is the coefficient indicating the proportion of energy dissipated in the capacitor."
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.1. External resistance of the circuit.",
+      "content": "For a typical capacitor with ESR = 0.1, $\\alpha$ varies from 100% at $R_{c} = 0$ to 7% only at $R_{c} = 1.2$ Ohms. Obviously, laboratories using test set-ups with different $R_{c}$ might produce different results of the surge current testing by discharging different energy in the part. For this reason, allowable $R_{c}$ values should be limited to a narrower range, for example from 0.5 Ohm to 1 Ohm. At these conditions $\\alpha$ would typically change in a relatively narrow range from 17% to 9% only. Setting a limit to the minimal $R_{c}$ value would also significantly reduce the possibility of overshooting in capacitors by relaxing the requirements to maximum inductance in the circuit."
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.1. External resistance of the circuit.",
+      "content": "Unfortunately, the value of $R_{c}$ is difficult to estimate accurately enough and it would be not easy to maintain"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.1. External resistance of the circuit.",
+      "content": "9"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.1. External resistance of the circuit.",
+      "content": "$R_{c}$ within the tighter limits. However, the amplitude and shape of current spikes, which directly depend on $R_{c}$ , can be measured relatively easily using a current probe or a small-value current shunt resistor connected in series with the capacitor under test. Using current spike oscillograms, the effective values of $R_{c}$ could be estimated and these values and/or the oscillograms should be reported together with the results of surge current testing for reference purposes."
+    },
+    {
+      "block_idx": 127,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.2. External inductance of the circuit.",
+      "content": "V.2. External inductance of the circuit."
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.2. External inductance of the circuit.",
+      "content": "To avoid oscillations and voltage overshooting during the surge testing, the external elements of the circuit should have values, which would provide overdamping conditions of the transient. By introducing a critical inductance, $L_{cr}$ , which is calculated per Eq. (15), the requirement of Eq. (3) can be satisfied if $L = L_{c} + ESL < L_{cr}$ for a given external resistance of the circuit, $R_{c}$ , and values of C and ESR of the capacitor."
+    },
+    {
+      "block_idx": 129,
+      "type": "equation",
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.2. External inductance of the circuit.",
+      "content": "$$\nL _ {c r} = \\frac {C \\times \\left(R _ {c} + E S R\\right) ^ {2}}{4}.\\tag{15}\n$$"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.2. External inductance of the circuit.",
+      "content": "The dependence of $L_{cr}$ on total resistance, $R = R_{c} + ESR$ , for capacitors varying from 1 $\\mu$ F to 1,000 $\\mu$ F is shown in Figure 11."
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.2. External inductance of the circuit.",
+      "content": "Using Eq. (15) a simple criterion for inductance of the circuit without oscillations can be obtained:"
+    },
+    {
+      "block_idx": 132,
+      "type": "equation",
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.2. External inductance of the circuit.",
+      "content": "$$\nL _ {c} <   \\frac {C \\times \\left(R _ {c} + E S R\\right) ^ {2}}{4} - (E S L)\\tag{16}\n$$"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.2. External inductance of the circuit.",
+      "content": "For example, for a 10 μF capacitor with ESR = 0.1 Ohm, ESL = 10 nH, and Rc = 0.6 Ohm, the inductance of the circuit, Lc, should be below 1,200 nH, which is relatively easy to implement. However, if C = 1 μF, the inductance should be below \\~110 nH, which might present a challenge."
+    },
+    {
+      "block_idx": 134,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.3. Type of switch.",
+      "content": "V.3. Type of switch."
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.3. Type of switch.",
+      "content": "Bouncing of contacts while turning on a mechanical switch can reduce and redistribute the energy of the transient into several current spikes, thus affecting the results of testing. As the bouncing is not reproducible, the results of such testing might vary from test to test. The MIL-PRF-55365 standard does not pose any requirements on the quality of switching devices, and different researchers are using different types of switches: electronic switches (power FETs) [4] or mercury relays [8], which are considered as non-bouncing mechanical devices. As no requirements are set, some laboratories are using mechanical relays in spite of their notorious bouncing effect."
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.3. Type of switch.",
+      "content": "To evaluate the effect of switching devices used, three circuits have been developed. First, with a 25 A/240 V Potter and Brumfield mechanical relay, second, with a mercury 35 A relay (SMH100VN682M35X50T2), and third, with power FETs (four IRL2910 transistors with $R_{DSON} = 0.026$ Ohm connected in parallel). A 6,800 $\\mu$ F/100 V aluminum electrolytic capacitor with ESR = 0.037 Ohm was used as a bank capacitor, $C_{B}$ , in the two latter circuits. In the first circuit a bank capacitor was made by eight 1 F/5.5 V SOHIO MAXCAP, LP-type capacitors connected in series (resulting in $C_{B} = 125,000 \\mu F$ ). A 15 $\\mu$ F 50 V tantalum chip capacitor was stressed five times at the rated voltage consequently in all three set-ups without adding any limiting resistors. Measurements of ESR, C, and leakage currents (with an accuracy of 10 nA) verified the integrity of the part after each test. Oscillograms of current transients measured during these surge tests are shown in Figure 12."
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.3. Type of switch.",
+      "content": "It is seen that the most reproducible results were obtained with the FET circuit. Both circuits with mechanical switches had significant variations in the shape of current spikes from test to test. The amplitude of spikes varied from 45 to 60 A for the circuit with a mechanical relay to 75 to 85 A for the circuit with a mercury relay, and to 110 A for the power FET circuit. This is most likely due to a decrease in both $R_{c}$ and $L_{c}$ in the row: the first, second, and third set-up."
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.3. Type of switch.",
+      "content": "To further evaluate the quality of switches used, oscillograms in set-ups with the mercury and mechanical relays were measured with a capacitor under test replaced with a power, low-inductance (\\~50 nH) 100-Ohm film resistor. Voltage transients measured across 100 Ohm resistors are shown in Figure 13."
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.3. Type of switch.",
+      "content": "10"
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.3. Type of switch.",
+      "content": "The results confirm bouncing in both relays. However, bouncing in the mechanical relay was much more significant and manifested as a series of pulses stretching up to several milliseconds, whereas no pulses after a few hundred microseconds were observed in the mercury relay. This difference does not matter for surge testing of tantalum capacitors because of the short duration of the transients. For surge current testing, only bouncing, which occurs within the microsecond range, is important and for this reason a mercury relay might perform as badly as mechanical one."
+    },
+    {
+      "block_idx": 141,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "V.4. Energy storage bank capacitor."
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "As Figure 12 shows, the amplitude of current spikes in the set-up with mechanical relay was approximately two times smaller than for a set-up with power FETs. One of the reasons for this is a large value of ESR of SOHIO MAXCAP capacitors, which according to the data sheet might exceed 1 Ohm. Connecting several of these capacitors in series increases the effective resistance of the circuit even further. This indicates the importance of limiting of the value of ESR of the bank capacitor and confirms the necessity to include this value in calculations of $R_{c}$ . Aluminum electrolytic capacitors have low ESR values, and parts with large capacitances and voltages are readily available. This makes them good candidates for energy storage for the surge testing."
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "11"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "The purpose of using of the bank storage capacitor $C_{B}$ is to simulate a power supply with a virtually unlimited current source so that the set voltage would be maintained constant during the test. When a capacitor $C_{B}$ , which had been precharged to a voltage $V_{0}$ , is discharged to a capacitor-under-test C, the charge initially stored in $C_{B}$ will be distributed in two capacitors, $C_{B}$ and C, and the resulting voltage after transient, V, would be lower than $V_{0}$ :"
+    },
+    {
+      "block_idx": 145,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "$$\nV = V _ {0} \\times \\frac {C _ {B}}{C _ {B} + C}.\n$$"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "This allows estimation of the necessary value of $C_{B}$ :"
+    },
+    {
+      "block_idx": 147,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "$$\nC _ {B} = C \\times \\frac {\\nu}{1 - \\nu},\\tag{17}\n$$"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "where $\\nu = V/V_{0}$ is a parameter indicating voltage stability during the test."
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "It is reasonable to require that the value of $C_{B}$ is great enough so the voltage across the capacitor under test does not drop below $\\nu = 95\\%$ to 99%. For this, the bank capacitor should be approximately 20 to 100 times greater than C. The existing requirement for $C_{B}$ to be more than 50,000 $\\mu F$ is evidently excessive for tantalum capacitors of less than 500 $\\mu F$ , which is the majority of the parts employed in most applications."
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "Using excessively large energy storage bank capacitors might have negative consequences for surge current testing for the following reasons:"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "1. Connecting several capacitors with C << 50,000 $\\mu$ F in parallel increases the effective length of the wires and inductance of the circuit."
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "2. Connecting several capacitors with C >> 50,000 $\\mu$ F and low-rated voltage in series to increase the effective voltage of $C_{B}$ also increases the inductance. Besides, it sums up ESR values, thus increasing resistance of the circuit, $R_{c}$ ."
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "3. To avoid damage to bank capacitors and/or power supplies, capacitor $C_{B}$ is charged through a resistor $R_{PS}$ (see Figure 5), which is presumably in the range from \\~30 to 300 Ohms (assuming that 3"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "Ohms per volt is necessary to avoid damage to $C_{B}$ and the rated voltage of the capacitor is in the range from 10 V to 100 V). At $C_{B} = 50,000 \\mu F$ the characteristic time of charging, $\\tau = C_{B} \\times R_{PS}$ , varies from 1.5 sec. to 15 sec. In this case, for an initially discharged capacitor to be charged to 95% of the set voltage, the time of charging should exceed 3 $\\tau$ . This means that the charging time should be more than 4.5 to 45 sec., which is far greater than 4 seconds per MIL-PRF-55365. Maintaining the 4-second charging time in this case would significantly reduce the effective voltage and result in inadequate testing of the parts."
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.4. Energy storage bank capacitor.",
+      "content": "The necessity to maintain the rated voltage within $\\pm5\\%$ limits during the testing by using large enough energy storage capacitors, instead of setting the minimal value of $C_{B}$ , should be explicitly stated in the standard for the surge current testing."
+    },
+    {
+      "block_idx": 156,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.5. Charging time.",
+      "content": "V.5. Charging time."
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.5. Charging time.",
+      "content": "MIL-PRF-55365 requires the charging time, $\\tau_{c} = 4$ seconds. As was shown above, in some cases this time might not be enough to fully charge the bank capacitor. Instead of setting a fixed charging time, it would be more reasonable to require that the charging time is sufficient enough to charge capacitor $C_{B}$ to at least 95% of the nominal voltage. In the case when $C_{B}$ is initially discharged, the following charging time is required:"
+    },
+    {
+      "block_idx": 158,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.5. Charging time.",
+      "content": "$$\n\\tau_ {c} \\geq 3 \\times C _ {B} \\times R _ {P S}\\tag{18}\n$$"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.5. Charging time.",
+      "content": "For the test circuit shown in Figure 5, much less time to restore the voltage on $C_{B}$ might be necessary for cycles following the first one because normally, when no failure occurs, only a small portion of the charge will be lost. However, in cases when discharging of the capacitor under test occurs along with discharging of the bank capacitor, violation of condition (18) would decrease the effective voltage at which the test is performed."
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.5. Charging time.",
+      "content": "Note that if the compliance current of the voltage power supply is set to a relatively low value, $I_{comp} < V_{0}/R_{PS}$ , the current will not depend on $R_{PS}$ and the necessary charging time should exceed $\\tau_{cc} = C \\times V_{0}/I_{comp}$ . In this case, a use of Eq. (18) might result in a substantial decrease of the effective voltage during the test."
+    },
+    {
+      "block_idx": 161,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "V.6. Discharging time."
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "The discharging time, $\\tau_{d}$ , should be great enough to assure that the tantalum capacitor is discharged sufficiently (to 1 % of the rated voltage), so that the next current surge would be applied to a fully discharged capacitor and would be identical to the previous one. The discharge rate depends on the value of the resistor, $R_{d}$ , used in the discharge path, and to assure that in a circuit shown in Figure 5 the voltage has dropped to 1% of the initial value, the necessary time can be calculated as:"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "12"
+    },
+    {
+      "block_idx": 164,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "$$\n\\tau_ {d} \\geq 4. 6 \\times C \\times (R _ {d} + R _ {c})\\tag{19}\n$$"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "Even at rather large values of $R_{d}$ of $\\sim10$ Ohm, $\\tau_{d}$ is far below the required 4 seconds for capacitors up to 10,000 $\\mu$ F. Based on electrical conditions, even $\\tau_{d}=1$ second would satisfy most practical cases."
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "Another reason, which might limit the minimum discharging time, is heating of the part during the consequent surge pulses. In the worst case (for overheating), when the value of discharge resistance $R_{d}$ can be neglected compared to $R_{c}$ , the same energy will be dissipated during the discharge portion of the cycle as during the charge portion. In this case the power dissipated during surge current testing at a frequency f can be calculated using the following simple equation:"
+    },
+    {
+      "block_idx": 167,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "$$\nP = 2 \\times Q \\times f = \\alpha \\times C \\times V ^ {2} \\times f,\\tag{20}\n$$"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "Assuming that the capacitor has temperature resistance $R_{t}$ , the temperature increase can be calculated as:"
+    },
+    {
+      "block_idx": 169,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "$$\n\\Delta T = \\alpha \\times C \\times V ^ {2} \\times f \\times R _ {t}\\tag{21}\n$$"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "This equation allows for estimation of the maximum frequency of testing, which would increase the temperature below the acceptable level of $\\Delta T_{a}$ :"
+    },
+    {
+      "block_idx": 171,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "$$\nf = \\frac {1}{\\tau_ {c} + \\tau_ {d}} <   f _ {\\max} = \\frac {\\Delta T _ {a}}{\\alpha \\times C \\times V ^ {2} \\times R _ {t}}\\tag{22}\n$$"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "According to Salisbury [23], the thermal resistance of tantalum capacitors in free air conditions varies from 185 to 236 °C/W. Based on these data and assuming $\\Delta T_{a} = 1$ °C, Figure 14 shows results of calculations of $f_{max}$ for surge testing in the case, when $R_{c} = 0.6$ Ohm and $\\alpha = 0.14$ , at two voltage conditions of 10 V and 50 V. It is seen that at relatively low voltages (10 V and below) the frequency of testing required per MIL PRF-55365 (1/8 Hz) complies with the requirements Eq. (22) for most practical cases, up to 1,000 $\\mu$ F. However, for high-capacitance high-voltage parts, overheating is possible and testing at frequencies below 0.125 Hz might be necessary."
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "Similar analysis was used by Reed [24] to estimate thermal effects of high ripple and/or surge currents in tantalum capacitors. He found strong agreement between the model and experimental data, when the temperature of 10 $\\mu$ F/35 V capacitors was raised to $\\sim$"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "85 °C only at a relatively high (140 A) surge current pulses and frequency of cycling of 93 Hz. Our experiments with 15 μF/50 V capacitors during surge current testing at a frequency of 1 Hz with $I_{sp} \\sim 170$ A showed that the temperature increase did not exceed 1 °C, which is in agreement with results of calculations shown in Figure 14."
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "Based on Eq. (22) and assuming $\\Delta T_{a} = 1\\ ^{\\circ}C$ , a condition for the necessary discharge time can be obtained:"
+    },
+    {
+      "block_idx": 176,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "$$\n\\tau_ {d} > \\alpha \\times C \\times V ^ {2} \\times R _ {t} - \\tau_ {c}\\tag{23}\n$$"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.6. Discharging time.",
+      "content": "Considering also the requirement to discharge the capacitor to 1% of the rated voltage, it is reasonable to demand that the duration of discharge cycle should be 1 second or per Eq. (23), whichever is larger."
+    },
+    {
+      "block_idx": 178,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.7. Number of surge cycles.",
+      "content": "V.7. Number of surge cycles."
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.7. Number of surge cycles.",
+      "content": "The number of cycles during surge current testing of tantalum capacitors should be sufficient to screen-out potentially defective parts and thus eliminate infant mortality failures in operation. Typically, failures during surge current testing occur during the first one to three cycles only $[24, 25]$ and additional surge cycles do not cause failures. In this case three cycles should have been sufficient for screening. Increasing the number of cycles to 10 and, considering measurements at $-55^{\\circ}C$ and $+85^{\\circ}C$ , to 30 cycles total, might seem harmless if surge current cycling does not consume resources of the part."
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.7. Number of surge cycles.",
+      "content": "This last condition, that is not to cause potential damage to the part, is the major requirement for any screening procedure and should be proven and verified by large-scale testing and convincing statistics. Our experience with multiple surge current testing, although limited, shows that when the stress voltage is close to the surge breakdown voltage (the voltage at which the part would fail at the first cycle, $V_{BR}$ ) a substantial portion of samples might fail after more than 5 cycles. This indicates the possibility of wear-out degradation caused by surge testing at stress voltages close to $V_{BR}$ . Preliminary results suggest that the number of cycles to failure, $N_{f}$ , might be a steep function of the ratio of the applied and breakdown voltages:"
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.7. Number of surge cycles.",
+      "content": "13"
+    },
+    {
+      "block_idx": 182,
+      "type": "equation",
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.7. Number of surge cycles.",
+      "content": "$$\nN _ {f} = \\left(\\frac {V}{V _ {B R}}\\right) ^ {- n},\\tag{24}\n$$"
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.7. Number of surge cycles.",
+      "content": "where the exponent n has a relatively large value, probably from 8 to 12. In this case at $V/V_{BR} \\approx 0.3$ , which is typical for normal parts, $N_{f}$ varies from $2 \\times 10^{4}$ to $2 \\times 10^{6}$ . In this case no resource will be consumed during screening. However, for “weak” parts with $V/V_{BR} \\approx 0.8$ , the number of cycles-to-failure is relatively small (from 6 to 15) and failures can be observed already after a few cycles."
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > V.7. Number of surge cycles.",
+      "content": "Obviously, additional experiments and analysis are necessary to verify the validity of Eq. (24), but it the meantime, to avoid possible decreasing of the capability of parts to withstand surge current stresses in applications, it would be reasonable to limit the number of cycles during screening to three. Additional and important information about the stability of tantalum capacitors toward surge currents can be obtained by a surge step stress testing (SSST) [26], which might be a valuable addition to qualification testing of tantalum capacitors. However, a standard procedure for this testing has yet to be developed."
+    },
+    {
+      "block_idx": 185,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VI. Conclusions.",
+      "content": "VI. Conclusions."
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VI. Conclusions.",
+      "content": "\\- Inductance of tantalum capacitors, ESL, and especially elements of the circuit used for surge current testing, $L_{c}$ , might significantly affect the shape and amplitude of the current and voltage transients. Voltage overshooting up to 100% of the rated voltage might occur at large enough values of $L_{c}$ , causing failures due to breakdown of tantalum pentoxide dielectric."
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VI. Conclusions.",
+      "content": "\\- Inductance of the circuit should be limited to avoid overshooting, reduce variations of the current spike shape, and assure reproducible results of the testing. The condition per Eq. (14) can be used to estimate maximum acceptable inductance for a given capacitor and test conditions."
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VI. Conclusions.",
+      "content": "\\- According to the existing specifications only maximum value of the resistance of the circuit is limited. This might result in unacceptably high variations of the portion of energy dissipated in the capacitor in different set-ups used for the testing. To make test results more reproducible and to relax requirements for inductance of the circuit, it is reasonable to tighten the limits for the resistance to the range from 0.5 to 1 Ohm. The value of $R_{c}$ should be estimated using a surge current oscillogram and reported together with the results of surge current testing for reference purposes."
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VI. Conclusions.",
+      "content": "\\- The reproducibility of transients in three surge current test set-ups with different types of switching devices, a mechanical relay, a mercury relay, and a power FET, have been evaluated. Both mechanical devices exhibited contact bouncing, and the best reproducibility of current transients was achieved with power FETs."
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VI. Conclusions.",
+      "content": "\\- The requirements for the energy storage bank capacitor, duration of charge/discharge cycles, and the number of stress cycles are discussed. Simple equations are suggested to estimate the necessary $C_{B}$ , $\\tau_{c}$ , and $\\tau_{d}$ values to maintain adequate and reproducible conditions of the testing."
+    },
+    {
+      "block_idx": 191,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VII. Acknowledgments",
+      "content": "VII. Acknowledgments"
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VII. Acknowledgments",
+      "content": "This work was sponsored by the Goddard Space Flight Center Projects and NASA Electronic Parts and Packaging (NEPP) program. The author is thankful to Darryl Lakins, the head of code 562, and Michel Sampson, NEPP program manager, who recognized the need of this investigation, to Erick Reed (JPL) for inspiring discussions, and to Jeanne Beatty and Hang Ngin for editing the manuscript and assistance with testing."
+    },
+    {
+      "block_idx": 193,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "VIII. References."
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "1. J. Gill, \"Surge in solid tantalum capacitors\", AVX technical information, 1994.\nhttp://www.avxcorp.com/docs/techinfo/surgtant.pdf"
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "2. D. Mattingly, \"Increasing reliability of SMD tantalum capacitors in low impedance applications\", AVX technical information, 1995. http://www.avxcorp.com/docs/techinfo/tantimp.pdf"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "3. E.K. Reed and J.L. Paulsen, \"Impact of circuit resistance on the breakdown voltage of tantalum chip capacitors\", in Proceedings of the CARTS, 2001, pp. 150-156."
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "4. T. Zednicek and J. Gill, \"Voltage derating rules for solid tantalum and niobium capacitors\", in Proceedings of the CARTS EUROPE 2003, 2003,"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "14"
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "5. J.D.Prymak, \"Performance issues for polymer cathodes in Al and Ta capacitors\", in Proceedings of the CARTS USA 2001, 2001, pp. 25-34."
+    },
+    {
+      "block_idx": 200,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "6. \"EEE-INST-002: Instructions for EEE parts selection, screening, qualification, and derating\", NASA, Goddard Space Flight Center, 2003."
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "7. R.W. Franklin, \"Surge current testing of resin dipped tantalum capacitors\", AVX technical information.\nhttp://www.avxcorp.com/docs/techinfo/dipptant.pdf"
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "8. H.W. Holland, \"Effect of high current transients on solid tantalum capacitors\", KEMET Engineering bulletin, 1996(9)."
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "9. J.P. Stroud, \"Equivalent series resistance-the fourth parameter for tantalum capacitors\", in Proceedings of the 40th Electronic Components and Technology Conference, 1990., 1990,"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "10. Kemet, TANTALUM CHIP CAPACITORS. 2005."
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "11. G. Ewell and B. Stevenson, \"A capacitor's inductance\", in Proceedings of the 19th Capacitors and Resistors Technology Symposium, 1999, March 15-19, New Orleans, LA, pp. 186-202."
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "12. A.G. Martin and R.K. Keenan, \"Improved noise suppression via multilayer ceramic capacitors (MLCs) in power-entry decoupling\", AVX technical information.\nhttp://www.avxcorp.com/docs/techinfo/supvmlc.pdf"
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "13. J.D. Prymak, \"PE series capacitors decoupling and/or filtering\", AVX technical information. http://www.avxcorp.com/docs/techinfo/peseries.pdf"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "14. B. Smith, \"Inductance measurements for multi-terminal devices\", AVX technical information. http://www.avxcorp.com/docs/techinfo/immtd.pdf"
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "15. J. Galvagni, \"Low inductance capacitors for digital circuits\", AVX technical information.\nhttp://www.avxcorp.com/docs/techinfo/supvmlc.pdf"
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "16. R. Derksen, P.V. Oppen, and G. Stollman, \"How to select your optimal multilayer ceramic capacitor in competition with tantalum capacitor\", in Proceedings of the 17th Capacitors and Resistors Technology Symposium, 1997, March 24-27, Jupiter, FL, pp. 204-211."
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "17. A.G. Martin, \"Decoupling: basics\", AVX technical information.\nhttp://www.avxcorp.com/docs/techinfo/dcplbsc.pdf"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "18. G. Harayda, A. Omi, and A. Yamamoto, \"Improve Your Designs with Large Capacitance Value Multi-Layer Ceramic Chip (MLCC) Capacitors\", Panasonic Publication # PG33.08/10/04, 2004."
+    },
+    {
+      "block_idx": 213,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "19. J.D. Prymak, \"New tantalum capacitors in power supply applications\", in Proceedings of the The 1998 IEEE Industry Applications Conference, 1998. Thirty-Third IAS Annual Meeting., 1998, 12-15 Oct., pp. 1129 - 1137."
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "20. C.R. Sullivan and A.M. Kern, \"Capacitors with fast current switching require distributed models\", in Proceedings of the 32nd Annual Power Electronics Specialists Conference. PESC 2001, 2001, 17-21 June 2001, pp. 1497 - 1503."
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "21. F.W. Grover, Inductance calculations. 1946, NY: D.Van Nostrand Company, Inc. 286."
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "22. D.K. McCleery, Introduction to transients. 1961, New York: John Wiley & sons, Inc. 231."
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "23. I. Salisbury, \"Thermal management of surface mounted tantalum capacitors\", AVX technical information.\nhttp://www.avxcorp.com/docs/techinfo/dipptant.pdf"
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "24. E.K. Reed, \"Tantalum chip capacitor reliability in high surge and ripple current applications\", in Proceedings of the Electronic Components and Technology Conference, 1994. Proceedings., 44th, 1994, 1-4 May 1994, pp. 861-868."
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "25. J.D. Moynihan and A.M. Holladay, \"Effectiveness of surge current screening of solid tantalum capacitors\", in Proceedings of the CARTS 1983, 1983, March 8 - 10 1983, Phoenix AZ, pp. 53-60."
+    },
+    {
+      "block_idx": 220,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "26. J. Marshall and J. Primak, \"Surge step stress testing of tantalum capacitors\", in Proceedings of the 21st Capacitors and Resistors Technology Symposium, CARTS'01, 2001, pp. 181-187."
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Effect of Inductance and Requirements for Surge Current Testing of Tantalum Capacitors > VIII. References.",
+      "content": "15"
+    }
+  ]
+}

@@ -1,0 +1,1792 @@
+{
+  "doc_id": "en_mech_005",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_Components_to_Assembly_Model_Based_Physics_of_Failure_Reliability_Assessment.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_Components_to_Assembly_Model_Based_Physics_of_Failure_Reliability_Assessment.pdf",
+  "total_pages": 24,
+  "num_parts": 1,
+  "size_bytes": 2001577,
+  "sha256": "1ea7177e437eb14883626e4ceb9f1dcd2b76b9e3cf252ad678733aeae90684b1",
+  "num_blocks": 213,
+  "num_vlm_transcribed": 18,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment",
+      "content": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment",
+      "content": "Bhanu Sood, Anthony Diventi\nReliability and Risk Assessment\nBranch"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment",
+      "content": "National Aeronautics and Space Administration"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment",
+      "content": "www.nasa.gov"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment",
+      "content": "Safely Achieve Amazing Science Through Mission Success"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment",
+      "content": "SMA\nSAFETY and MISSION ASSURANCE\nNASA Goddard"
+    },
+    {
+      "block_idx": 8,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment",
+      "caption": "Hazard Rate Curve",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/8c6924724edc0ddc3abadb3c2f3418bce4b230543bb4355af3a53654a5a8c540.jpg",
+      "content": "Hazard Rate Curve",
+      "vlm_transcription": "1) Figure type & purpose: Hazard rate curve (Bathtub curve) illustrating the three phases of a component's life cycle: infant mortality, random failures, and wearout. It is used to model the failure rate of electronic components over time.\n\n2) Axes & units: \n   - Top graph: y-axis is hazard rate h(t) (unit: failures per unit time), x-axis is time (unit: time).\n   - Bottom graph: y-axis is failure density f(t) (unit: failures per unit time), x-axis is time (unit: time).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n   - Top graph: \n     - Infant mortality phase: high initial hazard rate that decreases rapidly over time.\n     - Random failures phase: hazard rate is approximately constant (flat line).\n     - Wearout phase: hazard rate increases over time.\n   - Bottom graph:\n     - 'Defective' population & random overstress events: multiple sharp peaks in failure density, indicating early failures.\n     - Nominal population: a single, broader peak in failure density, indicating failures occurring later in the life cycle.\n\n4) Parameter coupling or stress constraints shown:\n   - The transition from 'defective' population to 'nominal' population is indicated by an arrow, suggesting that defective components fail early, leaving a population of more reliable components.\n   - The hazard rate curve shows that the failure rate is high at the beginning (infant mortality), constant in the middle (random failures), and increases at the end (wearout), which is typical for electronic components."
+    },
+    {
+      "block_idx": 9,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Reliability – a PoF Perspective",
+      "content": "Reliability – a PoF Perspective"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Reliability – a PoF Perspective",
+      "content": "Reliability statisticians are interested in:"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Reliability – a PoF Perspective",
+      "content": "\\- Tracking system level failure data during the service life for logistical purposes."
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Reliability – a PoF Perspective",
+      "content": "• Determining the hazard rate curves."
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Reliability – a PoF Perspective",
+      "content": "PoF reliability engineers are interested in:"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Reliability – a PoF Perspective",
+      "content": "• Understanding the individual failures."
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Reliability – a PoF Perspective",
+      "content": "\\- Controlling the causes."
+    },
+    {
+      "block_idx": 16,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > This is done by:",
+      "content": "This is done by:"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > This is done by:",
+      "content": "1. Assessment of influence of hardware configuration."
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > This is done by:",
+      "content": "2. Systematic and detailed study of life-cycle stresses on root-cause failure mechanisms."
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > This is done by:",
+      "content": "3. Influence of materials at potential failure sites."
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > This is done by:",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 21,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > PoF Fundamentals: Terminology",
+      "content": "PoF Fundamentals: Terminology"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > PoF Fundamentals: Terminology",
+      "content": "Failure...... product no longer performs the intended function\nFailure Mode...... the effect by which a failure is observed\nFailure Mechanism..... physical, chemical, thermodynamic or other process that results in failure\nFailure Site...... location of the failure site\nFault/Defect...... weakness (e.g., crack or void) that can locally accelerate damage accumulation and failure\nLoad...... application/environmental condition (electrical, thermal, mechanical, chemical...) that can precipitate a failure mechanism\nStress...... intensity of the applied load at a failure site"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > PoF Fundamentals: Terminology",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 24,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failure Mechanisms in Printed Wiring Assemblies",
+      "content": "Failure Mechanisms in Printed Wiring Assemblies"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failure Mechanisms in Printed Wiring Assemblies",
+      "content": "Sites"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failure Mechanisms in Printed Wiring Assemblies",
+      "content": "PCB"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failure Mechanisms in Printed Wiring Assemblies",
+      "content": "Circuitry"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failure Mechanisms in Printed Wiring Assemblies",
+      "content": "Soldered Attaches"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failure Mechanisms in Printed Wiring Assemblies",
+      "content": "Solderless Attaches"
+    },
+    {
+      "block_idx": 30,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Failures"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "CFF"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Tg Limitation"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Fiber Resin\nDebonding"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Delamination"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Dendritic Growth"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Laminate Plasticization"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Trace Corrosion"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Intermetallic Formation"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Lead Pad Corrosion"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Connector Corrosion"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Trace Fracture"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "PTH Barrel Fatigue"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Low cycle fatigue\nHigh cycle fatigue\nShock fracture"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "LCC\nLow cycle fatigue\nHigh cycle fatigue\nShock fracture"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "BGA, CSP\nLow cycle fatigue\nHigh cycle fatigue"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Gullwing\nLow cycle fatigue\nHigh cycle fatigue\nShock fracture"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Insertion-mount Pullout Lead fatigue High cycle fatigue Shock fracture"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "COB, flip-chip\nLow cycle fatigue\nHigh cycle fatigue"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Pin in socket Pin fretting"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Edge Card\nFinger fretting"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Pressure contact\nSpring Relaxation"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "EMI Susceptibility"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "EMI Generation"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Crosstalk"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "Excessive Delay Time"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "DC Drop"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "dI Noise"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failures",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 59,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification: A Method to Apply PoF in Electronic Design",
+      "content": "Virtual Qualification: A Method to Apply PoF in Electronic Design"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification: A Method to Apply PoF in Electronic Design",
+      "content": "\\- VQ is a simulation-based methodology that assesses whether a system can meet defined life cycle requirements based on its materials, geometry, and operating characteristics."
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification: A Method to Apply PoF in Electronic Design",
+      "content": "• Virtual qualification is based on physics-of-failure (PoF) principles and focuses on the dominant wear-out mechanisms in electronic products"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification: A Method to Apply PoF in Electronic Design",
+      "content": "\\- Focus on interconnect materials such as solder joints."
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification: A Method to Apply PoF in Electronic Design",
+      "content": "\\- Printed circuit board features such as plated through-holes (PTH)."
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification: A Method to Apply PoF in Electronic Design",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 65,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Steps in Virtual Qualification",
+      "content": "Steps in Virtual Qualification"
+    },
+    {
+      "block_idx": 66,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Steps in Virtual Qualification",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/65bf52113565638f208e4887daec241e7728b8b796f128ece5736fa4b57381dd.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a flowchart illustrating the steps in a model-based Physics-of-Failure (PoF) reliability assessment for electronic components and assemblies. Its purpose is to show the process of predicting and ranking potential failure sites and mechanisms based on design and operational loads.\n\n2) Axes & units: The chart contains a graph at the bottom with \"Load\" on the vertical axis (y-axis) and \"Time to Failure\" on the horizontal axis (x-axis). No specific units are provided for these axes.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The graph shows three distinct curves (labeled 1, 2, and 3) representing different failure mechanisms or conditions. Curve 1 is a dashed line, curve 2 is a dash-dotted line, and curve 3 is a solid line. All three curves show a decreasing trend, indicating that as time to failure increases, the load decreases. The curves intersect at a point labeled \"Field,\" which represents the expected operating conditions. The exact numerical values for the load or time to failure are not provided.\n\n4) Parameter coupling or stress constraints shown: The flowchart shows that \"Design Capture\" and \"Life-Cycle Loads\" are inputs to the \"Failure Risk Assessment\" and \"Load Transformation\" processes. The \"Failure Risk Assessment\" and \"Load Transformation\" both feed into \"Failure Quantification,\" which then leads to the \"Ranking of Potential Failure Sites and Mechanisms.\" The graph at the bottom visually represents the relationship between load and time to failure, with the \"Field\" condition being a critical point of comparison for the different failure mechanisms."
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Steps in Virtual Qualification",
+      "content": "Ranking of Potential Failure Sites and Mechanisms"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Steps in Virtual Qualification",
+      "content": "Physical Verification: Test Setup, Specimen Characterization, Accelerated Stress Test"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Steps in Virtual Qualification",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 70,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification Software",
+      "content": "Virtual Qualification Software"
+    },
+    {
+      "block_idx": 71,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification Software",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/af40d987059ffedf20b26c43caddb139a92a4ffed3640ef861a3bea8651a7ae8.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Screenshot of CalcePWA-Toolbox software interface for model-based physics-of-failure (PoF) reliability assessment of a printed circuit board (PCB) assembly. It displays a 3D model of a PCB with components and provides status information on the project.\n\n2) Axes & units: Not applicable. The image is a software interface, not a graph. It shows a 3D model of a PCB with a top view and a bottom view.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Board Outline: (114.3 x 111.12 mm)\n- Board Thickness: 0.95 mm\n- Number of Parts: 83\n- Number of Components: 316\n- Modified timestamps: 2004-03-05 17:08:47 (for parts and components), 2004-03-05 17:08:38 (for board thickness)\n\n4) Parameter coupling or stress constraints shown: The software interface shows a PCB with components (U1, U2, U6, P1, T1) and provides information on the board dimensions and component count. The status section indicates the project's modification times, which may be relevant for tracking changes in the design or analysis. The software is used for thermal, vibration, and life profile analysis, suggesting that these parameters are considered in the reliability assessment."
+    },
+    {
+      "block_idx": 72,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification Software",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/2f44b83e0615010e9df5a7be97d577ae3bc42b605bf91b98e0b4de873ebb3306.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification Software",
+      "content": "Interface to CAD"
+    },
+    {
+      "block_idx": 74,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification Software",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/a8524a81e1bbe648d5f5df71b3a41871ac221a5b92f5358c9c9d1f4c2cfda5c5.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a printed circuit board (PCB) layout diagram from PWA Designer software, used for virtual qualification and model-based physics-of-failure (PoF) reliability assessment of electronic assemblies.\n\n2) Axes & units: The board dimensions are displayed in millimeters (mm). The X and Y coordinates for a selected component are given in mm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Board dimensions: Length = 114.300 mm, Width = 111.125 mm, Thickness = 950 mm.\n- Scale: 144.30 %.\n- Component dimensions: Part T1 has X = 54.188 mm, Y = 47.492 mm.\n- Component list includes C1, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C2, C20, C21, C22, C23, C24, C25, U1, U2, U3, U4, U5, U6, U7, U8, U9, U10, U11, U12, U13, U14, U15, U16, U17, U18, U19, U20, U21, U22, U23, U24, U25, U26, U27, U28, U29, U30, U31, U32, U33, U34, U35, U36, U37, U38, U39, U40, U41, U42, U43, U44, U45, U46, U47, U48, U49, U50, U51, U52, U53, U54, U55, U56, U57, U58, U59, U60, U61, U62, U63, U64, U65, U66, U67, U68, U"
+    },
+    {
+      "block_idx": 75,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Assessment Management",
+      "content": "Assessment Management"
+    },
+    {
+      "block_idx": 76,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Assessment Management",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/2c020f5c8105dfaa0dc7d5fc67bee88ba7d63ae69d51a0f77bce204c2d8d6323.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a screenshot of a software interface for a model-based physics-of-failure (PoF) reliability assessment, specifically for thermal and vibration analysis of an electronic assembly. The purpose is to simulate and analyze thermal distribution and mechanical vibration response to predict component reliability.\n\n2) Axes & units: \n- Thermal Analysis: The thermal map uses a color scale (blue to red) to represent temperature, with a legend showing temperature values in degrees Celsius (°C). The x and y axes are in millimeters (mm), representing the physical dimensions of the PCB.\n- Vibration Analysis: The vibration analysis window shows a frequency spectrum with frequency in Hertz (Hz) on the x-axis and amplitude in g (gravitational acceleration) on the y-axis. The 3D model of the PCB is shown with a grid representing the physical layout.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- Thermal Analysis: The temperature range shown in the legend is from 35.029°C (blue) to 51.081°C (red). The maximum temperature is 51.081°C, and the minimum is 35.029°C.\n- Vibration Analysis: The natural frequencies are listed as 2023.916 Hz, 5903.116 Hz, and 7239.816 Hz. The amplitude range is from 0 to 1.0, with a scale from low to high.\n\n4) Parameter coupling or stress constraints shown:\n- The thermal analysis shows the temperature distribution across the PCB, indicating hotspots that could affect component reliability.\n- The vibration analysis shows the natural frequencies of the assembly, which are critical for avoiding resonance that could lead to mechanical failure.\n- The software integrates thermal and vibration data to assess the overall reliability of the electronic assembly, considering both thermal stress and mechanical stress."
+    },
+    {
+      "block_idx": 77,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Assessment Management",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/32e0c0855eeff2498cf9b79a94a1c15f517d3f90720efdd444ea95930c8f11b6.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 78,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Life Cycle Characterization",
+      "content": "Life Cycle Characterization"
+    },
+    {
+      "block_idx": 79,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Life Cycle Characterization",
+      "caption": "Design Capture",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/3096248db60631b0502e31d3f908847c780b44cb76a59bf094861113a0cbe8e4.jpg",
+      "content": "Design Capture",
+      "vlm_transcription": "1) Figure type & purpose: This is a software interface for a Model-Based Physics-of-Failure (PoF) reliability assessment, specifically a Failure Analysis Viewer and Failure Assessment Manager. Its purpose is to analyze and predict the life cycle reliability of electronic components and assemblies by simulating failure modes and calculating remaining useful life.\n\n2) Axes & units: The interface does not contain traditional axes. It displays data in tables and a graphical representation of a circuit board. The primary data shown includes:\n   - Days to Failure (in days)\n   - Damage Ratio (unitless, ranging from 0 to 1)\n   - Log Base 10 Scale for damage ratio\n   - Part ID (integer)\n   - K Pos (integer)\n   - Y Pos (integer)\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n   - Damage Ratio: 1.1 (threshold for failed components)\n   - Days to Failure: Ranges from 24.95 days to 280.09 days\n   - Damage Ratio values: 2.206E-1, 1.512E-1, 1.108E-2, 1.512E-2, 2.303E-2, 1.108E-2, 2.303E-2, 1.108E-2, 2.303E-2, 1.108E-2, 2.303E-2, 1.108E-2, 2.303E-2, 1.108E-2, 2.303E-2, 1.108E-2, 2.303E-2, 1.108E-2, 2.303E-2, 1.108E-2, 2.303E-2, 1.108E-2, 2.303E-2, 1.108E-2, 2.303E-2, 1.108E-2, 2.303E-2, 1.108E-2, 2.303E-2,"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Life Cycle Characterization",
+      "content": "Life Expectancy and"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Life Cycle Characterization",
+      "content": "Failure Assessment"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Life Cycle Characterization",
+      "content": "Stress Assessment"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Life Cycle Characterization",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 84,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Case Study: Virtual Qualification of Radio Control Module",
+      "content": "Case Study: Virtual Qualification of Radio Control Module"
+    },
+    {
+      "block_idx": 85,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > RT 1556 Control Module",
+      "content": "RT 1556 Control Module"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > RT 1556 Control Module",
+      "content": "\\- Consists of 3 CCA's with 6 layer PWB'"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > RT 1556 Control Module",
+      "content": "• Ceramic and plastic microcircuits"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > RT 1556 Control Module",
+      "content": "• SMT and PTH technology"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > RT 1556 Control Module",
+      "content": "• Commercial and military components"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > RT 1556 Control Module",
+      "content": "\\- Approx. Cost \\$5k/module"
+    },
+    {
+      "block_idx": 91,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "CCAs"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "Approximately"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "4.5x4.5”"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "40 mils thick"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "laminated BT"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "backed with 25"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "mil Al Plate"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "Components"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "\\- 50 microcircuits"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "\\- 7 connectors"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "• 22 inductors"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "• 44 semiconductors"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "• 241 capacitors"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "• 222 resistors"
+    },
+    {
+      "block_idx": 105,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/95e59a2fdf676e3ed1090147836a2074468b4710c1b98a6bf899061434f999e7.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Exploded view diagram of a multi-board electronic assembly, illustrating the physical layout and component hierarchy of a complex circuit card assembly (CCA) for reliability analysis.\n\n2) Axes & units: Not applicable; this is a 3D exploded schematic, not a graph or plot.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable; no quantitative data, curves, or formulas are present.\n\n4) Parameter coupling or stress constraints shown: The diagram shows a stacked assembly with two aluminum backplanes sandwiching three boards (Board 1, Board 2, Board 3) and a central frame. This configuration implies mechanical stress constraints (e.g., thermal expansion mismatch between aluminum and PCBs, mechanical load on connectors, and potential for interfacial delamination). The use of aluminum backplanes suggests thermal management considerations (heat dissipation) and structural support, which are critical for reliability under thermal cycling and vibration. The frame likely provides mechanical rigidity and alignment, reducing stress on board-to-board interconnects. The arrangement indicates potential for stress concentration at board edges and connector interfaces, which are common failure points in PoF models."
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > CCAs",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 107,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Life Cycle Loading Conditions",
+      "content": "Life Cycle Loading Conditions"
+    },
+    {
+      "block_idx": 108,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Life Expectancy: 20 years",
+      "content": "Life Expectancy: 20 years"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Life Expectancy: 20 years",
+      "content": "• Power-On Time = 10,080 hours\n30 flight hours per month, ratio on time vs flight time\n= 1.4"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Life Expectancy: 20 years",
+      "content": "• Thermal Cycles = 7,200 cycles\none cycle per flight hour, 30 flights per month"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Life Expectancy: 20 years",
+      "content": "\\- Vibration Cycles = 3.6x10 $^{6}$ to 70.8x10 $^{6}$ cycles\nMaximum PSD 0.04G $^{2}$ /Hz\n100-1000 Hz (Absolute worst case, 10% of flight hours \\~ 10 $^{9}$ cycles)"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Life Expectancy: 20 years",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 113,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal Analysis",
+      "content": "Thermal Analysis"
+    },
+    {
+      "block_idx": 114,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal simulation of the circuit card was performed to obtain operating temperatures and temperature gradients between ",
+      "content": "Thermal simulation of the circuit card was performed to obtain operating temperatures and temperature gradients between board and components."
+    },
+    {
+      "block_idx": 115,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal simulation of the circuit card was performed to obtain operating temperatures and temperature gradients between ",
+      "caption": "",
+      "footnote": "Boundary Conditions",
+      "img_rel_path": "parts/en_mech_005__p00/images/01fe81603a1c67286e8a2f7bbf08d821810b8bbef9c868edef06a73d1c2189fd.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Thermal analysis simulation of a circuit board (PCB), showing temperature distribution to assess operating temperatures and gradients for reliability assessment.\n\n2) Axes & units: Not applicable (no traditional axes); the grid represents spatial layout of the PCB with temperature mapped via color.\n\n3) Exact inflection points, numerical limits, or formulas: \n- Total Power: 6.866 Watts\n- Cooling method: Conduction\n- Temperature Scale (°C): \n  - Insulated: Black (no temperature assigned)\n  - 100.000°C (yellow)\n  - 95.000°C (yellow)\n  - 90.000°C (yellow)\n  - 85.000°C (light green)\n  - 80.000°C (light green)\n  - 75.000°C (light green)\n  - 70.000°C (light green)\n  - 65.000°C (cyan)\n  - 60.000°C (cyan)\n  - 55.000°C (cyan)\n  - 50.000°C (cyan)\n- Grid Position (X,Y): 19,5\n- Temperature at grid position: Unassigned\n\n4) Parameter coupling or stress constraints shown: \n- Temperature distribution across the PCB is mapped to identify hotspots and thermal gradients.\n- The simulation assumes conduction cooling, implying heat transfer through the board's structure.\n- Total power dissipation (6.866 W) is a key input parameter influencing the thermal profile.\n- The temperature scale indicates the range of operating temperatures, which can be used to assess thermal stress on components and potential failure mechanisms (e.g., thermal cycling, solder joint fatigue)."
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal simulation of the circuit card was performed to obtain operating temperatures and temperature gradients between ",
+      "content": "Component Data"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal simulation of the circuit card was performed to obtain operating temperatures and temperature gradients between ",
+      "content": "\\- Component interconnect geometry and material"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal simulation of the circuit card was performed to obtain operating temperatures and temperature gradients between ",
+      "content": "\\- Component standoff height"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal simulation of the circuit card was performed to obtain operating temperatures and temperature gradients between ",
+      "content": "\\- Thermal vias"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal simulation of the circuit card was performed to obtain operating temperatures and temperature gradients between ",
+      "content": "\\- Thermal paste"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal simulation of the circuit card was performed to obtain operating temperatures and temperature gradients between ",
+      "content": "Board Data"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal simulation of the circuit card was performed to obtain operating temperatures and temperature gradients between ",
+      "content": "\\- Material composition of board layers"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal simulation of the circuit card was performed to obtain operating temperatures and temperature gradients between ",
+      "content": "\\- Thermal conductivity of board material"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal simulation of the circuit card was performed to obtain operating temperatures and temperature gradients between ",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 125,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal Analysis – Results",
+      "content": "Thermal Analysis – Results"
+    },
+    {
+      "block_idx": 126,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal Analysis – Results",
+      "caption": "Layer 1 Temperature",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/c66c9363ec9387e0eecf4c8b6daeabaa8b4328886bf7fb46c165f023d6744b80.jpg",
+      "content": "Layer 1 Temperature",
+      "vlm_transcription": "1) Figure type & purpose: Thermal analysis result from a model-based physics-of-failure reliability assessment, showing temperature distribution (isotherms) on Layer 1 of a PCB assembly (Side A, Conduction mode).  \n2) Axes & units: No explicit axes; color scale represents temperature in degrees Celsius (°C) across the board surface.  \n3) Exact inflection points, numerical limits, or formulas: Temperature range is 86.378°C to 93.089°C. The color scale is segmented as:  \n   - 92.418 – 93.089°C (yellow)  \n   - 91.747 – 92.418°C (orange)  \n   - 91.075 – 91.747°C (red-orange)  \n   - 90.404 – 91.075°C (red)  \n   - 89.733 – 90.404°C (magenta)  \n   - 89.062 – 89.733°C (purple)  \n   - 88.391 – 89.062°C (blue-purple)  \n   - 87.720 – 88.391°C (blue)  \n   - 87.049 – 87.720°C (dark blue)  \n   - 86.378 – 87.049°C (violet)  \n   The maximum temperature is 93.089°C (yellow), minimum is 86.378°C (violet).  \n4) Parameter coupling or stress constraints shown: The temperature distribution indicates thermal hotspots (yellow/orange) concentrated in the central region, likely due to high-power components. The temperature gradient from center (hot) to edges (cool) reflects heat flow via conduction. The analysis is for Layer 1, Side A, under conduction-only mode, implying thermal stress is driven by component power dissipation and board thermal conductivity. No explicit derating or failure thresholds are shown, but the temperature range suggests potential for thermal fatigue or reliability degradation if exceeding component limits."
+    },
+    {
+      "block_idx": 127,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal Analysis – Results",
+      "caption": "Component Temperature – Case Temperature",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/dbb2a34900730c6d2fc7a6636b56214de99de144201845a1f7fa4bc04b39b9d9.jpg",
+      "content": "Component Temperature – Case Temperature",
+      "vlm_transcription": "1) Figure type & purpose: Thermal analysis result visualization showing case temperature distribution across a printed circuit board (PCB) assembly. Purpose is to assess thermal performance and identify hotspots for reliability evaluation.\n\n2) Axes & units: Not applicable (no traditional axes). The color scale on the right represents temperature in degrees Celsius (°C). The PCB layout is shown with component footprints.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:  \n   - Temperature range: 85.657 °C to 93.078 °C.  \n   - Color scale intervals:  \n     - 92.459 – 93.078 °C: Yellow  \n     - 91.841 – 92.459 °C: Orange-yellow  \n     - 91.223 – 91.841 °C: Orange  \n     - 90.604 – 91.223 °C: Red-orange  \n     - 89.986 – 90.604 °C: Red  \n     - 89.367 – 89.986 °C: Dark red  \n     - 88.749 – 89.367 °C: Purple-red  \n     - 88.131 – 88.749 °C: Purple  \n     - 87.512 – 88.131 °C: Dark purple  \n     - 86.894 – 87.512 °C: Blue-purple  \n     - 86.275 – 86.894 °C: Blue  \n     - 85.657 – 86.275 °C: Dark blue  \n   - Active side: A  \n   - Case Temp. (Deg C): 92.459 – 93.078 °C (highest range)  \n   - Cursor position: X Pos: 3.854, Y Pos: -2.098 (likely in mm or inches, unit not specified)\n\n4) Parameter coupling or stress constraints shown:  \n   - High-temperature components (e.g., U1, U6, T1) are colored red/orange, indicating elevated case"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal Analysis – Results",
+      "content": "Board and component temperatures are used to confirm that parts will operate below temperature limit and in developing a life cycle loading scenario. Simulation indicated an $8^{\\circ}$ C rise above ambient during operation which was confirmed in test."
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Thermal Analysis – Results",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 130,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Vibration Analysis – Problem Definition",
+      "content": "Vibration Analysis – Problem Definition"
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Vibration Analysis – Problem Definition",
+      "content": "Vibration simulation of the circuit card was performed to obtain the natural frequency and board response to the anticipated loading condition."
+    },
+    {
+      "block_idx": 132,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Vibration Analysis – Problem Definition",
+      "caption": "",
+      "footnote": "Boundary Conditions",
+      "img_rel_path": "parts/en_mech_005__p00/images/5253b3ee1b03c0e2e87b9f241e47016071b0ac6155b9f017bfceb9d56c69b832.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a software interface screenshot from Vibsetup, used for defining a vibration analysis problem for a printed circuit board (PCB) assembly. Its purpose is to set up the physical and mechanical properties of the board for a physics-of-failure (PoF) reliability assessment.\n\n2) Axes & units: The central display shows a 2D top-down view of the PCB with a grid overlay. The grid is not labeled with physical units, but the board dimensions are provided in inches (in). The right panel lists board properties in inches (in), pounds (lb), and pounds per cubic inch (lb/in³).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- Board Length (in): 4.5000\n- Board Width (in): 4.3750\n- Board Thickness (in): 0.0624\n- Number of Layers: 12\n- Board Weight (lb): 0.1299\n- Board Density (lb/in³): 0.1088\n- Board Rigidity (lb-in): 185.8946\n- Sufficiently Supported: Yes\n- Active: 3 (likely indicating the active analysis case or mode)\n\n4) Parameter coupling or stress constraints shown:\n- The software allows the user to define boundary conditions (e.g., Simple, Clamped, Hinge Lock, Point Simple, Point Clamped, Translation, Rotation, Mass) which are applied to the board to simulate real-world mounting and support.\n- The \"Sufficiently Supported\" status indicates that the software has evaluated the support conditions and determined that the board is adequately constrained for the analysis.\n- The board's physical properties (length, width, thickness, layers, weight, density, rigidity) are all interrelated and define the system's mechanical behavior under vibration. The rigidity value is a calculated property based on the board's geometry and material properties."
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Vibration Analysis – Problem Definition",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 134,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Vibration Analysis – Results",
+      "content": "Vibration Analysis – Results"
+    },
+    {
+      "block_idx": 135,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Vibration Analysis – Results",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/4915514feeb025b82baf7c5a2e515b585ee30e7cf06eb1968e015b8f4cb3b48a.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Vibration analysis result showing the first three natural frequencies of a component or assembly, likely for a board-level electronic component, as part of a model-based physics-of-failure reliability assessment.\n\n2) Axes & units: Not applicable; this is a 3D modal shape visualization, not a 2D plot with axes.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:  \n   - Natural Frequency 1: 513 Hz  \n   - Natural Frequency 2: 1305 Hz  \n   - Natural Frequency 3: 1352 Hz  \n   - The 3D surface shows the mode shape for the third vibration mode (Active: 3), with a grid representing the structure's deformation.\n\n4) Parameter coupling or stress constraints shown:  \n   - The \"Inplane Motion\" button suggests the analysis is focused on in-plane vibration modes.  \n   - The \"Animate\" and \"Static\" buttons indicate the user can visualize the dynamic deformation (mode shape) or view a static snapshot.  \n   - The structure is likely a printed circuit board (PCB) or a component mounted on a board, with the grid representing the physical layout.  \n   - The natural frequencies are critical for assessing resonance risk under vibrational loads; if operational frequencies approach these values, resonance and potential failure may occur."
+    },
+    {
+      "block_idx": 136,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Vibration Analysis – Results",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/cb9195ac308f4d4b072e848deacbb993fe812d1737da97b02997bfc00c386fa2.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Thermal stress/strain contour plot from a physics-of-failure (PoF) reliability assessment, showing displacement (mils) due to thermal expansion in a PCB assembly under vibration or thermal cycling.\n\n2) Axes & units: No explicit x-y axes; the plot is a 2D representation of a PCB layout. The color scale represents displacement in mils (1 mil = 0.001 inch).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:  \n   - Displacement range: 0.007 to 1.024 mils.  \n   - Color scale:  \n     - Blue: 0.007 – 0.092 mils  \n     - Purple: 0.092 – 0.176 mils  \n     - Red: 0.176 – 0.261 mils  \n     - Orange: 0.261 – 0.346 mils  \n     - Yellow: 0.346 – 0.431 mils  \n     - Light yellow: 0.431 – 0.515 mils  \n     - Bright yellow: 0.515 – 0.600 mils  \n     - Orange-yellow: 0.600 – 0.685 mils  \n     - Red-orange: 0.685 – 0.770 mils  \n     - Red: 0.770 – 0.855 mils  \n     - Orange-red: 0.855 – 0.939 mils  \n     - Yellow-red: 0.939 – 1.024 mils  \n   - At the cursor position: Value = 0.013930 mils, X Pos = 2.619, Y Pos = -1.778 (units not specified, likely in inches or mm relative to board origin).\n\n4) Parameter coupling or stress constraints shown:  \n   - High displacement (yellow/red) occurs in the central region of the board, indicating high thermal strain, likely due to differential expansion between the board and components.  \n   - The \"Active: 3\" and \"Side: A\" labels suggest this is a specific mode or side of a multi-mode"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Vibration Analysis – Results",
+      "content": "• Natural Frequency > 500 Hz"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Vibration Analysis – Results",
+      "content": "• Maximum curvature at board center"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Vibration Analysis – Results",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 140,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failure Assessment For Life Cycle Loading",
+      "content": "Failure Assessment For Life Cycle Loading"
+    },
+    {
+      "block_idx": 141,
+      "type": "figure",
+      "page": 14,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failure Assessment For Life Cycle Loading",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/915964d033dfc9fd673896de93c639b329a7958708cbcaa83f0c053814e4fb6a.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a software interface for a Physics-of-Failure (PoF) reliability assessment tool, specifically a failure assessment report for life cycle loading. Its purpose is to evaluate the expected operational life of electronic components at various sites based on a defined failure model.\n\n2) Axes & units: The report is a table with no traditional axes. The data is presented in columns with the following units:\n- Site: Alphanumeric identifier (e.g., U14, U13).\n- #Eval: Number of evaluations (unitless, value is 2).\n- Prime FailureModel: Model name (e.g., 1ST_TF_LL).\n- Expected Life: Time in years (e.g., 10.65 years, >30 years).\n- DR: Derating Ratio (unitless, e.g., DR:1.88).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- The report lists 10 sites with their corresponding expected life and derating ratio (DR).\n- Expected Life values range from 10.65 years to >30 years.\n- DR values range from 1.66 to 1.88.\n- The failure model used is \"1ST_TF_LL\" (likely 1st Order Thermal Fatigue, Low Load).\n- The \"Current Mode\" is \"Life\".\n- The \"Active Fail Set\" is \"life\".\n- The \"Active Profile\" is \"Life\".\n- The \"Number of Models to Examine\" is 6.\n- The \"CCA\" is 5/3/0.\n- The \"CCA Name\" is 3.\n\n4) Parameter coupling or stress constraints shown:\n- The primary parameter is the \"Expected Life\" which is derived from the \"Prime FailureModel\" and the \"DR\" (Derating Ratio).\n- The \"DR\" (Derating Ratio) is a measure of how much the component's stress is reduced from its maximum rated value. A higher DR indicates a more conservative design.\n- The \"Site\" identifier likely corresponds to a specific location on a circuit card assembly (CCA) where the component is mounted, implying different thermal or mechanical stress environments.\n- The \"#Eval\" of 2 suggests that two different evaluation criteria or conditions were applied for each site.\n- The \"1ST_TF_LL\" model indicates that the failure mechanism is thermal fatigue, and the \"LL\" may denote a specific load condition or"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failure Assessment For Life Cycle Loading",
+      "content": "The failure\nassessment of the\nlife cycling\nloading scenario\nand database\nindicates that the\nmodule will not\nmeet its 20 year\ndesign\nrequirement. The\nlife is equivalent to\n3800 thermal\ncycles."
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Failure Assessment For Life Cycle Loading",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 144,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Testing",
+      "content": "Virtual Testing"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Testing",
+      "content": "Using the simulation model, a physical test was developed to precipitate failures."
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Testing",
+      "content": "Test conditions:"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Testing",
+      "content": "Temperature cycling: -50 to 95°C, dwell, 2 hours per cycle\nVibration: 0.04 G²/Hz, 6.10 Grms, 10 hours"
+    },
+    {
+      "block_idx": 148,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Testing",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"6\">RESULTS:</td></tr><tr><td></td><td>Site</td><td>#Eval</td><td>Prime FailureModel</td><td>Expected Life</td><td></td></tr><tr><td>1</td><td>U14</td><td>2</td><td>1ST_TF_LL</td><td>62.38 days (DR:1.04)</td><td>View</td></tr><tr><td>2</td><td>U1</td><td>2</td><td>1ST_TF_LL</td><td>62.38 days (DR:1.04)</td><td>View</td></tr><tr><td>3</td><td>U2</td><td>2</td><td>1ST_TF_LL</td><td>62.38 days (DR:1.04)</td><td>View</td></tr><tr><td>4</td><td>U9</td><td>2</td><td>1ST_TF_LL</td><td>64.96 days (DR:1.00)</td><td>View</td></tr><tr><td>5</td><td>U13</td><td>2</td><td>1ST_TF_LL</td><td>64.96 days (DR:1.00)</td><td>View</td></tr><tr><td>6</td><td>U8</td><td>2</td><td>1ST_TF_LL</td><td>64.96 days (DR:1.00)</td><td>View</td></tr><tr><td>7</td><td>U3</td><td>2</td><td>1ST_TF_LL</td><td>64.96 days (DR:1.00)</td><td>View</td></tr><tr><td>8</td><td>U11</td><td>2</td><td>1ST_TF_LL</td><td>64.96 days (DR:1.00)</td><td>View</td></tr><tr><td>9</td><td>C69</td><td>2</td><td>1ST_TF_LL</td><td>312.84 days (DR:0.21)</td><td>View</td></tr><tr><td>10</td><td>C29</td><td>2</td><td>1ST_TF_LL</td><td>312.84 days (DR:0.21)</td><td>View</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 149,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Simulation Results",
+      "content": "Simulation Results"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Simulation Results",
+      "content": "Test would require\napproximately 63\ndays or 750\nthermal cycles."
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Simulation Results",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 152,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Testing Results",
+      "content": "Testing Results"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Testing Results",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 154,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary of Radio Module VQ",
+      "content": "Summary of Radio Module VQ"
+    },
+    {
+      "block_idx": 155,
+      "type": "figure",
+      "page": 17,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary of Radio Module VQ",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/09d96e0ed5efc22a77d4418e924cc40c9f33f35037aa36ee0ab640c73043e3f4.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 156,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification Results:",
+      "content": "Virtual Qualification Results:"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification Results:",
+      "content": "\\- Identified 20 pin Leadless Chip Carrier (LCC) as a weak link in the CCA design"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification Results:",
+      "content": "• Estimated time-to-failure during accelerated life test cycle"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification Results:",
+      "content": "• Estimated life under operating conditions - 6.5 years"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification Results:",
+      "content": "\\- Changed design to remove the 20 pin LCC"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification Results:",
+      "content": "\\- Improved reliability of modules - 5,000 units fielded - 20 years field life"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification Results:",
+      "content": "\\- Avoided potential cost of \\$27M in operation and sustainment."
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Virtual Qualification Results:",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 164,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Case Study: SpaceCube Processor Card",
+      "content": "Case Study: SpaceCube Processor Card"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Case Study: SpaceCube Processor Card",
+      "content": "• Identified candidate PCBA"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Case Study: SpaceCube Processor Card",
+      "content": "• Life cycle stress profiles"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Case Study: SpaceCube Processor Card",
+      "content": "• Computer model of the PCBA"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Case Study: SpaceCube Processor Card",
+      "content": "\\- PCB inspection data, design inputs - corresponding “safe” characteristics"
+    },
+    {
+      "block_idx": 169,
+      "type": "figure",
+      "page": 18,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Case Study: SpaceCube Processor Card",
+      "caption": "",
+      "footnote": "\\* - Partial Input from Historical Review of on-orbit CubeSat Performance",
+      "img_rel_path": "parts/en_mech_005__p00/images/f6bb2360c6fa203fe97b380d62ff29caa981b66dcdb6d8bf9a1da47df19c4790.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Case Study: SpaceCube Processor Card",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 171,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Overview of the SpaceCube Processor Card",
+      "content": "Overview of the SpaceCube Processor Card"
+    },
+    {
+      "block_idx": 172,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Populated Board",
+      "content": "Populated Board"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Populated Board",
+      "content": "Expected stress conditions:"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Populated Board",
+      "content": "\\- $7^{\\circ} \\mathrm{C}$ to $48^{\\circ} \\mathrm{C}$"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Populated Board",
+      "content": "\\- Limits set at $-30^{\\circ}\\mathrm{C}$ to $+55^{\\circ}\\mathrm{C}$"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Populated Board",
+      "content": "• 14.1 GRMS"
+    },
+    {
+      "block_idx": 177,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > BOM:",
+      "content": "BOM:"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > BOM:",
+      "content": "• CGA package 1752 pin, 1mm pitch, 20mil diameter, 90/10 solder with eutectic"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > BOM:",
+      "content": "\\- MLCCs, SMD resistors, diodes, connectors, actives and power MOSFETs"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > BOM:",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 181,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Printed Wiring Board Failure Mechanism Plated Through Hole Circumferential Cracking",
+      "content": "Printed Wiring Board Failure Mechanism Plated Through Hole Circumferential Cracking"
+    },
+    {
+      "block_idx": 182,
+      "type": "figure",
+      "page": 20,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Printed Wiring Board Failure Mechanism Plated Through Hole Circumferential Cracking",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/58182267f82231e9235ef30ca6abdfd3299d056b45cb6d1f32b3f75fa5aa049a.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing circumferential cracking in a plated through hole (PTH) of a printed wiring board (PWB), illustrating a common failure mechanism in electronic assemblies.\n\n2) Axes & units: Not applicable (micrograph, no plotted axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Scale bar: 50 µm.\n- The image shows a cross-section of a PWB with a central plated through hole. The white, circular structures on the left and right are copper pads/lands. The dark central region is the dielectric material (e.g., FR-4). The white layer surrounding the hole is the copper plating.\n- Arrows point to circumferential cracks in the copper plating at the interface between the plated hole and the dielectric material, indicating crack initiation and propagation.\n- The cracks are located at the top and bottom of the hole, where the copper plating is in contact with the dielectric.\n\n4) Parameter coupling or stress constraints shown:\n- The cracking is indicative of mechanical stress, likely due to thermal cycling (coefficient of thermal expansion mismatch between copper and dielectric) or mechanical shock.\n- The stress concentration at the interface between the plated hole and the dielectric leads to crack formation.\n- The presence of cracks in the copper plating suggests a failure in the mechanical integrity of the PTH, which can lead to electrical open circuits.\n- The image demonstrates the importance of material selection, plating quality, and design considerations (e.g., hole size, pad design) to mitigate such failures."
+    },
+    {
+      "block_idx": 183,
+      "type": "figure",
+      "page": 20,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Printed Wiring Board Failure Mechanism Plated Through Hole Circumferential Cracking",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/912e757793cb7c1598cb8a5978c4ba693f6cf68d0d30cec011b96423d92a19bf.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing circumferential cracking in a plated through-hole (PTH) on a printed wiring board (PWB), illustrating a common failure mechanism in electronic assemblies.\n\n2) Axes & units: Not applicable (micrograph, no axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data or scale provided).\n\n4) Parameter coupling or stress constraints shown: The image shows a circumferential crack in a PTH, which is typically caused by thermal mismatch (CTE) between the copper plating and the substrate (e.g., FR-4), leading to mechanical stress during temperature cycling. This indicates a failure due to thermomechanical fatigue, where repeated thermal expansion and contraction cause crack initiation and propagation around the hole circumference. The presence of corrosion products (rust-like and greenish deposits) suggests environmental degradation may also contribute to the failure."
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Printed Wiring Board Failure Mechanism Plated Through Hole Circumferential Cracking",
+      "content": "The difference in the “z” coefficient of thermal expansion (CTE) of the copper plating and the resin system in the PWBs is usually greater than a factor of 10. Higher reflow temperature will induce greater damage on large aspect ratio PTHs."
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Printed Wiring Board Failure Mechanism Plated Through Hole Circumferential Cracking",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 186,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > PTH Low-Cycle Fatigue in PWBs",
+      "content": "PTH Low-Cycle Fatigue in PWBs"
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > PTH Low-Cycle Fatigue in PWBs",
+      "content": "PWB-CTE in thickness (z) direction: \\~50-90 E-6 /°C and Cu-CTE in plating: \\~20 E-6 /°C"
+    },
+    {
+      "block_idx": 188,
+      "type": "figure",
+      "page": 21,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > PTH Low-Cycle Fatigue in PWBs",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/57675fc6d565fe159065a29b8898583fcf8f8dee4cb9d44bbdb9d5b7a53cfaaa.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Cross-sectional schematic of a plated through-hole (PTH) in a printed wiring board (PWB), illustrating the layered structure and material composition for the purpose of analyzing low-cycle fatigue and reliability in electronic assemblies.\n\n2) Axes & units: Not applicable (no axes or units; it is a 2D cross-sectional diagram).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:  \n- The laminate copper layer must be \"80% OR GREATER OF SPECIFIED THICKNESS\" at the PTH.  \n- The wrap plating and cap plating layers are shown as conformal coatings on the via wall.  \n- The via fill material is shown filling the bore of the via.  \n- The hole plating is the conductive layer lining the via bore.  \n- The laminate copper is the outer conductive layer on the board surface.  \n- The wrap plating is the plating that extends from the via wall to the surface, forming a connection.  \n- The cap plating is the plating on the surface of the via, typically at the pad.  \n- The via fill material is shown as a solid fill within the via bore.  \n- The laminate copper is shown as the outer layer on the board surface.  \n- The wrap plating is shown as a layer extending from the via wall to the surface.  \n- The cap plating is shown as a layer on the surface of the via.  \n- The via fill material is shown as a solid fill within the via bore.  \n- The laminate copper is shown as the outer layer on the board surface.  \n- The wrap plating is shown as a layer extending from the via wall to the surface.  \n- The cap plating is shown as a layer on the surface of the via.  \n- The via fill material is shown as a solid fill within the via bore.  \n- The laminate copper is shown as the outer layer on the board surface.  \n- The wrap plating is shown as a layer extending from the via wall to the surface.  \n- The cap plating is shown as a layer on the surface of the via.  \n- The via fill material is shown as a solid fill within the via bore.  \n- The laminate copper is shown as the outer layer on the board surface.  \n- The wrap plating is shown as a layer extending from the via wall to the surface.  \n- The cap plating is shown as a layer on the surface"
+    },
+    {
+      "block_idx": 189,
+      "type": "figure",
+      "page": 21,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > PTH Low-Cycle Fatigue in PWBs",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_005__p00/images/c32730bc4563e2ac00c93606f77ddaadf5423d45c8bef98c6fb50df9bcfd68dc.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Cross-sectional schematic of a plated through-hole (PTH) in a printed wiring board (PWB), illustrating the physical structure and key components involved in low-cycle fatigue failure. Purpose is to visualize the geometry for physics-of-failure (PoF) analysis of PTH reliability.\n\n2) Axes & units: Not applicable (no coordinate system or axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data, curves, or formulas).\n\n4) Parameter coupling or stress constraints shown: The diagram shows the mechanical and thermal stress concentration at the interface between the copper plating and the annular ring, where the hole shadow and capture pads are located. The insulation gap and plane clearance hole define the structural boundaries. The copper foil and annular ring are the primary conductive and structural elements. The trace and plane layer represent the electrical pathways. The geometry suggests that thermal cycling induces stress at the annular ring due to differential expansion between the copper and the dielectric material, leading to fatigue. The capture pads and hole shadow indicate the areas of potential mechanical stress and failure initiation."
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > PTH Low-Cycle Fatigue in PWBs",
+      "content": "Thermal excursions\ncause thermal\nexpansion mismatch in\nthe thickness direction"
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > PTH Low-Cycle Fatigue in PWBs",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 192,
+      "type": "table",
+      "page": 22,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > PTH Low-Cycle Fatigue in PWBs",
+      "caption": "",
+      "content": "<table><tr><td>Feature</td><td>Variant</td><td>Effect on PTH Stress</td><td>Reason</td></tr><tr><td>Location</td><td>Spacing between PTHs</td><td>More closely spaced PTHs associated with a reduction in stresses</td><td>Out of plane constraints reduced and more readily shared between adjacent PTHs.</td></tr><tr><td>Barrel</td><td>Stress variation with respect to midplane</td><td>Stress increases closer to mid plane; maximum barrel stress at mid plane.</td><td>Results of thermally induced stress analysis.</td></tr><tr><td>Innerplanes</td><td>Polyamide boards</td><td>Local stress concentration at innerplane (could exceed midplane stress depending on location wrt midplane)Overall reduction (10%) in barrel stress outside concentrations (vs no innerplanes)</td><td>In plane CTE between Cu and Polyamide have a larger delta than FR-4 and Cu</td></tr><tr><td>Aspect Ratio</td><td>MLB Thickness/Hole Diameter</td><td>High aspect ratio associated with high stresses.</td><td>0.030” boards are most robust according to IPC TR-579; 0.090” boards are less robust all other dimensions being equal.</td></tr><tr><td>Plating</td><td>Thickness</td><td>2 mils variation (1-3 mils thickness) can change stress levels by 25%</td><td>More metal, less stress</td></tr><tr><td>Solder Filling PTHs</td><td>Solder Filled</td><td>Reduction in overall barrel stress 3%-9%</td><td>More metal (solder); small effect due to properties of solder</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 193,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > SAFETY and MISSION ASSURANCE DIRECTORATE Code 300",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 194,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "Summary"
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "\\- Multifaceted PoF tools are being used in the SmartCube development process:"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "\\- Adoption of PoF approaches allows the team to understand the product degradation processes and account for degradation during the design."
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "• Simulation based failure assessment is ongoing, stresses include"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "\\- thermal analysis"
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "\\- vibration analysis"
+    },
+    {
+      "block_idx": 200,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "\\- virtual failure assessment"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "\\- Algorithms are based on PoF knowledge assembled through the review of published literature and on the basis of research conducted at the University of Maryland."
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "Acknowledgements:"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "• John Evans/OSMA for supporting PoF Based VQ Efforts."
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "\\- Milt Davis, Chuck Clagett/GSFC Code 596 for PCBA assessment hardware support."
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "\\- Dave Petrick/GSFC Code 587 for general support with SmartCube assessment."
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "Bhanu Sood"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "Quality and Reliability Division"
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "NASA Goddard Space Flight Center"
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "Phone: (301) 286-5584"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "bhanu.sood@nasa.gov"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Components to Assembly: Role of Model Based Physics-of-Failure (PoF) Reliability Assessment > Summary",
+      "content": "SAFETY and MISSION ASSURANCE DIRECTORATE Code 300"
+    }
+  ]
+}

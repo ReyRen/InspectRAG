@@ -1,0 +1,1580 @@
+{
+  "doc_id": "zh_spec_006",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "CA45-B-10V-4.7μF-M+中国振华(集团)新云电子元器件有限责任公司(国营第四三二六厂)+详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/CA45-B-10V-4.7μF-M+中国振华(集团)新云电子元器件有限责任公司(国营第四三二六厂)+详细规范.pdf",
+  "total_pages": 24,
+  "num_parts": 1,
+  "size_bytes": 36401006,
+  "sha256": "924861b61fc7646c5919962f40fe34dbe590b258d04d9172b68910568d7297b9",
+  "num_blocks": 188,
+  "num_vlm_transcribed": 0,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 受控",
+      "content": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 受控"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 受控",
+      "content": "FL5910"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 受控",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 受控",
+      "content": "idt Q/MM82-95"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 受控",
+      "content": "校验份"
+    },
+    {
+      "block_idx": 5,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "CA45 型片式固体电解质钽电容器详细规范评定水平 E",
+      "content": "CA45 型片式固体电解质钽电容器详细规范评定水平 E"
+    },
+    {
+      "block_idx": 6,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessment level E"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "(可供认证用)"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "2010-03-03 发布"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "0718"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "2010-03-03 实施"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "中国振华（集团）新云电子元器件有限责任公司"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "2010.3"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "(国营第四三二六厂)"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "批准"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "I. 整版、2380. 耿启英 2010.3"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "发放单位 技术部\n发放编号 2010-3-05"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "Q/MM"
+    },
+    {
+      "block_idx": 18,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 2,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准",
+      "content": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准",
+      "content": "拟制：张波 29 / 01-10"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准",
+      "content": "审核：郭鹤宇 2020.1.29"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准",
+      "content": "蒋春强 2010.2.4"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准",
+      "content": "会签: 赵欣然 8/210"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准",
+      "content": "标准化检查: 朱焕 1/3-10"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准",
+      "content": "批准： 张学2 1/3-10"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准",
+      "content": "0718"
+    },
+    {
+      "block_idx": 27,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "GB/T14122"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "本规范适用于 CA45 型片式固体电解质钽电容器，它是按 IEC384-3-1《电子设备用固定电QC300801 GB/T2693"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "容器第3部分：空白详细规范 片状固定钽电容器评定水平E》制定的。符合IEC384-1《电子QC300000"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "GB/T14121"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "设备用固定电容器 第1部分：总规范》和IEC384-3《电子设备用固定电容器 第3部分 分规 QC30800"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "范片状固定钽电容器》的要求。"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "中国振华（集团）新云电子元器件有限责任公司"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "本规范由 （国营第四三二六厂） 提出。"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "中国振华（集团）新云电子元器件有限责任公司"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "本规范由 （国营第四三二六厂） 负责起草。"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "0718"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司（国营第四三二六厂）企业标准 > 前言",
+      "content": "I"
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 4,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司 （国营第四三二六厂） 企业标准 CA45型片式固体电解质钽电容器 评定水平E （可供认证用）",
+      "content": "中国振华（集团）新云电子元器件有限责任公司 （国营第四三二六厂） 企业标准 CA45型片式固体电解质钽电容器 评定水平E （可供认证用）"
+    },
+    {
+      "block_idx": 42,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 4,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessment level E"
+    },
+    {
+      "block_idx": 43,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"2\">中国振华(集团)新云电子元器件有限责任公司\n(国营第四三二六厂)</td><td>Q/MM82A-2010</td></tr><tr><td>GB/T2693\n按IEC384-1\nQC300000</td><td>评定质量的电子元件</td><td>GB/T14122\nIEC384-3-1\nQC300801</td></tr><tr><td rowspan=\"3\" colspan=\"2\"><img src=\"images/5fb6abd10ca815ecd4f189891ff0981885a31d558a50ac339952b0b42fe558ab.jpg\"/>\n+ <img src=\"images/c113f4d96fc2d05a571798dc38bb301a4eeaae1c95268c8c3c5b159d27b2a358.jpg\"/> (产品标志中符号所在端对应的贴片为正极)</td><td>单位：mm\nCA45型片式固体电解质钽电容器</td></tr><tr><td>a模压片式多孔性钽阳极，有极性；涂覆金属薄片引出；\nb适用于各种表面贴装线路板；\nc电性能优良、稳定可靠、寿命长，电参数等效于KEMET公司T491型。</td></tr><tr><td>评定水平：E</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 44,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "caption": "",
+      "content": "<table><tr><td>按本详细规范鉴定合格的元器件的有效资料在合格产品一览表中给出。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen",
+      "content": "1"
+    },
+    {
+      "block_idx": 47,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1 一般数据",
+      "content": "1 一般数据"
+    },
+    {
+      "block_idx": 48,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.1 推荐的安装方法",
+      "content": "1.1 推荐的安装方法"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.1 推荐的安装方法",
+      "content": "电容器应用波峰焊或再流焊安装。试验时用 GB/T2693 的 4.33 的方法进行安装。基板材料为环氧树脂玻璃层压印制板或氧化铝陶瓷基板。"
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.2 外形尺寸和最大重量",
+      "content": "1.2 外形尺寸和最大重量"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.2 外形尺寸和最大重量",
+      "content": "见表1。"
+    },
+    {
+      "block_idx": 52,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.2 外形尺寸和最大重量",
+      "caption": "表 1 外形尺寸和最大重量",
+      "content": "<table><tr><td rowspan=\"2\">外壳代号</td><td rowspan=\"2\">最大重量g</td><td colspan=\"6\">外形尺寸mm</td></tr><tr><td>L</td><td>W</td><td>H</td><td> $L_1$ </td><td> $W_1$ </td><td>M</td></tr><tr><td>A</td><td>0.1</td><td>3.2±0.2</td><td>1.6±0.2</td><td>1.6±0.2</td><td>0.65±0.2</td><td>1.2±0.2</td><td>1.0±0.2</td></tr><tr><td>B</td><td>0.2</td><td>3.5±0.2</td><td>2.8±0.2</td><td>1.9±0.2</td><td>0.70±0.2</td><td>2.0±0.2</td><td>1.2±0.2</td></tr><tr><td>C</td><td>0.3</td><td>5.8±0.3</td><td>3.2±0.3</td><td>2.5±0.3</td><td>1.35±0.2</td><td>2.2±0.2</td><td>1.45±0.2</td></tr><tr><td>E</td><td>0.5</td><td>7.3±0.3</td><td>4.3±0.3</td><td>2.8±0.3</td><td>1.35±0.2</td><td>3.0±0.2</td><td>1.6±0.2</td></tr><tr><td>H</td><td>0.75</td><td>7.3±0.3</td><td>4.3±0.3</td><td>4.1±0.3</td><td>1.35±0.2</td><td>3.0±0.2</td><td>1.6±0.2</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 53,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "1.3 额定值和特性"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "标称电容量：见表2；"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "标称电容量允许偏差：±10%，±20%；"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "额定电压：见表2；"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "降额电压：见表2；"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "浪涌电压：见表2；"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "气候类别：55/125/21；"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "额定温度： $85^{\\circ}$ C；"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "电容量随温度变化: 见表 3;"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "损耗角正切：见表3；"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "直流漏电流：见表3；"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "等效串联电阻：见表3。"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "I. 1. 2466-1. 耿店英. 2011.7.11"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "2"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "0718"
+    },
+    {
+      "block_idx": 69,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "caption": "表 2 电容器的额定电压、降额电压、浪涌电压和标称电容量",
+      "content": "<table><tr><td colspan=\"2\">额定电压(UR)V</td><td>4</td><td>6.3(6)</td><td>10</td><td>16(15)</td><td>20</td><td>25</td><td>35(32)</td><td>40</td><td>50</td></tr><tr><td colspan=\"2\">降额电压(Uc)V</td><td>2.5</td><td>4</td><td>6.3</td><td>10</td><td>13</td><td>16</td><td>20</td><td>25</td><td>32</td></tr><tr><td rowspan=\"2\">浪涌电压V</td><td>85°C</td><td>5</td><td>7</td><td>12</td><td>18</td><td>23</td><td>29</td><td>40</td><td>46</td><td>57</td></tr><tr><td>125°C</td><td>3</td><td>5</td><td>7</td><td>12</td><td>15</td><td>18</td><td>23</td><td>29</td><td>37</td></tr><tr><td colspan=\"2\">标称电容量(CR)μF</td><td colspan=\"9\">外壳代号</td></tr><tr><td colspan=\"2\">0.10</td><td></td><td></td><td></td><td></td><td></td><td></td><td>A</td><td>A</td><td>A</td></tr><tr><td colspan=\"2\">0.15</td><td></td><td></td><td></td><td></td><td></td><td></td><td>A</td><td>A</td><td>B/A</td></tr><tr><td colspan=\"2\">0.22</td><td></td><td></td><td></td><td></td><td></td><td></td><td>A</td><td>A</td><td>B/A</td></tr><tr><td colspan=\"2\">0.33</td><td></td><td></td><td></td><td></td><td></td><td>A</td><td>A</td><td>B/A</td><td>B/A</td></tr><tr><td colspan=\"2\">0.47</td><td></td><td></td><td></td><td></td><td></td><td>A</td><td>B/A</td><td>B/A</td><td>C/B/A</td></tr><tr><td colspan=\"2\">0.68</td><td></td><td></td><td></td><td></td><td>A</td><td>A</td><td>B/A</td><td>C/B/A</td><td>C/B/A</td></tr><tr><td colspan=\"2\">1.0</td><td></td><td></td><td></td><td>A</td><td>A</td><td>B/A</td><td>B/A</td><td>C/B/A</td><td>C/B</td></tr><tr><td colspan=\"2\">1.5</td><td></td><td></td><td>A</td><td>A</td><td>A</td><td>B/A</td><td>C/B/A</td><td>C/B</td><td>E/C</td></tr><tr><td colspan=\"2\">2.2</td><td></td><td>A</td><td>A</td><td>A</td><td>B/A</td><td>C/B/A</td><td>C/B</td><td>E/C</td><td>E/C</td></tr><tr><td colspan=\"2\">3.3</td><td>A</td><td>A</td><td>A</td><td>B/A</td><td>B/A</td><td>C/B/A</td><td>C/B</td><td>E/C</td><td>E/C</td></tr><tr><td colspan=\"2\">4.7</td><td>A</td><td>A</td><td>B/A</td><td>B/A</td><td>C/B/A</td><td>C/B</td><td>E/C</td><td>E/C</td><td>E/C</td></tr><tr><td colspan=\"2\">6.8</td><td>A</td><td>B/A</td><td>B/A</td><td>C/B/A</td><td>C/B/A</td><td>C/B</td><td>E/C</td><td>E/C</td><td>H/E</td></tr><tr><td colspan=\"2\">10</td><td>B/A</td><td>B/A</td><td>C/B/A</td><td>C/B/A</td><td>C/B</td><td>E/C/B</td><td>H/E/C</td><td>H/E</td><td>H/E</td></tr><tr><td colspan=\"2\">15</td><td>B/A</td><td>C/B/A</td><td>C/B/A</td><td>C/B</td><td>E/C/B</td><td>E/C</td><td>H/E</td><td>H/E</td><td>H</td></tr><tr><td colspan=\"2\">22</td><td>C/B/A</td><td>C/B/A</td><td>C/B/A</td><td>E/C/B</td><td>E/C</td><td>E/C</td><td>H/E</td><td>H</td><td></td></tr><tr><td colspan=\"2\">33</td><td>C/B/A</td><td>C/B/A</td><td>E/C/B</td><td>E/C</td><td>E/C</td><td>H/E</td><td>H/E</td><td></td><td></td></tr><tr><td colspan=\"2\">47</td><td>C/B/A</td><td>E/C/B/A</td><td>E/C/B</td><td>E/C</td><td>H/E/C</td><td>H/E</td><td>H</td><td></td><td></td></tr><tr><td colspan=\"2\">68</td><td>E/C/B/A</td><td>E/C/B</td><td>E/C/B</td><td>E/C</td><td>H/E</td><td>H</td><td></td><td></td><td></td></tr><tr><td colspan=\"2\">100</td><td>E/C/B/A</td><td>E/C/B</td><td>H/E/C/B</td><td>H/E</td><td>H/E</td><td>H</td><td></td><td></td><td></td></tr><tr><td colspan=\"2\">150</td><td>E/C/B</td><td>E/C/B</td><td>H/E/C</td><td>H/E</td><td>H</td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"2\">220</td><td>E/C/B</td><td>H/E/C</td><td>H/E</td><td>H</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"2\">330</td><td>H/E/C</td><td>H/E/C</td><td>H/E</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"2\">470</td><td>H/E</td><td>H/E</td><td>H</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"2\">680</td><td>H/E</td><td>H</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"2\">1000</td><td>H</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"11\">注:客户订货时应注明所订产品规格的外壳代号。</td></tr></table>",
+      "footnote": "a. 3. 2465. 耿名英、2011.6.14",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "0718"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "3"
+    },
+    {
+      "block_idx": 73,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "caption": "表 3 电容器的额定值及高低温稳定性参数",
+      "content": "<table><tr><td rowspan=\"2\">标称电容量μF</td><td rowspan=\"2\">壳号</td><td rowspan=\"2\">等效串联电阻max100KHz25°CΩ</td><td colspan=\"3\">直流漏电流maxμA</td><td colspan=\"2\">电容量变化范围%</td><td colspan=\"3\">损耗角正切值max%</td></tr><tr><td>25°C</td><td>85°C</td><td>125°C</td><td>-55°C/85°C</td><td>125°C</td><td>-55°C/85°C</td><td>+25°C</td><td>+85°C/+125°C</td></tr><tr><td colspan=\"11\">额定电压4V</td></tr><tr><td>3.3</td><td>A</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>A</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>A</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>B</td><td>4</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>A</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>B</td><td>3.5</td><td>0.6</td><td>6</td><td>7.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>A</td><td>6</td><td>0.6</td><td>6</td><td>7.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>C</td><td>3.2</td><td>0.9</td><td>8.8</td><td>11</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>B</td><td>5</td><td>0.9</td><td>8.8</td><td>11</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>A</td><td>6</td><td>0.9</td><td>8.8</td><td>11</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>C</td><td>2.2</td><td>1.3</td><td>13.2</td><td>16.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>B</td><td>3.5</td><td>1.3</td><td>13.2</td><td>16.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>A</td><td>6</td><td>1.3</td><td>13.2</td><td>16.5</td><td>±10</td><td>±15</td><td>9</td><td>6</td><td>8</td></tr><tr><td>47</td><td>C</td><td>2</td><td>1.9</td><td>18.8</td><td>23.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>47</td><td>B</td><td>3</td><td>1.9</td><td>18.8</td><td>23.5</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>47</td><td>A</td><td>4</td><td>1.9</td><td>18.8</td><td>23.5</td><td>±10</td><td>±15</td><td>15</td><td>10</td><td>12</td></tr><tr><td>68</td><td>E</td><td>1.1</td><td>2.7</td><td>27.2</td><td>34</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>68</td><td>C</td><td>2</td><td>2.7</td><td>27.2</td><td>34</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>68</td><td>B</td><td>4.2</td><td>2.7</td><td>27.2</td><td>34</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>68</td><td>A</td><td>5</td><td>2.7</td><td>27.2</td><td>34</td><td>±10</td><td>±15</td><td>22</td><td>15</td><td>18</td></tr><tr><td>100</td><td>E</td><td>0.9</td><td>4</td><td>40</td><td>50</td><td>±10</td><td>±12</td><td>10</td><td>8</td><td>10</td></tr><tr><td>100</td><td>C</td><td>1.5</td><td>4</td><td>40</td><td>50</td><td>±10</td><td>±12</td><td>10</td><td>8</td><td>10</td></tr><tr><td>100</td><td>B</td><td>2</td><td>4</td><td>40</td><td>50</td><td>±10</td><td>±15</td><td>15</td><td>10</td><td>12</td></tr><tr><td>100</td><td>A</td><td>6</td><td>4</td><td>40</td><td>50</td><td>±10</td><td>±15</td><td>30</td><td>20</td><td>24</td></tr><tr><td>150</td><td>E</td><td>1</td><td>6</td><td>60</td><td>75</td><td>±10</td><td>±12</td><td>10</td><td>8</td><td>10</td></tr><tr><td>150</td><td>C</td><td>1.5</td><td>6</td><td>60</td><td>75</td><td>±10</td><td>±15</td><td>10</td><td>8</td><td>10</td></tr><tr><td>150</td><td>B</td><td>3</td><td>6</td><td>60</td><td>75</td><td>±12</td><td>±15</td><td>18</td><td>12</td><td>15</td></tr><tr><td>220</td><td>E</td><td>1</td><td>8.8</td><td>88</td><td>110</td><td>±10</td><td>±12</td><td>10</td><td>8</td><td>10</td></tr><tr><td>220</td><td>C</td><td>1.5</td><td>8.8</td><td>88</td><td>110</td><td>±10</td><td>±15</td><td>10</td><td>8</td><td>10</td></tr><tr><td>220</td><td>B</td><td>2</td><td>8.8</td><td>88</td><td>110</td><td>±10</td><td>±15</td><td>22</td><td>15</td><td>18</td></tr><tr><td>330</td><td>H</td><td>0.7</td><td>13.2</td><td>132</td><td>165</td><td>±10</td><td>±12</td><td>12</td><td>10</td><td>12</td></tr><tr><td>330</td><td>E</td><td>0.9</td><td>13.2</td><td>132</td><td>165</td><td>±10</td><td>±12</td><td>12</td><td>10</td><td>12</td></tr><tr><td>330</td><td>C</td><td>1.7</td><td>13.2</td><td>132</td><td>165</td><td>±10</td><td>±15</td><td>15</td><td>10</td><td>12</td></tr><tr><td>470</td><td>H</td><td>0.7</td><td>18.8</td><td>188</td><td>235</td><td>±10</td><td>±12</td><td>12</td><td>10</td><td>12</td></tr><tr><td>470</td><td>E</td><td>0.7</td><td>18.8</td><td>188</td><td>235</td><td>±10</td><td>±15</td><td>12</td><td>10</td><td>12</td></tr><tr><td rowspan=\"2\">标称电容量Mf</td><td rowspan=\"2\">壳号</td><td rowspan=\"2\">等效串联电阻max100KHz25°CΩ</td><td colspan=\"3\">直流漏电流maxMa</td><td colspan=\"2\">电容量变化范围%</td><td colspan=\"3\">损耗角正切值max%</td></tr><tr><td>25°C</td><td>85°C</td><td>125°C</td><td>-55°C/85°C</td><td>125°C</td><td>-55°C</td><td>25°C</td><td>85°C/125°C</td></tr><tr><td colspan=\"11\">额定电压4V</td></tr><tr><td>680</td><td>H</td><td>0.7</td><td>27.2</td><td>272</td><td>340</td><td>±10</td><td>±15</td><td>15</td><td>12</td><td>15</td></tr><tr><td>680</td><td>E</td><td>0.7</td><td>27.2</td><td>272</td><td>340</td><td>±10</td><td>±15</td><td>21</td><td>14</td><td>17</td></tr><tr><td>1000</td><td>H</td><td>0.7</td><td>40</td><td>400</td><td>500</td><td>±10</td><td>±15</td><td>21</td><td>14</td><td>17</td></tr><tr><td colspan=\"11\">额定电压6.3(6)V</td></tr><tr><td>2.2</td><td>A</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>A</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>A</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>B</td><td>4.5</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>A</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>B</td><td>3.5</td><td>0.6</td><td>6.3</td><td>7.9</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>A</td><td>8</td><td>0.6</td><td>6.3</td><td>7.9</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>C</td><td>3</td><td>0.9</td><td>9.4</td><td>11.8</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>B</td><td>5</td><td>0.9</td><td>9.4</td><td>11.8</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>A</td><td>6</td><td>0.9</td><td>9.4</td><td>11.8</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>C</td><td>2.2</td><td>1.4</td><td>13.9</td><td>17.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>B</td><td>5</td><td>1.4</td><td>13.9</td><td>17.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>A</td><td>6</td><td>1.4</td><td>13.9</td><td>17.3</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>C</td><td>2.5</td><td>2.1</td><td>20.8</td><td>26</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>B</td><td>3.5</td><td>2.1</td><td>20.8</td><td>26</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>A</td><td>5</td><td>2.1</td><td>20.8</td><td>26</td><td>±10</td><td>±15</td><td>15</td><td>10</td><td>12</td></tr><tr><td>47</td><td>E</td><td>1.1</td><td>3</td><td>29.6</td><td>37</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>47</td><td>C</td><td>2</td><td>3</td><td>29.6</td><td>37</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>47</td><td>B</td><td>3</td><td>3</td><td>29.6</td><td>37</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>47</td><td>A</td><td>5</td><td>3</td><td>29.6</td><td>37</td><td>±10</td><td>±15</td><td>18</td><td>12</td><td>15</td></tr><tr><td>68</td><td>E</td><td>0.9</td><td>4.3</td><td>42.8</td><td>53.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>68</td><td>C</td><td>2</td><td>4.3</td><td>42.8</td><td>53.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>68</td><td>B</td><td>1.5</td><td>4.3</td><td>42.8</td><td>53.5</td><td>±10</td><td>±15</td><td>12</td><td>8</td><td>10</td></tr><tr><td>100</td><td>E</td><td>1.2</td><td>6.3</td><td>63</td><td>78.7</td><td>±10</td><td>±12</td><td>10</td><td>8</td><td>10</td></tr><tr><td>100</td><td>C</td><td>1.5</td><td>6.3</td><td>63</td><td>78.7</td><td>±10</td><td>±15</td><td>10</td><td>8</td><td>10</td></tr><tr><td>100</td><td>B</td><td>5</td><td>6.3</td><td>63</td><td>78.7</td><td>±10</td><td>±15</td><td>22</td><td>15</td><td>18</td></tr><tr><td>150</td><td>E</td><td>1</td><td>9.5</td><td>94.5</td><td>118</td><td>±10</td><td>±12</td><td>10</td><td>8</td><td>10</td></tr><tr><td>150</td><td>C</td><td>1.5</td><td>9.5</td><td>94.5</td><td>118</td><td>±10</td><td>±15</td><td>10</td><td>8</td><td>10</td></tr><tr><td>150</td><td>B</td><td>2.8</td><td>9.5</td><td>95</td><td>119</td><td>±10</td><td>±15</td><td>30</td><td>20</td><td>24</td></tr><tr><td rowspan=\"2\">标称电容量μF</td><td rowspan=\"2\">壳号</td><td rowspan=\"2\">等效串联电阻max100KHz+25°CΩ</td><td colspan=\"3\">直流漏电流maxμA</td><td colspan=\"2\">电容量变化范围%</td><td colspan=\"3\">损耗角正切值max%</td></tr><tr><td>25°C</td><td>85°C</td><td>125°C</td><td>-55°C/85°C</td><td>125°C</td><td>-55°C</td><td>25°C</td><td>85°C/125°C</td></tr><tr><td colspan=\"11\">额定电压6.3(6)V</td></tr><tr><td>220</td><td>H</td><td>0.7</td><td>13.9</td><td>139</td><td>173</td><td>±10</td><td>±12</td><td>10</td><td>8</td><td>10</td></tr><tr><td>220</td><td>E</td><td>1</td><td>13.9</td><td>139</td><td>173</td><td>±10</td><td>±12</td><td>10</td><td>8</td><td>10</td></tr><tr><td>220</td><td>C</td><td>2.4</td><td>13.9</td><td>139</td><td>173</td><td>±10</td><td>±15</td><td>15</td><td>10</td><td>12</td></tr><tr><td>330</td><td>H</td><td>0.9</td><td>20.8</td><td>208</td><td>260</td><td>±10</td><td>±12</td><td>12</td><td>10</td><td>12</td></tr><tr><td>330</td><td>E</td><td>0.9</td><td>20.8</td><td>208</td><td>260</td><td>±10</td><td>±15</td><td>12</td><td>10</td><td>12</td></tr><tr><td>330</td><td>C</td><td>1.8</td><td>20.8</td><td>208</td><td>260</td><td>±10</td><td>±15</td><td>22</td><td>15</td><td>18</td></tr><tr><td>470</td><td>H</td><td>0.7</td><td>29.6</td><td>296</td><td>370</td><td>±10</td><td>±15</td><td>12</td><td>10</td><td>12</td></tr><tr><td>470</td><td>E</td><td>0.9</td><td>29.6</td><td>296</td><td>370</td><td>±10</td><td>±15</td><td>18</td><td>12</td><td>15</td></tr><tr><td>680</td><td>H</td><td>0.9</td><td>42.8</td><td>428</td><td>535</td><td>±10</td><td>±15</td><td>18</td><td>12</td><td>15</td></tr><tr><td colspan=\"11\">额定电压10V</td></tr><tr><td>1.5</td><td>A</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>2.2</td><td>A</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>A</td><td>9</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>B</td><td>4.5</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>A</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>B</td><td>3.5</td><td>0.7</td><td>6.8</td><td>8.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>A</td><td>8</td><td>0.7</td><td>6.8</td><td>8.5</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>C</td><td>3</td><td>1</td><td>10</td><td>12.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>B</td><td>6</td><td>1</td><td>10</td><td>12.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>A</td><td>8</td><td>1</td><td>10</td><td>12.5</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>C</td><td>2.5</td><td>1.5</td><td>15</td><td>18.7</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>B</td><td>5</td><td>1.5</td><td>15</td><td>18.7</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>A</td><td>8</td><td>1.5</td><td>15</td><td>18.7</td><td>±10</td><td>±15</td><td>12</td><td>8</td><td>10</td></tr><tr><td>22</td><td>C</td><td>1.6</td><td>2.2</td><td>22</td><td>27.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>B</td><td>5</td><td>2.2</td><td>22</td><td>27.5</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>A</td><td>10</td><td>2.2</td><td>22</td><td>27.5</td><td>±10</td><td>±15</td><td>15</td><td>10</td><td>12</td></tr><tr><td>33</td><td>E</td><td>1.1</td><td>3.3</td><td>33</td><td>41.2</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>C</td><td>2.5</td><td>3.3</td><td>33</td><td>41.2</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>B</td><td>4</td><td>3.3</td><td>33</td><td>41.2</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>47</td><td>E</td><td>0.9</td><td>4.7</td><td>47</td><td>58.7</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>47</td><td>C</td><td>2</td><td>4.7</td><td>47</td><td>58.7</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>47</td><td>B</td><td>2.4</td><td>4.7</td><td>47</td><td>58.7</td><td>±10</td><td>±15</td><td>12</td><td>8</td><td>10</td></tr><tr><td>68</td><td>E</td><td>1.5</td><td>6.8</td><td>68</td><td>85</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>68</td><td>C</td><td>2</td><td>6.8</td><td>68</td><td>85</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>68</td><td>B</td><td>5</td><td>6.8</td><td>68</td><td>85</td><td>±10</td><td>±15</td><td>15</td><td>10</td><td>12</td></tr><tr><td colspan=\"11\">额定电压10V</td></tr><tr><td>100</td><td>H</td><td>0.8</td><td>10</td><td>100</td><td>125</td><td>±10</td><td>±12</td><td>10</td><td>8</td><td>10</td></tr><tr><td>100</td><td>E</td><td>1.2</td><td>10</td><td>100</td><td>125</td><td>±10</td><td>±12</td><td>10</td><td>8</td><td>10</td></tr><tr><td>100</td><td>C</td><td>1.7</td><td>10</td><td>100</td><td>125</td><td>±10</td><td>±15</td><td>10</td><td>8</td><td>10</td></tr><tr><td>100</td><td>B</td><td>4</td><td>10</td><td>100</td><td>125</td><td>±10</td><td>±15</td><td>22</td><td>15</td><td>18</td></tr><tr><td>150</td><td>H</td><td>0.8</td><td>15</td><td>150</td><td>187</td><td>±10</td><td>±12</td><td>10</td><td>8</td><td>10</td></tr><tr><td>150</td><td>E</td><td>1</td><td>15</td><td>150</td><td>187</td><td>±10</td><td>±15</td><td>10</td><td>8</td><td>10</td></tr><tr><td>150</td><td>C</td><td>2</td><td>15</td><td>150</td><td>187</td><td>±10</td><td>±15</td><td>15</td><td>10</td><td>12</td></tr><tr><td>220</td><td>H</td><td>1</td><td>22</td><td>220</td><td>275</td><td>±10</td><td>±12</td><td>10</td><td>8</td><td>10</td></tr><tr><td>220</td><td>E</td><td>1</td><td>22</td><td>220</td><td>275</td><td>±10</td><td>±15</td><td>10</td><td>8</td><td>10</td></tr><tr><td>330</td><td>H</td><td>0.9</td><td>33</td><td>330</td><td>412</td><td>±10</td><td>±15</td><td>12</td><td>10</td><td>12</td></tr><tr><td>330</td><td>E</td><td>1.2</td><td>33</td><td>330</td><td>412</td><td>±10</td><td>±15</td><td>15</td><td>10</td><td>12</td></tr><tr><td>470</td><td>H</td><td>0.5</td><td>47</td><td>470</td><td>587</td><td>±10</td><td>±15</td><td>15</td><td>10</td><td>12</td></tr><tr><td colspan=\"11\">额定电压16(15)V</td></tr><tr><td>1.0</td><td>A</td><td>10</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.5</td><td>A</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>2.2</td><td>A</td><td>12</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>B</td><td>5.5</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>A</td><td>9</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>B</td><td>4</td><td>0.8</td><td>7.5</td><td>9.4</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>A</td><td>8</td><td>0.8</td><td>7.5</td><td>9.4</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>C</td><td>3.6</td><td>1.1</td><td>10.9</td><td>13.6</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>B</td><td>6</td><td>1.1</td><td>10.9</td><td>13.6</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>A</td><td>9</td><td>1.1</td><td>10.9</td><td>13.6</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>C</td><td>2.5</td><td>1.6</td><td>16</td><td>20</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>B</td><td>6</td><td>1.6</td><td>16</td><td>20</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>A</td><td>10</td><td>1.6</td><td>16</td><td>20</td><td>±10</td><td>±15</td><td>12</td><td>8</td><td>10</td></tr><tr><td>15</td><td>C</td><td>1.8</td><td>2.4</td><td>24</td><td>30</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>B</td><td>5</td><td>2.4</td><td>24</td><td>30</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>E</td><td>1.1</td><td>3.5</td><td>35.2</td><td>44</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>C</td><td>3</td><td>3.5</td><td>35.2</td><td>44</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>B</td><td>5</td><td>3.5</td><td>35.2</td><td>44</td><td>±10</td><td>±15</td><td>9</td><td>6</td><td>8</td></tr><tr><td>33</td><td>E</td><td>0.9</td><td>5.3</td><td>52.8</td><td>66</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>C</td><td>2.5</td><td>5.3</td><td>52.8</td><td>66</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td colspan=\"11\">额定电压16(15)V</td></tr><tr><td>47</td><td>E</td><td>1.5</td><td>7.5</td><td>75.2</td><td>94</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>47</td><td>C</td><td>2</td><td>7.5</td><td>75.2</td><td>94</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>68</td><td>E</td><td>1.5</td><td>10.9</td><td>109</td><td>136</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>68</td><td>C</td><td>3</td><td>10.9</td><td>109</td><td>136</td><td>±10</td><td>±15</td><td>12</td><td>8</td><td>10</td></tr><tr><td>100</td><td>H</td><td>0.8</td><td>16</td><td>160</td><td>200</td><td>±10</td><td>±12</td><td>10</td><td>8</td><td>10</td></tr><tr><td>100</td><td>E</td><td>1.2</td><td>16</td><td>160</td><td>200</td><td>±10</td><td>±15</td><td>10</td><td>8</td><td>10</td></tr><tr><td>150</td><td>H</td><td>1</td><td>24</td><td>240</td><td>300</td><td>±10</td><td>±15</td><td>10</td><td>8</td><td>10</td></tr><tr><td>150</td><td>E</td><td>1.8</td><td>24</td><td>240</td><td>300</td><td>±10</td><td>±15</td><td>15</td><td>10</td><td>12</td></tr><tr><td>220</td><td>H</td><td>1</td><td>35.2</td><td>352</td><td>440</td><td>±10</td><td>±15</td><td>15</td><td>10</td><td>12</td></tr><tr><td colspan=\"11\">额定电压20V</td></tr><tr><td>0.68</td><td>A</td><td>12</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.0</td><td>A</td><td>10</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.5</td><td>A</td><td>16</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>2.2</td><td>B</td><td>5</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>2.2</td><td>A</td><td>12</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>B</td><td>4</td><td>0.7</td><td>6.6</td><td>8.2</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>A</td><td>9</td><td>0.7</td><td>6.6</td><td>8.2</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>C</td><td>3</td><td>0.9</td><td>9.4</td><td>11.7</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>B</td><td>6</td><td>0.9</td><td>9.4</td><td>11.7</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>A</td><td>10</td><td>0.9</td><td>9.4</td><td>11.7</td><td>±10</td><td>±15</td><td>9</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>C</td><td>2.4</td><td>1.4</td><td>13.6</td><td>17</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>B</td><td>6</td><td>1.4</td><td>13.6</td><td>17</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>A</td><td>12</td><td>1.4</td><td>13.6</td><td>17</td><td>±10</td><td>±15</td><td>12</td><td>8</td><td>10</td></tr><tr><td>10</td><td>C</td><td>4</td><td>2</td><td>20</td><td>25</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>B</td><td>6</td><td>2</td><td>20</td><td>25</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>E</td><td>1.1</td><td>3</td><td>30</td><td>37.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>C</td><td>4</td><td>3</td><td>30</td><td>37.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>B</td><td>6</td><td>3</td><td>30</td><td>37.5</td><td>±10</td><td>±15</td><td>9</td><td>6</td><td>8</td></tr><tr><td>22</td><td>E</td><td>0.9</td><td>4.4</td><td>44</td><td>55</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>C</td><td>3</td><td>4.4</td><td>44</td><td>55</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>E</td><td>1.5</td><td>6.6</td><td>66</td><td>82.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>C</td><td>3</td><td>6.6</td><td>66</td><td>82.5</td><td>±10</td><td>±15</td><td>9</td><td>6</td><td>8</td></tr><tr><td colspan=\"11\">额定电压20V</td></tr><tr><td>47</td><td>H</td><td>0.8</td><td>9.4</td><td>94</td><td>117</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>47</td><td>E</td><td>1.5</td><td>9.4</td><td>94</td><td>117</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>47</td><td>C</td><td>2</td><td>9.4</td><td>94</td><td>117</td><td>±10</td><td>±15</td><td>12</td><td>8</td><td>10</td></tr><tr><td>68</td><td>H</td><td>0.8</td><td>13.6</td><td>136</td><td>170</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>68</td><td>E</td><td>1.5</td><td>13.6</td><td>136</td><td>170</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>100</td><td>H</td><td>1</td><td>20</td><td>200</td><td>250</td><td>±10</td><td>±15</td><td>10</td><td>8</td><td>10</td></tr><tr><td>100</td><td>E</td><td>2</td><td>20</td><td>200</td><td>250</td><td>±10</td><td>±15</td><td>12</td><td>8</td><td>10</td></tr><tr><td>150</td><td>H</td><td>1.5</td><td>30</td><td>300</td><td>375</td><td>±10</td><td>±15</td><td>15</td><td>10</td><td>12</td></tr><tr><td colspan=\"11\">额定电压25V</td></tr><tr><td>0.33</td><td>A</td><td>15</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.47</td><td>A</td><td>14</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.68</td><td>A</td><td>17</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.0</td><td>B</td><td>6.5</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.0</td><td>A</td><td>16</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.5</td><td>B</td><td>6.5</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>1.5</td><td>A</td><td>16</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>2.2</td><td>C</td><td>5</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>2.2</td><td>B</td><td>8</td><td>0.6</td><td>5.5</td><td>6.9</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>2.2</td><td>A</td><td>16</td><td>0.6</td><td>5.5</td><td>6.9</td><td>±10</td><td>±15</td><td>9</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>C</td><td>4</td><td>0.8</td><td>8.2</td><td>10.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>B</td><td>7</td><td>0.8</td><td>8.2</td><td>10.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>A</td><td>9</td><td>0.8</td><td>8.2</td><td>10.3</td><td>±12</td><td>±20</td><td>9</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>C</td><td>2.5</td><td>1.2</td><td>11.7</td><td>14.7</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>B</td><td>6</td><td>1.2</td><td>11.7</td><td>14.7</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>C</td><td>3</td><td>1.7</td><td>17</td><td>21.2</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>B</td><td>6</td><td>1.7</td><td>17</td><td>21.2</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>E</td><td>1.2</td><td>2.5</td><td>25</td><td>31.2</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>C</td><td>4</td><td>2.5</td><td>25</td><td>31.2</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>B</td><td>6</td><td>2.5</td><td>25</td><td>31.2</td><td>±12</td><td>±20</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>E</td><td>1.5</td><td>3.8</td><td>37.5</td><td>46.9</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>C</td><td>4</td><td>3.8</td><td>37.5</td><td>46.9</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>E</td><td>1.8</td><td>5.5</td><td>55</td><td>68.7</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>C</td><td>3.5</td><td>5.5</td><td>55</td><td>68.7</td><td>±12</td><td>±20</td><td>9</td><td>6</td><td>8</td></tr><tr><td colspan=\"11\">额定电压25V</td></tr><tr><td>33</td><td>H</td><td>0.9</td><td>8.3</td><td>82.5</td><td>103</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>E</td><td>1.5</td><td>8.3</td><td>82.5</td><td>103</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>47</td><td>H</td><td>1.2</td><td>11.7</td><td>117</td><td>147</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>47</td><td>E</td><td>1.5</td><td>11.7</td><td>117</td><td>147</td><td>±12</td><td>±20</td><td>8</td><td>6</td><td>8</td></tr><tr><td>68</td><td>H</td><td>1.2</td><td>17</td><td>170</td><td>212</td><td>±12</td><td>±20</td><td>8</td><td>6</td><td>8</td></tr><tr><td>100</td><td>H</td><td>0.9</td><td>25</td><td>250</td><td>313</td><td>±12</td><td>±20</td><td>12</td><td>8</td><td>10</td></tr><tr><td colspan=\"11\">额定电压35(32)V</td></tr><tr><td>0.10</td><td>A</td><td>24</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.15</td><td>A</td><td>21</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.22</td><td>A</td><td>18</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.33</td><td>A</td><td>15</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.47</td><td>B</td><td>10</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.47</td><td>A</td><td>18</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.68</td><td>B</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.68</td><td>A</td><td>17</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.0</td><td>B</td><td>6.5</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.0</td><td>A</td><td>16</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.5</td><td>C</td><td>4.5</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>1.5</td><td>B</td><td>12</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>1.5</td><td>A</td><td>16</td><td>0.5</td><td>5</td><td>6.3</td><td>±12</td><td>±20</td><td>9</td><td>6</td><td>8</td></tr><tr><td>2.2</td><td>C</td><td>3.5</td><td>0.8</td><td>7.7</td><td>9.6</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>2.2</td><td>B</td><td>8</td><td>0.8</td><td>7.7</td><td>9.6</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>C</td><td>2.5</td><td>1.2</td><td>11.5</td><td>14.4</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>B</td><td>7</td><td>1.2</td><td>11.5</td><td>14.4</td><td>±12</td><td>±20</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>E</td><td>1.5</td><td>1.6</td><td>16.4</td><td>20.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>C</td><td>5</td><td>1.6</td><td>16.4</td><td>20.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>E</td><td>1.3</td><td>2.4</td><td>23.8</td><td>29.7</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>C</td><td>3</td><td>2.4</td><td>23.8</td><td>29.7</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>H</td><td>1</td><td>3.5</td><td>35</td><td>43.7</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>E</td><td>1.1</td><td>3.5</td><td>35</td><td>43.7</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>C</td><td>3.5</td><td>3.5</td><td>35</td><td>43.7</td><td>±10</td><td>±15</td><td>9</td><td>6</td><td>8</td></tr><tr><td colspan=\"11\">额定电压35(32)V</td></tr><tr><td>15</td><td>H</td><td>1.1</td><td>5.3</td><td>52.5</td><td>65.6</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>E</td><td>2</td><td>5.3</td><td>52.5</td><td>65.6</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>H</td><td>1</td><td>7.7</td><td>77</td><td>96.2</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>22</td><td>E</td><td>1.8</td><td>7.7</td><td>77</td><td>96.2</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>H</td><td>1.2</td><td>11.6</td><td>116</td><td>144</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>33</td><td>E</td><td>2</td><td>11.6</td><td>116</td><td>144</td><td>±12</td><td>±20</td><td>9</td><td>6</td><td>8</td></tr><tr><td>47</td><td>H</td><td>1.2</td><td>16.5</td><td>164</td><td>206</td><td>±12</td><td>±20</td><td>8</td><td>6</td><td>8</td></tr><tr><td colspan=\"11\">额定电压40V</td></tr><tr><td>0.10</td><td>A</td><td>24</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.15</td><td>A</td><td>21</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.22</td><td>A</td><td>18</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.33</td><td>B</td><td>15</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.33</td><td>A</td><td>20</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.47</td><td>B</td><td>10</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.47</td><td>A</td><td>18</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±15</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.68</td><td>C</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.68</td><td>B</td><td>15</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.68</td><td>A</td><td>18</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±15</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.0</td><td>C</td><td>6.5</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.0</td><td>B</td><td>10</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±15</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.0</td><td>A</td><td>12</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±15</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.5</td><td>C</td><td>4.5</td><td>0.6</td><td>6</td><td>7.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>1.5</td><td>B</td><td>10</td><td>0.6</td><td>6</td><td>7.5</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>2.2</td><td>E</td><td>3.5</td><td>0.9</td><td>8.8</td><td>11</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>2.2</td><td>C</td><td>7</td><td>0.9</td><td>8.8</td><td>11</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>E</td><td>2.5</td><td>1.3</td><td>13.2</td><td>16.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>C</td><td>5</td><td>1.3</td><td>13.2</td><td>16.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>E</td><td>1.5</td><td>1.9</td><td>18.8</td><td>23.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>C</td><td>6</td><td>1.9</td><td>18.8</td><td>23.5</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>E</td><td>1.3</td><td>2.7</td><td>27.2</td><td>34</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>C</td><td>2</td><td>2.7</td><td>27.2</td><td>34</td><td>±10</td><td>±15</td><td>9</td><td>6</td><td>8</td></tr><tr><td>10</td><td>H</td><td>1.3</td><td>4</td><td>40</td><td>50</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>E</td><td>2</td><td>4</td><td>40</td><td>50</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>H</td><td>1.8</td><td>6</td><td>60</td><td>75</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>E</td><td>2.5</td><td>6</td><td>60</td><td>75</td><td>±10</td><td>±15</td><td>9</td><td>6</td><td>8</td></tr><tr><td>22</td><td>H</td><td>1.5</td><td>8.8</td><td>88</td><td>110</td><td>±10</td><td>±15</td><td>12</td><td>8</td><td>10</td></tr><tr><td colspan=\"11\">额定电压50V</td></tr><tr><td>0.10</td><td>A</td><td>22</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.15</td><td>B</td><td>17</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.15</td><td>A</td><td>28</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.22</td><td>B</td><td>14</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.22</td><td>A</td><td>18</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±15</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.33</td><td>B</td><td>12</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.33</td><td>A</td><td>20</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±15</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.47</td><td>C</td><td>8</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.47</td><td>B</td><td>16</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.47</td><td>A</td><td>20</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±15</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.68</td><td>C</td><td>7</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.68</td><td>B</td><td>15</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±15</td><td>6</td><td>4</td><td>6</td></tr><tr><td>0.68</td><td>A</td><td>20</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±15</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.0</td><td>C</td><td>6</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±12</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.0</td><td>B</td><td>10</td><td>0.5</td><td>5</td><td>6.3</td><td>±10</td><td>±15</td><td>6</td><td>4</td><td>6</td></tr><tr><td>1.5</td><td>E</td><td>4</td><td>0.8</td><td>7.5</td><td>9.4</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>1.5</td><td>C</td><td>8</td><td>0.8</td><td>7.5</td><td>9.4</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>2.2</td><td>E</td><td>2.5</td><td>1.1</td><td>11</td><td>13.7</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>2.2</td><td>C</td><td>7</td><td>1.1</td><td>11</td><td>13.7</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>E</td><td>2</td><td>1.7</td><td>16.5</td><td>20.6</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>3.3</td><td>C</td><td>5</td><td>1.7</td><td>16.5</td><td>20.6</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>E</td><td>1.5</td><td>2.4</td><td>23.5</td><td>29.4</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>4.7</td><td>C</td><td>2</td><td>2.4</td><td>23.5</td><td>29.4</td><td>±10</td><td>±15</td><td>9</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>H</td><td>1.5</td><td>3.4</td><td>34</td><td>42.5</td><td>±10</td><td>±12</td><td>8</td><td>6</td><td>8</td></tr><tr><td>6.8</td><td>E</td><td>2</td><td>3.4</td><td>34</td><td>42.5</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>H</td><td>1.8</td><td>5</td><td>50</td><td>62.5</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>10</td><td>E</td><td>2</td><td>5</td><td>50</td><td>62.5</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td>15</td><td>H</td><td>1.8</td><td>7.5</td><td>75</td><td>93.7</td><td>±10</td><td>±15</td><td>8</td><td>6</td><td>8</td></tr><tr><td colspan=\"11\">注:1.电容量、损耗角正切测量条件:测量电压:U-=2.20°-1.0V,U=1.00°-0.5V(有效值);测量频率:(100±5)Hz。2.漏电流测量条件:施加额定电压测量,充电时间不超过5min。(测量125°C漏电流时,施加降额电压测量。)3.等效串联电阻(ESR值)测量条件:测量频率:(100±5)KHz;U-=2.20°-1.0V,U=1.00°-0.5V(有效值)。</td></tr></table>",
+      "footnote": "1.4 有关文件",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "4"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "0718"
+    },
+    {
+      "block_idx": 77,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "caption": "[Continued Table] 表 3 电容器的额定值及高低温稳定性参数",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "0718"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "5"
+    },
+    {
+      "block_idx": 81,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "caption": "",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "0718"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "6"
+    },
+    {
+      "block_idx": 85,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "caption": "",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "7"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "0718"
+    },
+    {
+      "block_idx": 89,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "caption": "",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "8"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "0718"
+    },
+    {
+      "block_idx": 93,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "caption": "",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "9"
+    },
+    {
+      "block_idx": 96,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "caption": "",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "10"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "0718"
+    },
+    {
+      "block_idx": 100,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "caption": "",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "11"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "0718"
+    },
+    {
+      "block_idx": 104,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "caption": "",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "GB/T2693 《电子设备用固定电容器 第1部分 总规范》；"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "GB/T14121 《电子设备用固定电容器 第3部分 分规范 片状钽固定电容器》；"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "12"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "0718"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "GB/T14122 《电子设备用固定电容器 第3部分 空白详细规范 片状钽固定电容器 评定水平E》。"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.3 额定值和特性",
+      "content": "注：CA45型电容器应符合本规范和以上规范规定的要求。当本规范的要求与上述规范不一致时，则以本规范为准。"
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.5 标志",
+      "content": "1.5 标志"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.5 标志",
+      "content": "电容器的标志应符合IEC384-3中第1.6条的要求。"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.5 标志",
+      "content": "电容器上应标出额定电压、标称电容量、正极符号。"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.5 标志",
+      "content": "电容器的包装上应注明："
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.5 标志",
+      "content": "a 制造厂商标;"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.5 标志",
+      "content": "b 电容器的型号"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.5 标志",
+      "content": "c 额定电压;"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.5 标志",
+      "content": "d 标称电容量及其允许偏差（或代号）;"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.5 标志",
+      "content": "e 气候类别;"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.5 标志",
+      "content": "f 数量;"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.5 标志",
+      "content": "g 制造日期;"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.5 标志",
+      "content": "h 本标准代号。"
+    },
+    {
+      "block_idx": 124,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.6 订货资料",
+      "content": "1.6 订货资料"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.6 订货资料",
+      "content": "订购本详细规范包括的电容器的订单应用一般文件或代码的形式列出最少下述内容："
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.6 订货资料",
+      "content": "a标称电容量及其允许偏差；"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.6 订货资料",
+      "content": "b 额定电压;"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.6 订货资料",
+      "content": "c壳号；"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.6 订货资料",
+      "content": "d 详细规范的编号以及品种标记。"
+    },
+    {
+      "block_idx": 130,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.7 放行批证明记录",
+      "content": "1.7 放行批证明记录"
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 1.7 放行批证明记录",
+      "content": "要求。"
+    },
+    {
+      "block_idx": 132,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2. 检验要求",
+      "content": "2. 检验要求"
+    },
+    {
+      "block_idx": 133,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "2.1 程序"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "\\- 2.1.1 鉴定批准程序应符合 GB/T14121 分规范第 3.4 条。"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "2.1.2 质量一致性检验的试验一览表（表4）包括抽样数、周期、严酷度和要求。分规范第3.5.1条规定了检验批的组成。"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "0718"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "13"
+    },
+    {
+      "block_idx": 139,
+      "type": "table",
+      "page": 17,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "caption": "表 4 质量一致性检验的试验一览表",
+      "content": "<table><tr><td rowspan=\"2\">条款号和试验项目(见注1)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td>IL</td><td>AQL</td><td rowspan=\"2\">性能要求(见注1)</td></tr><tr><td colspan=\"2\">(见注2)</td></tr><tr><td>A组检验(逐批)A 1分组4.4外观检查4.4尺寸</td><td>ND</td><td>按GB/T14121中4.4.1规定进行按GB/T14121中4.4及GB/T2693中4.4.3规定,并用量程为0~125mm,精度为0.02mm的游标卡尺测量。</td><td>S-4</td><td>2.5%</td><td>按4.4.2条,标志清晰,并按本规范1.5条规定。按本规范表1的规定。</td></tr><tr><td>A 2分组4.5.1漏电流4.5.2电容量4.5.3损耗角正切4.5.4等效串联电阻</td><td>ND</td><td>保护电阻:1000Ω频率:100Hz频率:100Hz频率:100KHz</td><td>II</td><td>1.0%</td><td>≤初始极限值在规定的允许偏差范围内。≤初始极限值不超过表3的规定</td></tr><tr><td>B组检验(逐批)B 1分组4.7可焊性4.7.2最后检查4.18标志耐溶剂性(见注4)</td><td>D</td><td>试验按IEC68-2-20试验Ta,方法1和GB/T2693的4.15.3条方法外观检查IEC68-2-45试验XA溶剂:(70±5)%的1.1.3-三氯乙烷和(30±5)%的2-丙醇(异丙醇)的混合物(工业纯)溶剂温度:(23±5)°C方法1擦拭材料:脱脂棉恢复:2h~4h</td><td>S-3</td><td>2.5%</td><td>按4.7.2条标志清晰,不脱落。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "0718"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "14"
+    },
+    {
+      "block_idx": 143,
+      "type": "table",
+      "page": 18,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "caption": "表 4 (续)",
+      "content": "<table><tr><td rowspan=\"2\">条款号和试验项目(见注1)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td colspan=\"3\">样本大小和合格判据(见注3)</td><td rowspan=\"2\">性能要求(见注1)</td></tr><tr><td>p</td><td>n</td><td>c</td></tr><tr><td>C组检验(周期)C1分组4.6耐焊接热4.6.3最后测量4.17元件耐溶剂性</td><td>D</td><td>IEC384-14.14.2C方法1持续时间:5S恢复时间:(24±2)h外观检查电容量损耗角正切IEC68-2-45试验XA溶剂:(70±5)%1.1.3-三氯乙烷和(30±5)%2—丙醇(异丙醇)混合液溶剂温度:(23±5)°C方法2恢复时间:24h</td><td>3</td><td>12</td><td>1</td><td>按4.6.3条△C/C≤±5%不超过初始规定值外壳、引出无损伤,标志清晰</td></tr><tr><td>C2分组4.9端面涂层的结合强度(见注5)</td><td>D</td><td>电容量(印刷板在弯曲状态下)外观检查</td><td>3</td><td>12</td><td>1</td><td>△C/C≤初始测量值的±3%无可见损伤</td></tr><tr><td>C3分组4.3安装</td><td>D</td><td>基片材料:C3.1分组用印刷板C3分组的其余分组用氧化铝基板外观检查漏电流电容量损耗角正切</td><td></td><td></td><td></td><td>按4.4.2条≤初始极限值△C/C≤初始极限值的±3%≤初始极限值</td></tr><tr><td>C 3.1分组4.8附着力4.10.1初始测量值4.10.2温度快速变化4.10.3最后测量4.11气候顺序4.11.1初始测量4.11.2干热4.11.3循环湿热试验Db第一个循环4.11.4寒冷4.11.5循环湿热试验Db其余循环4.11.6最后测量</td><td>D</td><td>外观检查电容量 $\\theta_{A}=-55°C$  $\\theta_{B}=125°C$ 五次循环持续时间: $t=30min$ 恢复时间:1h~2h漏电流电容量损耗角正切电容量温度:125°C持续时间:16h温度:-55°C持续时间:2h恢复时间:1h~2h恢复时间:1h~2h外观检查漏电流电容量损耗角正切</td><td>6</td><td>18</td><td>1</td><td>无可见损伤≤初始极限值△C/C≤4.10.1初始测量值的±5%≤初始极限值无可见损伤,标志清晰≤初始极限值△C/C≤4.11.1条测量值的±10%≤初始极限值的120%</td></tr><tr><td>C3.2分组4.12稳态湿热4.12.1初始测量4.12.2最后测量</td><td>D</td><td>恢复时间:1h~2h电容量外观检查漏电流电容量损耗角正切</td><td>6</td><td>9</td><td>1</td><td>无可见损伤、标志清晰≤初始极限值△C/C≤4.12.1条测量值的±10%≤初始极限值的120%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "15"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "0718"
+    },
+    {
+      "block_idx": 147,
+      "type": "table",
+      "page": 19,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "caption": "[Continued Table] 表 4 (续)",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "0718"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 2.1 程序",
+      "content": "16"
+    },
+    {
+      "block_idx": 151,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 表 4 （续）",
+      "content": "表 4 （续）"
+    },
+    {
+      "block_idx": 152,
+      "type": "table",
+      "page": 20,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 表 4 （续）",
+      "caption": "",
+      "content": "<table><tr><td rowspan=\"2\">条款号和试验项目(见注1)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td colspan=\"3\">样本大小和合格判据(见注3)</td><td rowspan=\"2\">性能要求(见注1)</td></tr><tr><td>p</td><td>n</td><td>c</td></tr><tr><td>C3.3分组4.13高、低温特性</td><td>D</td><td>应在每个温度阶段测量阶段1:20°C漏电流电容量损耗角正切阶段2:-55°C电容量损耗角正切阶段3:20°C漏电流电容量损耗角正切阶段4:85°C漏电流电容量损耗角正切阶段5:125°C漏电流电容量损耗角正切阶段6:20°C漏电流电容量损耗角正切</td><td>6</td><td>15</td><td>1</td><td>}作基准值不超过本规范表3规定不超过本规范表3规定≤初始极限值△C/C≤阶段1测量值的±5%≤初始极限值不超过本规范表3规定△C/C不超过本规范表3规定不超过本规范表3规定不超过本规范表3规定△C/C不超过本规范表3规定不超过本规范表3规定{同阶段3</td></tr><tr><td>C3.4分组4.15耐久性</td><td>D</td><td>持续时间:2000h12支样品在85°C下施加额定电压12支样品在125°C下施加降额电压恢复时间:1h~2h</td><td>3</td><td>24</td><td>1</td><td></td></tr><tr><td>4.15.1初始测量值4.15.3最后测量</td><td>D</td><td>电容量外观检查漏电流电容量损耗角正切</td><td>3</td><td>24</td><td>1</td><td>无可见损伤、标志清晰≤初始极限值的200%△C/C≤4.15.1条测量值的±10%≤初始极限值的150%</td></tr><tr><td>C3.5A分组4.14浪涌4.14.1初始测量4.14.3最后测量</td><td>D</td><td>循环次数:1000次3支样品在85°C下3支样品在125°C下施加电压见本规范表2保护电阻:(1000±100)Ω充电时间:30S放电时间:5min30S电容量漏电流电容量损耗角正切</td><td>12</td><td>6</td><td>1</td><td>≤初始极限值△C/C≤4.14.1条测量值的±10%≤初始极限值</td></tr><tr><td colspan=\"7\">注:1试验项目及试验要求的条款号引自GB/T14121分规范。2检验水平(IL)和接收质量限(AQL)选自GB/T2828.1中计数检查抽样方案和程序。3表中:P——周期(月数);n——样本大小;C——合格判定数(允许的不合格品数);D——破坏性;ND——非破坏性;IL——检查水平;} GB/T2828.1AQL——接收质量限4试验可将片式钽电容器安装在基板上。5试验时,安装在印刷板上。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 表 4 （续）",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 表 4 （续）",
+      "content": "17"
+    },
+    {
+      "block_idx": 155,
+      "type": "table",
+      "page": 21,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 表 4 （续）",
+      "caption": "[Continued Table] Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 表 4 （续）",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 表 4 （续）",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 表 4 （续）",
+      "content": "0718"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Detail specification for electronic Components Type CA45 Fixed chip tantalum capacitors with solid electrolyte Assessmen > 表 4 （续）",
+      "content": "18"
+    },
+    {
+      "block_idx": 159,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 22,
+      "breadcrumb": "中国振华（集团）新云电子元器件有限责任公司 （国营第四三二六厂） 企业标准",
+      "content": "中国振华（集团）新云电子元器件有限责任公司 （国营第四三二六厂） 企业标准"
+    },
+    {
+      "block_idx": 160,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 22,
+      "breadcrumb": "CA45型片式固体电解质钽电容器详细规范",
+      "content": "CA45型片式固体电解质钽电容器详细规范"
+    },
+    {
+      "block_idx": 161,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 22,
+      "breadcrumb": "编制说明",
+      "content": "编制说明"
+    },
+    {
+      "block_idx": 162,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "编制说明 > 1 任务来源",
+      "content": "1 任务来源"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "编制说明 > 1 任务来源",
+      "content": "为了满足用户日益增长的对片式钽电容缩小体积和高压大容量化的需求。参照2009年版KEMET公司T491型的规格书，结合本公司的实际技术水平拟制了2010年版Q/MM82A-2010《CA45型片式固体电解质钽电容器详细规范》。"
+    },
+    {
+      "block_idx": 164,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "编制说明 > 2 标准编写格式",
+      "content": "2 标准编写格式"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "编制说明 > 2 标准编写格式",
+      "content": "GB/T14122"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "编制说明 > 2 标准编写格式",
+      "content": "本详细规范按 IEC384-3-1《电子设备用固定电容器 第 3 部分 空白详细规范 片状钽固定电容器评定 QC300801"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "编制说明 > 2 标准编写格式",
+      "content": "GB/T2693"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "编制说明 > 2 标准编写格式",
+      "content": "GB/T14121"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "编制说明 > 2 标准编写格式",
+      "content": "水平 E》规定的格式，符合 IEC384-1《电子设备用固定电容器 第 1 部分 总规范》和 IEC384-3《电子设备 QC300000 QC300800"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "编制说明 > 2 标准编写格式",
+      "content": "用固定电容器 第3部分 分规范 片状钽固定电容器》的要求。"
+    },
+    {
+      "block_idx": 171,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "编制说明 > 3 技术参数确定依据",
+      "content": "3 技术参数确定依据"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "编制说明 > 3 技术参数确定依据",
+      "content": "3.1 本标准中所列的各规格片式钽电容的外形尺寸、额定电压和标准容量范围、漏电流 K 值、损耗角正切值、电容量允许偏差、鉴定试验和 C 组试验等内容，Q/MM82-2001 版 CA45 型片式钽电容器等同。"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "编制说明 > 3 技术参数确定依据",
+      "content": "3.2本标准的常温电参数性和高低温电参数性能等效于2009年版KEMET公司的T491型片式钽电容器。"
+    },
+    {
+      "block_idx": 174,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "编制说明 > 4 标准水平",
+      "content": "4 标准水平"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "编制说明 > 4 标准水平",
+      "content": "本标准是在原 Q/MM82-2001 版标准基础上，主要依据 2009 年版 KEMET 公司 T491 型的规格书制定。两者主要性能的对照如下表："
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "编制说明 > 4 标准水平",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "编制说明 > 4 标准水平",
+      "content": "1"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "编制说明 > 4 标准水平",
+      "content": "0718"
+    },
+    {
+      "block_idx": 179,
+      "type": "table",
+      "page": 23,
+      "breadcrumb": "编制说明 > 4 标准水平",
+      "caption": "CA45型（2010年版）与T491型（2009年版）主要性能对照表",
+      "content": "<table><tr><td colspan=\"3\">项目</td><td>CA45型(2010年版)</td><td>T491型(2009年版)</td><td>比较情况</td></tr><tr><td colspan=\"3\">环境温度范围</td><td>-55°C~125°C</td><td>-55°C~125°C</td><td>相同</td></tr><tr><td colspan=\"3\">标称电容量范围</td><td>0.1μF~1000μF</td><td>0.1μF~1000μF</td><td>相同</td></tr><tr><td colspan=\"3\">额定电压范围</td><td>4~50V</td><td>4~50V</td><td>T491没有40V档</td></tr><tr><td colspan=\"3\">标称电容量允许偏差</td><td>±10%、±20%</td><td>±10%、±20%</td><td>相同</td></tr><tr><td colspan=\"3\">外形尺寸</td><td>A:3.2×1.6×1.6B:3.4×2.6×1.9C:5.8×3.2×2.5E:7.3×4.3×2.8H:7.3×4.3×4.1</td><td>A:3.2×1.6×1.6B:3.5×2.8×1.9C:6.0×3.2×2.5D:7.3×4.3×2.8X:7.3×4.3×4.1</td><td>基本相同</td></tr><tr><td rowspan=\"3\">室温电参数</td><td colspan=\"2\">漏电流 $I_o$ </td><td> $I_o \\leqslant 0.01C_R U_R$ 或0.5 μA(取大者)</td><td> $I_o \\leqslant 0.01C_R U_R$ 或0.5 μA(取大者)</td><td>相同</td></tr><tr><td colspan=\"2\">损耗角正切 $tgδ_o$ </td><td>依规格而定,见详细规范。</td><td>依规格而定,见详细规范。</td><td>基本相同</td></tr><tr><td colspan=\"2\">等效串联电阻</td><td>依规格而定,见详细规范。</td><td>依规格而定,见详细规范。</td><td>范围进行了放宽</td></tr><tr><td rowspan=\"8\">高低温稳定性</td><td rowspan=\"2\">在-55°C下</td><td>△C/C</td><td>±10%或±12%</td><td>±10%</td><td rowspan=\"5\">基本相同</td></tr><tr><td>tgδ</td><td>≤1.5 tg $δ_o$ </td><td>≤1.5 tg $δ_o$ </td></tr><tr><td rowspan=\"3\">在85°C下</td><td>I</td><td>≤10  $I_o$ </td><td>≤10  $I_o$ </td></tr><tr><td>△C/C</td><td>±10%或±12%</td><td>±10%</td></tr><tr><td>tgδ</td><td>≤1.2 tg $δ_o$ </td><td>≤1.2 tg $δ_o$ </td></tr><tr><td rowspan=\"3\">在125°C下</td><td>I</td><td>≤12.5 $I_o$ </td><td>≤12 $I_o$ </td><td rowspan=\"3\">基本相同</td></tr><tr><td>△C/C</td><td>±12%或±15%、±20%</td><td>±12%或±15%、±20%</td></tr><tr><td>tgδ</td><td>≤1.2 tg $δ_o$ </td><td>≤1.2 tg $δ_o$ </td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "编制说明 > 4 标准水平",
+      "content": "0718"
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "编制说明 > 4 标准水平",
+      "content": "2"
+    },
+    {
+      "block_idx": 182,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "编制说明 > 3. 代表组划分",
+      "content": "3. 代表组划分"
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "编制说明 > 3. 代表组划分",
+      "content": "质量一致性检验代表组划分见表5。"
+    },
+    {
+      "block_idx": 184,
+      "type": "table",
+      "page": 24,
+      "breadcrumb": "编制说明 > 3. 代表组划分",
+      "caption": "表 5 代表组",
+      "content": "<table><tr><td>代表组序号</td><td>代表范围</td></tr><tr><td>1</td><td>4V~25V</td></tr><tr><td>2</td><td>35V~50V</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "编制说明 > 3. 代表组划分",
+      "content": "Q/MM82A-2010"
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "编制说明 > 3. 代表组划分",
+      "content": "19"
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "编制说明 > 3. 代表组划分",
+      "content": "0718"
+    }
+  ]
+}

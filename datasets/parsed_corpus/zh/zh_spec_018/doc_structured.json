@@ -1,0 +1,3537 @@
+{
+  "doc_id": "zh_spec_018",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "G CT1101-MC4040-2C1-100V-822M_成都宏科电子科技有限公司_详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/G CT1101-MC4040-2C1-100V-822M_成都宏科电子科技有限公司_详细规范.pdf",
+  "total_pages": 26,
+  "num_parts": 1,
+  "size_bytes": 7222505,
+  "sha256": "93171a67694d4321afbf87c34184bfa2723ad5efe2d0fcd03da12de9691fdf84",
+  "num_blocks": 435,
+  "num_vlm_transcribed": 5,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "成都宏明电子科大新材料有限公司"
+    },
+    {
+      "block_idx": 1,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "企业军用标准",
+      "content": "企业军用标准"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "企业军用标准",
+      "content": "FL5910 Q/HK27014-2016"
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "CC1101、CT1101 型芯片瓷介电容器详细规范",
+      "content": "CC1101、CT1101 型芯片瓷介电容器详细规范"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CC1101、CT1101 型芯片瓷介电容器详细规范",
+      "content": "2016年1月12日发布"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CC1101、CT1101 型芯片瓷介电容器详细规范",
+      "content": "2016年2月4日实施"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CC1101、CT1101 型芯片瓷介电容器详细规范",
+      "content": "成都宏明电子科大新材料有限公司 批准"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CC1101、CT1101 型芯片瓷介电容器详细规范",
+      "content": "技术文件受控章 2 Q/HK"
+    },
+    {
+      "block_idx": 8,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 2,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016",
+      "content": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016",
+      "content": "拟制：杨金勇 2016.1.8"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016",
+      "content": "校 对: 黄俭华 2016.1.9"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016",
+      "content": "会签: 同承浩 2016.1.9."
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016",
+      "content": "审核：林晓之 2016.1.P"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016",
+      "content": "标准化: 张玮 2016.1.9 $\\frac{1}{2}$ 2016.1.9"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016",
+      "content": "质量会签：刘红 2016.1.9."
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016",
+      "content": "技术会签：吴晓东 2016.1.9"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016",
+      "content": "批准：冯子海 2016.1.9"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016",
+      "content": "I"
+    },
+    {
+      "block_idx": 19,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016 > 前言",
+      "content": "本规范是参照 GJB192B-2011《有可靠性指标的无包封多层片式瓷介电容器总规范》、GJB 2442-1995《有可靠性指标的单层片式瓷介电容器总规范》相关要求编制的详细规范。"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016 > 前言",
+      "content": "本规范起草单位：成都宏明电子科大新材料有限公司。"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016 > 前言",
+      "content": "本规范主要起草人：黄俭帮、杨金勇"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016 > 前言",
+      "content": "本规范标准化审查人：陈亚东"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016 > 前言",
+      "content": "本规范批准人：谢波"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016 > 前言",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 CC1101、CT1101 型芯片瓷介电容器详细规范 Q/HK27014-2016 > 前言",
+      "content": ":"
+    },
+    {
+      "block_idx": 27,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范",
+      "content": "CC1101、CT1101型芯片瓷介电容器详细规范"
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 29,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 1.1 主题内容",
+      "content": "1.1 主题内容"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 1.1 主题内容",
+      "content": "本规范规定了 CC1101、CT1101 型芯片瓷介电容器的技术要求、质量保证规定和试验方法。"
+    },
+    {
+      "block_idx": 31,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 1.2 适用范围",
+      "content": "1.2 适用范围"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 1.2 适用范围",
+      "content": "本规范适用于 CC1101、CT1101 型芯片瓷介电容器。"
+    },
+    {
+      "block_idx": 33,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 2 引用文件",
+      "content": "下列文件中的有关条款通过引用而成为本规范的条款。凡注日期或版次的引用文件其后的任何修改单（不包括勘误的内容）或修订版本都不适用于本规范。但提倡使用本规范的各方探讨使用其最新版本的可能性。凡不注日期或版次的引用文件，其最新版本适用于本规范。"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB 150.10A-2009 军用装备实验室环境试验方法第 10 部分：霉菌试验"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB 179A-1996 计数抽样检查程序及抽样表"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB 192B-2011《有失效率等级的无包封多层片式瓷介固定电容器通用规范》"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB 360B-2009 电子及电气元件试验方法"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB 548B-2005 微电子器件试验方法和程序"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB 2442-1995 有可靠性指标的单层片式瓷介电容器总规范"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 2 引用文件",
+      "content": "Q/QJA20091-2012 宇航用瓷介固定电容器通用规范"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 2 引用文件",
+      "content": "QZJ840624 军用电子元器件“七专”技术条件"
+    },
+    {
+      "block_idx": 43,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 44,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.1 总则",
+      "content": "3.1 总则"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.1 总则",
+      "content": "CC1101、CT1101型芯片瓷介电容器（以下简称电容器）的要求应符合GJB2442-1995《有可靠性指标的单层片式瓷介电容器总规范》。如果本规范的要求与总规范不一致时，则应以本规范为准。本规范包括四种质量等级水平的产品：“QJ”级产品（企军标）、“G”级产品（七专）、“J”级产品（普军）和工业级。"
+    },
+    {
+      "block_idx": 46,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.2 合格鉴定",
+      "content": "3.2 合格鉴定"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.2 合格鉴定",
+      "content": "按本规范提交的电容器，应是经鉴定合格或定型批准的产品。"
+    },
+    {
+      "block_idx": 48,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.3 材料",
+      "content": "3.3 材料"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.3 材料",
+      "content": "应选用能使电容器满足本规范性能要求的材料。"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.3 材料",
+      "content": "内电板材料：PdAg；"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.3 材料",
+      "content": "终端电极：Au（其厚度≥1.3um）。"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.3 材料",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.3 材料",
+      "content": "[Illegible]"
+    },
+    {
+      "block_idx": 54,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.4 设计结构和外形尺寸",
+      "content": "3.4 设计结构和外形尺寸"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.4 设计结构和外形尺寸",
+      "content": "电容器的结构和尺寸应符合图1和表1的规定。"
+    },
+    {
+      "block_idx": 56,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.4 设计结构和外形尺寸",
+      "caption": "图 1 电容器外形、结构示意图",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_018__p00/images/f26600ceed3d3b4843ae2bd5c3509b95b7cb98869db308baf707f7fe5423ffbf.jpg",
+      "content": "图 1 电容器外形、结构示意图",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为电容器的外形与结构示意图，展示了一种多层陶瓷电容器（MLCC）的典型结构，包括端部电极、内部电极和电容器瓷体。图中通过剖面视图揭示了内部电极的交错排列方式，用于说明电容器的构造原理。\n\n2) 坐标轴名称与单位：  \n   无坐标轴，为三维结构示意图，不涉及坐标系。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - L：电容器的长度（单位：mm，未标注具体数值）  \n   - B：电容器的宽度（单位：mm，未标注具体数值）  \n   - H：电容器的高度（单位：mm，未标注具体数值）  \n   - 电容器瓷体：介电材料层，构成电容器的主体  \n   - 端部电极：位于电容器两端的金属电极，用于外部连接  \n   - 内部电极：位于瓷体内部的交替排列的金属电极，形成多层电容结构  \n\n4) 体现的参数耦合或应力限制关系：  \n   - 电容器的电容量与内部电极层数、电极面积和瓷体介电常数相关，层数越多，电容量越大。  \n   - 电容器的尺寸（L、B、H）直接影响其电容量和额定电压，尺寸越大，通常电容量和耐压能力越强。  \n   - 端部电极与内部电极的连接方式影响电容器的等效串联电阻（ESR）和等效串联电感（ESL），进而影响高频性能。  \n   - 瓷体材料的介电常数和温度特性决定了电容器的温度稳定性与频率响应。"
+    },
+    {
+      "block_idx": 57,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.4 设计结构和外形尺寸",
+      "caption": "表 1 外形结构和尺寸",
+      "content": "<table><tr><td rowspan=\"2\">结构和尺寸代号</td><td colspan=\"3\">外形尺寸(mm)</td></tr><tr><td>L</td><td>B</td><td>Hmax</td></tr><tr><td>1515</td><td>0.38±0.15</td><td>0.38±0.15</td><td>0.36</td></tr><tr><td>2020</td><td>0.51±0.15</td><td>0.51±0.15</td><td>0.45</td></tr><tr><td>2525</td><td>0.64±0.15</td><td>0.64±0.15</td><td>0.60</td></tr><tr><td>2040</td><td>0.51±0.15</td><td>1.10±0.15</td><td>0.45</td></tr><tr><td>3030</td><td>0.77±0.15</td><td>0.77±0.15</td><td>0.70</td></tr><tr><td>3535</td><td>0.89±0.15</td><td>0.89±0.15</td><td>0.70</td></tr><tr><td>3060</td><td>0.77±0.15</td><td>1.53±0.15</td><td>0.70</td></tr><tr><td>4040</td><td>1.10±0.15</td><td>1.10±0.15</td><td>0.80</td></tr><tr><td>4080</td><td>1.10±0.15</td><td>2.10±0.15</td><td>0.80</td></tr><tr><td>5050</td><td>1.30±0.15</td><td>1.30±0.15</td><td>1.0</td></tr><tr><td>5080</td><td>1.30±0.15</td><td>2.10±0.15</td><td>1.0</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 58,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.5. 电性能参数",
+      "content": "3.5. 电性能参数"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.5. 电性能参数",
+      "content": "电容器的电性能参数见表2。"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.5. 电性能参数",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.5. 电性能参数",
+      "content": "2"
+    },
+    {
+      "block_idx": 62,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.5. 电性能参数",
+      "caption": "表 2 产品的电性能参数表",
+      "content": "<table><tr><td rowspan=\"4\">尺寸代号</td><td rowspan=\"4\">额定电压(V)</td><td colspan=\"4\">电容量(pF)MAX</td><td rowspan=\"2\">电容量允许偏差</td></tr><tr><td colspan=\"4\">温度特性</td></tr><tr><td>CG、CH</td><td>BY、2C1、2X1</td><td>BY、2C1、2X1</td><td>2F2、Y5V</td><td></td></tr><tr><td>(MC系列)</td><td>(MC系列)</td><td>(MB系列)</td><td>(MC系列)</td><td></td></tr><tr><td rowspan=\"5\">1515</td><td>100</td><td>3.9</td><td>180</td><td>/</td><td>820</td><td rowspan=\"39\">CC1101:容量&lt;10pF:C:±0.25pF;D:±0.5pF;容量≥10pF:J:±5%;K:±10%;M:±20%;S:-20%~+50%。</td></tr><tr><td>50</td><td>5.6</td><td>240</td><td>/</td><td>1000</td></tr><tr><td>25</td><td>6.8</td><td>330</td><td>/</td><td>1400</td></tr><tr><td>16</td><td>16</td><td>750</td><td>/</td><td>3300</td></tr><tr><td>10</td><td>16</td><td>750</td><td>/</td><td>3300</td></tr><tr><td rowspan=\"5\">2020</td><td>100</td><td>16</td><td>1000</td><td>/</td><td>4300</td></tr><tr><td>50</td><td>24</td><td>1200</td><td>/</td><td>5100</td></tr><tr><td>25</td><td>30</td><td>1300</td><td>/</td><td>5600</td></tr><tr><td>16</td><td>51</td><td>2400</td><td>/</td><td>10000</td></tr><tr><td>10</td><td>51</td><td>2400</td><td>/</td><td>10000</td></tr><tr><td rowspan=\"5\">2525</td><td>100</td><td>27</td><td>1300</td><td>/</td><td>5600</td></tr><tr><td>50</td><td>47</td><td>2200</td><td>/</td><td>9100</td></tr><tr><td>25</td><td>51</td><td>2400</td><td>/</td><td>10000</td></tr><tr><td>16</td><td>110</td><td>5100</td><td>/</td><td>22000</td></tr><tr><td>10</td><td>110</td><td>5100</td><td>/</td><td>22000</td></tr><tr><td rowspan=\"5\">2040</td><td>100</td><td>51</td><td>2400</td><td>1000</td><td>15000</td></tr><tr><td>50</td><td>75</td><td>3600</td><td>2200</td><td>10000</td></tr><tr><td>25</td><td>110</td><td>5100</td><td>5100</td><td>22000</td></tr><tr><td>16</td><td>200</td><td>10000</td><td>10000</td><td>43000</td></tr><tr><td>10</td><td>200</td><td>10000</td><td>10000</td><td>43000</td></tr><tr><td rowspan=\"5\">3030</td><td>100</td><td>130</td><td>6800</td><td>4700</td><td>30000</td></tr><tr><td>50</td><td>180</td><td>10000</td><td>10000</td><td>43000</td></tr><tr><td>25</td><td>300</td><td>13000</td><td>13000</td><td>56000</td></tr><tr><td>16</td><td>560</td><td>27000</td><td>/</td><td>110000</td></tr><tr><td>10</td><td>560</td><td>27000</td><td>27000</td><td>110000</td></tr><tr><td rowspan=\"5\">3535</td><td>100</td><td>200</td><td>9100</td><td>/</td><td>39000</td></tr><tr><td>50</td><td>240</td><td>12000</td><td>/</td><td>51000</td></tr><tr><td>25</td><td>430</td><td>20000</td><td>/</td><td>82000</td></tr><tr><td>16</td><td>750</td><td>36000</td><td>/</td><td>150000</td></tr><tr><td>10</td><td>750</td><td>36000</td><td>/</td><td>150000</td></tr><tr><td rowspan=\"5\">3060</td><td>100</td><td>180</td><td>10000</td><td>8200</td><td>43000</td></tr><tr><td>50</td><td>270</td><td>13000</td><td>20000</td><td>56000</td></tr><tr><td>25</td><td>390</td><td>18000</td><td>30000</td><td>75000</td></tr><tr><td>16</td><td>750</td><td>33000</td><td>47000</td><td>140000</td></tr><tr><td>10</td><td>750</td><td>33000</td><td>100000</td><td>140000</td></tr><tr><td rowspan=\"5\">4040</td><td>100</td><td>390</td><td>18000</td><td>8200</td><td>77000</td></tr><tr><td>50</td><td>560</td><td>27000</td><td>20000</td><td>120000</td></tr><tr><td>25</td><td>820</td><td>39000</td><td>30000</td><td>160000</td></tr><tr><td>16</td><td>1600</td><td>75000</td><td>47000</td><td>330000</td></tr><tr><td>10</td><td>1600</td><td>75000</td><td>100000</td><td>330000</td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.5. 电性能参数",
+      "content": "$J_{3}-2018-1)-46 \\quad d_{\\text{III}} = 9.9$"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.5. 电性能参数",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.5. 电性能参数",
+      "content": "3"
+    },
+    {
+      "block_idx": 66,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.5. 电性能参数",
+      "caption": "续表 2 电性能参数",
+      "content": "<table><tr><td rowspan=\"5\">4080</td><td>100</td><td>820</td><td>39000</td><td>15000</td><td>160000</td></tr><tr><td>50</td><td>1200</td><td>56000</td><td>30000</td><td>240000</td></tr><tr><td>25</td><td>1800</td><td>91000</td><td>68000</td><td>390000</td></tr><tr><td>16</td><td>3300</td><td>160000</td><td>100000</td><td>680000</td></tr><tr><td>10</td><td>3300</td><td>160000</td><td>100000</td><td>680000</td></tr><tr><td rowspan=\"5\">5050</td><td>100</td><td>560</td><td>27000</td><td>/</td><td>120000</td></tr><tr><td>50</td><td>820</td><td>39000</td><td>/</td><td>160000</td></tr><tr><td>25</td><td>1300</td><td>62000</td><td>/</td><td>270000</td></tr><tr><td>16</td><td>2400</td><td>110000</td><td>/</td><td>470000</td></tr><tr><td>10</td><td>2400</td><td>110000</td><td>/</td><td>470000</td></tr><tr><td rowspan=\"5\">5080</td><td>100</td><td>1000</td><td>47000</td><td>30000</td><td>200000</td></tr><tr><td>50</td><td>1500</td><td>68000</td><td>68000</td><td>300000</td></tr><tr><td>25</td><td>2200</td><td>100000</td><td>/</td><td>430000</td></tr><tr><td>16</td><td>4300</td><td>200000</td><td>180000</td><td>820000</td></tr><tr><td>10</td><td>4300</td><td>200000</td><td>200000</td><td>820000</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 67,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.6 温度冲击和电压处理",
+      "content": "3.6 温度冲击和电压处理"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.6 温度冲击和电压处理",
+      "content": "当按4.7.2规定进行处理时，温度冲击试验后电容器应无机械损伤；电压处理试验后，在 $25^{\\circ}$ C下电容器应符合3.7～3.10的要求。"
+    },
+    {
+      "block_idx": 69,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.7 电容量",
+      "content": "3.7 电容量"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.7 电容量",
+      "content": "当按4.7.3规定进行测量时，电容量应在规定的相应的允许偏差范围内（见表2）。"
+    },
+    {
+      "block_idx": 71,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.8 损耗角正切",
+      "content": "3.8 损耗角正切"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.8 损耗角正切",
+      "content": "当按 4.7.4 规定进行测量时，电容器的损耗角正切应符合下列规定："
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.8 损耗角正切",
+      "content": "a. CG、CH特性：≤0.0070；"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.8 损耗角正切",
+      "content": "b. BY、2C1、2X1 特性：≤0.05；"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.8 损耗角正切",
+      "content": "c. 2F2、Y5V特性：≤0.18。"
+    },
+    {
+      "block_idx": 76,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.9 绝缘电阻",
+      "content": "3.9 绝缘电阻"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.9 绝缘电阻",
+      "content": "当按 4.7.5 规定进行测量时，绝缘电阻应符合下列规定："
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.9 绝缘电阻",
+      "content": "a. 在 $25^{\\circ} \\mathrm{C}$ 时:"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.9 绝缘电阻",
+      "content": "CG、CH 特性：Rj≥10 $^{4}$ MΩ;"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.9 绝缘电阻",
+      "content": "BY、2C1、2X1 特性：Rj≥10 $^{4}$ MΩ或 Rj·C $_{R}$ ≥100MΩ·μF，取较小者；"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.9 绝缘电阻",
+      "content": "2F2、Y5V 特性：Rj≥10 $^{4}$ MΩ或Rj·C $_{R}$ ≥100MΩ·μF，取较小者；"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.9 绝缘电阻",
+      "content": "b. 在 $85^{\\circ} \\mathrm{C}$ 或 $125^{\\circ} \\mathrm{C}$ 时:"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.9 绝缘电阻",
+      "content": "CG、CH 特性：Rj≥10 $^{3}$ MΩ;"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.9 绝缘电阻",
+      "content": "BY、2C1、2X1特性：Rj≥10 $^{3}$ MΩ或Rj·C $_{R}$ ≥10MΩ·μF，取较小者；"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.9 绝缘电阻",
+      "content": "2F2、Y5V 特性：Rj≥10 $^{3}$ MΩ或Rj·C $_{R}$ ≥10MΩ·μF，取较小者。"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.9 绝缘电阻",
+      "content": "$\\sqrt{5}-2018-07-46$ d $\\sqrt{10}$ $\\frac{29\\%}{10}\\frac{1}{2018.10}$"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.9 绝缘电阻",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.9 绝缘电阻",
+      "content": "4"
+    },
+    {
+      "block_idx": 89,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.10 介质耐电压",
+      "content": "3.10 介质耐电压"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.10 介质耐电压",
+      "content": "当按 4.7.6 规定进行试验时，电容器应无击穿、飞弧或可见损伤。"
+    },
+    {
+      "block_idx": 91,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.11 键合强度",
+      "content": "3.11 键合强度"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.11 键合强度",
+      "content": "当按 4.7.8 规定进行试验时，导线与电极交界面结合处应无裂缝或介质与电极分离。如果失效不是由于电容器缺陷引起，则该试验可以重新提交。"
+    },
+    {
+      "block_idx": 93,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.12 抗剪强度",
+      "content": "3.12 抗剪强度"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.12 抗剪强度",
+      "content": "当按 4.7.9 规定进行试验时，达到以下任一条判据均应视为合格。"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.12 抗剪强度",
+      "content": "a. 在规定施加力下，电容器在其安装部位不应发生断裂（芯片边缘的压伤不应视为断裂失效判据）。"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.12 抗剪强度",
+      "content": "b. 施加力大于 1 倍规定力且小于等于 1.25 倍规定力，底座上保留有芯片附着材料痕迹的区域大于或等于附着区面积的 50%。"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.12 抗剪强度",
+      "content": "c. 施加大于 1.25 倍规定力且小于等于 2.0 倍规定力，底座上保留有芯片附着材料痕迹的区域大于或等于附着区面积的 10%。"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.12 抗剪强度",
+      "content": "d. 施加大于 2.0 倍规定力，电容器在其安装部位才发生断裂。"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.12 抗剪强度",
+      "content": "注：1)若抗剪强度设备无“设定推力测试功能”，仅在其安装部位发生断裂或部分断裂等情况下才显示抗剪强度推力大小，所以参照 GJB548B-2005 方法 2019.2 设定了 b、c、d 试验判据。"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.12 抗剪强度",
+      "content": "2)对共晶焊料的芯片,残留在芯片附着区中的不连续碎产品应看作此种附着材料: 对粘接剂粘接的芯片, 在芯片上或在基座上的芯片附着材料应作为可接收的附着材料。"
+    },
+    {
+      "block_idx": 101,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.13 温度特性",
+      "content": "3.13 温度特性"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.13 温度特性",
+      "content": "当按 4.7.10 规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.13 温度特性",
+      "content": "CG 特性：电容量变化应不超过 $(0\\pm30)$ ppm/℃；"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.13 温度特性",
+      "content": "CH 特性：电容量变化应不超过 $(0\\pm60)$ ppm/℃；"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.13 温度特性",
+      "content": "BY、2X1特性：电容量变化应不超过±15%;"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.13 温度特性",
+      "content": "2C1 特性：电容量变化应不超过±20%;"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.13 温度特性",
+      "content": "2F2 特性：电容量允许的变化范围为+30%～-80%;"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.13 温度特性",
+      "content": "Y5V 特性：电容量允许的变化范围为+22%\\~-82%。"
+    },
+    {
+      "block_idx": 109,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "3.14 浸渍"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "当按 4.7.11 规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "a. 外观检查：电容器应无机械损伤。"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "b. 介质耐电压：介质耐电压应符合3.10的规定。"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "(2)"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "c. 绝缘电阻（25℃时）：应不小于初始要求的30%。"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "d. 电容量变化：CG、CH特性：与初始测量值之比其变化应不大于标称值的 $5\\%$ 或不大于 $3\\mathrm{pF}$ ，取较大者：2X1、2C1、BY、2F2、Y5V特性，与初始测量值之比其变化应不大于 $10\\%$ 。"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "e. 损耗角正切：损耗角正切应符合3.8的规定。"
+    },
+    {
+      "block_idx": 118,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.15 寿命",
+      "content": "3.15 寿命"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.15 寿命",
+      "content": "当按4.7.12规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.15 寿命",
+      "content": "a. 外观检查：电容器应无机械损伤。"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.15 寿命",
+      "content": "b. 绝缘电阻：应不小于初始要求的 $30\\%$ 。"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.15 寿命",
+      "content": "c. 电容量变化: CG、CH 特性: 与初始测量值之比其变化应不大于标称值的 $5\\%$ 或不大于 $3\\mathrm{pF}$ , 取较大者; $2\\mathrm{X}1$ 、 $2\\mathrm{C}1$ 、BY、 $2\\mathrm{F}2$ 、Y5V 特性, 与初始测量值之比其变化应不大于 $10\\%$ ."
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.15 寿命",
+      "content": "d. 损耗角正切：损耗角正切不超过3.8规定的2倍。"
+    },
+    {
+      "block_idx": 124,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.16 霉菌",
+      "content": "3.16 霉菌"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.16 霉菌",
+      "content": "当按4.7.13规定进行试验时，评定等级为I级。同类产品或同类介质有相应霉菌合格证书，则可以不进行本条款试验。"
+    },
+    {
+      "block_idx": 126,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.17 低电压耐湿",
+      "content": "3.17 低电压耐湿"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.17 低电压耐湿",
+      "content": "当按 4.7.14 规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.17 低电压耐湿",
+      "content": "a. 外观检查：电容器应无机械损伤。"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.17 低电压耐湿",
+      "content": "b. 绝缘电阻：应不小于初始要求的 30%。"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.17 低电压耐湿",
+      "content": "c. 电容量变化: CG、CH 特性: 与初始测量值之比其变化应不大于标称值的 $5 \\%$ 或不大于 $3 \\mathrm{pF}$ , 取较大者; $2 \\mathrm{X} 1 、 2 \\mathrm{C} 1 、 \\mathrm{B} \\mathrm{Y} 、 2 \\mathrm{F} 2 、 \\mathrm{Y} 5 \\mathrm{V}$ 特性, 与初始测量值之比其变化应不大于 $10 \\%$ 。"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.18 耐焊接热",
+      "content": "3.18 耐焊接热"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.18 耐焊接热",
+      "content": "当按 4.7.15 规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.18 耐焊接热",
+      "content": "a. 外观检查：电容器应无机械损伤。"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.18 耐焊接热",
+      "content": "b. 绝缘电阻：应不小于初始要求的 $30\\%$"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.18 耐焊接热",
+      "content": "c. 电容量变化: CG、CH 特性: 与初始测量值之比其变化应不大于标称值的 $5 \\%$ 或不大于 $3 \\mathrm{pF}$ , 取较大者; $2 \\mathrm{X} 1 、 2 \\mathrm{C} 1 、 \\mathrm{B} \\mathrm{Y} 、 2 \\mathrm{F} 2 、 \\mathrm{Y} 5 \\mathrm{V}$ 特性, 与初始测量值之比其变化应不大于 $10 \\%$ 。"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.18 耐焊接热",
+      "content": "d. 损耗角正切：损耗角正切不超过3.8规定的2倍。"
+    },
+    {
+      "block_idx": 137,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.19 标志",
+      "content": "3.19 标志"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.19 标志",
+      "content": "a. 电容器标志：电容器上不打标志；"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.19 标志",
+      "content": "b. 包装标志：电容器的包装盒上应标出型号规格、电容量、容量偏差、额定电压、日期和批号"
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.19 标志",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.19 标志",
+      "content": "6"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.19 标志",
+      "content": "(见 5.1);"
+    },
+    {
+      "block_idx": 143,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > c. 电容量允许偏差、额定电压和温度特性的替代",
+      "content": "c. 电容量允许偏差、额定电压和温度特性的替代"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > c. 电容量允许偏差、额定电压和温度特性的替代",
+      "content": "除非在合同或采购文件中另有规定，已鉴定合格并有较高质量等级或标有较小电容量允许偏差或较高额定电压或较小温度特性变化的电容器，只要所有其它值，如外形尺寸和引出端等相同，可替代较低质量等级或较大的容量允许偏差或较低的额定电压或较大温度特性变化的电容器。"
+    },
+    {
+      "block_idx": 145,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.20 加工质量",
+      "content": "3.20 加工质量"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.20 加工质量",
+      "content": "电容器加工方法应能保证在使用 20 倍（QJ 级、G 级）或 10 倍（J 级和工业级）显微镜检查时，电容器的质量应均匀一致，而且应没有影响寿命和使用可靠性的凹坑、裂纹、粗糙的棱缘、粘附外来杂质等缺陷。电容器的电极上不应出现大于其面积 5%露出介质的金属化层缺损（蜕皮、气泡或反卷）或空隙或擦伤等现象。"
+    },
+    {
+      "block_idx": 147,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.21 超声波检测（QJ级、G级）",
+      "content": "3.21 超声波检测（QJ级、G级）"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.21 超声波检测（QJ级、G级）",
+      "content": "电容器应符合本规范附录 A 的规定。"
+    },
+    {
+      "block_idx": 149,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.22 破坏性物理分析（DPA）（QJ级、G级）",
+      "content": "3.22 破坏性物理分析（DPA）（QJ级、G级）"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 3.22 破坏性物理分析（DPA）（QJ级、G级）",
+      "content": "电容器应符合本规范附录 B 的规定。"
+    },
+    {
+      "block_idx": 151,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 152,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.1 检验分类",
+      "content": "4.1 检验分类"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.1 检验分类",
+      "content": "本规范规定的检验分类如下："
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.1 检验分类",
+      "content": "a. 鉴定检验（见4.4）;"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.1 检验分类",
+      "content": "b. 质量一致性检验(见 4.6)。"
+    },
+    {
+      "block_idx": 156,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.2 检验条件",
+      "content": "4.2 检验条件"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.2 检验条件",
+      "content": "除本规范另有规定外，所有检验均应在 GJB 360B“一般要求”规定的试验的标准大气条件下进行，但相对湿度不应超过 $75\\%$ 。所有试验电压的测量精度应不超过规定电压的 $\\pm 2.0\\%$ 。"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.2 检验条件",
+      "content": "4.2.1 产品试验、检验设备及辅件应保持干净，不得用手接触产品。试验后测试耐电压、绝缘电阻、电容量和损耗角正切值等电性能时，如果检测结果不符合规定，应用绸布蘸丙酮（分析纯）和酒精（分析纯）擦干净并恢复 $2 \\mathrm{~h} \\sim 3 \\mathrm{~h}$ 再检测。"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.2 检验条件",
+      "content": "4.2.2 产品采用粘接或焊接安装方式安装在基板上后（未键合金丝前），需恢复至少 $24 \\mathrm{~h}$ 后，才应用绸布蘸丙酮（分析纯）和酒精（分析纯）将产品擦干净并恢复 $2 \\mathrm{~h} \\sim 3 \\mathrm{~h}$ 。"
+    },
+    {
+      "block_idx": 160,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.2.3 电源",
+      "content": "4.2.3 电源"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.2.3 电源",
+      "content": "寿命试验所使用的电源，其电压稳定度应不超过规定试验电压的±2%。测量绝缘电阻所用的电源在测量期间不应发生引起测量电流变化的电压波动。"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.2.3 电源",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.2.3 电源",
+      "content": "7"
+    },
+    {
+      "block_idx": 164,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.3 过程检验和承制方筛选",
+      "content": "4.3 过程检验和承制方筛选"
+    },
+    {
+      "block_idx": 165,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.3.1 过程检验",
+      "content": "4.3.1 过程检验"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.3.1 过程检验",
+      "content": "电容器的每个生产批应按表 3 的规定进行过程检验。仅 QJ、G 质量等级作超声波检查破坏性物理分析。"
+    },
+    {
+      "block_idx": 167,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.3.1 过程检验",
+      "caption": "表 3 过程检验",
+      "content": "<table><tr><td>检验项目</td><td>要求条款(本规范)</td><td>方法条款(本规范)</td><td>抽样方案</td><td>允许失效数</td></tr><tr><td>超声波检查</td><td>3.21</td><td>附录A</td><td>附录A</td><td>剔除不合格</td></tr><tr><td>破坏性物理分析</td><td>3.22</td><td>附录B</td><td>附录B</td><td>0</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 168,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.3.2 承制方筛选",
+      "content": "4.3.2 承制方筛选"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.3.2 承制方筛选",
+      "content": "承制方已经按下表 4 要求进行 100% 筛选。"
+    },
+    {
+      "block_idx": 170,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.3.2 承制方筛选",
+      "caption": "表 4 承制方筛选",
+      "content": "<table><tr><td>项目</td><td>要求条款(本规范)</td><td>方法条款(本规范)</td><td>允许不合格数1</td></tr><tr><td>温度冲击2)(QJ、G、J)</td><td>3.6</td><td>4.7.2.1</td><td rowspan=\"3\">QJ≤5%;G、J≤8%</td></tr><tr><td>电压处理2)(QJ、G)</td><td>3.6</td><td>4.7.2.2</td></tr><tr><td>常温测试</td><td>3.7、3.8、3.9、3.10</td><td>4.7.3、4.7.4、4.7.5、4.7.6</td></tr><tr><td>绝缘电阻(125+30或85+30°C)(QJ、G)</td><td>3.9</td><td>4.7.5</td><td>N/C=50/03)</td></tr><tr><td>外观质量</td><td colspan=\"2\">3.20</td><td>---</td></tr><tr><td colspan=\"4\">备注:1)凡一个样品有一个或一个以上的缺陷应按一个不合格品计算。2)普军质量等级不进行电压处理,不进行高温绝缘电阻测试;工业级质量等级不进行温度冲击和电压处理,不进行高温绝缘电阻测试。3)当出现不合格时,应100%测试剔除。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 171,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.4 鉴定检验",
+      "content": "4.4 鉴定检验"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.4 鉴定检验",
+      "content": "鉴定检验应在上级有关部门认可的实验室中进行。鉴定检验项目和顺序按表5的规定。"
+    },
+    {
+      "block_idx": 173,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.4.1 样本大小",
+      "content": "4.4.1 样本大小"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.4.1 样本大小",
+      "content": "试验样本是生产中用正常使用的设备和工艺所生产的产品。鉴定试验样品：最大尺寸最高额定电压最大容量的 80 只电容器。"
+    },
+    {
+      "block_idx": 175,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.4.2 试验程序",
+      "content": "4.4.2 试验程序"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.4.2 试验程序",
+      "content": "样品应按表 5 所示顺序承受规定的鉴定检验，全部样品应承受第 1 组检验；然后，再将这些样品按表 5 中的规定分给第 2 组到第 6 组，并经受各组中所规定的试验。"
+    },
+    {
+      "block_idx": 177,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.4.3 失效数",
+      "content": "4.4.3 失效数"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.4.3 失效数",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.4.3 失效数",
+      "content": "8"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.4.3 失效数",
+      "content": "失效数超过表 5 的允许不合格品数时，应拒绝给予鉴定批准。"
+    },
+    {
+      "block_idx": 181,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.4.3 失效数",
+      "caption": "表 5 鉴定检验",
+      "content": "<table><tr><td>组别</td><td>检验项目</td><td>要求条款号</td><td>试验方法条款号</td><td>试验样品数</td><td>允许不合格品</td></tr><tr><td rowspan=\"6\">1组</td><td>温度冲击和电压处理</td><td>3.6</td><td>4.7.2</td><td rowspan=\"6\">722)</td><td rowspan=\"6\">1</td></tr><tr><td>绝缘电阻(125+30°C或85+30°C)1)</td><td>3.9</td><td>4.7.5</td></tr><tr><td>电容量1)</td><td>3.7</td><td>4.7.3</td></tr><tr><td>损耗角正切1)</td><td>3.8</td><td>4.7.4</td></tr><tr><td>绝缘电阻1)(25°C)</td><td>3.9</td><td>4.7.5</td></tr><tr><td>介质耐电压1)</td><td>3.10</td><td>4.7.6</td></tr><tr><td>2组3)</td><td>外观和机械检查3)</td><td>3.3,3.4,3.20</td><td>4.7.7</td><td>15</td><td>1</td></tr><tr><td>3组</td><td>耐焊接热</td><td>3.18</td><td>4.7.15</td><td>6</td><td>0</td></tr><tr><td rowspan=\"2\">4组</td><td>温度特性</td><td>3.13</td><td>4.7.10</td><td rowspan=\"2\">12</td><td rowspan=\"2\">1</td></tr><tr><td>浸渍</td><td>3.14</td><td>4.7.11</td></tr><tr><td>5组</td><td>低电压耐湿(仅QJ)(稳态湿热)</td><td>3.17</td><td>4.7.14</td><td>12</td><td>1</td></tr><tr><td rowspan=\"2\">6组</td><td>键合强度</td><td>3.11</td><td>4.7.8</td><td rowspan=\"2\">9</td><td rowspan=\"2\">1</td></tr><tr><td>抗剪强度</td><td>3.12</td><td>4.7.9</td></tr><tr><td>7组</td><td>寿命</td><td>3.15</td><td>4.7.12</td><td>25</td><td>14)</td></tr><tr><td>8组</td><td>霉菌2)</td><td>3.16</td><td>4.7.13</td><td>6</td><td>0</td></tr></table>",
+      "footnote": "注：1）作为电压处理的一部分； 2）如果能提供霉菌合格证书，则鉴定试验只需66只样品；",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.4.3 失效数",
+      "content": "3）外观和机械检查后产品可用于后续项目的试验；"
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.4.3 失效数",
+      "content": "4) 不允许出现短、断路等严重失效。"
+    },
+    {
+      "block_idx": 184,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.5 鉴定合格的保持",
+      "content": "4.5 鉴定合格的保持"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.5 鉴定合格的保持",
+      "content": "鉴定合格后，承制方应按照本规范第 4.6.2 条进行维持。"
+    },
+    {
+      "block_idx": 186,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6 质量一致性检验",
+      "content": "4.6 质量一致性检验"
+    },
+    {
+      "block_idx": 187,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1 产品交货检验",
+      "content": "4.6.1 产品交货检验"
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1 产品交货检验",
+      "content": "产品交货检验应由 A 组检验组成。"
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1 产品交货检验",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1 产品交货检验",
+      "content": "9"
+    },
+    {
+      "block_idx": 191,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.1 检验批",
+      "content": "4.6.1.1 检验批"
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.1 检验批",
+      "content": "一个检验批应由同一种温度特性、并在同样的条件下，用相同的材料生产的，而且同一次提交检验的所有电容器组成。在检验批中的产品应按近似的比例代表生产批中的电容量和电压。"
+    },
+    {
+      "block_idx": 193,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.2 生产批",
+      "content": "4.6.1.2 生产批"
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.2 生产批",
+      "content": "一个生产批应由相同型号、同一额定电压、标称电容量、温度特性和引出端的所有电容器组成。同一批中所有产品的制造应作为一组同时开始加工、装配和检验。批的识别标志在制造期内自始自终应予保留。"
+    },
+    {
+      "block_idx": 195,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.3 A 组检验",
+      "content": "4.6.1.3 A 组检验"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.3 A 组检验",
+      "content": "A 组检验按表 6 规定的检验和试验并按所示顺序组成。统计抽样和检验应符合 GJB179A 的一般检验水平的规定"
+    },
+    {
+      "block_idx": 197,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.3 A 组检验",
+      "caption": "表 6 A 组检验",
+      "content": "<table><tr><td>检验项目</td><td>要求条款号</td><td>试验方法条款号</td><td>抽样方案</td><td>允许不合格品数</td></tr><tr><td>A1</td><td></td><td></td><td></td><td></td></tr><tr><td>电容量</td><td>3.7</td><td>4.7.3</td><td></td><td></td></tr><tr><td>损耗角正切</td><td>3.8</td><td>4.7.4</td><td>IL:I</td><td>AQL: 1.0</td></tr><tr><td>介质耐电压</td><td>3.10</td><td>4.7.6</td><td></td><td></td></tr><tr><td>绝缘电阻(25°C)</td><td>3.9</td><td>4.7.5</td><td></td><td></td></tr><tr><td>A2</td><td></td><td></td><td></td><td></td></tr><tr><td>外观和机械检查</td><td>3.3, 3.4, 3.20</td><td>4.7.7</td><td>20</td><td>0</td></tr><tr><td>A31)2)</td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"2\">键合强度</td><td>3.11</td><td>4.7.8</td><td rowspan=\"2\">9</td><td rowspan=\"2\">1</td></tr><tr><td>3.12</td><td>4.7.9</td></tr><tr><td>抗剪切强度</td><td></td><td></td><td></td><td></td></tr></table>",
+      "footnote": "注：1) 如果每一生产批产品进行过相应的试验并有合格证明，则该组可免做检验。 2) 承受过 A3 组检验的样品不应按合同或订单交货。",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 198,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.4 B 组检验",
+      "content": "4.6.1.4 B 组检验"
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.4 B 组检验",
+      "content": "B 组检验应由表 7 规定的试验并按所示的顺序组成，在通过 A 组检验的检验批中抽取样品进行试验，每 12 个月随机抽样按表 7 进行，样品应覆盖表 2 中 3 组温度特性（1 种类别/组）的最高电压。"
+    },
+    {
+      "block_idx": 200,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.4 B 组检验",
+      "caption": "表 7 B 组检验",
+      "content": "<table><tr><td>组别</td><td>检验项目</td><td>要求条款号</td><td>试验方法条款号</td><td>试验样品数</td><td>允许不合格品数</td></tr><tr><td rowspan=\"2\">B1</td><td>温度冲击</td><td>3.6</td><td>4.7.2.1</td><td rowspan=\"2\">25</td><td rowspan=\"2\"> $1^a$ </td></tr><tr><td>寿命</td><td>3.15</td><td>4.7.12</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.4 B 组检验",
+      "content": "$\\sqrt{3} - {2017} - 0 > + 2\\;b = \\frac{\\sqrt{4}}{2}{b}^{\\prime }$"
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.4 B 组检验",
+      "content": "02"
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.4 B 组检验",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 204,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.1.4 B 组检验",
+      "caption": "[Continued Table] 表 7 B 组检验",
+      "content": "<table><tr><td>组别</td><td>检验项目</td><td>要求条款号</td><td>试验方法条款号</td><td>试验样品数</td><td>允许不合格品数</td></tr><tr><td>B2</td><td>低电压耐湿(稳态湿热)</td><td>3.17</td><td>4.7.14</td><td>12</td><td>1</td></tr><tr><td>B3</td><td>温度特性</td><td>3.13</td><td>4.7.10</td><td>12</td><td>1</td></tr><tr><td>B4</td><td>耐焊接热</td><td>3.18</td><td>4.7.15</td><td>6</td><td>1</td></tr><tr><td colspan=\"6\">注:a)不允许出现短、断路等严重不合格品。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 205,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.2 不合格",
+      "content": "4.6.2 不合格"
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.2 不合格",
+      "content": "如果样品未能通过 B 组检验的，承制方应按所作的保证对材料或工艺或两者采取纠正措施，同时还应对能够被纠正的、基本是相同的材料和工艺、在基本相同的条件下制造的，并认为属于相同失效机理的所有产品采取纠正措施。在采取鉴定机构认可的纠正措施之前，应停止产品的验收和发货。在采取了纠正措施之后，应用追加样品重新进行 B 组检验（对原样品失效组检验）。"
+    },
+    {
+      "block_idx": 207,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.3 包装检验",
+      "content": "4.6.3 包装检验"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.6.3 包装检验",
+      "content": "防护包装、装箱和包装容器标志的抽样和检验应符合 SJ 20394 的要求。"
+    },
+    {
+      "block_idx": 209,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7 试验方法",
+      "content": "4.7 试验方法"
+    },
+    {
+      "block_idx": 210,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.1 试验时的安装",
+      "content": "4.7.1 试验时的安装"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.1 试验时的安装",
+      "content": "当在试验程序中规定电容器需要安装时，产品安装方法有："
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.1 试验时的安装",
+      "content": "方法 1（焊接式）：键合强度、抗剪强度、寿命及低电压耐湿应采用 GJB2442-1995 第 4.7.1 规定的安装，金丝直径为 25um；温度系数/特性应采用引线焊接方式将两引出端引出安装。"
+    },
+    {
+      "block_idx": 213,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.1 试验时的安装",
+      "content": "方法 2（非焊接式）：电容器采用弹性夹具固定产品两个端电极上，通过弹性夹具对产品进行加电等试验。"
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.1 试验时的安装",
+      "content": "以上安装方法是可以用来进行试验而不会引起也不会促使试验失效。"
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.1 试验时的安装",
+      "content": "注 1: 寿命试验按这种方式安装后可以在产品侧面涂覆绝缘材料以避免产品试验过程中灰尘等杂质附在产品上, 造成产品两电极间的放电距离缩小出现飞弧现象。"
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.1 试验时的安装",
+      "content": "注 2：为避免安装不当导致产品失效，寿命试验（侧面涂覆绝缘材料前）和低电压耐湿试验在产品安装后，对产品进行检测，安装后检测容量、绝缘电阻（25℃）应聘符合 3.7、3.9 要求进行。安装后测试作为产品初始测量值。"
+    },
+    {
+      "block_idx": 217,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2 温度冲击和电压处理（见3.6）",
+      "content": "4.7.2 温度冲击和电压处理（见3.6）"
+    },
+    {
+      "block_idx": 218,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2.1 温度冲击",
+      "content": "4.7.2.1 温度冲击"
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2.1 温度冲击",
+      "content": "电容器应按 GJB 360B 方法 107 进行试验，并采用下列细则："
+    },
+    {
+      "block_idx": 220,
+      "type": "equation",
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2.1 温度冲击",
+      "content": "$$\na. \\text {   试验温度:   } - 5 5 _ {- 3} ^ {0} \\sim 8 5 _ {0} ^ {+ 3} \\mathrm{C(2F2)或} - 3 0 _ {- 3} ^ {0} \\sim 8 5 _ {0} ^ {+ 3} \\mathrm{C(Y5V)或} - 5 5 _ {- 3} ^ {0} \\sim 1 2 5 _ {0} ^ {+ 3} \\mathrm{C(CG、CH、2X1、2Cl、}\n$$"
+    },
+    {
+      "block_idx": 221,
+      "type": "equation",
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2.1 温度冲击",
+      "content": "$$\nJ _ {5} - 2 0 1 7 - 6 7 - 1 2 b _ {\\overline {{2}}} \\frac {1 1}{2 0 1 7 . 6}\n$$"
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2.1 温度冲击",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2.1 温度冲击",
+      "content": "BY);"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2.1 温度冲击",
+      "content": "b. 试验方法：产品放在封有锡箔纸的盒子里，在负极限温度下试验 $15 \\mathrm{~min}$ ，正极限温度下试验 $15 \\mathrm{~min}$ ，转换时间 $\\leq 5 \\mathrm{~min}$ ；10次循环。"
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2.1 温度冲击",
+      "content": "c. 循环前和循环后的测量：不适用。"
+    },
+    {
+      "block_idx": 226,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2.2 电压处理",
+      "content": "4.7.2.2 电压处理"
+    },
+    {
+      "block_idx": 227,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2.2 电压处理",
+      "content": "试验方法: 电容器应按 4.7.1 规定的安装方法 2 进行安装。产品在 $125_{0}^{+4} \\mathrm{C}$ (CG、CH、2X1、2Cl、BY) 或 $85_{0}^{+4} \\mathrm{C}$ (Y5V、2F2) 下, 施加 2 倍额定电压, 时间为 $100_{-4}^{+4} \\mathrm{~h}$ 。此试验时间结束后, 样品应在室温下, $24 \\mathrm{~h}$ 内达到稳定后, 应分别按 4.7.3, 4.7.4, 4.7.5 和 4.7.6 规定, 测量电容量、损耗角正切、绝缘电阻和介质耐电压。"
+    },
+    {
+      "block_idx": 228,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2.2 电压处理",
+      "content": "注：按4.7.1规定的安装方法2进行电压处理时（其过程不进行测试），其试验电路应符合下列要求："
+    },
+    {
+      "block_idx": 229,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2.2 电压处理",
+      "content": "1. 电源应满足试验电压要求，试验电压应不超过规定电压的±5%;"
+    },
+    {
+      "block_idx": 230,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.2.2 电压处理",
+      "content": "2. 应采用电压监控或人工监控，当试验电压下降或升高超过 5% 时中断试验。电压监控器的阻抗至少应是试验元件等效串联电阻的 10 倍；"
+    },
+    {
+      "block_idx": 231,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.3 电容量(见 3.7)",
+      "content": "4.7.3 电容量(见 3.7)"
+    },
+    {
+      "block_idx": 232,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.3 电容量(见 3.7)",
+      "content": "电容器应按 GJB 360B 方法 305 进行试验，并采用下列细则："
+    },
+    {
+      "block_idx": 233,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.3 电容量(见 3.7)",
+      "content": "a. 测试频率：容量不大于 $100 \\mathrm{pF}$ 时测试频率 $1 \\mathrm{MHz} \\pm 50 \\mathrm{kHz}$ ；容量大于 $100 \\mathrm{pF}$ 时测试频率 $1 \\mathrm{KHz} \\pm 100 \\mathrm{~Hz}$ 。"
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.3 电容量(见 3.7)",
+      "content": "b. 测试电压: $(1.0 \\pm 0.2) \\mathrm{Vrms}$ 。"
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.3 电容量(见 3.7)",
+      "content": "注：介质耐电压或绝缘电阻试验后，电容器在恢复不超过24h的时间内测量电容量。"
+    },
+    {
+      "block_idx": 236,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.4 损耗角正切(见 3.8)",
+      "content": "4.7.4 损耗角正切(见 3.8)"
+    },
+    {
+      "block_idx": 237,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.4 损耗角正切(见 3.8)",
+      "content": "电容器应采用4.7.3规定的频率和电压的电桥或其他适用的设备测量损耗角正切。"
+    },
+    {
+      "block_idx": 238,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.5 绝缘电阻(见 3.9)",
+      "content": "4.7.5 绝缘电阻(见 3.9)"
+    },
+    {
+      "block_idx": 239,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.5 绝缘电阻(见 3.9)",
+      "content": "电容器应按 GJB 360B 方法 302 进行测量，并采用下列规则："
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.5 绝缘电阻(见 3.9)",
+      "content": "注意事项：如果检测结果不符合规定，电容器应用丙酮（分析纯）和酒精（分析纯）仔细进行清洗，以清除污染，包括手指的沾染，清洗后自然凉干或吹干。试验箱内和进行测量时必需注意保持清洁。"
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.5 绝缘电阻(见 3.9)",
+      "content": "a. 试验条件：通过一个足以将充电电流限制在最大为 $50 \\mathrm{~mA}$ 的串联电阻，施加规定的额定电压；"
+    },
+    {
+      "block_idx": 242,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.5 绝缘电阻(见 3.9)",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.5 绝缘电阻(见 3.9)",
+      "content": "12"
+    },
+    {
+      "block_idx": 244,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.5 绝缘电阻(见 3.9)",
+      "content": "b. 特殊条件：如果绝缘电阻在大于 $50\\%$ 的相对湿度下发生失效，则可以在小于 $50\\%$ 的任何相对湿度下再次测量绝缘电阻；"
+    },
+    {
+      "block_idx": 245,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.5 绝缘电阻(见 3.9)",
+      "content": "c. 测量点：引出端之间。"
+    },
+    {
+      "block_idx": 246,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.6 介质耐电压(见 3.10)",
+      "content": "4.7.6 介质耐电压(见 3.10)"
+    },
+    {
+      "block_idx": 247,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.6 介质耐电压(见 3.10)",
+      "content": "电容器应按 GJB 360B 方法 301 进行试验，并采用下列细则："
+    },
+    {
+      "block_idx": 248,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.6 介质耐电压(见 3.10)",
+      "content": "a. 试验电压的大小和性质：250%的额定直流电压；"
+    },
+    {
+      "block_idx": 249,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.6 介质耐电压(见 3.10)",
+      "content": "b. 施加试验电压的持续时间：2s～5s；"
+    },
+    {
+      "block_idx": 250,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.6 介质耐电压(见 3.10)",
+      "content": "c. 试验电压的施加点：电容器引出端之间；"
+    },
+    {
+      "block_idx": 251,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.6 介质耐电压(见 3.10)",
+      "content": "d. 浪涌电流的极限值应不超过 50mA;"
+    },
+    {
+      "block_idx": 252,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.6 介质耐电压(见 3.10)",
+      "content": "e. 试验后的检查：应检查电容器有无可见损伤和击穿。"
+    },
+    {
+      "block_idx": 253,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.7 外观和机械检查",
+      "content": "4.7.7 外观和机械检查"
+    },
+    {
+      "block_idx": 254,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.7 外观和机械检查",
+      "content": "应检查电容器以证实其材料、设计、结构、外形尺寸和加工质量是否符合 3.3、3.4、3.20 的要求。"
+    },
+    {
+      "block_idx": 255,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > .4.7.8 键合强度（见3.11）",
+      "content": ".4.7.8 键合强度（见3.11）"
+    },
+    {
+      "block_idx": 256,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > .4.7.8 键合强度（见3.11）",
+      "content": "电容器应按 GJB548B-2005 方法 2011.1 进行试验，并采用下列细则："
+    },
+    {
+      "block_idx": 257,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > .4.7.8 键合强度（见3.11）",
+      "content": "a. 电容器应按 4.7.1 安装方法 1 规定进行安装；"
+    },
+    {
+      "block_idx": 258,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > .4.7.8 键合强度（见3.11）",
+      "content": "b. 试验条件：D，任选一面在电极中间位置选一处进行键合强度拉力试验；"
+    },
+    {
+      "block_idx": 259,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > .4.7.8 键合强度（见3.11）",
+      "content": "c. 金属丝类型：直径 $25 \\mathrm{~um}$ 金丝；"
+    },
+    {
+      "block_idx": 260,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > .4.7.8 键合强度（见3.11）",
+      "content": "d. 键合强度拉力:30mN;"
+    },
+    {
+      "block_idx": 261,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > .4.7.8 键合强度（见3.11）",
+      "content": "e. 键合强度时间： $3s \\pm 1s$ （适用指定键合强度拉力试验）。"
+    },
+    {
+      "block_idx": 262,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "4.7.9 抗剪强度（见3.12）"
+    },
+    {
+      "block_idx": 263,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "电容器应按 GJB548B-2005 方法 2019.2 规定进行试验,并采用下列细则:"
+    },
+    {
+      "block_idx": 264,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "a. 电容器应按 4.7.1 安装方法 1 规定进行安装；"
+    },
+    {
+      "block_idx": 265,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "b. 对芯片施加力的大小为:"
+    },
+    {
+      "block_idx": 266,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "1515 尺寸：1.16N"
+    },
+    {
+      "block_idx": 267,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "2020 尺寸：1.55N"
+    },
+    {
+      "block_idx": 268,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "2525 尺寸：2.43N"
+    },
+    {
+      "block_idx": 269,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "2040 尺寸：3.1N"
+    },
+    {
+      "block_idx": 270,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "3030 尺寸：3.49N"
+    },
+    {
+      "block_idx": 271,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "3535 尺寸：4.75N"
+    },
+    {
+      "block_idx": 272,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 273,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "13"
+    },
+    {
+      "block_idx": 274,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "3060 尺寸：6.98N"
+    },
+    {
+      "block_idx": 275,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "4040 尺寸：6.2N"
+    },
+    {
+      "block_idx": 276,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "4080 尺寸：12.4N"
+    },
+    {
+      "block_idx": 277,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "5050 尺寸：9.69N"
+    },
+    {
+      "block_idx": 278,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "5080 尺寸：15.5N"
+    },
+    {
+      "block_idx": 279,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.9 抗剪强度（见3.12）",
+      "content": "c. 时间： $3s \\pm 1s$ （适用指定抗剪强度推力试验）"
+    },
+    {
+      "block_idx": 280,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.10 温度特性（见3.13）",
+      "content": "4.7.10 温度特性（见3.13）"
+    },
+    {
+      "block_idx": 281,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.10 温度特性（见3.13）",
+      "content": "电容器应按 4.7.3 规定进行测量，只是在表 9 规定的每个步骤下测量电容量。在表 9 步骤 C 下所获得的电容量应看作是基准点。电容器应在每个温度下保持到温度平衡为止。"
+    },
+    {
+      "block_idx": 282,
+      "type": "table",
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.10 温度特性（见3.13）",
+      "caption": "表 9 温度特性循环",
+      "content": "<table><tr><td>步骤</td><td>电压V</td><td>温度°C</td></tr><tr><td>A</td><td>无</td><td>25±2</td></tr><tr><td>B</td><td>无</td><td>-55±2(CG、CH、2X1、2C1、BY、2F2)或-30±2(Y5V)</td></tr><tr><td>C(基准)</td><td>无</td><td>25±2</td></tr><tr><td>D</td><td>无</td><td>125±2(CG、CH、2X1、2C1、BY)或85±2(Y5V、2F2)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 283,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.10 温度特性（见3.13）",
+      "content": "温度特性计算公式： $\\Delta C/C=(C_{i}-C_{0})/C_{0}$"
+    },
+    {
+      "block_idx": 284,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.10 温度特性（见3.13）",
+      "content": "$C_{0}$ ：在表9步骤C测得的电容量；"
+    },
+    {
+      "block_idx": 285,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.10 温度特性（见3.13）",
+      "content": "$C_{i}$ ：在表9步骤B、D试验温度下测得的电容量；"
+    },
+    {
+      "block_idx": 286,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.11 浸渍（见3.14）",
+      "content": "4.7.11 浸渍（见3.14）"
+    },
+    {
+      "block_idx": 287,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.11 浸渍（见3.14）",
+      "content": "电容器应按 GJB 360B 方法 104 进行试验，并采用下列细则："
+    },
+    {
+      "block_idx": 288,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.11 浸渍（见3.14）",
+      "content": "a. 试验条件: A;"
+    },
+    {
+      "block_idx": 289,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.11 浸渍（见3.14）",
+      "content": "b. 恢复：在最后一次循环结束时，用清水将试验样品很快彻底清洗干净，并将所有表面擦干净或用试验空气吹干；"
+    },
+    {
+      "block_idx": 290,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.11 浸渍（见3.14）",
+      "content": "c. 最后一次循环后的检查和测量: 在 4.3 规定的检验条件下恢复 $24 \\mathrm{~h} \\sim 48 \\mathrm{~h}$ , 电容器应符合 3.14 的要求。"
+    },
+    {
+      "block_idx": 291,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.12 寿命（见3.15）",
+      "content": "4.7.12 寿命（见3.15）"
+    },
+    {
+      "block_idx": 292,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.12 寿命（见3.15）",
+      "content": "电容器应按 GJB 360B 方法 108 进行试验，并采用下列细则："
+    },
+    {
+      "block_idx": 293,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.12 寿命（见3.15）",
+      "content": "a. 电容器应按 4.7.1 安装方法 1 规定进行安装；"
+    },
+    {
+      "block_idx": 294,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.12 寿命（见3.15）",
+      "content": "b. 试验温度和允许偏差: $125_{0}^{+4} \\mathrm{C}$ (CG、CH、2X1、2Cl、BY) 或 $85_{0}^{+4} \\mathrm{C}$ (Y5V、2F2);"
+    },
+    {
+      "block_idx": 295,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.12 寿命（见3.15）",
+      "content": "c. 工作条件：电容器应承受 $200 \\%$ 额定电压，浪涌电流应不超过 $50 \\mathrm{~mA}$ 。必要时，应在电路中"
+    },
+    {
+      "block_idx": 296,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.12 寿命（见3.15）",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 297,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.12 寿命（见3.15）",
+      "content": "14"
+    },
+    {
+      "block_idx": 298,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.12 寿命（见3.15）",
+      "content": "接入一个适当的限流电阻器；"
+    },
+    {
+      "block_idx": 299,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.12 寿命（见3.15）",
+      "content": "d. 试验条件：鉴定检验 2000h；B 组检验 1000h；"
+    },
+    {
+      "block_idx": 300,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.12 寿命（见3.15）",
+      "content": "e. 试验后的测量：在本试验结束时，电容器仍应保持在 $125^{\\circ} \\mathrm{C}$ 或 $85^{\\circ} \\mathrm{C}$ ，按4.7.5规定测量绝缘电阻。然后电容器应返回到4.3规定的检验条件下恢复 $24 \\mathrm{~h} \\sim 48 \\mathrm{~h}$ ，并应进行外观检查有无机械损伤；然后应分别按4.7.3，4.7.4和4.7.5规定测量电容量、损耗角正切和绝缘电阻；"
+    },
+    {
+      "block_idx": 301,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.12 寿命（见3.15）",
+      "content": "f. 最后测量：电容器应符合 3.15 要求。"
+    },
+    {
+      "block_idx": 302,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.13 霉菌（见3.16）",
+      "content": "4.7.13 霉菌（见3.16）"
+    },
+    {
+      "block_idx": 303,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.13 霉菌（见3.16）",
+      "content": "电容器应按 GJB 150.10A-2009 进行试验，并采用下列细则："
+    },
+    {
+      "block_idx": 304,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.13 霉菌（见3.16）",
+      "content": "菌种选择：2组。"
+    },
+    {
+      "block_idx": 305,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.14 低电压耐湿（见3.17）",
+      "content": "4.7.14 低电压耐湿（见3.17）"
+    },
+    {
+      "block_idx": 306,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.14 低电压耐湿（见3.17）",
+      "content": "电容器应按 4.7.1 安装方法 1 规定进行安装并在相对湿度为 $(85 \\pm 5) \\%$ ，温度在 $85^{\\circ}C \\pm 2^{\\circ}C$ 的试验箱中放置 240h，不进行循环。在整个试验期间应通过 $100k\\Omega$ 的电阻器对被试电容器持续施加 $1.3 \\pm 0.25V$ 的直流电压。从箱中取出电容器后应在 4.3 规定的检验条件下恢复 $24h \\sim 48h$ ，并应进行外观检查有无机械损伤；然后应分别按 4.7.5 和 4.7.3 规定测量绝缘电阻（通过 $100k\\Omega$ 的电阻器施加 $1.3 \\pm 0.25V$ 的直流电压）和电容量，应符合 3.17 要求。"
+    },
+    {
+      "block_idx": 307,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.14 低电压耐湿（见3.17）",
+      "content": "注：产品安装方法应确保试验期间，产品表面上不沉积水滴。"
+    },
+    {
+      "block_idx": 308,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.15 耐焊接热（见3.18）",
+      "content": "4.7.15 耐焊接热（见3.18）"
+    },
+    {
+      "block_idx": 309,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.15 耐焊接热（见3.18）",
+      "content": "应按 GJB 360B-2009 方法 210 规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 310,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.15 耐焊接热（见3.18）",
+      "content": "a. 初始测量：按 4.7.3 的规定测量初始电容量；"
+    },
+    {
+      "block_idx": 311,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.15 耐焊接热（见3.18）",
+      "content": "b. 预处理条件: $125_{0}^{+4} \\mathrm{C}$ (CG、CH、2X1、2Cl、BY) 或 $85_{0}^{+4} \\mathrm{C}$ (Y5V、2F2) 条件下保持 $2 \\mathrm{~h}$ , 恢复时间为 $24 \\mathrm{~h}$ ;"
+    },
+    {
+      "block_idx": 312,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.15 耐焊接热（见3.18）",
+      "content": "c. 试验条件：将产品放置在热板上（热板控制台温度： $(260\\pm5)$ ℃），时间： $(10\\pm1)$ s；"
+    },
+    {
+      "block_idx": 313,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 4.7.15 耐焊接热（见3.18）",
+      "content": "d. 试验后测量: 试验后将产品, 恢复最少 $10 \\mathrm{~min}$ , 最长 $24 \\mathrm{~h}$ , 必要时可以用酒精等溶剂进行清洗。在 $25^{\\circ} \\mathrm{C}$ 下测量电容量、损耗角正切和绝缘电阻。"
+    },
+    {
+      "block_idx": 314,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5 交货准备",
+      "content": "5 交货准备"
+    },
+    {
+      "block_idx": 315,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "5.1 包装"
+    },
+    {
+      "block_idx": 316,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "5.1.1 电容器应装入相适用的产品包装用品内（如包装用塑料栅格盒、包装用塑料袋等），内装同一型号、同一批号、同一规格、同一引出端形式的产品，同时附有相应内标签，标签上应标明："
+    },
+    {
+      "block_idx": 317,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "a）质量等级"
+    },
+    {
+      "block_idx": 318,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "b）制造厂名称及商标；"
+    },
+    {
+      "block_idx": 319,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "15"
+    },
+    {
+      "block_idx": 320,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 321,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "c）型号；"
+    },
+    {
+      "block_idx": 322,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "d）额定直流电压；"
+    },
+    {
+      "block_idx": 323,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "e）标称电容量和允许偏差；"
+    },
+    {
+      "block_idx": 324,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "f）生产批号；"
+    },
+    {
+      "block_idx": 325,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "g）电容器数量；"
+    },
+    {
+      "block_idx": 326,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "h）包装日期及包装人姓名或代号。"
+    },
+    {
+      "block_idx": 327,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "5.1.2 将 5.1.1 条中装有电容器的包装用品装入硬纸盒内，每盒内装同一型号、同一批号、同一规格、同一引出端型式的产品，各件用适用软性材料隔垫减振；每盒不超过 2kg。"
+    },
+    {
+      "block_idx": 328,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "5.1.3 装有电容器的包装盒在运输时应装入包装箱中，箱内壁应衬有防潮纸，箱内空隙处用包装料填充，箱盖下面应放有装箱单，其上应标明："
+    },
+    {
+      "block_idx": 329,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "a）制造厂名称或商标；"
+    },
+    {
+      "block_idx": 330,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "b）电容器型号、规格、合同号、包装盒数及箱内电容器总数；"
+    },
+    {
+      "block_idx": 331,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "c）详细规范编号和/或认证标志；"
+    },
+    {
+      "block_idx": 332,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "d）装箱人姓名或代号；"
+    },
+    {
+      "block_idx": 333,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.1 包装",
+      "content": "e）检验者姓名或代号。"
+    },
+    {
+      "block_idx": 334,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.2 贮存",
+      "content": "5.2 贮存"
+    },
+    {
+      "block_idx": 335,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 5.2 贮存",
+      "content": "电容器应贮存在环境温度为（-10～40）℃，相对湿度不大于80%、周围环境无酸性、碱性或其它有害气体的库房中。电容器的交货贮存期不应超过18个月。"
+    },
+    {
+      "block_idx": 336,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6 说明事项",
+      "content": "6 说明事项"
+    },
+    {
+      "block_idx": 337,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.1 预定用途",
+      "content": "6.1 预定用途"
+    },
+    {
+      "block_idx": 338,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.1 预定用途",
+      "content": "芯片瓷介电容器预定用于微带电路中做隔直、旁路、耦合、调谐和滤波等用途。"
+    },
+    {
+      "block_idx": 339,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.2 订货文件内容",
+      "content": "6.2 订货文件内容"
+    },
+    {
+      "block_idx": 340,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.2 订货文件内容",
+      "content": "采购文件应规定下列内容:"
+    },
+    {
+      "block_idx": 341,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.2 订货文件内容",
+      "content": "a. 本规范的名称、编号；"
+    },
+    {
+      "block_idx": 342,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.2 订货文件内容",
+      "content": "b. 完整的型号规格。"
+    },
+    {
+      "block_idx": 343,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.2 订货文件内容",
+      "content": "6.3 订货文件填写示例："
+    },
+    {
+      "block_idx": 344,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.2 订货文件内容",
+      "content": "QJ CT1101-MC3030-2X1-16V-103M-C-Q/HK27014-2016+GJB2442\n① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨"
+    },
+    {
+      "block_idx": 345,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.2 订货文件内容",
+      "content": "①质量等级；②产品型号；③结构和尺寸代号；④温度特性代码；⑤额定电压；⑥标称电容量；⑦电容量允许偏差代码；⑧电极材料代码；⑨产品规范代号。"
+    },
+    {
+      "block_idx": 346,
+      "type": "equation",
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.2 订货文件内容",
+      "content": "$$\n\\overline {{J S}} - 2 0 1 8 - 0) - 2 8\n$$"
+    },
+    {
+      "block_idx": 347,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.2 订货文件内容",
+      "content": "亚 钢铁\n2018.5.18"
+    },
+    {
+      "block_idx": 348,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.2 订货文件内容",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 349,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.2 订货文件内容",
+      "content": "16"
+    },
+    {
+      "block_idx": 350,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.1 质量等级",
+      "content": "6.3.1 质量等级"
+    },
+    {
+      "block_idx": 351,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.1 质量等级",
+      "content": "QJ: 企军标，G: 七专，J: 普军。不标示为工业级。"
+    },
+    {
+      "block_idx": 352,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.2 产品型号",
+      "content": "6.3.2 产品型号"
+    },
+    {
+      "block_idx": 353,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.2 产品型号",
+      "content": "CC1101：1 类瓷芯片瓷介电容器。CT1101：2 类瓷芯片瓷介电容器。"
+    },
+    {
+      "block_idx": 354,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.3 结构和尺寸代号",
+      "content": "6.3.3 结构和尺寸代号"
+    },
+    {
+      "block_idx": 355,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.3 结构和尺寸代号",
+      "content": "MC 表示多层结构，MB 表示多层的宽带电容。前两位数字和后两位数字分别代表电容器端头的长宽英制尺寸。"
+    },
+    {
+      "block_idx": 356,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.4 温度特性代码",
+      "content": "6.3.4 温度特性代码"
+    },
+    {
+      "block_idx": 357,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.4 温度特性代码",
+      "content": "见3.13条。"
+    },
+    {
+      "block_idx": 358,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.5 额定电压",
+      "content": "6.3.5 额定电压"
+    },
+    {
+      "block_idx": 359,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.5 额定电压",
+      "content": "在上下限类别温度之间的任一温度下,可以连续施加在电容器上的最大直流电压，以伏特（V）为单位。见3.5条。"
+    },
+    {
+      "block_idx": 360,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.6 标称电容量",
+      "content": "6.3.6 标称电容量"
+    },
+    {
+      "block_idx": 361,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.6 标称电容量",
+      "content": "标称电容量以皮法拉（pF）为单位，用三位数字表示。前两位为有效数字，最后一位代表有效数字后零的个数，如：103 表示 10000pF。见 3.7 条。"
+    },
+    {
+      "block_idx": 362,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.7 电容量允许偏差代码",
+      "content": "6.3.7 电容量允许偏差代码"
+    },
+    {
+      "block_idx": 363,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.7 电容量允许偏差代码",
+      "content": "电容量允许偏差按表 3 用一个字母表示，符合 GB/T 2691-94“电阻器和电容器标志代码”中的规定。见 3.5 条。"
+    },
+    {
+      "block_idx": 364,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.8 电极材料代码",
+      "content": "6.3.8 电极材料代码"
+    },
+    {
+      "block_idx": 365,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.8 电极材料代码",
+      "content": "C: NiCr/Au（代码省略时表示为 NiCr/Au），G: Ag/Ni/Au"
+    },
+    {
+      "block_idx": 366,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.9 产品规范代号",
+      "content": "6.3.9 产品规范代号"
+    },
+    {
+      "block_idx": 367,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.3.9 产品规范代号",
+      "content": "产品规范代号: Q/HK27014-2016。"
+    },
+    {
+      "block_idx": 368,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.4 其他说明",
+      "content": "6.4 其他说明"
+    },
+    {
+      "block_idx": 369,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.4.1 环境工作条件",
+      "content": "6.4.1 环境工作条件"
+    },
+    {
+      "block_idx": 370,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.4.1 环境工作条件",
+      "content": "设计者要对介质常数随温度、搁置老化和电场强度的变化予以慎重考虑，并应注意到绝缘电阻会随湿度和瓷体表面有机污染物而变化，尤其是在绝缘电阻测量之前，应注意采取措施，保证严格地和彻底地清除掉电容器上的有机污染物。"
+    },
+    {
+      "block_idx": 371,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.4.2 特性替代",
+      "content": "6.4.2 特性替代"
+    },
+    {
+      "block_idx": 372,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.4.2 特性替代",
+      "content": "鉴定合格并有较高质量等级或标有较小电容量允许偏差或较高额定电压或较小温度系数/特性变化的电容器，只要所有其它参数如外形尺寸和引出端等相同，可以替代较低质量等级或较大的电"
+    },
+    {
+      "block_idx": 373,
+      "type": "equation",
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.4.2 特性替代",
+      "content": "$$\n\\sqrt {3} - 2 0 1 8 - 0 7 - 4 6 d _ {1 0} \\frac {y _ {\\mathrm{样}}}{2 0 8 , 1 0}\n$$"
+    },
+    {
+      "block_idx": 374,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.4.2 特性替代",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 375,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.4.2 特性替代",
+      "content": "17"
+    },
+    {
+      "block_idx": 376,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.4.2 特性替代",
+      "content": "容量允许偏差或较低额定电压或较大温度系数/特性变化的电容器。"
+    },
+    {
+      "block_idx": 377,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.4.2 特性替代",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 378,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.4.2 特性替代",
+      "content": "JS-2018-07-46 dw 2018.10"
+    },
+    {
+      "block_idx": 379,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 6.4.2 特性替代",
+      "content": "18"
+    },
+    {
+      "block_idx": 380,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 附录A",
+      "content": "附录A"
+    },
+    {
+      "block_idx": 381,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 22,
+      "breadcrumb": "(规范性附录)",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 382,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > 电容器超声检测",
+      "content": "电容器超声检测"
+    },
+    {
+      "block_idx": 383,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.1 超声扫描规定",
+      "content": "A.1 超声扫描规定"
+    },
+    {
+      "block_idx": 384,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.1 超声扫描规定",
+      "content": "尺寸 2525 及以下型号芯片电容器不进行超声扫描，其余尺寸芯片电容器选用 50M 探头。"
+    },
+    {
+      "block_idx": 385,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.1 超声扫描规定",
+      "content": "“QJ”及“G”等级 100% 进行超声扫描，其它等级不进行超声扫描。"
+    },
+    {
+      "block_idx": 386,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.2 超声扫描方式",
+      "content": "A.2 超声扫描方式"
+    },
+    {
+      "block_idx": 387,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.2 超声扫描方式",
+      "content": "超声波检测仪 C-SCAN 中 Bulk Scan 和 A Scan 等扫描方式，将电容器芯片内部空洞、分层和裂纹缺陷，以波形信号和白色或亮灰色的扫描图象显示出来（选用对称的黑白颜色图显示），白色和亮灰色简称白点，结合波形信号和扫描图象对白点进行判定和测量。"
+    },
+    {
+      "block_idx": 388,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.3 安装",
+      "content": "A.3 安装"
+    },
+    {
+      "block_idx": 389,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.3 安装",
+      "content": "将电容器固定在不锈钢或玻璃平板上（使用粘性不高的温敏胶带固定），然后将板子放入超声波检测仪水槽中，用吹瓶排去电容器表面和边缘的气泡，耦合流体应是离子水或纯净水，超声波检测后，用酒精对样品进行清洗，然后置于 $125^{\\circ}\\mathrm{C}$ 的烘箱中烘 $1\\mathrm{h}$ 。"
+    },
+    {
+      "block_idx": 390,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.4 扫描与观察",
+      "content": "A.4 扫描与观察"
+    },
+    {
+      "block_idx": 391,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.4.1 扫描",
+      "content": "A.4.1 扫描"
+    },
+    {
+      "block_idx": 392,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.4.1 扫描",
+      "content": "安装好探头后，先聚焦电容器上表面得 TOF 上值，将光标点击在电容器上，把“绿色门线”移到上表面波形处，上、下调节探头高度（同时调节能量大小），直到找出上表面正波最大值的 TOF 上值。聚焦电容器下表面得 TOF 下值，将光标点击在电容器上，把“绿色门线”移到下表面波形处（上表面正波后面出现的第一个负波），调节能量大小并上、下调节探头高度，直到找出下表面负波绝对值最大的 TOF 下值。若向下聚焦一直不能找出负波绝对值的最大值，说明电容器较厚不能穿透，需要更换穿透能力更强的探头或对电容器正、反两面分别聚焦扫描。计算 TOF = $\\left(\\text{TOF}_{\\text{上}} + \\text{TOF}_{\\text{下}}\\right)/2$ ，将探头调到 TOF 值，把“绿色门线”移到电容器上、下表面之间的整个内部区域，然后设置扫描面积、速率等参数，最后进行扫描。"
+    },
+    {
+      "block_idx": 393,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.4.2 观察",
+      "content": "A.4.2 观察"
+    },
+    {
+      "block_idx": 394,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.4.2 观察",
+      "content": "扫描图象选用对称的黑白颜色图显示，见图 A.1 所示。黑色部分表示无缺陷，黑色部分点 1 的波形信号见图 A.2。白点 A 和白点 B 表示有空洞等缺陷，白点 A 内点 2 的波形信号见图 A.3。图中红色标注指端电极与陶瓷结合处产生边缘效应出现亮色，不能判为缺陷，该亮色部分点 3 的波形信号见图 A.4。"
+    },
+    {
+      "block_idx": 395,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.4.2 观察",
+      "content": "当白点长轴: 短轴 $\\geq 2: 1$ 时, 定义为带状白点, 见图 A.1 白点 B, 白点 B 长为 L1, 宽为 W1。当白点长轴: 短轴 $< 2: 1$ 时, 定义为不规则圆形白点 (包括椭圆形和近似圆形), 见图 A.1 白点 A, 白点 A 长轴为 D。"
+    },
+    {
+      "block_idx": 396,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.4.2 观察",
+      "content": "为了排除边缘效应产生的干扰信号、不同结构和材质产生的信号差异，所以将电容器分为中间陶瓷区、边缘陶瓷区和端电极区。扫描图象有白点后，应在同区域内观察黑色部位的波形信号对比判定白点是否为缺陷。即中间陶瓷区内有白点，选择中间陶瓷区内黑色部位的波形信号对比判定白点是否为缺陷，若端电极区内有白点，选择端电极区内黑色部位的波形信号对比判定白点是否为缺陷，当判定白点为空洞等缺陷后，测量白点尺寸。"
+    },
+    {
+      "block_idx": 397,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.4.2 观察",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 398,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "(规范性附录) > A.4.2 观察",
+      "content": "19"
+    },
+    {
+      "block_idx": 399,
+      "type": "figure",
+      "page": 23,
+      "breadcrumb": "(规范性附录) > A.4.2 观察",
+      "caption": "",
+      "footnote": "L—电容器长；W—电容器宽；D—较规则圆形白点最大尺寸； $L_{1}$ —带状白点最大尺寸长； $W_{1}$ —带状白点宽；",
+      "img_rel_path": "parts/zh_spec_018__p00/images/5f6e657686644cd0c499ba24c9b443dc9e67584df33f6b72a16f25890e12d231.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为半导体器件（如晶闸管或二极管）的封装外形尺寸图，用于定义器件的物理外形、关键区域划分及尺寸公差。图中展示了器件的主体结构、端电极、陶瓷区、白点标记以及尺寸标注。\n\n2) 坐标轴名称与单位：  \n   无传统坐标轴。图中为二维平面尺寸标注，单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - L：器件总长度，标注为尺寸参数。  \n   - W：器件总宽度，标注为尺寸参数。  \n   - D：端电极区宽度，标注为尺寸参数。  \n   - L1：中间陶瓷区长度，标注为尺寸参数。  \n   - W1：端电极区宽度，标注为尺寸参数。  \n   - 白点A、白点B：器件上的标记点，用于定位或识别。  \n   - 边缘陶瓷区、端电极区、中间陶瓷区：区域划分，用于结构描述。  \n   - 注释说明：端电极与陶瓷结合处的亮色部分为边缘效应所致，非缺陷。\n\n4) 体现的参数耦合或应力限制关系：  \n   - 尺寸参数 L、W、D、L1、W1 之间存在几何约束关系，用于确保器件在封装和安装过程中的机械兼容性。  \n   - 端电极区与陶瓷区的结合区域存在边缘效应，需在检测中区分真实缺陷与正常物理现象，避免误判。  \n   - 白点A和白点B可能用于对齐或标识，影响器件的装配精度。"
+    },
+    {
+      "block_idx": 400,
+      "type": "figure",
+      "page": 23,
+      "breadcrumb": "(规范性附录) > A.4.2 观察",
+      "caption": "图 A.1 电容器超声扫描图象示意图",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_018__p00/images/6f9e9354d13c39ba377b9978ef9b6593f8d95440cf0c9c6318c94021f7102e50.jpg",
+      "content": "图 A.1 电容器超声扫描图象示意图",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   电容器超声扫描图象示意图，用于展示电容器内部结构的超声波检测结果。图中显示了超声波在样品上表面（TOF上）和下表面（TOF下）的反射信号，以及电容器内部扫描区域的信号特征。\n\n2) 坐标轴名称与单位：  \n   横轴：无明确标注，代表时间或距离（通常为超声波传播时间或空间位置）；  \n   纵轴：无明确标注，代表超声波信号强度或振幅。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 样品上表面（TOF上）：在左侧出现一个尖锐的超声波反射峰，表示超声波从样品上表面反射。  \n   - 电容器内部扫描区域：在中间部分，信号呈现为一条平直的基线，表示超声波在电容器内部均匀传播，无明显缺陷或异常。  \n   - 样品下表面（TOF下）：在右侧出现一个较弱的反射峰，表示超声波从样品下表面反射。  \n   - 无具体数值标注，但通过信号形态可判断：  \n     - TOF上反射峰较高，表明上表面反射较强；  \n     - 内部扫描区域信号平直，表明内部结构均匀；  \n     - TOF下反射峰较弱，可能因超声波在传播过程中衰减或下表面反射特性不同。\n\n4) 体现的参数耦合或应力限制关系：  \n   - 超声波在样品上表面和下表面的反射强度差异，可能反映材料密度、界面结合状态或内部缺陷的差异。  \n   - 内部扫描区域的平直信号表明电容器内部无分层、空洞或裂纹等缺陷，符合可靠性要求。  \n   - 通过比较TOF上和TOF下的反射信号强度，可评估电容器的结构完整性和制造质量。"
+    },
+    {
+      "block_idx": 401,
+      "type": "figure",
+      "page": 23,
+      "breadcrumb": "(规范性附录) > A.4.2 观察",
+      "caption": "图A.2 点1的波形信号 图 A.3 点 2 的波形信号",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_018__p00/images/9dc8f85d3dd2b4c02e49b8deacb77a7ac6c14cd7c36d9a9d2698fd8901c08037.jpg",
+      "content": "图A.2 点1的波形信号 图 A.3 点 2 的波形信号",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为超声波检测（UT）中缺陷信号的时域波形示意图，用于说明在材料内部缺陷检测时，超声波信号在样品上下表面及缺陷处的反射与传播特征。图中展示了从样品上表面入射的超声波信号，经样品下表面反射后，再由缺陷处产生负向反射信号，最终形成特定的波形响应。\n\n2) 坐标轴名称与单位：  \n   - 横轴：时间（未标注具体单位，通常为微秒 μs 或纳秒 ns）  \n   - 纵轴：信号幅度（未标注具体单位，通常为电压 V 或任意单位，表示超声波信号的强度）\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 样品上表面（TOF 上）：第一个尖峰为超声波入射到样品上表面的反射信号，波形为正向脉冲，表示超声波从探头进入样品的初始反射。  \n   - 缺陷产生的负波信号：在样品内部某位置出现的负向脉冲，表示超声波在缺陷处发生反射，且反射信号相位反转（负波），表明缺陷为反射界面（如裂纹、气孔等）。  \n   - 样品下表面（TOF 下）：最后一个尖峰为超声波到达样品下表面的反射信号，波形为正向脉冲，表示超声波穿透样品后在底面的反射。  \n   - 波形特征：  \n     - TOF 上 → 缺陷信号：时间间隔表示缺陷距上表面的距离（可通过声速计算）。  \n     - 缺陷信号 → TOF 下：时间间隔表示缺陷距下表面的距离。  \n     - 缺陷信号为负波，说明其反射系数为负，符合典型缺陷（如裂纹）的声学特性。  \n   - 无具体数值标注，但波形相对位置关系明确：  \n     - TOF 上信号最早出现，TOF 下信号最晚出现，缺陷信号位于两者之间。  \n     - 缺陷信号幅度小于TOF上和TOF下信号，表明其反射强度较弱。\n\n4) 体现的参数耦合或应力限制"
+    },
+    {
+      "block_idx": 402,
+      "type": "figure",
+      "page": 23,
+      "breadcrumb": "(规范性附录) > A.4.2 观察",
+      "caption": "图 A.4 点3的波形信号",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_018__p00/images/1b886d022c739e9c418f2b8cb6ce9ee890b0becc6641265196c198e13f900489.jpg",
+      "content": "图 A.4 点3的波形信号",
+      "vlm_transcription": "1) 图表类型与物理含义：时域反射（TDR）波形图，用于表征样品内部结构的电学特性，通过分析反射信号判断样品表面与内部的界面位置及信号干扰情况。\n\n2) 坐标轴名称与单位：横轴为时间（未标注单位），纵轴为信号幅度（未标注单位）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 样品上表面（TOF上）：在时间轴上出现一个尖锐的反射峰，表示信号到达样品上表面的时刻。  \n   - 干扰信号：在样品上表面反射峰之后，出现一系列较小的波动，表示信号在样品内部传播过程中受到的干扰。  \n   - 样品下表面（TOF下）：在时间轴上较远位置出现另一个反射峰，表示信号到达样品下表面的时刻。  \n   - 两个反射峰之间的时间差反映了样品的厚度或信号传播路径长度。\n\n4) 体现的参数耦合或应力限制关系：  \n   - 信号在样品上表面和下表面的反射强度与样品的介电常数和电导率相关。  \n   - 干扰信号的存在可能表明样品内部存在不均匀性或缺陷，影响信号的完整性。  \n   - 通过分析反射峰的时间差，可以推断样品的厚度或信号传播速度，进而评估样品的物理特性。"
+    },
+    {
+      "block_idx": 403,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "(规范性附录) > A.4.2 观察",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 404,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "(规范性附录) > A.4.2 观察",
+      "content": "20"
+    },
+    {
+      "block_idx": 405,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "(规范性附录) > A.5 判据",
+      "content": "A.5 判据"
+    },
+    {
+      "block_idx": 406,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "(规范性附录) > A.5 判据",
+      "content": "电容器应满足以下要求（缺陷示意图见图A.1）"
+    },
+    {
+      "block_idx": 407,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "(规范性附录) > A.5 判据",
+      "content": "a) 当白点为不规则圆形，测量白点长轴尺寸D。3030、3535型芯片电容器D应不大于 $0.35\\mathrm{mm}$ ，3060、4040、4080、5050、5080及以上尺寸芯片电容器D应不大于 $0.5\\mathrm{mm}$ 。"
+    },
+    {
+      "block_idx": 408,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "(规范性附录) > A.5 判据",
+      "content": "b) 当白点为带状，测量白点长 L1 和宽 W1。3030、3535 型电容器芯片 L1 应不大于芯片长或厚的 1/2，W1 应不大于 0.25mm，3060、4040、4080、5050、5080 及以上尺寸电容器 L1 应不大于芯片长或宽的 1/2，W1 应不大于 0.35mm。"
+    },
+    {
+      "block_idx": 409,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "(规范性附录) > A.5 判据",
+      "content": "c) 当出现多个不规则圆形白点时, 测量白点长轴尺寸 D。3030、3535 型芯片电容器: 3 个或更多个大于 $0.25 \\mathrm{~mm}$ 的白点判为不合格, 3060、4040、4080、5050、5080 及以上尺寸芯片电容器: 3 个或更多个大于 $0.35 \\mathrm{~mm}$ 的白点判为不合格。"
+    },
+    {
+      "block_idx": 410,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "(规范性附录) > A.5 判据",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 411,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "(规范性附录) > A.5 判据",
+      "content": "21"
+    },
+    {
+      "block_idx": 412,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 25,
+      "breadcrumb": "(规范性附录) > 附录B",
+      "content": "附录B"
+    },
+    {
+      "block_idx": 413,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 25,
+      "breadcrumb": "(规范性附录) > (规范性附录)",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 414,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 25,
+      "breadcrumb": "(规范性附录) > 破坏性物理分析（DPA）",
+      "content": "破坏性物理分析（DPA）"
+    },
+    {
+      "block_idx": 415,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "(规范性附录) > 破坏性物理分析（DPA）",
+      "content": "除另有协议外，破坏性物理分析（DPA）按 GJB 4027A—2006 工作项目 0202 的规定，其抽样方案、外部目检及用户验收 DPA 要求按下列规定进行。“QJ”及“G”等级 100% 进行破坏性物理分析（DPA），其它等级不进行破坏性物理分析（DPA）。"
+    },
+    {
+      "block_idx": 416,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 25,
+      "breadcrumb": "(规范性附录) > C.1 抽样方案",
+      "content": "C.1 抽样方案"
+    },
+    {
+      "block_idx": 417,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "(规范性附录) > C.1 抽样方案",
+      "content": "按生产批数量的 1% 抽样，不少于 5 只，不大于 10 只。"
+    },
+    {
+      "block_idx": 418,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 25,
+      "breadcrumb": "(规范性附录) > C.2 外部目检",
+      "content": "C.2 外部目检"
+    },
+    {
+      "block_idx": 419,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "(规范性附录) > C.2 外部目检",
+      "content": "应符合3.20要求。"
+    },
+    {
+      "block_idx": 420,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 25,
+      "breadcrumb": "(规范性附录) > C.3 用户验收破坏性物理分析",
+      "content": "C.3 用户验收破坏性物理分析"
+    },
+    {
+      "block_idx": 421,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "(规范性附录) > C.3 用户验收破坏性物理分析",
+      "content": "破坏性物理分析（DPA）应在用户指定的机构进行。当在承制方进行时，应有指定机构的分析人员或其委托人现场监督或进行试验，抽样方案：5（0），对于价格昂贵或批量很小的元器件，样本大小可适当减少，但应经用户批准后实施，根据应用需求，用户保留进一步追加 DPA 项目和样品数的权利。"
+    },
+    {
+      "block_idx": 422,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "(规范性附录) > C.3 用户验收破坏性物理分析",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 423,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "(规范性附录) > C.3 用户验收破坏性物理分析",
+      "content": "22"
+    },
+    {
+      "block_idx": 424,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 26,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范",
+      "content": "CC1101、CT1101型芯片瓷介电容器详细规范"
+    },
+    {
+      "block_idx": 425,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 26,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 编制说明",
+      "content": "编制说明"
+    },
+    {
+      "block_idx": 426,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 编制说明",
+      "content": "本规范产品是参照 GJB 2442-1995《有可靠性指标的单层片式瓷介电容器总规范》、GJB192B-2011《有可靠性指标的无包封多层片式瓷介电容器总规范》及国外同系列产品相关要求编制的，现将在本规范编制过程中一些问题说明如下："
+    },
+    {
+      "block_idx": 427,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 编制说明",
+      "content": "1、产品试验安装方法除执行 GJB 2442—95 的相关要求外，根据产品特点增加了本规范第 4.7.1 中的其他可选择的安装方法。"
+    },
+    {
+      "block_idx": 428,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 编制说明",
+      "content": "2、为确保产品质量，参照最新美军标MIL-PRF-49464C将鉴定试验中第3组中的温度冲击试验调整到第1组，对所有试验产品均进行温度冲击试验。"
+    },
+    {
+      "block_idx": 429,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 编制说明",
+      "content": "3、如果键合强度设备无“设定拉力测试功能”，仅在金丝断开或介质与电极分离等情况下才显示键合强度拉力大小，如果此时的键合强度拉力已大于 $30 \\mathrm{~mN}$ 力判据，仍视为合格。"
+    },
+    {
+      "block_idx": 430,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 编制说明",
+      "content": "4、如果抗剪强度设备无“设定推力测试功能”，仅在其安装部位发生断裂或部分断裂等情况下才显示抗剪强度推力大小，参照 GJB548B-2005 方法 2019.2 设定了第 3.11 条 b、c、d 试验判据。"
+    },
+    {
+      "block_idx": 431,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 编制说明",
+      "content": "5、如果产品采用粘接或焊接安装方式的试验项目（试验后不易取下产品，需在安装基板上测量产品电性能），由于在安装状态下测试产品电性能时，安装基板后应进行性能测试，并作为初始值。"
+    },
+    {
+      "block_idx": 432,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 编制说明",
+      "content": "6、对采用粘接或焊接安装方式安装的试验项目，只是考核电容量的相对变化量。"
+    },
+    {
+      "block_idx": 433,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 编制说明",
+      "content": "Q/HK27014-2016"
+    },
+    {
+      "block_idx": 434,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "CC1101、CT1101型芯片瓷介电容器详细规范 > 编制说明",
+      "content": "23"
+    }
+  ]
+}

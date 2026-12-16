@@ -1,0 +1,2246 @@
+{
+  "doc_id": "en_mech_014",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_Pulsed_Power_Thermal_Screening_to_Detect_Defects_in_Metal_Foil_and_Thin_Film_Resistors.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_Pulsed_Power_Thermal_Screening_to_Detect_Defects_in_Metal_Foil_and_Thin_Film_Resistors.pdf",
+  "total_pages": 28,
+  "num_parts": 1,
+  "size_bytes": 4924624,
+  "sha256": "39f3e9bb293e4609176d6897e0334d461dcad3b772e4c1839cfc6a2bd1e06b7b",
+  "num_blocks": 260,
+  "num_vlm_transcribed": 39,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi",
+      "content": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thin Film Resistors"
+    },
+    {
+      "block_idx": 1,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/dba8827f85727b7178cddb7609dfd00a976078c06cb3a4b9b72a0aa66e28fa15.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Infrared thermography image from a pulsed-power thermal screening test to detect defects in metal foil or thin-film resistors. The purpose is to identify localized hot spots (defects) in the resistor pattern.\n\n2) Axes & units: Not applicable. This is a 2D spatial image (x-y plane) showing the surface of a resistor component. No axes or units are labeled.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. The image is qualitative, showing two bright spots (circled in yellow) indicating areas of higher temperature. No quantitative data such as temperature values, power levels, or time durations are provided.\n\n4) Parameter coupling or stress constraints shown: The image shows the effect of pulsed power applied to the resistor, causing localized heating at defect sites. The bright spots indicate regions with higher resistance or poor thermal conductivity, which are stressed by the pulsed current. The surrounding resistor pattern (parallel lines) is the structure being tested. The test is designed to detect defects that would lead to failure under operational stress."
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi",
+      "content": "Jay Brusse\nASRC AS&D at NASA Goddard Space Flight Center"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi",
+      "content": "Lyudmyla Panashchenko\nNASA Goddard Space Flight Center"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi",
+      "content": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi",
+      "content": "1"
+    },
+    {
+      "block_idx": 7,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Acronyms & Abbreviations",
+      "content": "Acronyms & Abbreviations"
+    },
+    {
+      "block_idx": 8,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Acronyms & Abbreviations",
+      "caption": "",
+      "content": "<table><tr><td>Al-N</td><td>Aluminum Nitride</td></tr><tr><td>DPA</td><td>Destructive Physical Analysis</td></tr><tr><td>FA</td><td>Failure Analysis</td></tr><tr><td>InSb</td><td>Indium Antimonide</td></tr><tr><td>NASA</td><td>National Aeronautics and Space Administration</td></tr><tr><td>NEPP</td><td>NASA Electronic Parts &amp; Packaging (NEPP) Program</td></tr><tr><td>NiCr</td><td>Nichrome</td></tr><tr><td>ppm</td><td>Parts Per Million</td></tr><tr><td>PWB</td><td>Printed Wiring Board</td></tr><tr><td>SEM</td><td>Scanning Electron Microscope</td></tr><tr><td>SMT</td><td>Surface Mount Technology</td></tr><tr><td>STOL</td><td>Short Time Over Load</td></tr><tr><td>TCR</td><td>Temperature Coefficient of Resistance</td></tr><tr><td>Attribute</td><td></td></tr><tr><td>Package Configurations</td><td>Surface Mount Technology (SMT); Through Hole</td></tr><tr><td>Resistance Values</td><td>Custom Values; 5Ω to 125kΩ (standard SMT)</td></tr><tr><td>Resistance Tolerance</td><td>±0.01% (±100 ppm)</td></tr><tr><td>Temperature Coefficient of Resistance (TCR)</td><td>&lt; ±1 ppm/°C from -55°C to +125°C</td></tr><tr><td>Load Life Stability</td><td>±0.03% (±300ppm) after 2k hour life test @ 1x rated power @ 70°C</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Acronyms & Abbreviations",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Acronyms & Abbreviations",
+      "content": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Acronyms & Abbreviations",
+      "content": "2"
+    },
+    {
+      "block_idx": 12,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Acronyms & Abbreviations",
+      "caption": "[Continued Table] A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Acronyms & Abbreviations",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 13,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Acronyms & Abbreviations",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/2a507d7beffd7c5b583868b1e29084848b6844a09477ded2113d3fd726f68087.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of SMT chip resistors, showing standardized size codes and physical dimensions for comparison.\n\n2) Axes & units: Not applicable (no axes). The vertical scale is a 5 mm reference bar on the left.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- 0603: 0.06\" x 0.03\" (1.6 mm x 0.8 mm)\n- 0805: 0.08\" x 0.05\" (2.0 mm x 1.25 mm)\n- 1206: 0.12\" x 0.06\" (3.2 mm x 1.6 mm)\n- 1506: 0.15\" x 0.06\" (3.8 mm x 1.6 mm)\n- 2010: 0.20\" x 0.10\" (5.0 mm x 2.5 mm)\n- The 5 mm scale bar provides a reference for the largest component (2010).\n\n4) Parameter coupling or stress constraints shown: No stress constraints or parameter coupling are shown. The figure only illustrates the physical size relationship between different SMT resistor packages."
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Acronyms & Abbreviations",
+      "content": "Foil Resistors Have Many Favorable Attributes"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Acronyms & Abbreviations",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Acronyms & Abbreviations",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Acronyms & Abbreviations",
+      "content": "3"
+    },
+    {
+      "block_idx": 18,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "1405"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "\\- Resistor element is made from foil sheets of NiCr-based alloys"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "\\- Resistor gridline patterns are created by photolithography and electrochemical etching"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "\\- Resistor foil is adhesively-bonded to an alumina substrate"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "\\- Precise resistance values achieved by laser or mechanical cutting of combinations of \"trim tabs\" connected in parallel with resistor pattern segments of different values"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "• Various resistor termination options exist"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "\\- Polymeric and epoxy coatings protect the resistor element"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "Layers"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "Thickness\n(Typical)"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "\\~10 - 20μm"
+    },
+    {
+      "block_idx": 28,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/cbd903c5f869f5a729bc9a6e772f7c490960105b07b8ccda89127573cf27a106.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a conceptual cross-sectional diagram illustrating the layered structure of a thin-film resistor or thermal screening component, likely for a pulsed-power test. Its purpose is to show the material composition and typical thicknesses of each layer.\n\n2) Axes & units: The diagram has no axes. It is a 2D cross-section with no coordinate system. Units are micrometers (μm) for thickness.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Epoxy Coating: ~10 - 20 μm\n- Polymer Coating: ~10 μm\n- Etched NiCr Foil: ~2 - 5 μm\n- Adhesive: ~5 μm\n- Alumina Substrate: Not specified (but implied to be the base layer)\n\n4) Parameter coupling or stress constraints shown: The diagram shows a stacked structure where the thin NiCr foil (2-5 μm) is the primary resistive element, bonded to an adhesive layer, which is on an alumina substrate. The coatings (epoxy and polymer) are on top, likely for protection. The \"Conceptual Not to Scale\" note indicates that the relative thicknesses are not accurate, but the layer sequence and typical thickness ranges are the key technical information. The thinness of the NiCr foil suggests it is susceptible to defects that could be detected by pulsed-power thermal screening."
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "\\~10 μm"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "\\~2 - 5μm"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "\\~5 μm"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "Conceptual\nNot to Scale"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "Basic Construction of a SMT Foil Resistor"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "4"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "1. Wider Foil Gridlines (e.g., $\\sim > 10 \\mu m$ )"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "2. Thicker Foil (e.g., \\~ 5 μm)"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1405",
+      "content": "3. Shorter Path Lengths"
+    },
+    {
+      "block_idx": 40,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Low Resistance Values",
+      "content": "Low Resistance Values"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Low Resistance Values",
+      "content": "A = Cross Sectional Area of Gridline"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Low Resistance Values",
+      "content": "(i.e., thickness \\* width)"
+    },
+    {
+      "block_idx": 43,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Low Resistance Values",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/baf54176ffe126fe7617a2d9f36de0b64e1c8bc3b9e2135448ce9a0616d7b173.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing a thin-film resistor structure with a defect, used to demonstrate a screening method for detecting pattern defects in low-resistance resistors.\n\n2) Axes & units: Not applicable (no plotted axes). Scale bar: 200 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:  \n- Size: 1206 (standard resistor package size).  \n- Resistance: 49.9 Ω.  \n- Scale: 200 µm.\n\n4) Parameter coupling or stress constraints shown:  \n- The image shows a resistor with a specific resistance value (49.9 Ω) and package size (1206), indicating the test is for low-resistance components.  \n- The micrograph reveals a pattern defect (likely a break or discontinuity in the resistive trace), which is the target for detection via pulsed-power and infrared imaging.  \n- The test method is designed to identify such defects in bulk metal foil or thin-film resistors with low resistance values."
+    },
+    {
+      "block_idx": 44,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resistance Values",
+      "content": "High Resistance Values"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resistance Values",
+      "content": "1. Narrower Foil Gridlines (e.g., $\\sim < 10\\mu m$ )"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resistance Values",
+      "content": "2. Thinner Foil (e.g., $\\sim 2\\mu \\mathrm{m}$ )"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resistance Values",
+      "content": "3. Longer Path Lengths"
+    },
+    {
+      "block_idx": 48,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resistance Values",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/a62b6261221022da8a7b137af9032ddd53ac30c312d662cdf02e40dc9cf848d7.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing a thin-film resistor with a defect, used to demonstrate a screening method for detecting pattern defects in high-resistance resistors.\n\n2) Axes & units: Not applicable (no graph). Scale bar: 200 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Resistor size: 1206 (standard package size).\n- Resistance value: 20,000 Ω (20 kΩ).\n- Scale: 200 µm.\n\n4) Parameter coupling or stress constraints shown: The image shows a resistor with a high resistance value (20 kΩ) in a 1206 package, which is relevant to the screening method for detecting defects in high-resistance thin-film resistors. The micrograph highlights the physical structure and potential defect locations, which are critical for reliability assessment under pulsed-power and thermal stress conditions."
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resistance Values",
+      "content": "Foil Resistor Gridline Patterns"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resistance Values",
+      "content": "R = Resistance (Ω)"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resistance Values",
+      "content": "$\\boxed{R = \\frac{\\rho * L}{A}}$"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resistance Values",
+      "content": "ρ = Resistivity of Foil"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resistance Values",
+      "content": "L = Length of Resistor Element"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resistance Values",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resistance Values",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resistance Values",
+      "content": "5"
+    },
+    {
+      "block_idx": 57,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "content": "Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "content": "Notches"
+    },
+    {
+      "block_idx": 59,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/b436660bba5733a065dd989afe867ceab9cc1de5cebbae84ff0abc3cba511638.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph from a scanning electron microscope (SEM), showing a defect in a nichrome foil resistor gridline. Purpose is to identify and characterize a localized notch defect that can lead to failure under high current or thermal stress.\n\n2) Axes & units: Not applicable (micrograph, no plotted axes). Scale bar: 2 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Magnification: 5.27 KX\n- Accelerating voltage (EHT): 5.00 kV\n- Working distance (WD): 14.8 mm\n- Signal: SE2 (secondary electron)\n- Stage angle: 50.0°\n- Date: 14 Jan 2013\n- Operator: Ron Weachock\n- Defect: Notch in the nichrome foil gridline, indicated by a red arrow.\n\n4) Parameter coupling or stress constraints shown: The notch defect represents a localized constriction in the current path, which increases current density and thermal stress at that point. This can lead to localized overheating, accelerated degradation, and eventual failure under pulsed power or high current conditions. The defect is a critical reliability concern in metal foil resistors."
+    },
+    {
+      "block_idx": 60,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Bridges",
+      "content": "Bridges"
+    },
+    {
+      "block_idx": 61,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Bridges",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/b5251c63700d258d53b2c2e05c6e9ee04fc9d78468da8094fc313c57a168ec2f.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Scanning electron microscope (SEM) micrograph showing defects in a metal foil resistor pattern. Purpose is to visualize and identify \"Bridge Defects\" where the resistive material has formed an unintended conductive bridge between adjacent traces.\n\n2) Axes & units: Not applicable (no plotted axes). The image is a 2D micrograph with a scale bar indicating 10 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Scale: 10 µm.\n- Magnification: 1.54 KX.\n- Working Distance (WD): 4.8 mm.\n- Detector: SE2 (Secondary Electron).\n- Accelerating Voltage (EHT): 10.00 kV.\n- No numerical data points, curves, or formulas are present.\n\n4) Parameter coupling or stress constraints shown: The image shows physical defects (bridges) that could lead to electrical shorting, which is a reliability concern. The defect type (bridge) implies a failure mechanism related to material deposition or etching process control, where the intended isolation between conductive traces is compromised. The stress constraint is electrical, as these bridges can cause excessive current flow and potential failure under operational conditions."
+    },
+    {
+      "block_idx": 62,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Embedded Particles",
+      "content": "Embedded Particles"
+    },
+    {
+      "block_idx": 63,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Embedded Particles",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/b91b1d20c7f636c9d4f669149b78a901f4c01d3b5ba57b965a9e015c77aabc64.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Scanning electron microscope (SEM) micrograph showing a cross-section of a material to identify embedded particles and their interaction with the substrate. The purpose is to detect defects, specifically an Al-N particle within a NiCr gridline, which could affect component reliability.\n\n2) Axes & units: The image is a 2D micrograph with no explicit axes. The scale bar indicates 1 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- EHT = 7.00 kV (Accelerating voltage)\n- WD = 10 mm (Working distance)\n- Signal A = SE2 (Secondary electron signal)\n- Mag = 13.56 K X (Magnification)\n- Scale: 1 µm\n- Material labels: Al-N Particle, NiCr Gridline\n\n4) Parameter coupling or stress constraints shown: The image shows a physical defect (Al-N particle) embedded in a NiCr gridline, which could lead to localized heating, current crowding, or mechanical stress under pulsed power conditions, potentially causing failure in metal foil or thin-film resistors. The presence of the particle may alter the electrical and thermal properties of the gridline."
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Embedded Particles",
+      "content": "1. Constriction defects contribute directly to the final resistance value (e.g., bridges provide parallel resistor pathway)."
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Embedded Particles",
+      "content": "2. Constriction defects are at risk of breaking due to thermomechanical fatigue fracture especially during power cycling"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Embedded Particles",
+      "content": "1. Constrictions carry higher current density and develop localized ‘hot spots’ due to Joule heating"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Embedded Particles",
+      "content": "2. Hot spots produce locally greater expansion of the NiCr foil"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Embedded Particles",
+      "content": "3. If a constriction defect fractures, then a positive resistance shift, including open circuit, will occur."
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Embedded Particles",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Embedded Particles",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Embedded Particles",
+      "content": "6"
+    },
+    {
+      "block_idx": 72,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Standard Screening Tests are Not 100% Effective at Detecting Constriction Defects",
+      "content": "Standard Screening Tests are Not 100% Effective at Detecting Constriction Defects"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Standard Screening Tests are Not 100% Effective at Detecting Constriction Defects",
+      "content": "Despite Performing These Screening Tests,\nResistors with Significant Constriction Defects are Still Occasionally Received"
+    },
+    {
+      "block_idx": 74,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Standard Screening Tests are Not 100% Effective at Detecting Constriction Defects",
+      "caption": "",
+      "content": "<table><tr><td>Test Method</td><td>Test Conditions</td><td>Rejection Criteria</td></tr><tr><td>Pre-Encapsulation Optical Microscopy</td><td>30x to 60x Magnification</td><td>Notches &gt;75% nominal line widthBridges &lt;10% smallest line width</td></tr><tr><td>Short Time Overload (STOL)</td><td>6.25x Rated PowerFor 5 Seconds</td><td>ΔR&gt;0.02%</td></tr><tr><td>Power Conditioning</td><td>1x to 1.5x Rated Power@ Max Operating TempFor 100 Hours</td><td>ΔR&gt;0.03%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Standard Screening Tests are Not 100% Effective at Detecting Constriction Defects",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Standard Screening Tests are Not 100% Effective at Detecting Constriction Defects",
+      "content": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Standard Screening Tests are Not 100% Effective at Detecting Constriction Defects",
+      "content": "7"
+    },
+    {
+      "block_idx": 78,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Hot Spots! A New Screening Method to Detect Localized Constrictions Pulsed-Power Combined with High Resolution Infrared ",
+      "content": "Hot Spots! A New Screening Method to Detect Localized Constrictions Pulsed-Power Combined with High Resolution Infrared Imaging"
+    },
+    {
+      "block_idx": 79,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1. Apply pulsed-power to resistor",
+      "content": "1. Apply pulsed-power to resistor"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1. Apply pulsed-power to resistor",
+      "content": "• 6.25x rated power ← same as STOL"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1. Apply pulsed-power to resistor",
+      "content": "• 50 ms, 10% duty cycle"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1. Apply pulsed-power to resistor",
+      "content": "• 1 or more pulses"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1. Apply pulsed-power to resistor",
+      "content": "• These conditions confine heating to the localized constrictions"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1. Apply pulsed-power to resistor",
+      "content": "2. Examine resistor with high resolution infrared camera (e.g. FLIR SC8300)"
+    },
+    {
+      "block_idx": 85,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 1. Apply pulsed-power to resistor",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/e0316e0b12b843a7db555b7efb1542186c42f69ba0ce96a41f5a6090299ec53a.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Infrared thermal image used to detect defects in a metal foil or thin-film resistor during pulsed-power testing. The purpose is to identify localized hot spots indicating potential defects.\n\n2) Axes & units: Not applicable. This is a 2D spatial image, not a graph. The color scale represents temperature, with white indicating hotter regions.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The image shows two bright spots (white) circled in yellow, indicating areas of higher temperature. The legend states \"White = Hotter,\" but no specific temperature values, numerical limits, or formulas are provided.\n\n4) Parameter coupling or stress constraints shown: The image shows the effect of pulsed-power on the resistor, where defects cause localized heating (hot spots). The stress constraint is the pulsed-power applied, which induces thermal stress, revealing defects through increased temperature in those areas."
+    },
+    {
+      "block_idx": 86,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 3. Reject resistors with \"hot spots\"",
+      "content": "3. Reject resistors with \"hot spots\""
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 3. Reject resistors with \"hot spots\"",
+      "content": "\\- Hot spots are indicative of constriction defects (e.g., notches, bridges, embedded particles)"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 3. Reject resistors with \"hot spots\"",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 3. Reject resistors with \"hot spots\"",
+      "content": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 3. Reject resistors with \"hot spots\"",
+      "content": "8"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > 3. Reject resistors with \"hot spots\"",
+      "content": "Date :14 Jan 2013 Ron Wea\nMag = 4.46 K X"
+    },
+    {
+      "block_idx": 92,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Demonstration of New Screening Method Using DPA Sample with Bridge and Notch Defects",
+      "content": "Demonstration of New Screening Method Using DPA Sample with Bridge and Notch Defects"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Demonstration of New Screening Method Using DPA Sample with Bridge and Notch Defects",
+      "content": "Bridge Defect"
+    },
+    {
+      "block_idx": 94,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Demonstration of New Screening Method Using DPA Sample with Bridge and Notch Defects",
+      "caption": "",
+      "footnote": "SEM Image",
+      "img_rel_path": "parts/en_mech_014__p00/images/27c0c73ec76db25fd7df7a2109613f6b7ee52bfbcd05f88a69dcec4c692b67bf.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Scanning Electron Microscope (SEM) image of a metal foil resistor sample with intentional bridge and notch defects, used to demonstrate a pulsed-power thermal screening method for detecting pattern defects.\n\n2) Axes & units: Not applicable (image is a micrograph, not a plot). Scale bar: 10 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no curves or numerical data plotted).\n\n4) Parameter coupling or stress constraints shown: \n- EHT = 5.00 kV (Accelerating voltage)\n- WDD = 14.8 mm (Working distance)\n- Signal A = SE2 (Secondary Electron signal, detector type)\n- Stage at T = 50.0 °C (Stage temperature)\n- Mag = 4.46 kX (Magnification)\n- Date: 14 Jan 2013\n- Operator: Ron Wee\n- The image shows a physical defect (notch) in the resistor pattern, which would affect electrical resistance and thermal behavior under pulsed power, but no quantitative stress or failure data is plotted."
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Demonstration of New Screening Method Using DPA Sample with Bridge and Notch Defects",
+      "content": "Pulsed-Power 6.25x Rated Power 50ms On / 150ms Off"
+    },
+    {
+      "block_idx": 96,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Demonstration of New Screening Method Using DPA Sample with Bridge and Notch Defects",
+      "caption": "",
+      "footnote": "Infrared Image Size 1206, 2 kΩ , ±0.01% Notch Defect",
+      "img_rel_path": "parts/en_mech_014__p00/images/94321e53d32b7b9b15597aedf5c958b8559947b4b3fa5ce645c8212dfbd06da8.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Infrared thermal image used to demonstrate a pulsed-power screening method for detecting defects (bridges and notches) in metal foil or thin-film resistors.\n\n2) Axes & units: Not applicable (no plotted axes). The image is a 2D spatial representation of thermal emission.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- Pulsed-Power: 6.25x Rated Power\n- Pulse Timing: 50ms On / 150ms Off\n- Resistor Size: 1206\n- Resistance: 2 kΩ\n- Resistance Tolerance: ±0.01%\n- The image is labeled \"Infrared Image\" and \"Video Demo\".\n\n4) Parameter coupling or stress constraints shown:\n- The resistor is subjected to a high-power pulse (6.25x rated power) for 50ms, followed by a 150ms off period, creating a pulsed thermal stress.\n- The thermal image captures the resulting temperature distribution, where defects (bridges and notches) appear as localized hot spots (indicated by the white circles).\n- The high pulse power and short duration are used to induce detectable thermal anomalies without causing permanent damage."
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Demonstration of New Screening Method Using DPA Sample with Bridge and Notch Defects",
+      "content": "Video Demo"
+    },
+    {
+      "block_idx": 98,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Demonstration of New Screening Method Using DPA Sample with Bridge and Notch Defects",
+      "caption": "",
+      "footnote": "SEM Image",
+      "img_rel_path": "parts/en_mech_014__p00/images/859b1ef4130284283e6a1afb9418e607851dc8cfc40b1bb04c6396a5703dc9d2.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Scanning Electron Microscope (SEM) image of a metal foil resistor sample, used to demonstrate a screening method for detecting pattern defects (specifically a bridge and notch) in bulk metal foil or thin-film resistors.\n\n2) Axes & units: The image is a 2D micrograph with a scale bar indicating 2 µm. No explicit x- and y-axes are labeled, but the scale bar provides spatial reference.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Magnification: 5.27 K X\n- Accelerating voltage (EHT): 5.00 kV\n- Working distance (WD): 14.8 mm\n- Stage angle: 50.0°\n- Date: 14 Jan 2013\n- Signal: A = SE2 (secondary electron signal)\n- Scale: 2 µm\n\n4) Parameter coupling or stress constraints shown: The image shows a physical defect (a bridge and notch) in the resistor pattern, which is a structural defect that could lead to electrical failure under high current or thermal stress. The use of pulsed power in the screening method implies that the defect may be detectable under transient thermal stress, but the image itself does not show stress or current parameters. The defect's geometry (bridge and notch) suggests a potential for localized heating or current crowding, which could be a failure mechanism."
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Demonstration of New Screening Method Using DPA Sample with Bridge and Notch Defects",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Demonstration of New Screening Method Using DPA Sample with Bridge and Notch Defects",
+      "content": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Demonstration of New Screening Method Using DPA Sample with Bridge and Notch Defects",
+      "content": "9"
+    },
+    {
+      "block_idx": 102,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > These Protective Coatings are “See Through” for Infrared Wavelengths of 3μm to 5μm Even With No Power Applied to the Res",
+      "content": "These Protective Coatings are “See Through” for Infrared Wavelengths of 3μm to 5μm Even With No Power Applied to the Resistor"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > These Protective Coatings are “See Through” for Infrared Wavelengths of 3μm to 5μm Even With No Power Applied to the Res",
+      "content": "Enables Post-Procurement Screening of SMT Foil Resistors"
+    },
+    {
+      "block_idx": 104,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Optical Image",
+      "content": "Optical Image"
+    },
+    {
+      "block_idx": 105,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Optical Image",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/c91fd7b3ddbccbb316a32ddff865840931085f790ed9d36c532ce1bcc5808581.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a micrograph of a thin-film resistor, showing a defect or pattern anomaly on its surface. The purpose is to visually identify defects in the resistor's resistive layer.\n\n2) Axes & units: Not applicable; this is a 2D optical image without plotted axes.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The number \"1214\" is printed on the resistor's surface, likely indicating a part number or batch code. The defect appears as a dark, irregularly shaped line or crack in the resistive layer.\n\n4) Parameter coupling or stress constraints shown: The defect suggests a potential failure mechanism such as a crack or discontinuity in the resistive film, which could lead to increased resistance or open-circuit failure under electrical or thermal stress. The image highlights a physical defect that may compromise the resistor's reliability."
+    },
+    {
+      "block_idx": 106,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Image",
+      "content": "Infrared Image"
+    },
+    {
+      "block_idx": 107,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Image",
+      "caption": "",
+      "footnote": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018.",
+      "img_rel_path": "parts/en_mech_014__p00/images/7aa2c0d22a82ce7a1e23ec1541793f9e2456ff331cde2074f444c446c8c0ef20.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Infrared thermal image of a metal foil resistor during pulsed-power testing to detect pattern defects.\n2) Axes & units: Not applicable (no plotted axes; spatial image of a component).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative plot; qualitative thermal image).\n4) Parameter coupling or stress constraints shown: The image shows a resistor with a serpentine pattern. The thermal image reveals non-uniform heating, indicating potential defects such as voids or thinning in the metal foil. The pulsed-power stress is applied to induce thermal gradients, and the infrared imaging detects anomalies in heat distribution, which correlate to structural defects."
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Image",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Image",
+      "content": "10"
+    },
+    {
+      "block_idx": 110,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Image",
+      "caption": "Foil Resistors Used for Evaluation",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/3ed976bae1e9efea8a72b6838430ace58179fbefc8162e842e936a8d1e62d838.jpg",
+      "content": "Foil Resistors Used for Evaluation",
+      "vlm_transcription": "1) Figure type & purpose: Flowchart of a reliability screening and failure analysis methodology for SMT foil resistors, using pulsed-power infrared characterization before and after a life test to detect defects.\n\n2) Axes & units: Not applicable (flowchart, not a plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Sample size: 280 SMT Foil Resistors (Types A, B, & C).\n- Life test: 10,000 hours.\n- Test conditions: 1x rated power, 70°C ambient.\n- Duty cycle: 1.5 hours ON / 0.5 hours OFF.\n- Characterization method: Pulsed-Power Infrared (before and after life test).\n- Final step: Failure Analysis.\n\n4) Parameter coupling or stress constraints shown:\n- Thermal stress: 70°C ambient during life test.\n- Electrical stress: 1x rated power.\n- Thermal cycling stress: 1.5h ON / 0.5h OFF duty cycle.\n- The method couples pulsed-power electrical stress with infrared thermal imaging to detect defects, with the test sequence designed to induce and identify failure mechanisms."
+    },
+    {
+      "block_idx": 111,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Image",
+      "caption": "",
+      "content": "<table><tr><td rowspan=\"2\">Resistor Size (EIA Footprint)</td><td rowspan=\"2\">Resistance (Ω) &amp; Tolerance</td><td rowspan=\"2\">Power Rating (mW)</td><td rowspan=\"2\">Qty</td><td colspan=\"2\">Resistor Pattern Geometry</td><td rowspan=\"2\">* Type</td></tr><tr><td>Foil Thickness (μm)</td><td>Foil Gridline Width (μm)</td></tr><tr><td>0805</td><td>5.1k ± 0.05%</td><td>100</td><td>40</td><td>2.3</td><td>6.6</td><td>C</td></tr><tr><td>1206</td><td>20k ± 0.05%</td><td>150</td><td>40</td><td>2.5</td><td>4.8</td><td>A</td></tr><tr><td>1206</td><td>20k ± 0.05%</td><td>150</td><td>40</td><td>2.5</td><td>4.8</td><td>B</td></tr><tr><td>1206</td><td>23.5k ± 0.05%</td><td>150</td><td>40</td><td>2.3</td><td>4.3</td><td>C</td></tr><tr><td>1506</td><td>36.45k ± 0.05%</td><td>200</td><td>40</td><td>2.8</td><td>4.1</td><td>A</td></tr><tr><td>1506</td><td>36.45k ± 0.05%</td><td>200</td><td>40</td><td>2.8</td><td>4.1</td><td>B</td></tr><tr><td>2010</td><td>50k ± 0.01%</td><td>300</td><td>40</td><td>2.5</td><td>4.8</td><td>B</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 112,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Image",
+      "caption": "Total 280",
+      "content": "<table><tr><td>*Type</td><td>Foil Classification</td><td>Pre-Encapsulation Screen</td><td>Powered Screening</td></tr><tr><td>A</td><td>Contains Some “Embedded Particles”</td><td>100% Visual Inspection</td><td>1x Short Time Overload (STOL)</td></tr><tr><td>B</td><td>“Particle-Free”</td><td>100% Visual Inspection</td><td>1x Short Time Overload (STOL)</td></tr><tr><td>C</td><td>“Particle-Free”</td><td>100% Visual Inspection</td><td>2x Short Time Overload (STOL)</td></tr></table>",
+      "footnote": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018.",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Image",
+      "content": "Evaluation of New Screening Method"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Image",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Image",
+      "content": "11"
+    },
+    {
+      "block_idx": 116,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Results: Pre-Life Test Pulsed-Power Infrared Screening \\~10% to 25% of Resistors Per Lot Tested Had Constriction Defects",
+      "content": "Results: Pre-Life Test Pulsed-Power Infrared Screening \\~10% to 25% of Resistors Per Lot Tested Had Constriction Defects"
+    },
+    {
+      "block_idx": 117,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Results: Pre-Life Test Pulsed-Power Infrared Screening \\~10% to 25% of Resistors Per Lot Tested Had Constriction Defects",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/16a2e953cccf255b1b06fd70e38c21bf9bfe75a735c37221c51ede5784711fbe.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a summary table of test results from a pulsed-power infrared screening method used to detect defects in metal foil and thin-film resistors. Its purpose is to report the total number of components tested and the number found to have specific defect types.\n\n2) Axes & units: Not applicable (this is a table, not a plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Total components tested: 280\n- Components with Notch Defects: 30\n- Components with Bridge Defects: 28\n\n4) Parameter coupling or stress constraints shown: The table indicates that 30 out of 280 tested resistors (approximately 10.7%) had notch defects, and 28 out of 280 (approximately 10%) had bridge defects. This data supports the context that 10% to 25% of resistors per lot tested had constriction defects, which are likely related to notch and bridge defects. The screening method is designed to detect these pattern defects."
+    },
+    {
+      "block_idx": 118,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Results: Pre-Life Test Pulsed-Power Infrared Screening \\~10% to 25% of Resistors Per Lot Tested Had Constriction Defects",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/1598153277d9e67e1bab7b28f6ea232d403b809cfb2d41f13049b3d7ff33e8fd.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Infrared thermography images used to detect pattern defects (notch and bridge defects) in metal foil or thin-film resistors during pulsed-power screening.\n\n2) Axes & units: Not applicable. The images are grayscale thermal maps with no explicit x-y axes or units.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. The images are qualitative visualizations of thermal anomalies, not quantitative plots.\n\n4) Parameter coupling or stress constraints shown: The images show that under pulsed-power excitation, defects such as notches and bridges cause localized heating (thermal hotspots), indicating increased resistance and potential failure points. The presence of these defects is a key reliability concern, with the screening method identifying resistors that may fail prematurely due to constriction defects."
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Results: Pre-Life Test Pulsed-Power Infrared Screening \\~10% to 25% of Resistors Per Lot Tested Had Constriction Defects",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Results: Pre-Life Test Pulsed-Power Infrared Screening \\~10% to 25% of Resistors Per Lot Tested Had Constriction Defects",
+      "content": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Results: Pre-Life Test Pulsed-Power Infrared Screening \\~10% to 25% of Resistors Per Lot Tested Had Constriction Defects",
+      "content": "12"
+    },
+    {
+      "block_idx": 122,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Results: 3 Life Test Failures (280 Resistors Tested) Abrupt Positive Resistance Shift Failure Modes",
+      "content": "Results: 3 Life Test Failures (280 Resistors Tested) Abrupt Positive Resistance Shift Failure Modes"
+    },
+    {
+      "block_idx": 123,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Results: 3 Life Test Failures (280 Resistors Tested) Abrupt Positive Resistance Shift Failure Modes",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/064de2bc1fbcc0bb89f1fbd0f7cab3c2457d50f07e8ad576a4bc30b6835c7b11.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a photograph of a printed wiring board (PWB) used in a life test to screen for defects in metal foil and thin-film resistors. Its purpose is to demonstrate the test setup for detecting abrupt positive resistance shift failure modes in resistors under pulsed power conditions.\n\n2) Axes & units: Not applicable (no plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no plot).\n\n4) Parameter coupling or stress constraints shown: The board contains 280 resistors (1251 type, 50Ω nominal value) arranged in a grid. The resistors are connected in a series-parallel configuration with test points (labeled 33–48) for electrical measurement. The board is designed for pulsed power testing, where high current pulses are applied to induce thermal stress. The failure mode observed is an abrupt positive resistance shift, indicating a defect in the resistor material or interconnect. The test is conducted under controlled thermal conditions, with infrared imaging used to detect localized heating indicative of defects. The board is mounted on a blue surface, likely for thermal management or insulation. The red mark and 'X' indicate a specific failure location."
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Results: 3 Life Test Failures (280 Resistors Tested) Abrupt Positive Resistance Shift Failure Modes",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Results: 3 Life Test Failures (280 Resistors Tested) Abrupt Positive Resistance Shift Failure Modes",
+      "content": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Results: 3 Life Test Failures (280 Resistors Tested) Abrupt Positive Resistance Shift Failure Modes",
+      "content": "13"
+    },
+    {
+      "block_idx": 127,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Failure Analysis: 0805, 5.1kΩ, S/N 12, Type “C”",
+      "content": "Failure Analysis: 0805, 5.1kΩ, S/N 12, Type “C”"
+    },
+    {
+      "block_idx": 128,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Conclusion:",
+      "content": "Conclusion:"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Conclusion:",
+      "content": "Two bridge defects fractured during life test causing total $\\Delta R \\sim 11000$ ppm"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Conclusion:",
+      "content": "Pulsed-Power Infrared Screen detected both bridge defects as 'hot spots' BEFORE Life Test"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "Pulsed-Power Infrared Screen"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "BEFORE Life\n4 Hot Spots"
+    },
+    {
+      "block_idx": 133,
+      "type": "figure",
+      "page": 14,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/777946725ec64c216b2cf89e980a891120189d9ddfb4c9d28cce3a97ba9a6051.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a pulsed-power infrared thermal screen image used to detect and monitor defect-related hot spots in metal foil or thin-film resistors during life testing. Its purpose is to demonstrate the effectiveness of this screening method in identifying and tracking the evolution of defects over time.\n\n2) Axes & units: The image is a 2D thermal (infrared) image with no explicit axes or units. The grayscale intensity represents temperature, with brighter areas indicating higher temperatures (hot spots).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The image shows a reduction in the number of hot spots from 4 before life testing to 2 after 250 and 2000 hours of life testing. The hot spots are disrupted, indicating a change in defect behavior or failure progression.\n\n4) Parameter coupling or stress constraints shown: The test applies pulsed power to the resistor, creating thermal stress. The infrared screen captures the resulting temperature distribution, highlighting defects as hot spots. The life testing duration (250 and 2000 hours) is a key stress constraint, showing how defect behavior evolves under prolonged operation. The disruption of hot spots suggests a change in the electrical or thermal properties of the defects over time."
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "AFTER 250 & 2k hrs Life\n2 Hot Spots Disrupted"
+    },
+    {
+      "block_idx": 135,
+      "type": "figure",
+      "page": 14,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/9f73ad6ba0158d75bb6af30fb03835d86ea3b14b0ebbe6e50204ae21d9814cfc.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph from a pulsed-power thermal screening study, showing a fractured bridge in a metal foil resistor to identify defect locations.\n\n2) Axes & units: Not applicable (micrograph, no axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Magnification: 6.73 KX\n- Working distance: 4.6 mm\n- Detector: SE2\n- EHT: 10.00 kV\n- Stage angle: 30.0°\n- Red circle highlights a fracture in the bridge structure.\n\n4) Parameter coupling or stress constraints shown: The image indicates a failure site (fractured bridge) under high current/thermal stress, likely caused by localized heating during pulsed-power testing. The fracture suggests a defect in the metal foil or thin film resistor, which could lead to failure under operational stress."
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "14"
+    },
+    {
+      "block_idx": 139,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Failure Analysis: 1206, 20kΩ, S/N 28, Type “A”",
+      "content": "Failure Analysis: 1206, 20kΩ, S/N 28, Type “A”"
+    },
+    {
+      "block_idx": 140,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "Pulsed-Power Infrared Screen"
+    },
+    {
+      "block_idx": 141,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/303499c142a76202ffde2ebf649638c570be66a8335f9650d0db07661d05ca75.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Pulsed-power infrared thermal image used to detect a defect (hot spot) in a metal foil or thin-film resistor during a screening test.\n\n2) Axes & units: Not applicable. This is a 2D thermal image (intensity map), not a graph. The grayscale represents temperature distribution, with brighter areas indicating higher temperature.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. The image is qualitative, showing a single hot spot. No quantitative data (e.g., temperature values, power levels, or time durations) are provided.\n\n4) Parameter coupling or stress constraints shown: The test applies pulsed power to the resistor, causing resistive heating. The infrared camera detects localized temperature rise (hot spot) indicating a defect. The \"BEFORE Life\" label implies this is a pre-life test, and the hot spot is a potential failure precursor. The defect is likely a high-resistance point or partial short, leading to localized overheating under pulsed power stress."
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "BEFORE Life\n1 Hot Spot"
+    },
+    {
+      "block_idx": 143,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Conclusion:",
+      "content": "Conclusion:"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Conclusion:",
+      "content": "One bridge defect fractured during life test causing $\\Delta R \\sim 19400$ ppm"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Conclusion:",
+      "content": "Pulsed-Power Infrared Screen detected this bridge defect as a 'hot spot' BEFORE Life Test"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Conclusion:",
+      "content": "AFTER 4k hrs Life\nHot Spot Disrupted"
+    },
+    {
+      "block_idx": 147,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Conclusion:",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/33cffae35eb3f4b6e7af981fb1ad9b55016ea1a0d97c7620495b825221058a5e.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Infrared thermal image from a pulsed-power screening test, showing the disruption of a hot spot in a metal foil resistor after 4,000 hours of life, indicating a defect detection method.\n\n2) Axes & units: Not applicable (no plotted axes); grayscale intensity represents temperature distribution.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The yellow circle highlights a previously stable hot spot that has been disrupted after 4,000 hours of operation. The red line indicates the path of the thermal anomaly. No numerical values for temperature, time, or power are provided.\n\n4) Parameter coupling or stress constraints shown: The test applies pulsed power to the resistor, inducing thermal stress. The disruption of the hot spot after 4,000 hours indicates a failure mechanism related to material degradation or defect propagation under thermal cycling. The method correlates long-term reliability with transient thermal response."
+    },
+    {
+      "block_idx": 148,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Fractured Bridge",
+      "content": "Fractured Bridge"
+    },
+    {
+      "block_idx": 149,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Fractured Bridge",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/85f1abb2fcf50da7b98100de48779d052a90a3a6a50f639f6d1b675ab9eb08a6.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph (SEM image) showing a fractured bridge defect in a metal foil or thin-film resistor structure, used to identify pattern defects.\n\n2) Axes & units: Not applicable (image is a 2D micrograph, not a plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative plot).\n\n4) Parameter coupling or stress constraints shown: The image highlights a localized fracture (defect) in a periodic structure, indicating a failure mechanism likely due to thermal or mechanical stress. The red triangle and box emphasize the defect location. Technical parameters from the image: \n- Magnification: 1.35 KX\n- Working distance: 9.1 mm\n- Detector: SE2\n- EHT: 20.00 kV\n- Stage angle: 30.0°"
+    },
+    {
+      "block_idx": 150,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Fractured Bridge",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/a37e378ce3e54b8eec5c6bfca803f3ac8c8a4bbb9666f1eefffed753e141215a.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph from a study on detecting defects in metal foil and thin film resistors using pulsed-power thermal screening. It shows a fractured bridge structure, likely a defect site, observed via scanning electron microscopy (SEM).\n\n2) Axes & units: Not applicable (image is a 2D micrograph, not a plot). Scale bar: 1 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative plot). The scale bar indicates 1 µm for size reference.\n\n4) Parameter coupling or stress constraints shown: The image is a result of a pulsed-power test, where thermal stress (induced by high current pulses) likely caused the fracture. The defect (fractured bridge) is a structural failure point, indicating a weak spot in the resistor material. The test conditions (EHT = 20.00 kV, WD = 10.1 mm, Mag = 7.15 KX) are imaging parameters, not stress constraints. The defect is a physical manifestation of a failure mechanism under electrical/thermal stress."
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Fractured Bridge",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Fractured Bridge",
+      "content": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Fractured Bridge",
+      "content": "15"
+    },
+    {
+      "block_idx": 154,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Failure Analysis: 2010, 50kΩ, S/N 48, Type “B”",
+      "content": "Failure Analysis: 2010, 50kΩ, S/N 48, Type “B”"
+    },
+    {
+      "block_idx": 155,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Conclusion:",
+      "content": "Conclusion:"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Conclusion:",
+      "content": "One bridge defect fractured during life test causing $\\Delta R \\sim 4200$ ppm"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Conclusion:",
+      "content": "Pulsed-Power Infrared Screen detected this bridge defect as a 'hot spot' BEFORE Life Test"
+    },
+    {
+      "block_idx": 158,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "Pulsed-Power Infrared Screen"
+    },
+    {
+      "block_idx": 159,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/70133a197e68a4bd89cc8b8f74e54d49a09f278bed61b09ecad9f3ff41638695.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Pulsed-Power Infrared Thermal Image used to detect a defect (hot spot) in a metal foil or thin film resistor during a reliability screening test.\n\n2) Axes & units: Not applicable. This is a 2D thermal image (infrared) with no plotted axes. The intensity represents temperature, but no scale is provided.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The image shows a single, localized hot spot on the resistor element, indicated by a yellow box and arrow. The text \"BEFORE Life 1 Hot Spot\" indicates this defect was present before the component underwent 1 life cycle of testing. The number \"251\" is visible on the resistor, likely a part number or identifier.\n\n4) Parameter coupling or stress constraints shown: The test applies a pulsed power stress to the resistor, which causes resistive heating. The infrared camera detects the resulting temperature distribution. A localized hot spot indicates a defect (e.g., a thinning or crack) in the resistive element, which causes higher resistance and thus higher localized heating under the same current pulse. This method is used to screen for such defects before the component is put into service."
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "BEFORE Life\n1 Hot Spot"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "AFTER 4k hrs Life\nHot Spot Disrupted"
+    },
+    {
+      "block_idx": 162,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/616b78e284a93085e85006cf6e119404062987cf25c054d9d5f13c6ba6931a9b.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph from a scanning electron microscope (SEM), showing a fractured bridge structure in a metal foil or thin-film resistor, likely to illustrate a defect mechanism under pulsed-power thermal stress.\n\n2) Axes & units: Not applicable (no plotted axes); the image is a grayscale micrograph.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Tag = 3.86 K X\n- WD = 7.4 mm (Working Distance)\n- Detector = SE2 (Secondary Electron Detector 2)\n- EHT = 10.00 kV (Accelerating Voltage)\n- Stage at T = 30.0° (Stage Tilt Angle)\n\n4) Parameter coupling or stress constraints shown: The image shows a physical fracture in a bridge structure, which is a failure mode. The SEM parameters (e.g., 10 kV EHT, SE2 detector) indicate the imaging conditions used to capture the defect. The tilt angle (30.0°) suggests the sample was angled for optimal imaging. The fracture is likely a result of thermal stress from pulsed power, as implied by the context of the paper."
+    },
+    {
+      "block_idx": 163,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/feaad8f64ba5465fa56619bd6ea7883e69914d10ae3ec29e4ed1cb62ef6a8ec1.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Scanning electron microscope (SEM) micrograph showing a failure physics defect in a metal foil resistor, specifically a crack or delamination at the interface between the metal foil and the substrate or encapsulant.\n\n2) Axes & units: Not applicable (image is a 2D micrograph, not a plot). Scale bar: 1 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative plot). The red arrow points to a crack or separation at the edge of a metal foil feature.\n\n4) Parameter coupling or stress constraints shown: The image illustrates a physical defect (crack/delamination) that could result from thermal stress during pulsed-power testing, where rapid heating and cooling cycles induce mechanical strain. This defect compromises the integrity of the resistor, potentially leading to increased resistance or failure. The test conditions (EHT = 10.00 kV, WD = 13.6 mm, Mag = 11.14 KX) are operational parameters of the SEM used to capture the image."
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "16"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "1 Resistor failures (i.e., positive $\\Delta R$ and open circuit) sometimes occur due to thermomechanically-induced fatigue fracture of localized constriction defects in the resistor pattern (e.g., notches, bridges, embedded particles)."
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "2. Standard screening techniques (e.g., pre-encapsulation visual, STOL, DPA) Do NOT detect all resistors with significant constriction defects in the resistor pattern."
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "3. New Pulsed-Power Infrared Screening technique has been developed"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "\\- Detects localized constriction defects as “hot spots” using high resolution infrared thermography"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "• Proven effective via 10k hour life test with failure analyses correlating pre-existing constriction defects to ‘hot spots’ and subsequent fractured constrictions after life test"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "\\- Suitable for use as an ‘In-Process Manufacturer Screening Inspection’ prior to encapsulation And as a non-destructive ‘Post-Procurement’ screen for SMT foil resistors"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "New Screening Technique Can Take a Super Stable Resistor Technology and Make it Super Reliable Too"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "Conclusions"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Pulsed-Power Infrared Screen",
+      "content": "17"
+    },
+    {
+      "block_idx": 178,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Acknowledgements",
+      "content": "Acknowledgements"
+    },
+    {
+      "block_idx": 179,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Work Performed in Support of the",
+      "content": "Work Performed in Support of the"
+    },
+    {
+      "block_idx": 180,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > NASA Electronic Parts & Packaging (NEPP) Program",
+      "content": "NASA Electronic Parts & Packaging (NEPP) Program"
+    },
+    {
+      "block_idx": 181,
+      "type": "table",
+      "page": 18,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > NASA Electronic Parts & Packaging (NEPP) Program",
+      "caption": "",
+      "content": "<table><tr><td>Mike Sampson\nManager,\nNASA Electronic Parts &amp; Packaging Program</td><td>Dr. Henning Leidecker\nChief Parts Engineer,\nNASA Goddard Space Flight Center</td></tr><tr><td>Jack Shue\nNASA Goddard Space Flight Center\nOffice of Safety and Mission Assurance</td><td>Alexandros Bontzos, Chris Greenwell,\nTim Mondy, Nilesh Shah,\nRon Weachock\nNASA Goddard Space Flight Center\nParts Analysis Laboratory</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 182,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Foil Resistor Samples and Life Testing Services Provided by",
+      "content": "Foil Resistor Samples and Life Testing Services Provided by"
+    },
+    {
+      "block_idx": 183,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Vishay Precision Group (VPG)",
+      "content": "Vishay Precision Group (VPG)"
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Vishay Precision Group (VPG)",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Vishay Precision Group (VPG)",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Vishay Precision Group (VPG)",
+      "content": "18"
+    },
+    {
+      "block_idx": 187,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Backup Slides",
+      "content": "Backup Slides"
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Backup Slides",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Backup Slides",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Backup Slides",
+      "content": "19"
+    },
+    {
+      "block_idx": 191,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resolution Infrared Camera with 4x lens option FLIR SC8200, SC8300 Series",
+      "content": "High Resolution Infrared Camera with 4x lens option FLIR SC8200, SC8300 Series"
+    },
+    {
+      "block_idx": 192,
+      "type": "figure",
+      "page": 20,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resolution Infrared Camera with 4x lens option FLIR SC8200, SC8300 Series",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/bea25784e58f0a9490f4491603359dbc41a8936ce4828630094608a91593fc2c.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 193,
+      "type": "table",
+      "page": 20,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resolution Infrared Camera with 4x lens option FLIR SC8200, SC8300 Series",
+      "caption": "",
+      "content": "<table><tr><td>Parameter</td><td>Specification</td></tr><tr><td>Detector</td><td>InSb</td></tr><tr><td>Spectral Range</td><td>3 μm to 5 μm</td></tr><tr><td>Measurement Temperature Range</td><td>-20°C to +350°C</td></tr><tr><td>Field of View</td><td>~4.6mm x 5.6mm (&gt;1 million pixels)</td></tr><tr><td>Resolution</td><td>~5 μm per pixel</td></tr><tr><td>Focal Working Distance</td><td>~25mm</td></tr><tr><td>Frame Capture Rate</td><td>&gt;100 frames per second (fps)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resolution Infrared Camera with 4x lens option FLIR SC8200, SC8300 Series",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resolution Infrared Camera with 4x lens option FLIR SC8200, SC8300 Series",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > High Resolution Infrared Camera with 4x lens option FLIR SC8200, SC8300 Series",
+      "content": "20"
+    },
+    {
+      "block_idx": 197,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Comparison of Two Different Infrared Cameras Inspecting the same resistor with 2 constriction defects while applying pow",
+      "content": "Comparison of Two Different Infrared Cameras Inspecting the same resistor with 2 constriction defects while applying power pulses"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Comparison of Two Different Infrared Cameras Inspecting the same resistor with 2 constriction defects while applying pow",
+      "content": "FLIR SC660\n\\~25 µm per pixel"
+    },
+    {
+      "block_idx": 199,
+      "type": "figure",
+      "page": 21,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Comparison of Two Different Infrared Cameras Inspecting the same resistor with 2 constriction defects while applying pow",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/b4699957059ced161224ec26192a8a5bb6513c298b29095fed26841e3550ff2a.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a thermal image from a pulsed-power thermal screening test, used to detect defects (hot spots) in a metal foil or thin-film resistor. It compares the performance of an FLIR SC660 infrared camera.\n\n2) Axes & units: The image is a 2D thermal map with no explicit axes. Color represents temperature, with a palette ranging from green (cooler) to yellow and red (hotter). The pixel resolution is specified as ~25 µm per pixel.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The image shows a single, small, bright yellow spot circled in red, labeled \"1 hot spot detected?\". This indicates a potential defect. The camera model is FLIR SC660.\n\n4) Parameter coupling or stress constraints shown: The test applies pulsed power to the resistor, causing it to heat up. The infrared camera detects the resulting temperature distribution. A hot spot indicates a localized area of higher resistance or a defect, which is a failure mode in resistors. The camera's spatial resolution (~25 µm per pixel) is critical for detecting small defects."
+    },
+    {
+      "block_idx": 200,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Comparison of Two Different Infrared Cameras Inspecting the same resistor with 2 constriction defects while applying pow",
+      "content": "1 hot spot detected?"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Comparison of Two Different Infrared Cameras Inspecting the same resistor with 2 constriction defects while applying pow",
+      "content": "FLIR SC8300HD + 4x Lens \\~5 µm per pixel"
+    },
+    {
+      "block_idx": 202,
+      "type": "figure",
+      "page": 21,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Comparison of Two Different Infrared Cameras Inspecting the same resistor with 2 constriction defects while applying pow",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/9da4099a63ff7143f3b3d0434061453704099fc5fa06918da9992510ec6bf5bd.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Thermal imaging of a resistor with defects, demonstrating the use of a FLIR SC8300HD infrared camera with a 4x lens to detect constriction defects in metal foil or thin-film resistors under pulsed power.\n\n2) Axes & units: Not applicable (no plotted axes). The image is a thermal map with color representing temperature (not explicitly scaled).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The camera has a spatial resolution of approximately 5 µm per pixel. The image shows two constriction defects (highlighted by white circles) with localized hot spots (red/yellow) indicating higher temperature due to increased resistance.\n\n4) Parameter coupling or stress constraints shown: The defects cause localized heating under pulsed power, indicating a failure mechanism related to current density and thermal resistance. The high-resolution thermal imaging allows for detection of these defects, which are critical for reliability."
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Comparison of Two Different Infrared Cameras Inspecting the same resistor with 2 constriction defects while applying pow",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Comparison of Two Different Infrared Cameras Inspecting the same resistor with 2 constriction defects while applying pow",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Comparison of Two Different Infrared Cameras Inspecting the same resistor with 2 constriction defects while applying pow",
+      "content": "21"
+    },
+    {
+      "block_idx": 206,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Basic Construction of a SMT Foil Resistor Cross Section",
+      "content": "Basic Construction of a SMT Foil Resistor Cross Section"
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Basic Construction of a SMT Foil Resistor Cross Section",
+      "content": "Cross Section"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Basic Construction of a SMT Foil Resistor Cross Section",
+      "content": "Line of Cross Section"
+    },
+    {
+      "block_idx": 209,
+      "type": "figure",
+      "page": 22,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Basic Construction of a SMT Foil Resistor Cross Section",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/4beb531b8eb10edecd5b8b30e64aa39e9f19f2b77943d7a5ed92f6e6762c77cc.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a cross-sectional micrograph of a surface-mount device (SMD) metal foil resistor, illustrating its layered construction and material composition. Its purpose is to show the physical structure of the component for analysis of defects or reliability.\n\n2) Axes & units: The image is a 2D micrograph with a scale bar indicating 10 µm. There are no traditional x- and y-axes with units.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The image provides approximate thicknesses for each layer:\n- Epoxy Coating: ~10 - 20 µm\n- Polymer Coating: ~10 µm\n- Resistor Foil (Ni, Cr): ~2 - 5 µm\n- Adhesive: ~5 µm\n- Alumina Substrate: Not specified, but is the base layer.\n\n4) Parameter coupling or stress constraints shown: The image shows the physical arrangement of layers, indicating that the resistor foil (Ni, Cr) is bonded to the alumina substrate via an adhesive layer. The polymer and epoxy coatings are external protective layers. The presence of carbon and sulfur (C, S) in the adhesive layer suggests potential for chemical interactions or degradation. The thickness of the resistor foil (~2-5 µm) is critical for resistance value and power handling. The overall structure implies that mechanical stress, thermal cycling, and environmental exposure (moisture, chemicals) could affect the integrity of the adhesive and coating layers, potentially leading to failure."
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Basic Construction of a SMT Foil Resistor Cross Section",
+      "content": "Epoxy Coating (\\~10 - 20μm)"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Basic Construction of a SMT Foil Resistor Cross Section",
+      "content": "Polymer Coating (\\~10μm)"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Basic Construction of a SMT Foil Resistor Cross Section",
+      "content": "Resistor Foil (\\~2 - 5μm)"
+    },
+    {
+      "block_idx": 213,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Basic Construction of a SMT Foil Resistor Cross Section",
+      "content": "Adhesive ( $\\sim$ 5 $\\mu$ m)"
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Basic Construction of a SMT Foil Resistor Cross Section",
+      "content": "Alumina Substrate"
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Basic Construction of a SMT Foil Resistor Cross Section",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Basic Construction of a SMT Foil Resistor Cross Section",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Basic Construction of a SMT Foil Resistor Cross Section",
+      "content": "22"
+    },
+    {
+      "block_idx": 218,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > SMT Thin Film Resistors Inspected Using New Pulsed-Power Infrared Screening Method Applying 6.25x Rated Power for 100 ms",
+      "content": "SMT Thin Film Resistors Inspected Using New Pulsed-Power Infrared Screening Method Applying 6.25x Rated Power for 100 ms pulses; 10% duty cycle"
+    },
+    {
+      "block_idx": 219,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Inspection Performed Without Removing Resistor Protective Coatings",
+      "content": "Infrared Inspection Performed Without Removing Resistor Protective Coatings"
+    },
+    {
+      "block_idx": 220,
+      "type": "figure",
+      "page": 23,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Inspection Performed Without Removing Resistor Protective Coatings",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/d943e36738144f3ee0d5552f09a597542ab8d33ada9965991e55db8312c27153.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Infrared thermal image used to detect defects in metal foil or thin-film resistors by visualizing temperature distribution under pulsed power excitation.\n\n2) Axes & units: The image is a 2D spatial map (no explicit x-y axes). The color bar on the right represents temperature in degrees Celsius (°C), ranging from 20°C (black) to 90.2°C (white).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The temperature scale ranges from 20°C to 90.2°C. The brightest regions (white) indicate the highest temperatures (up to 90.2°C), while the darkest regions (black) are at 20°C. The resistor pattern shows a series of parallel conductive traces with varying thermal signatures. The leftmost structure shows a stepped pattern with distinct temperature gradients. The rightmost structure is a single wide trace with a uniform high-temperature profile. The central area shows a pattern of repeating U-shaped traces with a consistent temperature distribution. The temperature difference between the hottest and coldest regions is 70.2°C.\n\n4) Parameter coupling or stress constraints shown: The image demonstrates the thermal response of a resistor under pulsed power. The temperature distribution is directly related to the electrical resistance and current density. Defects such as cracks or thinning in the resistor material would appear as localized hot spots (higher temperature) or cold spots (lower temperature) due to increased resistance or reduced current flow. The uniformity of the temperature across the resistor pattern indicates the quality of the material and the absence of defects. The pulsed power excitation allows for rapid heating and cooling, enabling the detection of thermal anomalies without damaging the component."
+    },
+    {
+      "block_idx": 221,
+      "type": "figure",
+      "page": 23,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Inspection Performed Without Removing Resistor Protective Coatings",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/09e70384e67661bc506273956ea89f86fb437d78ea4c34d8735f0c1822fb2e3a.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Infrared thermal image used to detect defects in metal foil or thin-film resistors by visualizing temperature distribution under pulsed power excitation.\n\n2) Axes & units: The image is a 2D spatial map (no explicit x-y axes). The color scale on the right represents temperature in degrees Celsius (°C), ranging from 20.1°C (darkest) to 90.1°C (brightest).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The thermal image shows a pattern of parallel resistor elements. The brightest regions (e.g., ~90.1°C) correspond to areas of higher resistance or defects causing localized heating. The temperature gradient across the pattern indicates non-uniform current distribution. The scale shows discrete temperature values, with the highest temperature at 90.1°C and the lowest at 20.1°C. No specific numerical limits or tolerances are provided in the image.\n\n4) Parameter coupling or stress constraints shown: The image demonstrates the effect of pulsed power on resistor temperature. Higher temperatures in certain sections suggest defects such as cracks or thinning, which increase resistance and cause localized heating. The thermal contrast highlights areas where the resistor's performance deviates from the expected uniform behavior, indicating potential failure points."
+    },
+    {
+      "block_idx": 222,
+      "type": "figure",
+      "page": 23,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Inspection Performed Without Removing Resistor Protective Coatings",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/3e0c93297452b9e607c1ea5919d38be312008276b67b727da84f215b79411892.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Infrared thermal image used to detect defects in metal foil or thin-film resistors by visualizing temperature distribution under pulsed power excitation.\n\n2) Axes & units: The image is a 2D spatial map (x-y plane) with a color scale on the right representing temperature in degrees Celsius (°C), ranging from 20.1°C to 90.1°C.\n\n3) Exact inflection points, numerical limits, or formulas: The temperature scale shows discrete values from 20.1°C to 90.1°C in increments of approximately 1.1–1.4°C. The brightest region (near 90.1°C) corresponds to the rightmost vertical trace, indicating a localized high-temperature spot. The leftmost structure shows a complex pattern with a temperature range from ~20.1°C to ~35.5°C. The central serpentine resistor pattern shows a temperature gradient from ~20.1°C to ~35.5°C, with some sections appearing cooler than others.\n\n4) Parameter coupling or stress constraints shown: The image demonstrates that under pulsed power, defects (e.g., cracks, voids, or poor contacts) in the resistor pattern result in localized heating (hot spots) due to increased resistance. The temperature distribution reflects the electrical current path and highlights areas of abnormal resistance. The presence of a high-temperature region (near 90.1°C) on the rightmost trace suggests a defect or high-resistance point in that section. The uniformity of the central pattern indicates a relatively consistent resistance, while variations in the left structure suggest potential defects. The thermal contrast is used to identify such defects without removing protective coatings."
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Inspection Performed Without Removing Resistor Protective Coatings",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Inspection Performed Without Removing Resistor Protective Coatings",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Infrared Inspection Performed Without Removing Resistor Protective Coatings",
+      "content": "23"
+    },
+    {
+      "block_idx": 226,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > A Case for an Improved Screening Method: Embedded Al-N Particle in Foil Resistor Size 1206, 30 kΩ",
+      "content": "A Case for an Improved Screening Method: Embedded Al-N Particle in Foil Resistor Size 1206, 30 kΩ"
+    },
+    {
+      "block_idx": 227,
+      "type": "figure",
+      "page": 24,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > A Case for an Improved Screening Method: Embedded Al-N Particle in Foil Resistor Size 1206, 30 kΩ",
+      "caption": "",
+      "footnote": "Fractured NiCr Gridline With Embedded Al-N Particle",
+      "img_rel_path": "parts/en_mech_014__p00/images/ef185e15e50e5622d17929622687a6009e1da9a96915e795e22b33db3b4a34b2.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing a defect in a NiCr foil resistor, used to demonstrate a screening method for detecting embedded particles.\n\n2) Axes & units: Not applicable (micrograph, no axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no plot or curve).\n\n4) Parameter coupling or stress constraints shown: The image shows an embedded Al-N particle defect in a NiCr foil resistor (1206, 30 kΩ). The red box highlights the defect, and the scale bar indicates 10 µm. The defect is a structural anomaly in the metal foil, which can lead to localized heating and failure under pulsed power conditions. The presence of the defect is a critical factor in the reliability of the resistor, as it can cause thermal stress and potential failure during operation."
+    },
+    {
+      "block_idx": 228,
+      "type": "figure",
+      "page": 24,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > A Case for an Improved Screening Method: Embedded Al-N Particle in Foil Resistor Size 1206, 30 kΩ",
+      "caption": "",
+      "footnote": "Aluminum Nitride Particle",
+      "img_rel_path": "parts/en_mech_014__p00/images/698c9ddef2c2d48803b801077789c74f080eb70f9865e39189453fbe970549d1.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph from a scanning electron microscope (SEM), showing a defect in a metal foil resistor. The purpose is to identify and analyze an embedded Al-N particle within the resistor's structure.\n\n2) Axes & units: The image is a 2D grayscale micrograph with no explicit axes. The scale bar indicates 1 µm, providing a spatial reference for the features.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, curves, or formulas are present. The scale bar provides a size reference (1 µm), and the red arrow points to a specific feature (embedded Al-N particle), but no quantitative measurements of the particle's size, shape, or electrical properties are given.\n\n4) Parameter coupling or stress constraints shown: The image illustrates a physical defect (embedded Al-N particle) in a 1206, 30 kΩ metal foil resistor. This defect could lead to localized heating, increased resistance, or failure under high current or thermal stress, but no direct stress or performance data is shown. The context implies that such defects are relevant to reliability and screening under pulsed-power conditions."
+    },
+    {
+      "block_idx": 229,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > A Case for an Improved Screening Method: Embedded Al-N Particle in Foil Resistor Size 1206, 30 kΩ",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 230,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > A Case for an Improved Screening Method: Embedded Al-N Particle in Foil Resistor Size 1206, 30 kΩ",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 231,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > A Case for an Improved Screening Method: Embedded Al-N Particle in Foil Resistor Size 1206, 30 kΩ",
+      "content": "24"
+    },
+    {
+      "block_idx": 232,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 25,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Traditional Resistor Screening Methods Optical Microscopy",
+      "content": "Traditional Resistor Screening Methods Optical Microscopy"
+    },
+    {
+      "block_idx": 233,
+      "type": "table",
+      "page": 25,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Traditional Resistor Screening Methods Optical Microscopy",
+      "caption": "",
+      "content": "<table><tr><td></td><td>Thin Film (MIL-PRF-55342)</td><td>Foil Resistors</td></tr><tr><td>Test Conditions</td><td colspan=\"2\">30x to 60x optical microscopy prior to encapsulation</td></tr><tr><td>Sample Size</td><td>100% in-process screen</td><td>100% high reliability products only</td></tr><tr><td>Rejection Criteria</td><td>Voids &gt; 50% nominal line widthBridges &lt; 50% smallest line width</td><td>Voids &gt; 75% nominal line widthBridges &lt; 10% smallest line width</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 234,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Traditional Resistor Screening Methods Optical Microscopy",
+      "caption": "Void > 75% in Foil Resistor",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/050addabcab18de5f7b63db490a6782255eec774ec92d724addf2e7df1afb827.jpg",
+      "content": "Void > 75% in Foil Resistor",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph from a study on pulsed-power thermal screening, showing a void defect in a metal foil resistor. Purpose is to demonstrate a detectable defect (void > 75%) using infrared imaging.\n\n2) Axes & units: Not applicable (micrograph, no axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Void > 75% in foil resistor (indicated by red arrow).\n\n4) Parameter coupling or stress constraints shown: Pulsed-power thermal stress induces heating; voids cause localized thermal resistance, leading to detectable hot spots via infrared imaging. The defect size (>75%) is a threshold for detectability."
+    },
+    {
+      "block_idx": 235,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Traditional Resistor Screening Methods Optical Microscopy",
+      "caption": "Bridge < 10% in Foil Resistor",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/458fef9423eb97fc88100a1265827c4afb970e580a2bad42f63891c3f563ffe0.jpg",
+      "content": "Bridge < 10% in Foil Resistor",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing a defect in a metal foil resistor, specifically a bridge (short) between adjacent resistor traces, used to demonstrate a pulsed-power thermal screening method for detecting pattern defects.\n\n2) Axes & units: Not applicable (micrograph, no axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The caption indicates a \"Bridge < 10% in Foil Resistor,\" meaning the defect (bridge) is less than 10% of the resistor's length. The red arrow points to a physical short between two parallel resistor traces.\n\n4) Parameter coupling or stress constraints shown: The defect (bridge) creates a low-resistance path, leading to localized heating under pulsed power, which is detected via infrared imaging. This indicates a failure mode where a small physical defect (bridge) causes a significant electrical and thermal anomaly under operational stress."
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Traditional Resistor Screening Methods Optical Microscopy",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 237,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Traditional Resistor Screening Methods Optical Microscopy",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Traditional Resistor Screening Methods Optical Microscopy",
+      "content": "25"
+    },
+    {
+      "block_idx": 239,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 26,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Traditional Resistor Screening Methods Short Time Overload (STOL)",
+      "content": "Traditional Resistor Screening Methods Short Time Overload (STOL)"
+    },
+    {
+      "block_idx": 240,
+      "type": "table",
+      "page": 26,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Traditional Resistor Screening Methods Short Time Overload (STOL)",
+      "caption": "[Continued Table] A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Traditional Resistor Screening Methods Optical Microscopy",
+      "content": "<table><tr><td></td><td>Thin Film (MIL-PRF-55342)</td><td>Foil Resistors</td></tr><tr><td></td><td>Thin Film (MIL-PRF-55342)</td><td>Foil Resistors</td></tr><tr><td>Test Conditions</td><td colspan=\"2\">6.25x rated power for 5 seconds</td></tr><tr><td>Sample Size</td><td>20 pcs (space level only)</td><td>10 pcs (high reliability products)</td></tr><tr><td>Rejection Criteria</td><td>ΔR &gt; 0.1%</td><td>ΔR &gt; 0.02%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 241,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 26,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > STOL may sometimes force failure of devices with the most severe pattern constrictions",
+      "content": "STOL may sometimes force failure of devices with the most severe pattern constrictions"
+    },
+    {
+      "block_idx": 242,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > STOL may sometimes force failure of devices with the most severe pattern constrictions",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > STOL may sometimes force failure of devices with the most severe pattern constrictions",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 244,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > STOL may sometimes force failure of devices with the most severe pattern constrictions",
+      "content": "26"
+    },
+    {
+      "block_idx": 245,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Traditional Resistor Screening Methods Power Conditioning",
+      "content": "Traditional Resistor Screening Methods Power Conditioning"
+    },
+    {
+      "block_idx": 246,
+      "type": "table",
+      "page": 27,
+      "breadcrumb": "A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Traditional Resistor Screening Methods Power Conditioning",
+      "caption": "[Continued Table] [Continued Table] A Screening Method Using Pulsed-Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thi > Traditional Resistor Screening Methods Optical Microscopy",
+      "content": "<table><tr><td></td><td>Thin Film (MIL-PRF-55342)</td><td>Foil Resistors</td></tr><tr><td></td><td>Thin Film (MIL-PRF-55342)</td><td>Foil Resistors</td></tr><tr><td>Test Conditions</td><td colspan=\"2\">1.5x rated power for 100 hours at 70°C</td></tr><tr><td>Sample Size</td><td>100% (space level only)</td><td>100% (high reliability products only)</td></tr><tr><td>Rejection Criteria</td><td>ΔR &gt; 0.2%</td><td>ΔR &gt; 0.03%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 247,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 27,
+      "breadcrumb": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions",
+      "content": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions"
+    },
+    {
+      "block_idx": 248,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 249,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions",
+      "content": "To be presented by Jay Brusse at the 3rd Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 250,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions",
+      "content": "27"
+    },
+    {
+      "block_idx": 251,
+      "type": "figure",
+      "page": 28,
+      "breadcrumb": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_014__p00/images/405fd5a5774f96fc6f39e320337b1d39f294f885a4bf294a2fe0a1a98340f0cd.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Scanning electron microscope (SEM) micrograph showing a failure mechanism in a metal foil resistor, specifically a fractured bridge structure.\n\n2) Axes & units: Not applicable (image is a 2D micrograph, not a plot). Scale bar: 1 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Magnification: 6.73 kX\n- Working distance: 4.6 mm\n- Detector: SE2\n- Accelerating voltage: 10.00 kV\n- Stage temperature: 30.0 °C\n- The image highlights a \"Fractured Bridge #1\" with a red box and arrow.\n\n4) Parameter coupling or stress constraints shown: The image illustrates a physical failure (fracture) in a thin-film resistor structure, likely due to thermal stress or mechanical strain from high current pulses, as implied by the context of pulsed power thermal screening. The fracture occurs at a narrow constriction (bridge), indicating that localized heating and stress concentration at this point led to failure."
+    },
+    {
+      "block_idx": 252,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions",
+      "content": "$\\Delta R1 = +10440ppm @ 250 hrs; \\Delta R2 = +815ppm @ 2000 hrs$"
+    },
+    {
+      "block_idx": 253,
+      "type": "figure",
+      "page": 28,
+      "breadcrumb": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions",
+      "caption": "",
+      "footnote": "Mag = 15.30 K X WD = 4.6 mm Detector = SE2",
+      "img_rel_path": "parts/en_mech_014__p00/images/01fa7a2adb5d3a977deea3c14d89bfcca5b1f3346ca0928729fd5195b8c0a6e0.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph from a scanning electron microscope (SEM), showing a fractured bridge in a metal foil or thin film resistor to illustrate a failure mode caused by thermal stress.\n\n2) Axes & units: Not applicable (no plotted axes). Scale bar: 300 nm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Magnification: 15.30 kX\n- Working distance (WD): 4.6 mm\n- Detector: SE2 (secondary electron)\n- Accelerating voltage (EHT): 10.00 kV\n- Stage tilt: 30.0°\n- Scale: 300 nm (indicated by scale bar)\n\n4) Parameter coupling or stress constraints shown: The image highlights a fractured bridge (labeled #4) in a microstructure, indicating failure due to thermal stress or current-induced heating, likely from power conditioning. The presence of a crack in a narrow conductive path suggests that the device failed under high current density or thermal cycling, demonstrating a failure mechanism related to pattern constriction. The scale and magnification indicate the failure is at the nanoscale, relevant to thin-film resistor reliability."
+    },
+    {
+      "block_idx": 254,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 28,
+      "breadcrumb": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions > Conclusion:",
+      "content": "Conclusion:"
+    },
+    {
+      "block_idx": 255,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions > Conclusion:",
+      "content": "This Resistor Exhibited Two Abrupt Positive $\\Delta R$ Shifts During Life Test."
+    },
+    {
+      "block_idx": 256,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions > Conclusion:",
+      "content": "Both Shifts Were Caused by Thermomechanically-Induced Fatigue Fracture of Two Separate Foil Bridge Defects"
+    },
+    {
+      "block_idx": 257,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions > Conclusion:",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 258,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions > Conclusion:",
+      "content": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018."
+    },
+    {
+      "block_idx": 259,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "Power Conditioning may sometimes force failure of devices with the most severe pattern constrictions > Conclusion:",
+      "content": "28"
+    }
+  ]
+}

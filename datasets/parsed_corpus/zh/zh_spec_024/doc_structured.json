@@ -1,0 +1,1374 @@
+{
+  "doc_id": "zh_spec_024",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "G+BJ200A-F102E1-G+BJ220-F102F-330-西安艾力特-详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/G+BJ200A-F102E1-G+BJ220-F102F-330-西安艾力特-详细规范.pdf",
+  "total_pages": 15,
+  "num_parts": 1,
+  "size_bytes": 13491174,
+  "sha256": "87a2f64e1017bc6e493de3f5767d44f7dd81cfdd38cc5395be6f9904aa443187",
+  "num_blocks": 166,
+  "num_vlm_transcribed": 1,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "西安艾力特电子实业有限公司 企业军用标准",
+      "content": "西安艾力特电子实业有限公司 企业军用标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "西安艾力特电子实业有限公司 企业军用标准",
+      "content": "Q/EL25023GY-2014"
+    },
+    {
+      "block_idx": 2,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范",
+      "content": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范",
+      "content": "2014-02-12 发布"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范",
+      "content": "2014-02-20 实施"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范",
+      "content": "西安艾力特电子实业有限公司 批准"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范",
+      "content": "Q/EL"
+    },
+    {
+      "block_idx": 7,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 目 次",
+      "content": "目 次"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 目 次",
+      "content": "目次....I\n签字页....III\n前言....IV\n1 范围....1\n2 引用文件....1\n3 要求....1\n3.1 总则....1\n3.2 材料....1\n3.3 设计和结构....1\n3.3.1 外形尺寸....1\n3.3.2 电缆....1\n3.3.3 波导连接器....1\n3.3.4 保护盖帽或保护罩....1\n3.3.5 标志管、热缩管....1\n3.3.6 外观检查....2\n3.3.7 额定值....2\n3.4 性能要求....2\n3.4.1 电压驻波比....2\n3.4.2 插入损耗....2\n3.4.3 插入损耗的稳定性（当规定时）....2\n3.4.4 插入损耗的一致性（当规定时）....2\n3.4.5 相位差（当规定时）....2\n3.4.6 耐湿....2\n3.4.7 温度冲击....2\n3.4.8 随机振动....2\n3.4.9 冲击（规定脉冲）....2\n3.4.10 弯曲....3\n3.4.11 电缆保持力....3\n3.4.12 盐雾....3\n3.4.13 耐功率（随整机验证）....3\n3.5 标志....3\n3.6 加工质量....3\n4 质量保证规定....3\n4.1 检验的分类....3"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 目 次",
+      "content": "Q/EL25023GY-2014"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 目 次",
+      "content": "I"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 目 次",
+      "content": "4.2 检验条件....3\n4.3 鉴定检验....3\n4.3.1 样本大小....3\n4.3.2 检验程序....3\n4.3.3 失效....4\n4.4 质量一致性检验....4\n4.4.1 逐批检验....4\n4.4.2 周期检验....4\n5 交货准备....5\n附表 1....6\n附图 1....6"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 目 次",
+      "content": "2"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 目 次",
+      "content": "Q/EL25023GY-2014"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 目 次",
+      "content": "II"
+    },
+    {
+      "block_idx": 15,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 签字页",
+      "content": "签字页"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 签字页",
+      "content": "本规范由西安艾力特电子实业有限公司起草。"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 签字页",
+      "content": "本规范主要起草人：张翠"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 签字页",
+      "content": "本规范主要审核人：马英"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 签字页",
+      "content": "本规范质量会签："
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 签字页",
+      "content": "本规范标准化专职人：任邦邦"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 签字页",
+      "content": "本规范标准化责任人："
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 签字页",
+      "content": "本规范批准人：郑志军"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 签字页",
+      "content": "Q/EL25023GY-2014"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 签字页",
+      "content": "III"
+    },
+    {
+      "block_idx": 25,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 前言",
+      "content": "本规范由西安艾力特电子实业有限公司起草。"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 前言",
+      "content": "本规范主要起草人：张翠"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 前言",
+      "content": "本规范主要审核人：马英"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 前言",
+      "content": "本规范质量会签： 王双"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 前言",
+      "content": "本规范标准化专职人:任菲菲"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 前言",
+      "content": "本规范标准化责任人:任晓军"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 前言",
+      "content": "本规范批准人： 郑志军"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 前言",
+      "content": "Q/EL25023GY-2014"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330 型波导电缆组件详细规范 > 前言",
+      "content": "IV"
+    },
+    {
+      "block_idx": 35,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范",
+      "content": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范"
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 1 范围",
+      "content": "本规范规定 $G^{+}BJ200A-F102E1/G^{+}BJ220-F102F-330$ 型波导电缆组件的详细技术要求。"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 1 范围",
+      "content": "本规范适用于 $G^{+}BJ200A-F102E1/G^{+}BJ220-F102F-330$ 型波导电缆组件。"
+    },
+    {
+      "block_idx": 39,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 2 引用文件",
+      "content": "下列文件中的有关条款通过引用而成为本标准的条款。凡注日期或版次的引用文件其后的任何修改单（不包括勘误的内容）或修订版本都不适用本规范，但提倡使用本规范的各方探讨使用其最新版本的可能性。凡未注日期或版本的引用文件，其最新版本适用于本规范。"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 2 引用文件",
+      "content": "GB191 包装储运图示标志"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 2 引用文件",
+      "content": "GB3131 锡合金焊料 铅锡合金和铅合金"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 2 引用文件",
+      "content": "GJB360B-2009 电子及电气元件试验方法"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 2 引用文件",
+      "content": "GJB973A-2004 柔软和半硬射频电缆通用规范"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 2 引用文件",
+      "content": "GJB977-90 波导同轴转换器总规范"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 2 引用文件",
+      "content": "GJB1215A-2005 射频同轴电缆组件通用规范"
+    },
+    {
+      "block_idx": 47,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 48,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.1 总则",
+      "content": "3.1 总则"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.1 总则",
+      "content": "波导电缆组件应符合本规范所规定的所有要求。"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.1 总则",
+      "content": "按本规范提交用户的波导电缆组件应是经鉴定合格的产品。"
+    },
+    {
+      "block_idx": 51,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.2 材料",
+      "content": "3.2 材料"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.2 材料",
+      "content": "材料应能使波导电缆组件符合本规范的要求。"
+    },
+    {
+      "block_idx": 53,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3 设计和结构",
+      "content": "3.3 设计和结构"
+    },
+    {
+      "block_idx": 54,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.1 外形尺寸",
+      "content": "3.3.1 外形尺寸"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.1 外形尺寸",
+      "content": "波导电缆组件的外形尺寸见附图1。"
+    },
+    {
+      "block_idx": 56,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.2 电缆",
+      "content": "3.3.2 电缆"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.2 电缆",
+      "content": "波导电缆组件采用瑞士 HUBER+SUHNER 公司生产的 SUCOFLEX102E 型电缆，电缆外径标称值 $\\Phi 3.9mm$ 。"
+    },
+    {
+      "block_idx": 58,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.3 波导连接器",
+      "content": "3.3.3 波导连接器"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.3 波导连接器",
+      "content": "波导电缆组件所用的波导连接器为波导元件 G $^{+}$ BJ200A-F102E1 和 G $^{+}$ BJ220-F102F。波导连接器应能够使波导电缆组件满足本规范的要求。"
+    },
+    {
+      "block_idx": 60,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.4 保护盖帽或保护罩",
+      "content": "3.3.4 保护盖帽或保护罩"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.4 保护盖帽或保护罩",
+      "content": "每根波导电缆组件在装运和贮存期间应有保护措施。"
+    },
+    {
+      "block_idx": 62,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.5 标志管、热缩管",
+      "content": "3.3.5 标志管、热缩管"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.5 标志管、热缩管",
+      "content": "标志管和热缩管的材料及使用方式应能使波导电缆组件符合本规范的要求。"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.5 标志管、热缩管",
+      "content": "1"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.5 标志管、热缩管",
+      "content": "Q/EL25023GY-2014"
+    },
+    {
+      "block_idx": 66,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.6 外观检查",
+      "content": "3.3.6 外观检查"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.6 外观检查",
+      "content": "波导电缆组件的表面应清洁, 连接器的表面不得有锈蚀、裂纹或其它机械损伤; 电缆外皮应平整, 光滑, 不得有鼓包及划伤。"
+    },
+    {
+      "block_idx": 68,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.7 额定值",
+      "content": "3.3.7 额定值"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.7 额定值",
+      "content": "温度范围: $-45^{\\circ}C \\sim +85^{\\circ}C$"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.3.7 额定值",
+      "content": "频率范围: 见附表 1"
+    },
+    {
+      "block_idx": 71,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4 性能要求",
+      "content": "3.4 性能要求"
+    },
+    {
+      "block_idx": 72,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.1 电压驻波比",
+      "content": "3.4.1 电压驻波比"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.1 电压驻波比",
+      "content": "波导电缆组件的电压驻波比要求见附表1。"
+    },
+    {
+      "block_idx": 74,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.2 插入损耗",
+      "content": "3.4.2 插入损耗"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.2 插入损耗",
+      "content": "波导电缆组件的插入损耗要求见附表1。"
+    },
+    {
+      "block_idx": 76,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.3 插入损耗的稳定性（当规定时）",
+      "content": "3.4.3 插入损耗的稳定性（当规定时）"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.3 插入损耗的稳定性（当规定时）",
+      "content": "不规定。"
+    },
+    {
+      "block_idx": 78,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.4 插入损耗的一致性（当规定时）",
+      "content": "3.4.4 插入损耗的一致性（当规定时）"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.4 插入损耗的一致性（当规定时）",
+      "content": "不规定。"
+    },
+    {
+      "block_idx": 80,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.5 相位差（当规定时）",
+      "content": "3.4.5 相位差（当规定时）"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.5 相位差（当规定时）",
+      "content": "不规定。"
+    },
+    {
+      "block_idx": 82,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.6 耐湿",
+      "content": "3.4.6 耐湿"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.6 耐湿",
+      "content": "波导电缆组件应按 GJB1215A 中 4.5.3 的规定进行试验时，应无目力可见的损伤，电压驻波比和插入损耗应符合 3.4.1 及 3.4.2 的规定。试验时，波导口应配接相应的波导同轴转换器。"
+    },
+    {
+      "block_idx": 84,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.7 温度冲击",
+      "content": "3.4.7 温度冲击"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.7 温度冲击",
+      "content": "波导电缆组件按 GJB360B-2009 规定的方法 107 进行试验， $-45^{\\circ}C \\sim +85^{\\circ}C$ ，极限温度下保持时间为 30 min，温度转换时间小于 5 min，循环次数 10 次，试验后应无目力可见的损伤，电压驻波比和插入损耗应符合 3.4.1 及 3.4.2 的规定。"
+    },
+    {
+      "block_idx": 86,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.8 随机振动",
+      "content": "3.4.8 随机振动"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.8 随机振动",
+      "content": "波导电缆组件应按 GJB360B 规定的方法 214-I 中的试验条件 E 进行试验，三个方向，每方向 5 min，试验后应无外观或机械损伤现象，电压驻波比和插入损耗应符合 3.4.1 及 3.4.2 的规定。"
+    },
+    {
+      "block_idx": 88,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.9 冲击（规定脉冲）",
+      "content": "3.4.9 冲击（规定脉冲）"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.9 冲击（规定脉冲）",
+      "content": "应采用适合的方式将波导电缆组件固定在振动台上，按 GJB360B 中方法 213 中试验条件 C 的规定进行试验，在相互垂直的方向上各冲击 3 次，试验后应无外观或机械损伤现象，电压驻波比和插入损耗应符合 3.4.1 及 3.4.2 的规定。"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.9 冲击（规定脉冲）",
+      "content": "Q/EL25023GY-2014"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.9 冲击（规定脉冲）",
+      "content": "2"
+    },
+    {
+      "block_idx": 92,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.10 弯曲",
+      "content": "3.4.10 弯曲"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.10 弯曲",
+      "content": "波导电缆组件按 GJB1215A-2005 中方法 4.5.6 进行试验，F 为 5N，电缆共弯曲 10 次，弯曲半径不小于 78mm，试验后电缆与连接器的连接处应无分离迹象。"
+    },
+    {
+      "block_idx": 94,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.11 电缆保持力",
+      "content": "3.4.11 电缆保持力"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.11 电缆保持力",
+      "content": "3.4.11.1 把不小于 44.5N 的力沿电缆轴向施加到波导电缆组件壳体上, 加力的时间为 30s; 要求电缆与波导电缆组件壳体的连接处应无分离现象。"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.11 电缆保持力",
+      "content": "3.4.11.2 把 5N 的力施加到电缆轴线上，并且把不小于 0.02N.m 的扭矩从两个方向施加到下端波导连接器的波导壳体上（扭矩值的大小不得对电缆结构造成损伤），要求电缆与波导电缆组件壳体的连接处应无分离现象。"
+    },
+    {
+      "block_idx": 97,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.12 盐雾",
+      "content": "3.4.12 盐雾"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.12 盐雾",
+      "content": "波导电缆组件按 GJB360B 中方法 101 的规定进行试验，试验条件 B，试验后波导电缆组件表面不应有明显的腐蚀和斑点现象。"
+    },
+    {
+      "block_idx": 99,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.13 耐功率（随整机验证）",
+      "content": "3.4.13 耐功率（随整机验证）"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.13 耐功率（随整机验证）",
+      "content": "产品承受如下的功率容量 4 分钟后，应无目力可见的损伤，且产品电压驻波比和插入损耗应符合附表 1 的要求。"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.4.13 耐功率（随整机验证）",
+      "content": "平均功率 100W，峰值功率 300W（占空比 33.3%）。"
+    },
+    {
+      "block_idx": 102,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.5 标志",
+      "content": "3.5 标志"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.5 标志",
+      "content": "产品上应有清晰的标志，标明产品商标、型号、批次号。"
+    },
+    {
+      "block_idx": 104,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.6 加工质量",
+      "content": "3.6 加工质量"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 3.6 加工质量",
+      "content": "波导电缆组件应采用能保证质量一致性的方法进行加工，且不应有影响寿命、使用性或外观的缺陷。界面应无锐边、毛刺、损伤和污染物质，组件的外表面应无影响组件的切口、凹痕裂痕和磨损点或毛口。"
+    },
+    {
+      "block_idx": 106,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 107,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.1 检验的分类",
+      "content": "4.1 检验的分类"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.1 检验的分类",
+      "content": "a 鉴定检验"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.1 检验的分类",
+      "content": "b 质量一致性检验"
+    },
+    {
+      "block_idx": 110,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.2 检验条件",
+      "content": "4.2 检验条件"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.2 检验条件",
+      "content": "除非另有规定，所有检验项目应在 GJB360B 的一般要求中规定的试验标准大气条件下进行。"
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.3 鉴定检验",
+      "content": "4.3 鉴定检验"
+    },
+    {
+      "block_idx": 113,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.3.1 样本大小",
+      "content": "4.3.1 样本大小"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.3.1 样本大小",
+      "content": "抽取 3 个样本单位进行鉴定检验。"
+    },
+    {
+      "block_idx": 115,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.3.2 检验程序",
+      "content": "4.3.2 检验程序"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.3.2 检验程序",
+      "content": "试验样本应经受表 1 所规定的检验。"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.3.2 检验程序",
+      "content": "Q/EL25023GY-2014"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.3.2 检验程序",
+      "content": "3"
+    },
+    {
+      "block_idx": 119,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.3.2 检验程序",
+      "caption": "表 1 鉴定检验",
+      "content": "<table><tr><td>检查或试验</td><td>本标准要求条款</td><td>试验方法(GJB1215A)</td></tr><tr><td>外观和机械检查</td><td>3.2 3.3 3.5 3.6</td><td>4.5.2</td></tr><tr><td>电压驻波比</td><td>3.4.1</td><td>4.5.8</td></tr><tr><td>插入损耗</td><td>3.4.2</td><td>4.5.9</td></tr><tr><td>耐湿</td><td>3.4.6</td><td>4.5.3</td></tr><tr><td>温度冲击</td><td>3.4.7</td><td>4.5.5</td></tr><tr><td>随机振动</td><td>3.4.8</td><td>3.4.8(本规范)</td></tr><tr><td>冲击(规定脉冲)</td><td>3.4.9</td><td>4.5.19</td></tr><tr><td>弯曲</td><td>3.4.10</td><td>4.5.6</td></tr><tr><td>电缆保持力</td><td>3.4.11</td><td>4.5.7</td></tr><tr><td>盐雾</td><td>3.4.12</td><td>4.5.16</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 120,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.3.3 失效",
+      "content": "4.3.3 失效"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.3.3 失效",
+      "content": "一个或多个失效应成为拒绝授予鉴定批准的理由。"
+    },
+    {
+      "block_idx": 122,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4 质量一致性检验",
+      "content": "4.4 质量一致性检验"
+    },
+    {
+      "block_idx": 123,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.1 逐批检验",
+      "content": "4.4.1 逐批检验"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.1 逐批检验",
+      "content": "产品逐批检验应由 A 组检验组成。"
+    },
+    {
+      "block_idx": 125,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.1.1 检验批",
+      "content": "4.4.1.1 检验批"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.1.1 检验批",
+      "content": "一个检验批应由包含相同零件的，在基本相同的条件下生产出来的，并同时提交检验的所有波导电缆组件组成。"
+    },
+    {
+      "block_idx": 127,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.1.2 A组检验",
+      "content": "4.4.1.2 A组检验"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.1.2 A组检验",
+      "content": "A 组检验应由表 2 所规定的检验项目组成，并且同组的样本单位按所示顺序检验。"
+    },
+    {
+      "block_idx": 129,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.1.2 A组检验",
+      "caption": "表 2 A 组检验",
+      "content": "<table><tr><td>检查或试验</td><td>本标准要求条款</td><td>试验方法(GJB1215A)</td></tr><tr><td>外观和机械检查</td><td>3.2 3.3 3.5 3.6</td><td>4.5.2</td></tr><tr><td>温度冲击</td><td>3.4.7</td><td>4.5.5</td></tr><tr><td>电压驻波比</td><td>3.4.1</td><td>4.5.8</td></tr><tr><td>插入损耗</td><td>3.4.2</td><td>4.5.9</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 130,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.1.2.1 抽样方案",
+      "content": "4.4.1.2.1 抽样方案"
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.1.2.1 抽样方案",
+      "content": "应逐批进行表 2 规定的试验，样品按 100% 抽取。如果发现一个或多个失效，则应对该批产品就此特定缺陷进行筛选，剔除不合格品。新的样本仍按 100% 抽取样品，并重新进行所有 A 组试验，如果发现一个或多个失效，则该批产品应拒收，不应按照本规范交货。"
+    },
+    {
+      "block_idx": 132,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.2 周期检验",
+      "content": "4.4.2 周期检验"
+    },
+    {
+      "block_idx": 133,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.2.1 C组检验",
+      "content": "4.4.2.1 C组检验"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.2.1 C组检验",
+      "content": "周期检验应由 C 组检验组成，C 组检验应由表 3 所规定的检验项目和顺序进行；C 组检验应采用已经通过 A 组检验的检验批中所选取的样本单位进行试验。C 组检验合格后，方可进行交货，若需提前交货需办理紧急放行手续。"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.2.1 C组检验",
+      "content": "Q/EL25023GY-2014"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.2.1 C组检验",
+      "content": "4"
+    },
+    {
+      "block_idx": 137,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.2.1 C组检验",
+      "caption": "表 3 C 组检验",
+      "content": "<table><tr><td>检验或试验</td><td>本标准要求条款</td><td>试验方法条款(GJB 1215A)</td></tr><tr><td>耐湿</td><td>3.4.6</td><td>4.5.3</td></tr><tr><td>温度冲击</td><td>3.4.7</td><td>4.5.5</td></tr><tr><td>随机振动</td><td>3.4.8</td><td>3.4.8(本规范)</td></tr><tr><td>冲击(规定脉冲)</td><td>3.4.9</td><td>4.5.19</td></tr><tr><td>弯曲</td><td>3.4.10</td><td>4.5.6</td></tr><tr><td>电缆保持力</td><td>3.4.11</td><td>4.5.7</td></tr><tr><td>盐雾</td><td>3.4.12</td><td>4.5.16</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 138,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.2.1.1抽样方案",
+      "content": "4.4.2.1.1抽样方案"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.2.1.1抽样方案",
+      "content": "C 组检验应在鉴定合格后生产的每批产品中抽取相同规格的 3 个样本单位进行表 3 规定的检验。"
+    },
+    {
+      "block_idx": 140,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.2.1.2 失效",
+      "content": "4.4.2.1.2 失效"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.2.1.2 失效",
+      "content": "若有一个或多个样本单位未能通过 C 组检验，认为该样本已失效。"
+    },
+    {
+      "block_idx": 142,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.2.1.3 样本单位的处理",
+      "content": "4.4.2.1.3 样本单位的处理"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 4.4.2.1.3 样本单位的处理",
+      "content": "已经受过 C 组检验的样本单位不应按合同或订单交货。"
+    },
+    {
+      "block_idx": 144,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "5 交货准备"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "交货准备相关要求按GJB1215A-2005中的规定进行。"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "Q/EL25023GY-2014"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "5"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "附表1"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "$\\mathbf{G}^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件性能要求"
+    },
+    {
+      "block_idx": 150,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "caption": "附图1",
+      "content": "<table><tr><td>工作频率(GHz)</td><td>电压驻波比</td><td>插入损耗(dB)</td></tr><tr><td>16.5-17.8</td><td>VSWR≤1.3</td><td>≤1.1</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 151,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "caption": "$\\mathbf{G}^{+}\\mathbf{BJ200A - F102E1 / G}^{+}\\mathbf{BJ220 - F102F - 330}$ 型波导电缆组件外形图",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_024__p00/images/016589db50aeb8799b504dfe5a6a3a871a869aa88e8332e8ed111830214f5416.jpg",
+      "content": "$\\mathbf{G}^{+}\\mathbf{BJ200A - F102E1 / G}^{+}\\mathbf{BJ220 - F102F - 330}$ 型波导电缆组件外形图",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n该图为G⁺BJ200A-F102E1/G⁺BJ220-F102F-330型波导电缆组件的外形尺寸图，用于定义组件的几何结构、装配尺寸、公差及关键特征的相对位置，确保机械兼容性与装配精度。\n\n2) 坐标轴名称与单位：  \n无坐标轴，为二维工程制图，尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n- 总长度：355±10 mm  \n- 左端法兰（X0201）：  \n  - 安装孔：4-Φ2.6，孔心距14±0.1 mm，孔距5±0.04 mm  \n  - 法兰尺寸：19 mm（宽）× 21 mm（高）  \n  - 中心孔：Φ11.9±0.04 mm，深度16±0.1 mm  \n- 右端法兰（X0606）：  \n  - 安装孔：4-Φ2.7，孔心距17.02±0.1 mm，孔距4.32±0.04 mm  \n  - 法兰尺寸：23 mm（宽）× 25 mm（高）  \n  - 中心孔：Φ10.67±0.04 mm，深度19.06±0.03 mm  \n- 连接段：  \n  - 热缩套管与标识套管：未标注具体尺寸，仅作位置标识  \n  - 连接器型号：G⁺BJ200A-F102E1（左端），G⁺BJ220-F102F（右端）  \n- 高度：18.5 mm（右端法兰顶部至底面）  \n- 安装孔中心距：12 mm（右端法兰）  \n\n4) 体现的参数耦合或应力限制关系：  \n- 尺寸公差（如±0.04 mm、±0.1 mm）表明对装配精度的严格要求，确保连接器与法兰的对中性与"
+    },
+    {
+      "block_idx": 152,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "caption": "",
+      "content": "<table><tr><td>更改标记</td><td>更改数量</td><td>更改单号</td><td>签字</td><td>日期</td></tr><tr><td>更换</td><td></td><td>18-1209</td><td>解旭超</td><td>20180927</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "Q/EL25023GY-2014"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "6"
+    },
+    {
+      "block_idx": 155,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "caption": "[Continued Table] G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "<table><tr><td>更改标记</td><td>更改数量</td><td>更改单号</td><td>签字</td><td>日期</td></tr><tr><td colspan=\"3\">技术文件的处理</td><td colspan=\"11\">更换详细规范Q/EL 25023GY-2014、Q/EL 25023A-2013中的附页</td></tr><tr><td colspan=\"2\">控制</td><td>张翠</td><td colspan=\"2\">20180621</td><td>审核</td><td colspan=\"2\">郑家荣</td><td colspan=\"2\">20180621</td><td>工艺/设计</td><td colspan=\"2\">王辉辉</td><td>20180621</td></tr><tr><td colspan=\"2\">质量会签</td><td>###</td><td colspan=\"2\">20180621</td><td>标准化</td><td colspan=\"2\">王玮</td><td colspan=\"2\">20180621</td><td>批准</td><td colspan=\"2\">###</td><td>20180621</td></tr><tr><td rowspan=\"2\">接收部门</td><td>资料室</td><td></td><td></td><td>生产部</td><td></td><td></td><td>科研部</td><td colspan=\"2\"></td><td></td><td rowspan=\"2\">用户确认</td><td rowspan=\"2\" colspan=\"2\">陈文强20180626</td></tr><tr><td>质标部</td><td></td><td></td><td>技术保障部</td><td></td><td></td><td>市场部</td><td colspan=\"2\"></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "0001"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "2018 06/25 10:04 FAX"
+    },
+    {
+      "block_idx": 158,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "caption": "[Continued Table] [Continued Table] G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "<table><tr><td>更改标记</td><td>更改数量</td><td>更改单号</td><td>签字</td><td>日期</td></tr><tr><td colspan=\"14\">陈应强(收) 技术文件更改通知单 EL/QD.YF-12</td></tr><tr><td colspan=\"2\">文件类型</td><td colspan=\"2\">设计文件</td><td colspan=\"2\">文件名称</td><td colspan=\"8\">G+BJ200A-F102E1/G+BJ220-F102F-330型波导电缆组件详细规范</td></tr><tr><td colspan=\"2\">更改单号</td><td colspan=\"2\">18-536</td><td colspan=\"2\">文件编号</td><td colspan=\"8\">Q/EL 25023GY-2014</td></tr><tr><td colspan=\"2\">发布部门</td><td colspan=\"2\">科研部</td><td colspan=\"2\">传送部门</td><td colspan=\"8\">资料室,生产部,科研部,质标部,技术保障部,市场部</td></tr><tr><td colspan=\"2\">下发日期</td><td colspan=\"2\">20180514</td><td colspan=\"3\">文件更改完成日期</td><td colspan=\"2\">20180524</td><td colspan=\"2\">更改实施完成日期</td><td colspan=\"3\">20180525</td></tr><tr><td colspan=\"14\">关于Q/EL 25023GY-2014型波导电缆组件详细规范更改的通知</td></tr><tr><td colspan=\"14\">更改理由及验证(必要时):用户(25所)根据其实际使用情况,将详细规范Q/EL 25023GY-2014中附图的线缆长度增加25mm,即更改附图中的线缆长度为355,其余均不更改。</td></tr><tr><td colspan=\"7\">更改前</td><td colspan=\"7\">更改后</td></tr><tr><td colspan=\"7\">1.Q/EL 25023GY-2014中的附页附图1: <img src=\"images/332b9c960e293e82b98ecff2d00121fa4def4cbe8e6c0b5fc3747d72f487b0c8.jpg\"/></td><td colspan=\"7\">1.Q/EL 25023GY-2014中的附页附图1: <img src=\"images/90bc30906d8d1a11d8adcd7e1eac617cbc660514bbf02420637f1a6e62fafa22.jpg\"/></td></tr><tr><td colspan=\"3\">技术文件的处理</td><td colspan=\"11\">更换详细规范Q/EL 25023GY-2014中的附页</td></tr><tr><td colspan=\"2\">拟制</td><td>张翠</td><td colspan=\"2\">20180514</td><td>审核</td><td colspan=\"2\">郑宝荣</td><td colspan=\"2\">20180514</td><td>工艺/设计</td><td>王辉生学</td><td colspan=\"2\">20180514</td></tr><tr><td colspan=\"2\">质量会签</td><td>唐云欢</td><td colspan=\"2\">20180514</td><td>标准化</td><td colspan=\"2\">谢锦</td><td colspan=\"2\">20180514</td><td>批准</td><td>方国进</td><td colspan=\"2\">20180514</td></tr><tr><td rowspan=\"2\">接收部门</td><td>资料室</td><td></td><td></td><td>生产部</td><td></td><td></td><td>科研部</td><td colspan=\"2\"></td><td></td><td rowspan=\"2\">用户确认</td><td rowspan=\"2\" colspan=\"2\">陈文强 20180514</td></tr><tr><td>质标部</td><td></td><td></td><td>技术保障部</td><td></td><td></td><td>市场部</td><td colspan=\"2\"></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "2018 05/14 13:46 FAX"
+    },
+    {
+      "block_idx": 160,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "<table><tr><td>更改标记</td><td>更改数量</td><td>更改单号</td><td>签字</td><td>日期</td></tr><tr><td colspan=\"12\">25所陈应强技术文件更改通知单EL/QD.YF-12</td></tr><tr><td colspan=\"2\">文件类型</td><td colspan=\"2\">设计文件</td><td colspan=\"2\">文件名称</td><td colspan=\"6\">G°BJ200A-F102E1/G°BJ220-F102F-330型波导电缆组件等详细规范</td></tr><tr><td colspan=\"2\">更改单号</td><td colspan=\"2\">18-1209</td><td colspan=\"2\">文件编号</td><td colspan=\"6\">Q/EL 25023GY-2014等</td></tr><tr><td colspan=\"2\">发布部门</td><td colspan=\"2\">科研部</td><td colspan=\"2\">传送部门</td><td colspan=\"6\">资料室,生产计划部,科研部,质标部,技术保障部</td></tr><tr><td colspan=\"2\">下发日期</td><td colspan=\"2\">20180925</td><td colspan=\"2\">文件更改完成日期</td><td colspan=\"2\">20180928</td><td colspan=\"2\">更改实施完成日期</td><td colspan=\"2\">20180929</td></tr><tr><td colspan=\"12\">关于Q/EL 25023GY-2014等详细规范更改的通知</td></tr><tr><td colspan=\"12\">更改理由及验证(必要时):用户(25所)根据其实际使用情况,更改详细规范中的工作频率。</td></tr><tr><td colspan=\"6\">更改前</td><td colspan=\"6\">更改后</td></tr><tr><td rowspan=\"9\" colspan=\"6\">1.Q/EL 25023GY-2014中的附表1附表1:G°BJ200A-F102E1/G°BJ220-F102F-330型波导电缆组件性能要求工作频率(GHz)电压驻波比插入损耗(dB)16.55-17.85VSWR≤1.3≤1.12.Q/EL 25023A-2013中的附表1附表1:JBJ200A-F102E1/JBJ220-F102F-330型波导电缆组件性能要求工作频率(GHz)电压驻波比插入损耗(dB)16.5-17.8VSWR≤1.3≤1.1</td><td rowspan=\"9\" colspan=\"6\">1.Q/EL 25023GY-2014中的附表1附表1:G°BJ200A-F102E1/G°BJ220-F102F-330型波导电缆组件性能要求工作频率(GHz)电压驻波比插入损耗(dB)16.5-17.8VSWR≤1.3≤1.1</td></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr><tr></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "2018 09/25 11:37 FAX"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "0001"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "注：评价时候只需在相应的框里面划“√”即可有修改意见时应填意见和理由，幅面不够请另附纸，并加盖使用单位公章。\n协议书之外的要求应另行补充协议处理。\n必须加盖研制单位公章和用户单位公章。"
+    },
+    {
+      "block_idx": 164,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 企业军用标准用户评价意见表",
+      "content": "企业军用标准用户评价意见表"
+    },
+    {
+      "block_idx": 165,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 企业军用标准用户评价意见表",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] G $^{+}$ BJ200A-F102E1/G $^{+}$ BJ220-F102F-330型波导电缆组件详细规范 > 5 交货准备",
+      "content": "<table><tr><td>更改标记</td><td>更改数量</td><td>更改单号</td><td>签字</td><td>日期</td></tr><tr><td colspan=\"3\">用户单位:25所企业军用标准编号和名称:Q/EL25023GY-2014《G+BJ200A-F102E1/G+BJ220-F102F-330型波导电缆组件详细规范》所主要参考的通用规范编号和名称:GJB977-90《波导同轴转换器总规范》GJB1215A-2005《射频电缆组件通用规范》补充说明:<img src=\"images/82f951b0b4b1ce40d7ce452d72ddea271eab75d27ed5f87baebe39438f8e5381.jpg\"/>-月12日</td></tr><tr><td>评价意见□符合要求□同意修改意见和理由:</td><td colspan=\"2\">以下由用户单位填写□有修改意见</td></tr><tr><td>评价人:(签名) 张伟</td><td>技术负责人:(签名) 陈立强</td><td><img src=\"images/cbcd0c484c927f515d818d337823496bf82a85b1391dddf4d55b28ce7d0944d0.jpg\"/></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    }
+  ]
+}

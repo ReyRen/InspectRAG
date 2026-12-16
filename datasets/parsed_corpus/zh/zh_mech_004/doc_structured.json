@@ -1,0 +1,5782 @@
+{
+  "doc_id": "zh_mech_004",
+  "lang": "zh",
+  "space": "mechanistic_knowledge",
+  "subdir": "pdf1",
+  "filename": "打印版-电子产品加速试验工程技术(2)2024.pdf",
+  "rel_path": "datasets/original/pdf1/打印版-电子产品加速试验工程技术(2)2024.pdf",
+  "total_pages": 116,
+  "num_parts": 2,
+  "size_bytes": 12882918,
+  "sha256": "2f82fb207de9511521415cba16af1dbf9311e65340ffdea7b5bf0ec898b296d4",
+  "num_blocks": 709,
+  "num_vlm_transcribed": 5,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "可靠性 专业培训",
+      "content": "可靠性 专业培训"
+    },
+    {
+      "block_idx": 1,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "可靠性 专业培训",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_004__p00/images/83a83cca7435ee14ed7729c208d0af03cf56f16fbb09b550428e6f1f33f83feb.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 2,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "可靠性 专业培训 > 电子产品加速试验工程技术",
+      "content": "电子产品加速试验工程技术"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "可靠性 专业培训 > 电子产品加速试验工程技术",
+      "content": "主讲人：锁斌"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "可靠性 专业培训 > 电子产品加速试验工程技术",
+      "content": "手机：15228455549"
+    },
+    {
+      "block_idx": 5,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "可靠性 专业培训 > 第一篇 加速寿命试验篇",
+      "content": "第一篇 加速寿命试验篇"
+    },
+    {
+      "block_idx": 6,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "可靠性 专业培训 > 目录",
+      "content": "目录"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "可靠性 专业培训 > 目录",
+      "content": "一、概述\n二、如何应用和建立加速模型\n三、如何进行试验方案的设计\n四、如何开展好试验\n五、如何进行试验数据的分析\n六、如何开展整机产品的加速寿命试验"
+    },
+    {
+      "block_idx": 8,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "可靠性 专业培训 > /03",
+      "content": "/03"
+    },
+    {
+      "block_idx": 9,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "可靠性 专业培训 > 如何进行试验方案的设计",
+      "content": "如何进行试验方案的设计"
+    },
+    {
+      "block_idx": 10,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "可靠性 专业培训 > 3.1 加速寿命试验的流程与方法",
+      "content": "3.1 加速寿命试验的流程与方法"
+    },
+    {
+      "block_idx": 11,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "可靠性 专业培训 > 寿命周期剖面分析与设计",
+      "content": "寿命周期剖面分析与设计"
+    },
+    {
+      "block_idx": 12,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "可靠性 专业培训 > ★ 寿命周期剖面分析",
+      "content": "★ 寿命周期剖面分析"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "可靠性 专业培训 > ★ 寿命周期剖面分析",
+      "content": "产品寿命周期应力剖面的分析对于制定加速寿命试验方案有着重要的作用"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "可靠性 专业培训 > ★ 寿命周期剖面分析",
+      "content": "军品：产品全寿命周期经历洞库贮存、运输、搬运、测试、转场、训练和战备值班等各种使用状态，这些使用状态下承受着温度、湿度、振动（运输、搬运、调整）、小量级冲击（吊装）、通电测试等环境"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "可靠性 专业培训 > ★ 寿命周期剖面分析",
+      "content": "民品：全寿命周期经历运输、安装、使用等状态，这些状态往往承受温度、湿度、振动、盐雾、霉菌、沙尘等环境"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "可靠性 专业培训 > ★ 寿命周期剖面分析",
+      "content": "在以上分析的基础上确定加速寿命试验剖面，该试验剖面应能反应上述使用状态的各种环境应力"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "可靠性 专业培训 > ★ 寿命周期剖面分析",
+      "content": "5"
+    },
+    {
+      "block_idx": 18,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 3.1 加速寿命试验的流程与方法",
+      "content": "3.1 加速寿命试验的流程与方法"
+    },
+    {
+      "block_idx": 19,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 寿命周期剖面分析与设计",
+      "content": "寿命周期剖面分析与设计"
+    },
+    {
+      "block_idx": 20,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 产品实际应力调查",
+      "content": "产品实际应力调查"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 产品实际应力调查",
+      "content": "调查内容："
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 产品实际应力调查",
+      "content": "□ 温度"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 产品实际应力调查",
+      "content": "□ 湿度"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 产品实际应力调查",
+      "content": "□ 振动"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 产品实际应力调查",
+      "content": "□ 冲击（含跌落、撞击等）"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 产品实际应力调查",
+      "content": "□ 气压"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 产品实际应力调查",
+      "content": "□……"
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 数据来源：",
+      "content": "数据来源："
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 数据来源：",
+      "content": "信息搜集"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 数据来源：",
+      "content": "实测"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "可靠性 专业培训 > 数据来源：",
+      "content": "6"
+    },
+    {
+      "block_idx": 32,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "可靠性 专业培训 > 3.1 加速寿命试验的流程与方法",
+      "content": "3.1 加速寿命试验的流程与方法"
+    },
+    {
+      "block_idx": 33,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "FMMEA"
+    },
+    {
+      "block_idx": 34,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "可靠性 专业培训 > 为什么要进行FMMEA",
+      "content": "为什么要进行FMMEA"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "可靠性 专业培训 > 为什么要进行FMMEA",
+      "content": "➢FMMEA（Failure Mode，Mechanism and Effect Analysis）是在FMECA基础上发展起来"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "可靠性 专业培训 > 为什么要进行FMMEA",
+      "content": "> FMMEA是研究产品的每个组成部分可能存在的故障机理及其故障模式并确定各个故障机理对产品其他组成部分和产品要求功能影响的一种分析方法"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "可靠性 专业培训 > 为什么要进行FMMEA",
+      "content": "其目的是确定产品所有潜在故障模式中的潜在故障机理和模型，对故障机理进行优先级排序，以确定主故障机理及其对应的工作应力、环境和工作参数"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "可靠性 专业培训 > 为什么要进行FMMEA",
+      "content": "7"
+    },
+    {
+      "block_idx": 39,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "可靠性 专业培训 > 3.1 加速寿命试验的流程与方法",
+      "content": "3.1 加速寿命试验的流程与方法"
+    },
+    {
+      "block_idx": 40,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "FMMEA"
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "可靠性 专业培训 > 为什么要进行FMMEA",
+      "content": "为什么要进行FMMEA"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "可靠性 专业培训 > 为什么要进行FMMEA",
+      "content": "FMMEA在加速寿命试验中的主要作用是："
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "可靠性 专业培训 > 为什么要进行FMMEA",
+      "content": "☐ 明确引起故障的主要应力（机械、热、电、化学、辐射等）及其对应的故障机理，从而为选择加速应力类型提供依据"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "可靠性 专业培训 > 为什么要进行FMMEA",
+      "content": "☐ 明确故障机理对应的敏感参数，从而为加速寿命试验关键性能参数确定提供依据"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "可靠性 专业培训 > 为什么要进行FMMEA",
+      "content": "☐ 明确故障机理对应的失效机理模型，为加速寿命试验评估提供依据"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "可靠性 专业培训 > 为什么要进行FMMEA",
+      "content": "8"
+    },
+    {
+      "block_idx": 47,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "可靠性 专业培训 > 3.1 加速寿命试验的流程与方法",
+      "content": "3.1 加速寿命试验的流程与方法"
+    },
+    {
+      "block_idx": 48,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "FMMEA"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "电子产品的主要故障模式 (1)"
+    },
+    {
+      "block_idx": 50,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "caption": "",
+      "content": "<table><tr><td>器件类别</td><td>失效模式</td></tr><tr><td>电阻器</td><td>(1)开路 (2)短路 (3)阻值漂移</td></tr><tr><td rowspan=\"4\">电容器</td><td>铝电解电容器:(1)开路 (2)短路 (3)参数超差 (4)漏电流增大 (5)漏液</td></tr><tr><td>非固体电解钽电容:(1)瞬时开路(2)参数退化</td></tr><tr><td>固体钽电解电容器:(1)短路 (2)参数退化</td></tr><tr><td>瓷介质电容器:(1)开裂 (2)短路;(3)低电压失效</td></tr><tr><td>电感及磁性元器件</td><td>(1)开路 (2)短路 (3)参数漂移</td></tr><tr><td>电连接器</td><td>(1)开路 (2)短路 (3)工作不连续 (4)插损大 (5)倾斜、不对准、缺针</td></tr><tr><td>开关</td><td>(1)开路 (2)卡紧 (3)短路 (4)接触不良</td></tr><tr><td>继电器</td><td>(1)开路 (2)短路 (3)参数漂移 (4)触点断开、粘接 (5)线圈短、断路</td></tr><tr><td>旋转电机</td><td>(1)启动故障 (2)线圈故障 (3)轴承故障 (4)电刷故障 (5)失控 (6)无输出</td></tr><tr><td>真空电子器件</td><td>(1)失控;(2)性能超差或退化 (3)电源故障 (4)破裂 (5)烧毁</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 51,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "可靠性 专业培训 > 3.1 加速寿命试验的流程与方法",
+      "content": "3.1 加速寿命试验的流程与方法"
+    },
+    {
+      "block_idx": 52,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "FMMEA"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "电子产品的主要故障模式（2）"
+    },
+    {
+      "block_idx": 54,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "caption": "[Continued Table] 可靠性 专业培训 > FMMEA",
+      "content": "<table><tr><td>器件类别</td><td>失效模式</td></tr><tr><td>器件类别</td><td>失效模式</td></tr><tr><td>二极管</td><td>(1)开路 (2)短路 (3)阈值电压增加 (4)反向漏电增加(5)反向击穿电压下降</td></tr><tr><td>三极管</td><td>(1)开路 (2)短路 (3)过功率烧毁 (4)放大倍数Hfe下降(5)漏电流增加 (6)反向击穿电压下降 (7)饱和电压增加(8)漏气</td></tr><tr><td>单片集成电路</td><td>(1)开路 (2)短路、漏电 (3)过功率烧毁 (4)参数漂移(5)功能失效 (6)漏气</td></tr><tr><td>微波单片集成电路(MMIC)</td><td>(1)参数漂移或退化 (2)无输出 (3)频率变化</td></tr><tr><td>光电子器件</td><td>(1)开路 (2)短路 (3)不能切换 (4)退化</td></tr><tr><td>激光器</td><td>(1)镉损耗 (2)冷凝器阻塞 (3)裂缝</td></tr><tr><td>晶体振荡器</td><td>(1)无输出 (2)输出频率不稳定。</td></tr><tr><td>微波分立元器件和电路</td><td>(1)开路 (2)短路、漏电 (3)过功率烧毁 (4)参数漂移 (5)功能失 (6)漏气 (7)灯丝断 (8)放电打火 (9)击穿 (10)真空度降低 (11)螺旋线电流增大</td></tr><tr><td>电线、电缆</td><td>(1)开路 (2)短路 (3)松动</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 55,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "可靠性 专业培训 > 3.1 加速寿命试验的流程与方法",
+      "content": "3.1 加速寿命试验的流程与方法"
+    },
+    {
+      "block_idx": 56,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "FMMEA"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "电子产品的主要故障机理（1）"
+    },
+    {
+      "block_idx": 58,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "caption": "[Continued Table] [Continued Table] 可靠性 专业培训 > FMMEA",
+      "content": "<table><tr><td>器件类别</td><td>失效模式</td></tr><tr><td>序号</td><td>机理名称</td><td>描述</td><td>典型案例</td></tr><tr><td>1</td><td>机械损伤</td><td>在元器件制造过程中,由于机械应力导致元器件表面划伤、结构破坏等现象</td><td>金属膜划伤缺陷</td></tr><tr><td>2</td><td>结刺穿</td><td>在铝膜加工中,发生由于硅的局部溶解而产生的铝“穿刺”透入硅底衬,形成PN结界面处为一导电物所穿透。</td><td>导致PN结短路失效</td></tr><tr><td>3</td><td>铝金属化再结构</td><td>由于铝比SiO2或硅的膨胀系数大,元器件在工作过程中由于温度变化或温循效应,铝膜受到张应力和压应力的影响,会导致铝金属化层的再结构。</td><td>铝金属化层表面粗糙甚至表面发黑,显微镜下可见表面小丘、晶须或皱纹。</td></tr><tr><td>4</td><td>金属化电迁移</td><td>当元器件工作时,金属互连线的铝条内有一定强度电流通过,在电流作用下金属离子沿导体移动,导致导体内某些不为产生空洞或晶须。</td><td>内因是薄膜导体内结构的非均匀性;外因是电流密度。</td></tr><tr><td>5</td><td>表面离子污染</td><td>在制造过程中,因芯片表面沾污了湿气或导电物质,或由于辐射电离、静电荷积累等影响,在SiO2表面产生正负离子,在偏压作用下移动,降低了表面电导,引起表面漏电和击穿蠕变等效应。</td><td>金属的腐蚀电极和封装系统生锈断裂</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 59,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "可靠性 专业培训 > 3.1 加速寿命试验的流程与方法",
+      "content": "3.1 加速寿命试验的流程与方法"
+    },
+    {
+      "block_idx": 60,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "FMMEA"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "电子产品的主要故障机理（2）"
+    },
+    {
+      "block_idx": 62,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] 可靠性 专业培训 > FMMEA",
+      "content": "<table><tr><td>器件类别</td><td>失效模式</td></tr><tr><td>序号</td><td>机理名称</td><td>描述</td><td>典型案例</td></tr><tr><td>6</td><td>金属的腐蚀</td><td>当金属与周边物质接触时,由于发生化学反应或电化学作用而引起金属的破化。</td><td>外引线腐蚀内部金属化腐蚀</td></tr><tr><td>7</td><td>金属化合物失效</td><td>两种金属在长期贮存后,因化学势不同,它们间产生金属间化合物,在键合点处生成金属化合物将严重影响和恶化键合界面状态,如使键合强度降低,变脆开裂,接触电阻增加。</td><td>性能退化引线脱落</td></tr><tr><td>8</td><td>银迁移</td><td>在贮存中,由于湿气、水分导致相对活泼的金属银离子发生迁移,导致电子设备出现短路、耐压恶化及绝缘性能变坏等失效。</td><td>导体间出现乳白色污迹</td></tr><tr><td>9</td><td>过电应力</td><td>在贮存期间的检测中,如果所加电压导致某个元器件上承受的电压(瞬时间)超过其规定的最大值,将可能造成元器件的损伤。</td><td>内部材料融化性能严重劣化甚至功能丧失</td></tr><tr><td>10</td><td>爆米花效应</td><td>塑封元器件的塑封材料内的水汽在高温下受热发生膨胀,使塑封料与金属框架和芯片间发生分层效应拉断键合丝,从而发生开路失效。</td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "12"
+    },
+    {
+      "block_idx": 64,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "可靠性 专业培训 > 3.1 加速寿命试验的流程与方法",
+      "content": "3.1 加速寿命试验的流程与方法"
+    },
+    {
+      "block_idx": 65,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "FMMEA"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "电子产品的主要故障机理模型（1）"
+    },
+    {
+      "block_idx": 67,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] 可靠性 专业培训 > FMMEA",
+      "content": "<table><tr><td>器件类别</td><td>失效模式</td></tr><tr><td>序号</td><td>模型名称</td><td>模型含义</td><td>关注对象</td><td>试验对策</td><td>备注</td></tr><tr><td>1</td><td>界限模型</td><td>当应力超越某一界限即引起失效,或能量的累积超过某一限度就造成损坏</td><td>应力(能力)的界限</td><td>余量试验限度检验</td><td>了解材料的界限十分重要为防止材料破化,就要根据已知界限来考虑安全余量。</td></tr><tr><td>2</td><td>耐久模型</td><td>元件、材料灯工作于安全工作区内,在初始时刻产品状态良好,随着时间推移,产品强度逐渐下降至失效,耐久模型也可以叫做退化模型。</td><td>退化超差时间</td><td>耐久试验</td><td>强度退化又和因蠕变、磨损、疲劳、腐蚀等原因而逐步演变至失效的反映论模型有关。</td></tr><tr><td>3</td><td>应力强度模型</td><td>最初应力与耐受强度留有充分安全余量,经过一段时间后,随着应力分布与强度分布的交叠,存在应力超过产品耐受强度的情况,失效就会发生,这种情况可以说是耐久模型的典型类型。</td><td>应力和强度随时间的分布</td><td>提高强度使之变得难以退化;降低应力或消除应力。</td><td>当应力超过产品的耐受强度时,失效即发生,这是一种材料力学模型,在实际上,强度分布与应力分布叠加之前也有偶然失效</td></tr><tr><td>4</td><td>反应论模型</td><td>一般地,当对材料、元件有害的反应持续到一定限度,失效即随之发生,这样的模型就是反映论模型(属于耐久模型),反应不仅包括化学反应,还包括物理变化、扩散、传导等现象。</td><td>反应速度</td><td>加速试验</td><td>由于热、电、机械等应力引起的物质内部发生平衡状态变化、化学变化、组分变化、晶体结构变化以及结合力变化等。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 68,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "可靠性 专业培训 > 3.1 加速寿命试验的流程与方法",
+      "content": "3.1 加速寿命试验的流程与方法"
+    },
+    {
+      "block_idx": 69,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "FMMEA"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "content": "电子产品的主要故障机理模型（2）"
+    },
+    {
+      "block_idx": 71,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "可靠性 专业培训 > FMMEA",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] 可靠性 专业培训 > FMMEA",
+      "content": "<table><tr><td>器件类别</td><td>失效模式</td></tr><tr><td>序号</td><td>模型名称</td><td>模型含义</td><td>关注对象</td><td>试验对策</td><td>备注</td></tr><tr><td>5</td><td>失效率模型</td><td>为求出统计对象保持其正常功能或处于可靠状态的数目随时间而逐渐减少的概率而建立起来的数学模型</td><td>故障信息</td><td>定级试验</td><td></td></tr><tr><td>6</td><td>最弱环模型</td><td>系统/产品由n个独立工作的要素组成,任何一个要素的失效都会造成系统/产品的失效,即这些环中最弱者(寿命最短者)决定了链的寿命,最弱点成为统计的关键所在,最弱点的退化速度就代表了串联系统的退化速度。</td><td>故障信息</td><td>考核试验</td><td>最弱点的产生往往是由于产品在制造过程中引入了某些缺陷或犯了某个操作差错所引起的。</td></tr><tr><td>7</td><td>退化模型</td><td>产品在应力作用下,关键性能参数将会发生退化,而且随着应力加大,退化速度加快。</td><td>退化速度</td><td>加速退化试验</td><td></td></tr><tr><td>8</td><td>累积损伤</td><td>元器件在受到应力时在其内部产生的疲劳损伤有两种:一种是可恢复的,当应力撤去后,缺陷消失;另一种是不可恢复的,随着施加的应力大小不同,对应的损伤程度不同,当这种损伤累积到一定程度时,引起元器件最终失效。</td><td>累积损伤分布</td><td>加速试验</td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 72,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "可靠性 专业培训 > 3.1 加速寿命试验的流程与方法",
+      "content": "3.1 加速寿命试验的流程与方法"
+    },
+    {
+      "block_idx": 73,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "可靠性 专业培训 > 关键参数及失效阈值确定",
+      "content": "关键参数及失效阈值确定"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "可靠性 专业培训 > 关键参数及失效阈值确定",
+      "content": "什么是关键参数？"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "可靠性 专业培训 > 关键参数及失效阈值确定",
+      "content": "也称关键性能参数、寿命特征参数"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "可靠性 专业培训 > 关键参数及失效阈值确定",
+      "content": "是能够表征系统在规定条件下完成其规定功能的能力、并可通过试验测量的特征参数"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "可靠性 专业培训 > 关键参数及失效阈值确定",
+      "content": "16"
+    },
+    {
+      "block_idx": 78,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "可靠性 专业培训 > 3.1 加速寿命试验的流程与方法",
+      "content": "3.1 加速寿命试验的流程与方法"
+    },
+    {
+      "block_idx": 79,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "可靠性 专业培训 > 关键参数及失效阈值确定",
+      "content": "关键参数及失效阈值确定"
+    },
+    {
+      "block_idx": 80,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "可靠性 专业培训 > ■ 关键参数如何确定?",
+      "content": "■ 关键参数如何确定?"
+    },
+    {
+      "block_idx": 81,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "可靠性 专业培训 > 方法一：根据设计指标确定",
+      "content": "方法一：根据设计指标确定"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "可靠性 专业培训 > 方法一：根据设计指标确定",
+      "content": "☐例如，某产品要求输出电压为 $5.0\\pm0.5V$ ，若输出电压随贮存时间有规律性变化，则可确定输出电压为产品关键参数"
+    },
+    {
+      "block_idx": 83,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "可靠性 专业培训 > 方法二：根据加速摸底试验和失效分析确定",
+      "content": "方法二：根据加速摸底试验和失效分析确定"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "可靠性 专业培训 > 方法二：根据加速摸底试验和失效分析确定",
+      "content": "例如，开展SnPb焊点的贮存寿命评估，根据摸底试验和失效分析结果，表明PCB板的敷铜层与Sn形成的金属间化合物（IMC）厚度具有明显的退化趋势，因此可选IMC厚度为关键参数"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "可靠性 专业培训 > 方法二：根据加速摸底试验和失效分析确定",
+      "content": "17"
+    },
+    {
+      "block_idx": 86,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "可靠性 专业培训 > 3.1 加速寿命试验的流程与方法",
+      "content": "3.1 加速寿命试验的流程与方法"
+    },
+    {
+      "block_idx": 87,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "可靠性 专业培训 > 关键参数及失效阈值确定",
+      "content": "关键参数及失效阈值确定"
+    },
+    {
+      "block_idx": 88,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "可靠性 专业培训 > - 失效阈值如何确定?",
+      "content": "- 失效阈值如何确定?"
+    },
+    {
+      "block_idx": 89,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "可靠性 专业培训 > 方法一：根据设计指标确定",
+      "content": "方法一：根据设计指标确定"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "可靠性 专业培训 > 方法一：根据设计指标确定",
+      "content": "☐例如，某产品要求输出电压为 $5.0\\pm0.5V$ ，则输出电压的失效阈值上界为5.5V，下界为4.5V"
+    },
+    {
+      "block_idx": 91,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "可靠性 专业培训 > 方法二：根据元器件手册确定",
+      "content": "方法二：根据元器件手册确定"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "可靠性 专业培训 > 方法二：根据元器件手册确定",
+      "content": "☐例如，某金属化膜电容器数据手册上规定，损耗角正切的最大值不得超过1650ppm，因此可确定电容器的失效阈值为1650ppm"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "可靠性 专业培训 > 方法二：根据元器件手册确定",
+      "content": "18"
+    },
+    {
+      "block_idx": 94,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "可靠性 专业培训 > 3.2 如何开展试验设计前的摸底试验",
+      "content": "3.2 如何开展试验设计前的摸底试验"
+    },
+    {
+      "block_idx": 95,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "可靠性 专业培训 > 加速摸底试验的目的",
+      "content": "加速摸底试验的目的"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "可靠性 专业培训 > 加速摸底试验的目的",
+      "content": "通过开展摸底试验、施加典型环境应力，初步掌握研究对象的寿命薄弱环节"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "可靠性 专业培训 > 加速摸底试验的目的",
+      "content": "进一步确定其主要失效模式和失效机理"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "可靠性 专业培训 > 加速摸底试验的目的",
+      "content": "分析其敏感环境应力和关键性能参数"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "可靠性 专业培训 > 加速摸底试验的目的",
+      "content": "为开展正式加速寿命试验提供基础信息"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "可靠性 专业培训 > 加速摸底试验的目的",
+      "content": "20"
+    },
+    {
+      "block_idx": 101,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "可靠性 专业培训 > 3.2 如何开展试验设计前的摸底试验",
+      "content": "3.2 如何开展试验设计前的摸底试验"
+    },
+    {
+      "block_idx": 102,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "可靠性 专业培训 > 使用环境应力分析",
+      "content": "使用环境应力分析"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "可靠性 专业培训 > 使用环境应力分析",
+      "content": "根据产品的实际贮存环境，分析温度、湿度、微气氛、盐雾等环境应力对产品的影响程度"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "可靠性 专业培训 > 使用环境应力分析",
+      "content": "选取对产品功能性能影响程度大的应力或应力组合作为摸底试验的加速应力"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "可靠性 专业培训 > 使用环境应力分析",
+      "content": "在应力选择时还需兼顾是否有加速模型支持"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "可靠性 专业培训 > 使用环境应力分析",
+      "content": "21"
+    },
+    {
+      "block_idx": 107,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "可靠性 专业培训 > 3.2 如何开展试验设计前的摸底试验",
+      "content": "3.2 如何开展试验设计前的摸底试验"
+    },
+    {
+      "block_idx": 108,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "可靠性 专业培训 > 摸底试验数据分析（2）",
+      "content": "摸底试验数据分析（2）"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "可靠性 专业培训 > 摸底试验数据分析（2）",
+      "content": "对于关键参数无退化的产品，有以下处理措施："
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "可靠性 专业培训 > 摸底试验数据分析（2）",
+      "content": "□延长摸底试验时间"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "可靠性 专业培训 > 摸底试验数据分析（2）",
+      "content": "□继续加大应力水平"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "可靠性 专业培训 > 摸底试验数据分析（2）",
+      "content": "更换摸底试验应力类型"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "可靠性 专业培训 > 摸底试验数据分析（2）",
+      "content": "若以上措施仍不奏效，则确定该产品只能开展加速寿命试验，而不能开展加速退化试验，因此在正式加速试验方案设计时应按加速寿命试验来设计样本量"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "可靠性 专业培训 > 摸底试验数据分析（2）",
+      "content": "23"
+    },
+    {
+      "block_idx": 115,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 116,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验方法的要素：",
+      "content": "加速寿命试验方法的要素："
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验方法的要素：",
+      "content": "试验流程"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验方法的要素：",
+      "content": "试验时间"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验方法的要素：",
+      "content": "加速寿命\n试验方法样本量"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验方法的要素：",
+      "content": "应力水平"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验方法的要素：",
+      "content": "基于失效数据的试验方案设计（ALT）"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验方法的要素：",
+      "content": "基于退化数据的试验方案设计（ALT）"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验方法的要素：",
+      "content": "验证性加速试验方案设计"
+    },
+    {
+      "block_idx": 124,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 125,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "基于失效数据的试验方案设计（ALT）"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "应用场景："
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "产品使用期间容易出现故障"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "产品参数无明显退化，呈无规律波动，或0-1信号"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "产品过于复杂，失效机理不清，难以确定关键性能参数"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "25"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 132,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "基于失效数据的试验方案设计（ALT）"
+    },
+    {
+      "block_idx": 133,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "可靠性 专业培训 > 试验样本量：",
+      "content": "试验样本量："
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "可靠性 专业培训 > 试验样本量：",
+      "content": "恒定应力ALT中，每个应力水平最好有10个以上样本，至少有5个"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "可靠性 专业培训 > 试验样本量：",
+      "content": "☐ 高温加速试验：最好4个应力水平，至少3个应力水平"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "可靠性 专业培训 > 试验样本量：",
+      "content": "☐ 湿热或其他双应力加速试验：最好5个应力水平，至少4个应力水平  \n▶ 步进应力ALT，样本量一般不少于12个"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "可靠性 专业培训 > 试验样本量：",
+      "content": "26"
+    },
+    {
+      "block_idx": 138,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 139,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "基于失效数据的试验方案设计（ALT）"
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "需记录的可靠性数据："
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "失效次数"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "样品的失效时间"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "27"
+    },
+    {
+      "block_idx": 144,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_004__p00/images/ffb329cded2cdce5ca49178ff34afcacf3621a5b09857831dee408a7dcdedb88.jpg",
+      "content": "",
+      "vlm_transcription": "该图为球形关节轴承（球铰）的实物图与结构剖面图，展示了其基本构造和工作原理。\n\n1) **图表类型与物理含义**：  \n   - 左图为球形关节轴承的实物外观图，显示其球头和连接杆结构。  \n   - 右图为球形关节轴承的结构剖面图，揭示其内部组成，用于说明其自润滑特性。\n\n2) **坐标轴名称与单位**：  \n   - 无坐标轴，为结构示意图。\n\n3) **所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数**：  \n   - 无具体数值、阈值或斜率信息。\n\n4) **体现的参数耦合或应力限制关系**：  \n   - 该轴承由外圈、内圈和自润滑衬垫构成，通过自润滑衬垫实现低摩擦运动，适用于需要在有限空间内实现多向运动的机械连接。  \n   - 内圈与外圈之间的自润滑衬垫设计，可减少对额外润滑剂的依赖，提高在恶劣环境下的可靠性。  \n   - 该结构允许在一定角度范围内自由转动，适用于承受径向和轴向载荷的场合。"
+    },
+    {
+      "block_idx": 145,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 25,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 146,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 25,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "基于失效数据的试验方案设计（ALT）"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "案例1：高频轻载自润滑关节轴承加速寿命试验\n失"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "28"
+    },
+    {
+      "block_idx": 149,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 26,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 150,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 26,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "基于失效数据的试验方案设计（ALT）"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "案例1：高频轻载自润滑关节轴承加速寿命试验"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "> 失效机理分析:"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "☐ 高频轻载自润滑关节轴承作为直升机某些活动部件的组件，其寿命主要取决于轴承衬垫的磨损寿命"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "☐ 综合考虑自润滑关节轴承结构和工况特点，对比现有关节轴承的经验计算公式，选择符合高频轻载自润滑关节轴承工程应用实践的磨损失效模型："
+    },
+    {
+      "block_idx": 155,
+      "type": "equation",
+      "page": 26,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "$$\nL = \\frac {3 H f _ {\\mathrm{c}}}{2 k P f \\beta} \\text {摆次} \\quad \\text {当量载荷} \\quad \\text {摆频}\n$$"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "29"
+    },
+    {
+      "block_idx": 157,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 158,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "基于失效数据的试验方案设计（ALT）"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "案例1：高频轻载自润滑关节轴承加速寿命试验"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "加速应力选取："
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "☐ 增加关节轴承当量载荷P或摆频/均将缩短自润滑关节轴承寿命"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "☐ 由于该类型轴承在高频轻载条件下工作，轻载对关节轴承几何参数影响较小，不改变失效机理"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "☐ 而高频下衬垫易由摩擦导致热损伤，改变其失效机理，违背了加速试验准则"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "☐ 因此，选择当量载荷作为加速应力，试验中保持其他条件不变"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "30"
+    },
+    {
+      "block_idx": 166,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 28,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 167,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 28,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "基于失效数据的试验方案设计（ALT）"
+    },
+    {
+      "block_idx": 168,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 28,
+      "breadcrumb": "可靠性 专业培训 > 案例1：高频轻载自润滑关节轴承加速寿命试验",
+      "content": "案例1：高频轻载自润滑关节轴承加速寿命试验"
+    },
+    {
+      "block_idx": 169,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 28,
+      "breadcrumb": "可靠性 专业培训 > 加速试验条件确定：",
+      "content": "加速试验条件确定："
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "可靠性 专业培训 > 加速试验条件确定：",
+      "content": "☐ 由JB/T 8565—2210（关节轴承 额定动载荷与寿命》可知，试验载荷在轴承接触面的压力不能超过关节轴承允许的最大应力"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "可靠性 专业培训 > 加速试验条件确定：",
+      "content": "☐ 自润滑关节轴承可分为不大于1次/min的低速摆动和200\\~1340次/min的高速摆动"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "可靠性 专业培训 > 加速试验条件确定：",
+      "content": "☐ 按载荷的大小，自润滑关节轴承有重载和轻载之别，重载：>250MPa，轻载：<120MPa"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "可靠性 专业培训 > 加速试验条件确定：",
+      "content": "☐ 本自润滑关节：正常状态载荷20MPa，摆频10Hz"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "可靠性 专业培训 > 加速试验条件确定：",
+      "content": "☐ 加速应力：50MPa，80MPa"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "可靠性 专业培训 > 加速试验条件确定：",
+      "content": "31"
+    },
+    {
+      "block_idx": 176,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 29,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 177,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 29,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "基于失效数据的试验方案设计（ALT）"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 29,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "案例1：高频轻载自润滑关节轴承加速寿命试验"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 29,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "试验结果："
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 29,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "☐ 50MPa，80MPa下分别投入5个试样进行试验"
+    },
+    {
+      "block_idx": 181,
+      "type": "table",
+      "page": 29,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "caption": "☐ 当试样达到自润滑关节轴承磨损量 $D_{f}>=0.21\\ mm$ 时判定为失效，样件停止试验",
+      "content": "<table><tr><td>加速应力</td><td> $t_1/h$ </td><td> $t_2/h$ </td><td> $t_3/h$ </td><td> $t_4/h$ </td><td> $t_5/h$ </td></tr><tr><td> $S_1=50 MPa$ </td><td>997</td><td>1 024</td><td>1 043</td><td>1 065</td><td>1 083</td></tr><tr><td> $S_2=80 MPa$ </td><td>465</td><td>479</td><td>495</td><td>523</td><td>538</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 29,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "32"
+    },
+    {
+      "block_idx": 183,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 30,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 184,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 30,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "基于失效数据的试验方案设计（ALT）"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 30,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "案例1：高频轻载自润滑关节轴承加速寿命试验"
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 30,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "寿命分布为威布尔分布："
+    },
+    {
+      "block_idx": 187,
+      "type": "equation",
+      "page": 30,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "$$\nF (t) = 1 - \\exp \\left[ - \\left(\\frac {t}{\\eta}\\right) ^ {m} \\right]\n$$"
+    },
+    {
+      "block_idx": 188,
+      "type": "equation",
+      "page": 30,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "$$\n\\left\\{\\ln t _ {j}, \\ln \\left[ \\ln \\frac {1}{1 - F (t _ {j})} \\right] \\right\\} = (x _ {j}, y _ {j})\n$$"
+    },
+    {
+      "block_idx": 189,
+      "type": "table",
+      "page": 30,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "caption": "[Continued Table] ☐ 当试样达到自润滑关节轴承磨损量 $D_{f}>=0.21\\ mm$ 时判定为失效，样件停止试验",
+      "content": "<table><tr><td>加速应力</td><td> $t_1/h$ </td><td> $t_2/h$ </td><td> $t_3/h$ </td><td> $t_4/h$ </td><td> $t_5/h$ </td></tr><tr><td>加速应力</td><td>斜率 $\\hat{b}$ </td><td>截距 $\\hat{a}$ </td><td>相关系数r</td></tr><tr><td> $S_{1}=50\\ MPa$ </td><td>32.85</td><td>-221.78</td><td>0.976 3</td></tr><tr><td> $S_{2}=80\\ MPa$ </td><td>31.67</td><td>-198.78</td><td>0.967 8</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 30,
+      "breadcrumb": "可靠性 专业培训 > 基于失效数据的试验方案设计（ALT）",
+      "content": "33"
+    },
+    {
+      "block_idx": 191,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 31,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 192,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 31,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "基于退化数据的试验方案设计（ADT）"
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 31,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "应用场景："
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 31,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "产品使用期间故障率极低，高可靠、长寿命"
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 31,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "产品参数有明显退化规律"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 31,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "对产品的失效机理有一定认识，可以确定关键性能参数"
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 31,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "34"
+    },
+    {
+      "block_idx": 198,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 32,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 199,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 32,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "基于退化数据的试验方案设计（ADT）"
+    },
+    {
+      "block_idx": 200,
+      "type": "text",
+      "heading_level": null,
+      "page": 32,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "需记录的可靠性数据："
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 32,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "失效次数"
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 32,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "样品的失效时间"
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 32,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "随时间的参数性能值"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 32,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "36"
+    },
+    {
+      "block_idx": 205,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 206,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "基于退化数据的试验方案设计（ADT）"
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "案例2：铝电解电容加速退化试验"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "铝电解电容的主要参数："
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "容值"
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "□ 损耗角正切"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "□ 等效串联电阻"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "漏电流"
+    },
+    {
+      "block_idx": 213,
+      "type": "text",
+      "heading_level": null,
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "关键性能参数："
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "容值"
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "□ 损耗角正切"
+    },
+    {
+      "block_idx": 216,
+      "type": "figure",
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_004__p00/images/0eb7d4149b97f22262415d9f183be780724f6601b10b54edded1bb8d098b1ea6.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 217,
+      "type": "figure",
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_004__p00/images/4462b34676c127f98b3f62ce39f098a3fb7c009aed43a406a87f4b7e476d6bea.jpg",
+      "content": "",
+      "vlm_transcription": "该图为电解电容器的内部结构示意图，展示了其主要构成部分。\n\n1) **图表类型与物理含义**：  \n   该图为电解电容器的内部结构剖面示意图，展示了其由阳极铝箔、阴极铝箔、浸有电解液的电解纸以及引脚组成的卷绕结构。阳极铝箔表面形成氧化铝膜，作为电介质。\n\n2) **坐标轴名称与单位**：  \n   无坐标轴。\n\n3) **所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数**：  \n   无具体数值、阈值边界、斜率趋势或尺寸/公式参数。\n\n4) **体现的参数耦合或应力限制关系**：  \n   无。"
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 33,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "37"
+    },
+    {
+      "block_idx": 219,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 34,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 220,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 34,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "基于退化数据的试验方案设计（ADT）"
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 34,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "案例2：铝电解电容加速退化试验"
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 34,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "敏感应力："
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 34,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "□ 温度"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 34,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "阳极: $2\\mathrm{Al} + 3\\mathrm{O}^{-2} = \\mathrm{Al}_{2}\\mathrm{O}_{3} + 6\\mathrm{e}$"
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 34,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "阴极: $2H^{+} + 2e = H_{2}$"
+    },
+    {
+      "block_idx": 226,
+      "type": "text",
+      "heading_level": null,
+      "page": 34,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "□ 电压"
+    },
+    {
+      "block_idx": 227,
+      "type": "equation",
+      "page": 34,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "$$\n\\xi = B V ^ {- c}\n$$"
+    },
+    {
+      "block_idx": 228,
+      "type": "equation",
+      "page": 34,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "$$\nR (T) = A \\exp \\left(- \\frac {E _ {\\mathrm{a}}}{k T}\\right)\n$$"
+    },
+    {
+      "block_idx": 229,
+      "type": "text",
+      "heading_level": null,
+      "page": 34,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "38"
+    },
+    {
+      "block_idx": 230,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 35,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 231,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 35,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "基于退化数据的试验方案设计（ADT）"
+    },
+    {
+      "block_idx": 232,
+      "type": "text",
+      "heading_level": null,
+      "page": 35,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "案例2：铝电解电容加速退化试验"
+    },
+    {
+      "block_idx": 233,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 35,
+      "breadcrumb": "可靠性 专业培训 > 正式加速退化试验方案：",
+      "content": "正式加速退化试验方案："
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 35,
+      "breadcrumb": "可靠性 专业培训 > 正式加速退化试验方案：",
+      "content": "☐ 应力：110℃、120℃、130℃"
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 35,
+      "breadcrumb": "可靠性 专业培训 > 正式加速退化试验方案：",
+      "content": "□ 样本量：每个应力水平30个"
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 35,
+      "breadcrumb": "可靠性 专业培训 > 正式加速退化试验方案：",
+      "content": "□ 测试周期：140h"
+    },
+    {
+      "block_idx": 237,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 36,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 238,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 36,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "基于退化数据的试验方案设计（ADT）"
+    },
+    {
+      "block_idx": 239,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 36,
+      "breadcrumb": "可靠性 专业培训 > 案例2：铝电解电容加速退化试验",
+      "content": "案例2：铝电解电容加速退化试验"
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 36,
+      "breadcrumb": "可靠性 专业培训 > 案例2：铝电解电容加速退化试验",
+      "content": "故障判据："
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 36,
+      "breadcrumb": "可靠性 专业培训 > 案例2：铝电解电容加速退化试验",
+      "content": "☐ 外观检测：出现电容器漏液、破损及鼓包等故障的样本数量应不超过样本总量的10%"
+    },
+    {
+      "block_idx": 242,
+      "type": "text",
+      "heading_level": null,
+      "page": 36,
+      "breadcrumb": "可靠性 专业培训 > 案例2：铝电解电容加速退化试验",
+      "content": "☐ 容值的减少量不超过初始容值的20%"
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 36,
+      "breadcrumb": "可靠性 专业培训 > 案例2：铝电解电容加速退化试验",
+      "content": "☐ 损耗角正切值不超过初始值的200%"
+    },
+    {
+      "block_idx": 244,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 36,
+      "breadcrumb": "可靠性 专业培训 > 试验截止条件：",
+      "content": "试验截止条件："
+    },
+    {
+      "block_idx": 245,
+      "type": "text",
+      "heading_level": null,
+      "page": 36,
+      "breadcrumb": "可靠性 专业培训 > 试验截止条件：",
+      "content": "☐ 有30%以上样品达到以上故障判据"
+    },
+    {
+      "block_idx": 246,
+      "type": "text",
+      "heading_level": null,
+      "page": 36,
+      "breadcrumb": "可靠性 专业培训 > 试验截止条件：",
+      "content": "□ 试验时间超过3500h"
+    },
+    {
+      "block_idx": 247,
+      "type": "text",
+      "heading_level": null,
+      "page": 36,
+      "breadcrumb": "可靠性 专业培训 > 试验截止条件：",
+      "content": "41"
+    },
+    {
+      "block_idx": 248,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 37,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 249,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 37,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "基于退化数据的试验方案设计（ADT）"
+    },
+    {
+      "block_idx": 250,
+      "type": "text",
+      "heading_level": null,
+      "page": 37,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "案例2：铝电解电容加速退化试验"
+    },
+    {
+      "block_idx": 251,
+      "type": "text",
+      "heading_level": null,
+      "page": 37,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "测试电路："
+    },
+    {
+      "block_idx": 252,
+      "type": "figure",
+      "page": 37,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_004__p00/images/566974634ad548a1d8102e32850df9cb4a27e41d3c22c6b88d6977cd8d35def0.jpg",
+      "content": "",
+      "vlm_transcription": "该图为一个用于电子元器件加速退化试验（ADT）的等效电路模型，具体为一个包含电感、电容、电阻和开关的RLC电路，用于模拟和分析电容器在特定应力条件下的退化行为。\n\n1) **图表类型与物理含义**：  \n   该图为一个等效电路图，用于描述在加速老化试验中，电容器（C1, C2, ..., Cn）及其并联的退化电容（C'1, C'2, ..., C'n）在电感（L）和电阻（R）共同作用下的电气特性。该电路模拟了电容器在电压应力（由电源提供）和电流应力（由电感和电阻决定）下的退化过程，其中开关K1和K2用于控制电路的通断，以实现对电容器的充放电循环。\n\n2) **坐标轴名称与单位**：  \n   该图无坐标轴，为电路原理图，不涉及坐标轴。\n\n3) **所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数**：  \n   - 电感L：未标注具体数值，但其作用是限制电流变化率，影响电路的谐振频率。  \n   - 电容C1, C2, ..., Cn：代表一组并联的电容器，其初始电容值未标注，但随着退化，其等效电容会减小。  \n   - 电容C'1, C'2, ..., C'n：代表退化后的电容器，其电容值小于对应的C1, C2, ..., Cn，表示电容器的退化程度。  \n   - 电阻R：未标注具体数值，但其作用是限制电流，影响电路的充放电时间常数。  \n   - 开关K1和K2：用于控制电路的通断，K1控制电源与电容器的连接，K2控制电阻与电容器的连接。  \n   - 电源：未标注具体电压值，但其作用是为电容器提供电压应力。\n\n4) **体现的参数耦合或应力限制关系**：  \n   - 电容器的退化程度（C'1, C'2, ..., C'n）与电容器的初始电容值（C1, C2, ..., Cn）相关"
+    },
+    {
+      "block_idx": 253,
+      "type": "text",
+      "heading_level": null,
+      "page": 37,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "42"
+    },
+    {
+      "block_idx": 254,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 38,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 255,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 38,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "基于退化数据的试验方案设计（ADT）"
+    },
+    {
+      "block_idx": 256,
+      "type": "text",
+      "heading_level": null,
+      "page": 38,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "案例2：铝电解电容加速退化试验\n▶ 试验结果："
+    },
+    {
+      "block_idx": 257,
+      "type": "text",
+      "heading_level": null,
+      "page": 38,
+      "breadcrumb": "可靠性 专业培训 > 基于退化数据的试验方案设计（ADT）",
+      "content": "43"
+    },
+    {
+      "block_idx": 258,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 39,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 259,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 39,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "寿命验证试验方案设计"
+    },
+    {
+      "block_idx": 260,
+      "type": "text",
+      "heading_level": null,
+      "page": 39,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "应用场景："
+    },
+    {
+      "block_idx": 261,
+      "type": "text",
+      "heading_level": null,
+      "page": 39,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "产品方案阶段：元器件、材料选型"
+    },
+    {
+      "block_idx": 262,
+      "type": "text",
+      "heading_level": null,
+      "page": 39,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "定型阶段：寿命评定"
+    },
+    {
+      "block_idx": 263,
+      "type": "text",
+      "heading_level": null,
+      "page": 39,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "快速寿命验证：样本量少、经费受限、周期紧"
+    },
+    {
+      "block_idx": 264,
+      "type": "text",
+      "heading_level": null,
+      "page": 39,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "44"
+    },
+    {
+      "block_idx": 265,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 40,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 266,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 40,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "寿命验证试验方案设计"
+    },
+    {
+      "block_idx": 267,
+      "type": "text",
+      "heading_level": null,
+      "page": 40,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "试验样本量："
+    },
+    {
+      "block_idx": 268,
+      "type": "text",
+      "heading_level": null,
+      "page": 40,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "最好3个及以上，特殊情况1个也可"
+    },
+    {
+      "block_idx": 269,
+      "type": "text",
+      "heading_level": null,
+      "page": 40,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "45"
+    },
+    {
+      "block_idx": 270,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 41,
+      "breadcrumb": "可靠性 专业培训 > 3.3 寿命预测试验方案的设计",
+      "content": "3.3 寿命预测试验方案的设计"
+    },
+    {
+      "block_idx": 271,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 41,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "寿命验证试验方案设计"
+    },
+    {
+      "block_idx": 272,
+      "type": "text",
+      "heading_level": null,
+      "page": 41,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "需记录的可靠性数据："
+    },
+    {
+      "block_idx": 273,
+      "type": "text",
+      "heading_level": null,
+      "page": 41,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "失效次数"
+    },
+    {
+      "block_idx": 274,
+      "type": "text",
+      "heading_level": null,
+      "page": 41,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "样品的失效时间"
+    },
+    {
+      "block_idx": 275,
+      "type": "text",
+      "heading_level": null,
+      "page": 41,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "随时间的参数性能值（不做强制要求）"
+    },
+    {
+      "block_idx": 276,
+      "type": "text",
+      "heading_level": null,
+      "page": 41,
+      "breadcrumb": "可靠性 专业培训 > 寿命验证试验方案设计",
+      "content": "47"
+    },
+    {
+      "block_idx": 277,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 42,
+      "breadcrumb": "可靠性 专业培训 > /04",
+      "content": "/04"
+    },
+    {
+      "block_idx": 278,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 42,
+      "breadcrumb": "可靠性 专业培训 > 如何开展好试验",
+      "content": "如何开展好试验"
+    },
+    {
+      "block_idx": 279,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 43,
+      "breadcrumb": "可靠性 专业培训 > 4.1 试验要求",
+      "content": "4.1 试验要求"
+    },
+    {
+      "block_idx": 280,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 43,
+      "breadcrumb": "可靠性 专业培训 > 试验前的准备工作",
+      "content": "试验前的准备工作"
+    },
+    {
+      "block_idx": 281,
+      "type": "text",
+      "heading_level": null,
+      "page": 43,
+      "breadcrumb": "可靠性 专业培训 > 试验前的准备工作",
+      "content": "■ 试验对象选取的考量要素："
+    },
+    {
+      "block_idx": 282,
+      "type": "text",
+      "heading_level": null,
+      "page": 43,
+      "breadcrumb": "可靠性 专业培训 > 试验前的准备工作",
+      "content": "> 重点选择故障率高的薄弱部件作为使用对象（通过贮存、使用和各项试验、检测数据分析）"
+    },
+    {
+      "block_idx": 283,
+      "type": "text",
+      "heading_level": null,
+      "page": 43,
+      "breadcrumb": "可靠性 专业培训 > 试验前的准备工作",
+      "content": "参考可靠性分析（FMECA、FTA等）的结果，补充关重件"
+    },
+    {
+      "block_idx": 284,
+      "type": "text",
+      "heading_level": null,
+      "page": 43,
+      "breadcrumb": "可靠性 专业培训 > 试验前的准备工作",
+      "content": "对于多个对象需要评价时，为减少样品种类并保证代表性，对结构原理相似、具有继承性的产品合并选择"
+    },
+    {
+      "block_idx": 285,
+      "type": "text",
+      "heading_level": null,
+      "page": 43,
+      "breadcrumb": "可靠性 专业培训 > 试验前的准备工作",
+      "content": "选择的样品应充分考虑可测性"
+    },
+    {
+      "block_idx": 286,
+      "type": "text",
+      "heading_level": null,
+      "page": 43,
+      "breadcrumb": "可靠性 专业培训 > 试验前的准备工作",
+      "content": "49"
+    },
+    {
+      "block_idx": 287,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 44,
+      "breadcrumb": "可靠性 专业培训 > 4.1 试验要求",
+      "content": "4.1 试验要求"
+    },
+    {
+      "block_idx": 288,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 44,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "试验关键要素的要求"
+    },
+    {
+      "block_idx": 289,
+      "type": "text",
+      "heading_level": null,
+      "page": 44,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "试验应力："
+    },
+    {
+      "block_idx": 290,
+      "type": "text",
+      "heading_level": null,
+      "page": 44,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "加速试验应力的选取："
+    },
+    {
+      "block_idx": 291,
+      "type": "text",
+      "heading_level": null,
+      "page": 44,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "□ 产品的实际使用环境"
+    },
+    {
+      "block_idx": 292,
+      "type": "text",
+      "heading_level": null,
+      "page": 44,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "☐ 引起主要失效机理对应的环境应力类型"
+    },
+    {
+      "block_idx": 293,
+      "type": "text",
+      "heading_level": null,
+      "page": 44,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "☐ 所采取的加速退化模型中保护的应力类型"
+    },
+    {
+      "block_idx": 294,
+      "type": "text",
+      "heading_level": null,
+      "page": 44,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "应力水平数量的选取：由加速模型决定"
+    },
+    {
+      "block_idx": 295,
+      "type": "text",
+      "heading_level": null,
+      "page": 44,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "51"
+    },
+    {
+      "block_idx": 296,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 45,
+      "breadcrumb": "可靠性 专业培训 > 4.1 试验要求",
+      "content": "4.1 试验要求"
+    },
+    {
+      "block_idx": 297,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 45,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "试验关键要素的要求"
+    },
+    {
+      "block_idx": 298,
+      "type": "text",
+      "heading_level": null,
+      "page": 45,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "试验应力："
+    },
+    {
+      "block_idx": 299,
+      "type": "text",
+      "heading_level": null,
+      "page": 45,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "各组应力值的确定："
+    },
+    {
+      "block_idx": 300,
+      "type": "text",
+      "heading_level": null,
+      "page": 45,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "☐ 确定最高应力后，再确定最低应力水平"
+    },
+    {
+      "block_idx": 301,
+      "type": "text",
+      "heading_level": null,
+      "page": 45,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "□ 等分布原则计算其他温度:"
+    },
+    {
+      "block_idx": 302,
+      "type": "equation",
+      "page": 45,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "$$\n\\left\\{ \\begin{array}{l} \\frac {1}{T _ {k}} = \\frac {1}{T _ {1}} - (k - 1) \\Delta k = 2, 3.. \\\\ \\Delta = \\frac {\\left(\\frac {1}{T _ {1}} - \\frac {1}{T _ {2}}\\right)}{I - 1} \\end{array} \\right.\n$$"
+    },
+    {
+      "block_idx": 303,
+      "type": "text",
+      "heading_level": null,
+      "page": 45,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "☐ 最后检查，相邻温度台阶相差不低于5℃，最好10℃以上，否则需调整"
+    },
+    {
+      "block_idx": 304,
+      "type": "text",
+      "heading_level": null,
+      "page": 45,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "53"
+    },
+    {
+      "block_idx": 305,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 46,
+      "breadcrumb": "可靠性 专业培训 > 4.1 试验要求",
+      "content": "4.1 试验要求"
+    },
+    {
+      "block_idx": 306,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 46,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "试验关键要素的要求"
+    },
+    {
+      "block_idx": 307,
+      "type": "text",
+      "heading_level": null,
+      "page": 46,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "试验应力："
+    },
+    {
+      "block_idx": 308,
+      "type": "text",
+      "heading_level": null,
+      "page": 46,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "各组应力值的确定："
+    },
+    {
+      "block_idx": 309,
+      "type": "text",
+      "heading_level": null,
+      "page": 46,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "□ 练习:"
+    },
+    {
+      "block_idx": 310,
+      "type": "text",
+      "heading_level": null,
+      "page": 46,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "假设经过前期分析、摸底试验确定产品的高温极限为100℃，向下缩减10℃作为高温极限；产品实际工作应力为30℃，综合考虑确定最低应力水平为50℃，分别计算分成3组合分成4组的应力水平应为多少？"
+    },
+    {
+      "block_idx": 311,
+      "type": "text",
+      "heading_level": null,
+      "page": 46,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "54"
+    },
+    {
+      "block_idx": 312,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 47,
+      "breadcrumb": "可靠性 专业培训 > 4.1 试验要求",
+      "content": "4.1 试验要求"
+    },
+    {
+      "block_idx": 313,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 47,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "试验关键要素的要求"
+    },
+    {
+      "block_idx": 314,
+      "type": "text",
+      "heading_level": null,
+      "page": 47,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "试验应力："
+    },
+    {
+      "block_idx": 315,
+      "type": "text",
+      "heading_level": null,
+      "page": 47,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "各组应力值的确定："
+    },
+    {
+      "block_idx": 316,
+      "type": "text",
+      "heading_level": null,
+      "page": 47,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "□ 练习:"
+    },
+    {
+      "block_idx": 317,
+      "type": "text",
+      "heading_level": null,
+      "page": 47,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "假设经过前期分析、摸底试验确定产品的高温极限为100℃，向下缩减10℃作为高温极限；产品实际工作应力为30℃，综合考虑确定最低应力水平为50℃，分别计算分成3组合分成4组的应力水平应为多少？"
+    },
+    {
+      "block_idx": 318,
+      "type": "text",
+      "heading_level": null,
+      "page": 47,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "3组： $\\Delta = [1 / (273.15 + 50) - 1 / (273.15 + 90)] / (3 - 1) = 0.00017,$ $T_{2} = 1 / [1 / (273.15 + 50) - 0.00017] - 273.15 = 69^{\\circ}C$"
+    },
+    {
+      "block_idx": 319,
+      "type": "text",
+      "heading_level": null,
+      "page": 47,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "4组： $\\Delta = 0.000114, T_{2} = 62^{\\circ}\\mathrm{C}, T_{3} = 76^{\\circ}\\mathrm{C}$"
+    },
+    {
+      "block_idx": 320,
+      "type": "text",
+      "heading_level": null,
+      "page": 47,
+      "breadcrumb": "可靠性 专业培训 > 试验关键要素的要求",
+      "content": "55"
+    },
+    {
+      "block_idx": 321,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 48,
+      "breadcrumb": "可靠性 专业培训 > 4.1 试验要求",
+      "content": "4.1 试验要求"
+    },
+    {
+      "block_idx": 322,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 48,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "检测要求"
+    },
+    {
+      "block_idx": 323,
+      "type": "text",
+      "heading_level": null,
+      "page": 48,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "检测时机："
+    },
+    {
+      "block_idx": 324,
+      "type": "text",
+      "heading_level": null,
+      "page": 48,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "试验前检测"
+    },
+    {
+      "block_idx": 325,
+      "type": "text",
+      "heading_level": null,
+      "page": 48,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "试验中检测"
+    },
+    {
+      "block_idx": 326,
+      "type": "text",
+      "heading_level": null,
+      "page": 48,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "试验后检测"
+    },
+    {
+      "block_idx": 327,
+      "type": "text",
+      "heading_level": null,
+      "page": 48,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "56"
+    },
+    {
+      "block_idx": 328,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 49,
+      "breadcrumb": "可靠性 专业培训 > 4.1 试验要求",
+      "content": "4.1 试验要求"
+    },
+    {
+      "block_idx": 329,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 49,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "检测要求"
+    },
+    {
+      "block_idx": 330,
+      "type": "text",
+      "heading_level": null,
+      "page": 49,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "检测周期："
+    },
+    {
+      "block_idx": 331,
+      "type": "text",
+      "heading_level": null,
+      "page": 49,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "综合考虑工作量、成本和数据处理的需求"
+    },
+    {
+      "block_idx": 332,
+      "type": "text",
+      "heading_level": null,
+      "page": 49,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "同一组样品的检测周期应相同"
+    },
+    {
+      "block_idx": 333,
+      "type": "text",
+      "heading_level": null,
+      "page": 49,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "退化快的时候周期缩短，慢的时候可拉长"
+    },
+    {
+      "block_idx": 334,
+      "type": "text",
+      "heading_level": null,
+      "page": 49,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "57"
+    },
+    {
+      "block_idx": 335,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 50,
+      "breadcrumb": "可靠性 专业培训 > 4.1 试验要求",
+      "content": "4.1 试验要求"
+    },
+    {
+      "block_idx": 336,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 50,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "检测要求"
+    },
+    {
+      "block_idx": 337,
+      "type": "text",
+      "heading_level": null,
+      "page": 50,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "检测次数："
+    },
+    {
+      "block_idx": 338,
+      "type": "text",
+      "heading_level": null,
+      "page": 50,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "➢ 正态分布相关检验时，建议检测次数不少于20；考虑威布尔分布相关检验时，建议检测次数不少于10次"
+    },
+    {
+      "block_idx": 339,
+      "type": "text",
+      "heading_level": null,
+      "page": 50,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "考虑测试数据中的倒挂数据、离差点等，应该适当增减检测次数"
+    },
+    {
+      "block_idx": 340,
+      "type": "text",
+      "heading_level": null,
+      "page": 50,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "58"
+    },
+    {
+      "block_idx": 341,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 51,
+      "breadcrumb": "可靠性 专业培训 > 4.1 试验要求",
+      "content": "4.1 试验要求"
+    },
+    {
+      "block_idx": 342,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 51,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "检测要求"
+    },
+    {
+      "block_idx": 343,
+      "type": "text",
+      "heading_level": null,
+      "page": 51,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "检测项目："
+    },
+    {
+      "block_idx": 344,
+      "type": "text",
+      "heading_level": null,
+      "page": 51,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "代表产品性能的关键参数"
+    },
+    {
+      "block_idx": 345,
+      "type": "text",
+      "heading_level": null,
+      "page": 51,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "产品的功能测试"
+    },
+    {
+      "block_idx": 346,
+      "type": "text",
+      "heading_level": null,
+      "page": 51,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "缺乏经验时，尽可能多的测试一些参数"
+    },
+    {
+      "block_idx": 347,
+      "type": "text",
+      "heading_level": null,
+      "page": 51,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "测试工作量较大时，尽量采用自动测试设备"
+    },
+    {
+      "block_idx": 348,
+      "type": "text",
+      "heading_level": null,
+      "page": 51,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "59"
+    },
+    {
+      "block_idx": 349,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 52,
+      "breadcrumb": "可靠性 专业培训 > 4.1 试验要求",
+      "content": "4.1 试验要求"
+    },
+    {
+      "block_idx": 350,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 52,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "检测要求"
+    },
+    {
+      "block_idx": 351,
+      "type": "text",
+      "heading_level": null,
+      "page": 52,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "检测具体要求："
+    },
+    {
+      "block_idx": 352,
+      "type": "text",
+      "heading_level": null,
+      "page": 52,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "尽量消除检测环境和检测条件波动引起的误差"
+    },
+    {
+      "block_idx": 353,
+      "type": "text",
+      "heading_level": null,
+      "page": 52,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "应采用相同夹具和检测设备，专人测试"
+    },
+    {
+      "block_idx": 354,
+      "type": "text",
+      "heading_level": null,
+      "page": 52,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "“2+1” 检测方案"
+    },
+    {
+      "block_idx": 355,
+      "type": "text",
+      "heading_level": null,
+      "page": 52,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "确保每次测试时产品已恢复常温，且在24h之内完成"
+    },
+    {
+      "block_idx": 356,
+      "type": "text",
+      "heading_level": null,
+      "page": 52,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "检测设备的计量、精度等要求"
+    },
+    {
+      "block_idx": 357,
+      "type": "text",
+      "heading_level": null,
+      "page": 52,
+      "breadcrumb": "可靠性 专业培训 > 检测要求",
+      "content": "60"
+    },
+    {
+      "block_idx": 358,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 53,
+      "breadcrumb": "可靠性 专业培训 > 4.3 试验过程中的停机处理",
+      "content": "4.3 试验过程中的停机处理"
+    },
+    {
+      "block_idx": 359,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 53,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "故障的现场处理"
+    },
+    {
+      "block_idx": 360,
+      "type": "text",
+      "heading_level": null,
+      "page": 53,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "故障定义："
+    },
+    {
+      "block_idx": 361,
+      "type": "text",
+      "heading_level": null,
+      "page": 53,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "在规定的条件下，一个或多个功能丧失；"
+    },
+    {
+      "block_idx": 362,
+      "type": "text",
+      "heading_level": null,
+      "page": 53,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "在规定的条件下，一个或多个性能参数超出允许范围；"
+    },
+    {
+      "block_idx": 363,
+      "type": "text",
+      "heading_level": null,
+      "page": 53,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "在规定的条件下，出现影响样品功能、性能和结构完整性的机械部件、结构件或元器件的破损、断裂或损坏状态。"
+    },
+    {
+      "block_idx": 364,
+      "type": "text",
+      "heading_level": null,
+      "page": 53,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "61"
+    },
+    {
+      "block_idx": 365,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 54,
+      "breadcrumb": "可靠性 专业培训 > 4.3 试验过程中的停机处理",
+      "content": "4.3 试验过程中的停机处理"
+    },
+    {
+      "block_idx": 366,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 54,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "故障的现场处理"
+    },
+    {
+      "block_idx": 367,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 54,
+      "breadcrumb": "可靠性 专业培训 > 故障分类：",
+      "content": "故障分类："
+    },
+    {
+      "block_idx": 368,
+      "type": "text",
+      "heading_level": null,
+      "page": 54,
+      "breadcrumb": "可靠性 专业培训 > 故障分类：",
+      "content": "分为关联故障和非关联故障"
+    },
+    {
+      "block_idx": 369,
+      "type": "text",
+      "heading_level": null,
+      "page": 54,
+      "breadcrumb": "可靠性 专业培训 > 故障分类：",
+      "content": "非关联故障：指已经证实未按规定的条件使用而引起的故障，主要包括："
+    },
+    {
+      "block_idx": 370,
+      "type": "text",
+      "heading_level": null,
+      "page": 54,
+      "breadcrumb": "可靠性 专业培训 > 故障分类：",
+      "content": "☐ 试验设备、检测设备及其配套设备的条件保障不满足要求引起的故障"
+    },
+    {
+      "block_idx": 371,
+      "type": "text",
+      "heading_level": null,
+      "page": 54,
+      "breadcrumb": "可靠性 专业培训 > 故障分类：",
+      "content": "☐ 人为对样品搬运、操作、检测、维修不当引起的故障"
+    },
+    {
+      "block_idx": 372,
+      "type": "text",
+      "heading_level": null,
+      "page": 54,
+      "breadcrumb": "可靠性 专业培训 > 故障分类：",
+      "content": "☐ 施加了不符合规定的试验应力或确定为过应力引起的故障"
+    },
+    {
+      "block_idx": 373,
+      "type": "text",
+      "heading_level": null,
+      "page": 54,
+      "breadcrumb": "可靠性 专业培训 > 故障分类：",
+      "content": "由独立故障引发的从属故障"
+    },
+    {
+      "block_idx": 374,
+      "type": "text",
+      "heading_level": null,
+      "page": 54,
+      "breadcrumb": "可靠性 专业培训 > 故障分类：",
+      "content": "62"
+    },
+    {
+      "block_idx": 375,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 55,
+      "breadcrumb": "可靠性 专业培训 > 4.3 试验过程中的停机处理",
+      "content": "4.3 试验过程中的停机处理"
+    },
+    {
+      "block_idx": 376,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 55,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "故障的现场处理"
+    },
+    {
+      "block_idx": 377,
+      "type": "text",
+      "heading_level": null,
+      "page": 55,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "故障分类："
+    },
+    {
+      "block_idx": 378,
+      "type": "text",
+      "heading_level": null,
+      "page": 55,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "关联故障：除非关联故障以外的故障均为关联故障，关联故障主要是指因样品本身存在的问题而引发的故障"
+    },
+    {
+      "block_idx": 379,
+      "type": "text",
+      "heading_level": null,
+      "page": 55,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "☐ 样机设计、工艺和装配不当引起的故障"
+    },
+    {
+      "block_idx": 380,
+      "type": "text",
+      "heading_level": null,
+      "page": 55,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "□零部件和元器件设计、制造和选用不当引起的故障"
+    },
+    {
+      "block_idx": 381,
+      "type": "text",
+      "heading_level": null,
+      "page": 55,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "□零部件、元器件和材料自身老化、退化、腐蚀、电迁移等引起的故障"
+    },
+    {
+      "block_idx": 382,
+      "type": "text",
+      "heading_level": null,
+      "page": 55,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "63"
+    },
+    {
+      "block_idx": 383,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 56,
+      "breadcrumb": "可靠性 专业培训 > 4.3 试验过程中的停机处理",
+      "content": "4.3 试验过程中的停机处理"
+    },
+    {
+      "block_idx": 384,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 56,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "故障的现场处理"
+    },
+    {
+      "block_idx": 385,
+      "type": "text",
+      "heading_level": null,
+      "page": 56,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "★排故时机："
+    },
+    {
+      "block_idx": 386,
+      "type": "text",
+      "heading_level": null,
+      "page": 56,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "在现场处理故障时，可根据以下4个原则确定排故时机："
+    },
+    {
+      "block_idx": 387,
+      "type": "text",
+      "heading_level": null,
+      "page": 56,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "☐ 出现功能故障或无法继续测试时"
+    },
+    {
+      "block_idx": 388,
+      "type": "text",
+      "heading_level": null,
+      "page": 56,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "☐ 性能超差、已经确认为故障，在有把握定位故障且能采取修复措施的情况下，立即采取排故措施；也可继续试验1\\~2个周期再次确认故障后采取排故措施"
+    },
+    {
+      "block_idx": 389,
+      "type": "text",
+      "heading_level": null,
+      "page": 56,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "☐ 性能参数超差，能够继续测试，但测试结果没有数值意义，可立即排故或继续1\\~2个周期后排故；无把握时也可延长至2\\~3个周期后排故"
+    },
+    {
+      "block_idx": 390,
+      "type": "text",
+      "heading_level": null,
+      "page": 56,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "☐ 性能参数超差，能够继续测试，且测试结果有数值意义，可继续试验并观察参数的变化趋势，不必采取排故措施"
+    },
+    {
+      "block_idx": 391,
+      "type": "text",
+      "heading_level": null,
+      "page": 56,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "64"
+    },
+    {
+      "block_idx": 392,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 57,
+      "breadcrumb": "可靠性 专业培训 > 4.3 试验过程中的停机处理",
+      "content": "4.3 试验过程中的停机处理"
+    },
+    {
+      "block_idx": 393,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 57,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "故障的现场处理"
+    },
+    {
+      "block_idx": 394,
+      "type": "text",
+      "heading_level": null,
+      "page": 57,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "★排故时机："
+    },
+    {
+      "block_idx": 395,
+      "type": "figure",
+      "page": 57,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_004__p00/images/df8c9672bbcdb113630e6818b8ed1f8537bcbd258c251a0cdfe8a299614f5aef.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 396,
+      "type": "text",
+      "heading_level": null,
+      "page": 57,
+      "breadcrumb": "可靠性 专业培训 > 故障的现场处理",
+      "content": "65"
+    },
+    {
+      "block_idx": 397,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 58,
+      "breadcrumb": "可靠性 专业培训 > 4.3 试验过程中的停机处理",
+      "content": "4.3 试验过程中的停机处理"
+    },
+    {
+      "block_idx": 398,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 58,
+      "breadcrumb": "可靠性 专业培训 > 故障后的处理",
+      "content": "故障后的处理"
+    },
+    {
+      "block_idx": 399,
+      "type": "text",
+      "heading_level": null,
+      "page": 58,
+      "breadcrumb": "可靠性 专业培训 > 故障后的处理",
+      "content": "故障元器件的处理："
+    },
+    {
+      "block_idx": 400,
+      "type": "text",
+      "heading_level": null,
+      "page": 58,
+      "breadcrumb": "可靠性 专业培训 > 故障后的处理",
+      "content": ">故障定位：定位到最小分解单元，即元器件或不可分解的封装组件，尽量做到不更换板级以上单元"
+    },
+    {
+      "block_idx": 401,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 58,
+      "breadcrumb": "可靠性 专业培训 > 参数复测：故障元器件应进行参数复测",
+      "content": "参数复测：故障元器件应进行参数复测"
+    },
+    {
+      "block_idx": 402,
+      "type": "text",
+      "heading_level": null,
+      "page": 58,
+      "breadcrumb": "可靠性 专业培训 > 参数复测：故障元器件应进行参数复测",
+      "content": "☐ 复测合格：进一步的故障原因分析，并将样品放入试验箱陪试"
+    },
+    {
+      "block_idx": 403,
+      "type": "text",
+      "heading_level": null,
+      "page": 58,
+      "breadcrumb": "可靠性 专业培训 > 参数复测：故障元器件应进行参数复测",
+      "content": "☐ 复测参数超差：不进行FA，并将样品放入试验箱陪试"
+    },
+    {
+      "block_idx": 404,
+      "type": "text",
+      "heading_level": null,
+      "page": 58,
+      "breadcrumb": "可靠性 专业培训 > 参数复测：故障元器件应进行参数复测",
+      "content": "复测功能失效：FA"
+    },
+    {
+      "block_idx": 405,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 58,
+      "breadcrumb": "可靠性 专业培训 > 更换件陪试：",
+      "content": "更换件陪试："
+    },
+    {
+      "block_idx": 406,
+      "type": "text",
+      "heading_level": null,
+      "page": 58,
+      "breadcrumb": "可靠性 专业培训 > 更换件陪试：",
+      "content": "□ 每周期或每2\\~3个周期测试一次"
+    },
+    {
+      "block_idx": 407,
+      "type": "text",
+      "heading_level": null,
+      "page": 58,
+      "breadcrumb": "可靠性 专业培训 > 更换件陪试：",
+      "content": "☐ 若出现功能失效，则FA"
+    },
+    {
+      "block_idx": 408,
+      "type": "text",
+      "heading_level": null,
+      "page": 58,
+      "breadcrumb": "可靠性 专业培训 > 更换件陪试：",
+      "content": "66"
+    },
+    {
+      "block_idx": 409,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 59,
+      "breadcrumb": "可靠性 专业培训 > 4.3 试验过程中的停机处理",
+      "content": "4.3 试验过程中的停机处理"
+    },
+    {
+      "block_idx": 410,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 59,
+      "breadcrumb": "可靠性 专业培训 > 故障后的处理",
+      "content": "故障后的处理"
+    },
+    {
+      "block_idx": 411,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 59,
+      "breadcrumb": "可靠性 专业培训 > 故障点数据的处理：",
+      "content": "故障点数据的处理："
+    },
+    {
+      "block_idx": 412,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 59,
+      "breadcrumb": "可靠性 专业培训 > 未采取维修措施的情况：",
+      "content": "未采取维修措施的情况："
+    },
+    {
+      "block_idx": 413,
+      "type": "text",
+      "heading_level": null,
+      "page": 59,
+      "breadcrumb": "可靠性 专业培训 > 未采取维修措施的情况：",
+      "content": "☐ 单点故障数据：按离差点处理，采用平滑、滤波等方式对该点数据进行处理"
+    },
+    {
+      "block_idx": 414,
+      "type": "text",
+      "heading_level": null,
+      "page": 59,
+      "breadcrumb": "可靠性 专业培训 > 未采取维修措施的情况：",
+      "content": "☐ 连续点故障数据：即该点之前和之后数据均不合格，应剔除故障数据，仅对故障前的数据进行处理"
+    },
+    {
+      "block_idx": 415,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 59,
+      "breadcrumb": "可靠性 专业培训 > 采取维修措施的情况：",
+      "content": "采取维修措施的情况："
+    },
+    {
+      "block_idx": 416,
+      "type": "text",
+      "heading_level": null,
+      "page": 59,
+      "breadcrumb": "可靠性 专业培训 > 采取维修措施的情况：",
+      "content": "☐ 将维修样品和未维修样品数据进行比对，确认数据是否发生明显变化"
+    },
+    {
+      "block_idx": 417,
+      "type": "text",
+      "heading_level": null,
+      "page": 59,
+      "breadcrumb": "可靠性 专业培训 > 采取维修措施的情况：",
+      "content": "☐ 若数据发生明显变化，应考虑维修对寿命预测结果的影响，数据分段处理"
+    },
+    {
+      "block_idx": 418,
+      "type": "text",
+      "heading_level": null,
+      "page": 59,
+      "breadcrumb": "可靠性 专业培训 > 采取维修措施的情况：",
+      "content": "67"
+    },
+    {
+      "block_idx": 419,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 60,
+      "breadcrumb": "可靠性 专业培训 > 4.4 试验记录要求",
+      "content": "4.4 试验记录要求"
+    },
+    {
+      "block_idx": 420,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 60,
+      "breadcrumb": "可靠性 专业培训 > 测试单位相关信息记录",
+      "content": "测试单位相关信息记录"
+    },
+    {
+      "block_idx": 421,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 60,
+      "breadcrumb": "可靠性 专业培训 > 应准确记录测试地点、测试和记录人员、测试设备信息等",
+      "content": "应准确记录测试地点、测试和记录人员、测试设备信息等"
+    },
+    {
+      "block_idx": 422,
+      "type": "text",
+      "heading_level": null,
+      "page": 60,
+      "breadcrumb": "可靠性 专业培训 > 应准确记录测试地点、测试和记录人员、测试设备信息等",
+      "content": "测试日期：2021年6月8日"
+    },
+    {
+      "block_idx": 423,
+      "type": "text",
+      "heading_level": null,
+      "page": 60,
+      "breadcrumb": "可靠性 专业培训 > 应准确记录测试地点、测试和记录人员、测试设备信息等",
+      "content": "测试地址：XX检测技术有限公司"
+    },
+    {
+      "block_idx": 424,
+      "type": "text",
+      "heading_level": null,
+      "page": 60,
+      "breadcrumb": "可靠性 专业培训 > 应准确记录测试地点、测试和记录人员、测试设备信息等",
+      "content": "中国成都市武侯区莲花南路2399号"
+    },
+    {
+      "block_idx": 425,
+      "type": "text",
+      "heading_level": null,
+      "page": 60,
+      "breadcrumb": "可靠性 专业培训 > 应准确记录测试地点、测试和记录人员、测试设备信息等",
+      "content": "测试人: XX、XX"
+    },
+    {
+      "block_idx": 426,
+      "type": "text",
+      "heading_level": null,
+      "page": 60,
+      "breadcrumb": "可靠性 专业培训 > 应准确记录测试地点、测试和记录人员、测试设备信息等",
+      "content": "试验设备信息："
+    },
+    {
+      "block_idx": 427,
+      "type": "table",
+      "page": 60,
+      "breadcrumb": "可靠性 专业培训 > 应准确记录测试地点、测试和记录人员、测试设备信息等",
+      "caption": "",
+      "content": "<table><tr><td>设备名称</td><td>设备型号</td><td>设备编号</td><td>校准日期</td><td>有效日期</td></tr><tr><td>高速试验箱</td><td>EHS-211M</td><td>133001436</td><td>2020年12月31日</td><td>2021年12月30日</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 428,
+      "type": "text",
+      "heading_level": null,
+      "page": 60,
+      "breadcrumb": "可靠性 专业培训 > 应准确记录测试地点、测试和记录人员、测试设备信息等",
+      "content": "68"
+    },
+    {
+      "block_idx": 429,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 61,
+      "breadcrumb": "可靠性 专业培训 > 4.4 试验记录要求",
+      "content": "4.4 试验记录要求"
+    },
+    {
+      "block_idx": 430,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 61,
+      "breadcrumb": "可靠性 专业培训 > 样品信息记录",
+      "content": "样品信息记录"
+    },
+    {
+      "block_idx": 431,
+      "type": "text",
+      "heading_level": null,
+      "page": 61,
+      "breadcrumb": "可靠性 专业培训 > 样品信息记录",
+      "content": "应准确记录样品的型号、规格、数量、编号等信息"
+    },
+    {
+      "block_idx": 432,
+      "type": "table",
+      "page": 61,
+      "breadcrumb": "可靠性 专业培训 > 样品信息记录",
+      "caption": "[Continued Table] 可靠性 专业培训 > 应准确记录测试地点、测试和记录人员、测试设备信息等",
+      "content": "<table><tr><td>设备名称</td><td>设备型号</td><td>设备编号</td><td>校准日期</td><td>有效日期</td></tr><tr><td>样品名称</td><td>型号</td><td>数量</td><td>编号</td></tr><tr><td rowspan=\"2\">电源板</td><td>老板(1号)</td><td>10块</td><td>1#~3#,7#~9#</td></tr><tr><td>新板(2号)</td><td>10块</td><td>4#~6#,10#~12#</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 433,
+      "type": "text",
+      "heading_level": null,
+      "page": 61,
+      "breadcrumb": "可靠性 专业培训 > 样品信息记录",
+      "content": "69"
+    },
+    {
+      "block_idx": 434,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 62,
+      "breadcrumb": "可靠性 专业培训 > 4.5 失效样品的保存与分析",
+      "content": "4.5 失效样品的保存与分析"
+    },
+    {
+      "block_idx": 435,
+      "type": "text",
+      "heading_level": null,
+      "page": 62,
+      "breadcrumb": "可靠性 专业培训 > 4.5 失效样品的保存与分析",
+      "content": "失效样品应小心存放于防潮袋，尽量不施加任何可能破坏其状态的应力"
+    },
+    {
+      "block_idx": 436,
+      "type": "text",
+      "heading_level": null,
+      "page": 62,
+      "breadcrumb": "可靠性 专业培训 > 4.5 失效样品的保存与分析",
+      "content": "➢失效样品应做好记录，包括故障样品信息、故障现象、故障部位、初步判定结果、样品编号等"
+    },
+    {
+      "block_idx": 437,
+      "type": "text",
+      "heading_level": null,
+      "page": 62,
+      "breadcrumb": "可靠性 专业培训 > 4.5 失效样品的保存与分析",
+      "content": "若交由第三方FA机构分析，则需要用塑料泡沫小心防护后寄走"
+    },
+    {
+      "block_idx": 438,
+      "type": "text",
+      "heading_level": null,
+      "page": 62,
+      "breadcrumb": "可靠性 专业培训 > 4.5 失效样品的保存与分析",
+      "content": "71"
+    },
+    {
+      "block_idx": 439,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 63,
+      "breadcrumb": "可靠性 专业培训 > 4.6 试验报告",
+      "content": "4.6 试验报告"
+    },
+    {
+      "block_idx": 440,
+      "type": "text",
+      "heading_level": null,
+      "page": 63,
+      "breadcrumb": "可靠性 专业培训 > 4.6 试验报告",
+      "content": "1试验名称  \n2试验目的  \n3试验依据  \n4试验样品及其数量  \n5试验设备及测试仪器  \n6试验项目与试验顺序  \n7试验情况  \n8试验结果"
+    },
+    {
+      "block_idx": 441,
+      "type": "text",
+      "heading_level": null,
+      "page": 63,
+      "breadcrumb": "可靠性 专业培训 > 4.6 试验报告",
+      "content": "72"
+    },
+    {
+      "block_idx": 442,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 64,
+      "breadcrumb": "可靠性 专业培训 > /05",
+      "content": "/05"
+    },
+    {
+      "block_idx": 443,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 64,
+      "breadcrumb": "可靠性 专业培训 > 如何进行试验数据的分析",
+      "content": "如何进行试验数据的分析"
+    },
+    {
+      "block_idx": 444,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 65,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "content": "5.1 试验数据的预处理"
+    },
+    {
+      "block_idx": 445,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 65,
+      "breadcrumb": "可靠性 专业培训 > 试验数据预处理的必要性",
+      "content": "试验数据预处理的必要性"
+    },
+    {
+      "block_idx": 446,
+      "type": "text",
+      "heading_level": null,
+      "page": 65,
+      "breadcrumb": "可靠性 专业培训 > 试验数据预处理的必要性",
+      "content": "实际加速/自然寿命试验中，数据质量往往不佳，大量存在："
+    },
+    {
+      "block_idx": 447,
+      "type": "text",
+      "heading_level": null,
+      "page": 65,
+      "breadcrumb": "可靠性 专业培训 > 试验数据预处理的必要性",
+      "content": "异常数据"
+    },
+    {
+      "block_idx": 448,
+      "type": "text",
+      "heading_level": null,
+      "page": 65,
+      "breadcrumb": "可靠性 专业培训 > 试验数据预处理的必要性",
+      "content": "倒挂数据"
+    },
+    {
+      "block_idx": 449,
+      "type": "text",
+      "heading_level": null,
+      "page": 65,
+      "breadcrumb": "可靠性 专业培训 > 试验数据预处理的必要性",
+      "content": "➢非均匀测试数据\n若不处理，将严重影响最终评估结果的准确性！"
+    },
+    {
+      "block_idx": 450,
+      "type": "text",
+      "heading_level": null,
+      "page": 65,
+      "breadcrumb": "可靠性 专业培训 > 试验数据预处理的必要性",
+      "content": "74"
+    },
+    {
+      "block_idx": 451,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 66,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "content": "5.1 试验数据的预处理"
+    },
+    {
+      "block_idx": 452,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 66,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验数据结构",
+      "content": "加速寿命试验数据结构"
+    },
+    {
+      "block_idx": 453,
+      "type": "table",
+      "page": 66,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验数据结构",
+      "caption": "表 1 应力水平 ${S}_{m}$ 下性能退化量参数数据结构",
+      "content": "<table><tr><td>监测时刻产品试样</td><td> $t_{0}$ </td><td> $t_{1}$ </td><td> $t_{2}$ </td><td> $\\cdots$ </td><td> $t_{c}$ </td></tr><tr><td> $X_{1}$ </td><td> $x_{10}$ </td><td> $x_{11}$ </td><td> $x_{12}$ </td><td> $\\cdots$ </td><td> $x_{1c}$ </td></tr><tr><td> $X_{2}$ </td><td> $x_{20}$ </td><td> $x_{21}$ </td><td> $x_{22}$ </td><td> $\\cdots$ </td><td> $x_{2c}$ </td></tr><tr><td> $\\cdot$ </td><td> $\\cdot$ </td><td> $\\cdot$ </td><td> $\\cdot$ </td><td></td><td> $\\cdot$ </td></tr><tr><td> $\\cdot$ </td><td> $\\cdot$ </td><td> $\\cdot$ </td><td> $\\cdot$ </td><td></td><td> $\\cdot$ </td></tr><tr><td> $\\cdot$ </td><td> $\\cdot$ </td><td> $\\cdot$ </td><td> $\\cdot$ </td><td></td><td> $\\cdot$ </td></tr><tr><td> $X_{n_{i}}$ </td><td> $x_{n_{i}0}$ </td><td> $x_{n_{i}1}$ </td><td> $x_{n_{i}2}$ </td><td> $\\cdots$ </td><td> $x_{n_{i}c}$ </td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 454,
+      "type": "text",
+      "heading_level": null,
+      "page": 66,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验数据结构",
+      "content": "75"
+    },
+    {
+      "block_idx": 455,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 67,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "content": "5.1 试验数据的预处理"
+    },
+    {
+      "block_idx": 456,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 67,
+      "breadcrumb": "可靠性 专业培训 > 异常点检验方法",
+      "content": "异常点检验方法"
+    },
+    {
+      "block_idx": 457,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 67,
+      "breadcrumb": "可靠性 专业培训 > ■样品Xi的纵向时间数据异常值判定：",
+      "content": "■样品Xi的纵向时间数据异常值判定："
+    },
+    {
+      "block_idx": 458,
+      "type": "text",
+      "heading_level": null,
+      "page": 67,
+      "breadcrumb": "可靠性 专业培训 > ■样品Xi的纵向时间数据异常值判定：",
+      "content": "\\- 53H法"
+    },
+    {
+      "block_idx": 459,
+      "type": "text",
+      "heading_level": null,
+      "page": 67,
+      "breadcrumb": "可靠性 专业培训 > ■样品Xi的纵向时间数据异常值判定：",
+      "content": "● 基本思想：\n是由原始数据序列\n构造一个新的平滑\n序列，根据两者间\n的差异来判断原序\n列数据的合理性- 基于回归模型的异常值诊断"
+    },
+    {
+      "block_idx": 460,
+      "type": "text",
+      "heading_level": null,
+      "page": 67,
+      "breadcrumb": "可靠性 专业培训 > ■样品Xi的纵向时间数据异常值判定：",
+      "content": "● 基本思想：\n在线性回归中，通常把偏离线性模式的观测值定义为异常值。"
+    },
+    {
+      "block_idx": 461,
+      "type": "text",
+      "heading_level": null,
+      "page": 67,
+      "breadcrumb": "可靠性 专业培训 > ■样品Xi的纵向时间数据异常值判定：",
+      "content": "利用回归的普通残差+学生化残差。"
+    },
+    {
+      "block_idx": 462,
+      "type": "text",
+      "heading_level": null,
+      "page": 67,
+      "breadcrumb": "可靠性 专业培训 > ■样品Xi的纵向时间数据异常值判定：",
+      "content": "二者都可以用来检测异常值，但普通残差没有考虑到异方差性，而学生化残差弥补了这一缺陷。"
+    },
+    {
+      "block_idx": 463,
+      "type": "text",
+      "heading_level": null,
+      "page": 67,
+      "breadcrumb": "可靠性 专业培训 > ■样品Xi的纵向时间数据异常值判定：",
+      "content": "● 基本思想：\n从残差平方和的角度出发，构造一个新的统计量，以此统计量来判断观测值是否为异常值；同时可以估计异常值的异常程度。"
+    },
+    {
+      "block_idx": 464,
+      "type": "text",
+      "heading_level": null,
+      "page": 67,
+      "breadcrumb": "可靠性 专业培训 > ■样品Xi的纵向时间数据异常值判定：",
+      "content": "\\- Bayes修正置信检验"
+    },
+    {
+      "block_idx": 465,
+      "type": "figure",
+      "page": 67,
+      "breadcrumb": "可靠性 专业培训 > ■样品Xi的纵向时间数据异常值判定：",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_004__p00/images/c9d5518ded7a1325f162934ec3c16470f9588da7ae6f704245a1df7a97835b57.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 466,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 68,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "content": "5.1 试验数据的预处理"
+    },
+    {
+      "block_idx": 467,
+      "type": "text",
+      "heading_level": null,
+      "page": 68,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "content": "Grubbs检验"
+    },
+    {
+      "block_idx": 468,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 68,
+      "breadcrumb": "可靠性 专业培训 > 器件 A 退化数据。",
+      "content": "器件 A 退化数据。"
+    },
+    {
+      "block_idx": 469,
+      "type": "table",
+      "page": 68,
+      "breadcrumb": "可靠性 专业培训 > 器件 A 退化数据。",
+      "caption": "",
+      "content": "<table><tr><td>某量样本</td><td>0</td><td>50</td><td>100</td><td>150</td><td>200</td><td>250</td><td>300</td><td>350</td><td>400</td><td>备注</td></tr><tr><td>A1</td><td>1.515</td><td>1.426</td><td>1.325</td><td>1.228</td><td>1.154</td><td>1.062</td><td>1.01</td><td>0.924</td><td>0.885</td><td></td></tr><tr><td>A2</td><td>1.54</td><td>1.45</td><td>1.353</td><td>1.256</td><td>1.183</td><td>1.092</td><td>1.04</td><td>0.955</td><td>0.917</td><td></td></tr><tr><td>A3</td><td>1.478</td><td>1.387</td><td>1.292</td><td>1.192</td><td>1.12</td><td>1.032</td><td>0.981</td><td>0.898</td><td>0.863</td><td></td></tr><tr><td>A4</td><td>1.542</td><td>1.447</td><td>1.352</td><td>1.248</td><td>1.174</td><td>1.089</td><td>1.03</td><td>0.941</td><td>0.909</td><td></td></tr><tr><td>A5</td><td>1.4527</td><td>1.3371</td><td>1.2759</td><td>1.1284</td><td>1.1109</td><td>1.0354</td><td>0.8957</td><td>0.9295</td><td>0.9231</td><td></td></tr><tr><td>A6</td><td>1.4097</td><td>1.4411</td><td>1.1960</td><td>1.2126</td><td>1.1951</td><td>0.9837</td><td>0.7935</td><td>0.8975</td><td>0.7591</td><td></td></tr><tr><td>A7</td><td>1.5139</td><td>1.4135</td><td>1.4387</td><td>1.3843</td><td>1.2311</td><td>1.1189</td><td>1.1146</td><td>1.0397</td><td>0.9654</td><td></td></tr><tr><td>A8</td><td>1.5570</td><td>1.3102</td><td>1.2587</td><td>1.2271</td><td>1.3706</td><td>1.2188</td><td>0.9630</td><td>0.7410</td><td>1.0568</td><td></td></tr><tr><td>A9</td><td>1.4854</td><td>1.5469</td><td>1.3294</td><td>1.3547</td><td>1.0210</td><td>1.0137</td><td>1.0482</td><td>0.9726</td><td>0.8239</td><td></td></tr><tr><td>A10</td><td>1.4683</td><td>1.4256</td><td>1.3304</td><td>1.1608</td><td>1.0547</td><td>0.9834</td><td>1.0388</td><td>1.0196</td><td>0.9798</td><td></td></tr><tr><td>A11</td><td>1.5151</td><td>1.4816</td><td>1.3054</td><td>1.2318</td><td>1.2623</td><td>1.0439</td><td>1.0174</td><td>1.0030</td><td>1.0197</td><td></td></tr><tr><td>A12</td><td>1.5011</td><td>1.3553</td><td>1.3705</td><td>1.1521</td><td>1.1185</td><td>1.1356</td><td>0.9142</td><td>0.9876</td><td>0.7332</td><td></td></tr><tr><td>A13</td><td>1.4222</td><td>1.3614</td><td>1.3039</td><td>1.2902</td><td>1.0185</td><td>0.9827</td><td>0.9199</td><td>0.9336</td><td>0.7485</td><td></td></tr><tr><td>A14</td><td>1.6492</td><td>1.4592</td><td>1.1627</td><td>1.2057</td><td>1.1894</td><td>0.9477</td><td>0.9776</td><td>0.9976</td><td>0.9510</td><td></td></tr><tr><td colspan=\"11\"></td></tr><tr><td>1.515</td><td>1.426</td><td>1.325</td><td>1.228</td><td>1.154</td><td>1.062</td><td>1.01</td><td>0.924</td><td>0.885</td><td></td><td></td></tr><tr><td>1.54</td><td>1.45</td><td>1.353</td><td>1.256</td><td>1.183</td><td>1.092</td><td>1.04</td><td>0.955</td><td>0.917</td><td></td><td></td></tr><tr><td>1.478</td><td>1.387</td><td>1.292</td><td>1.192</td><td>1.12</td><td>1.032</td><td>0.981</td><td>0.898</td><td>0.863</td><td></td><td></td></tr><tr><td>1.542</td><td>1.447</td><td>1.352</td><td>1.248</td><td>1.174</td><td>1.089</td><td>1.03</td><td>0.941</td><td>0.909</td><td></td><td></td></tr><tr><td>1.4527</td><td>1.3371</td><td>1.2759</td><td>1.1284</td><td>1.1109</td><td>1.0354</td><td>0.8957</td><td>0.9295</td><td>0.9231</td><td></td><td></td></tr><tr><td>1.4097</td><td>1.4411</td><td>1.1960</td><td>1.2126</td><td>1.1951</td><td>0.9837</td><td>0.7935</td><td>0.8975</td><td>NaN</td><td></td><td></td></tr><tr><td>1.5139</td><td>1.4135</td><td>1.4387</td><td>1.3843</td><td>1.2311</td><td>1.1189</td><td>1.1146</td><td>1.0397</td><td>0.9654</td><td></td><td></td></tr><tr><td>1.5570</td><td>1.3102</td><td>1.2587</td><td>1.2271</td><td>1.3706</td><td>1.2188</td><td>0.9630</td><td>NaN</td><td>1.0568</td><td></td><td></td></tr><tr><td>1.4854</td><td>1.5469</td><td>1.3294</td><td>1.3547</td><td>1.0210</td><td>1.0137</td><td>1.0482</td><td>0.9726</td><td>0.8239</td><td></td><td></td></tr><tr><td>1.4683</td><td>1.4256</td><td>1.3304</td><td>1.1608</td><td>1.0547</td><td>0.9834</td><td>1.0388</td><td>1.0196</td><td>0.9798</td><td></td><td></td></tr><tr><td>1.5151</td><td>1.4816</td><td>1.3054</td><td>1.2318</td><td>1.2623</td><td>1.0439</td><td>1.0174</td><td>1.0030</td><td>1.0197</td><td></td><td></td></tr><tr><td>1.5011</td><td>1.3553</td><td>1.3705</td><td>1.1521</td><td>1.1185</td><td>1.1356</td><td>0.9142</td><td>0.9876</td><td>NaN</td><td></td><td></td></tr><tr><td>1.4222</td><td>1.3614</td><td>1.3039</td><td>1.2902</td><td>1.0185</td><td>0.9827</td><td>0.9199</td><td>0.9336</td><td>NaN</td><td></td><td></td></tr><tr><td>1.6492</td><td>1.4592</td><td>1.1627</td><td>1.2057</td><td>1.1894</td><td>0.9477</td><td>0.9776</td><td>0.9976</td><td>0.9510</td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 470,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 69,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "content": "5.1 试验数据的预处理"
+    },
+    {
+      "block_idx": 471,
+      "type": "text",
+      "heading_level": null,
+      "page": 69,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "content": "box-plot检验"
+    },
+    {
+      "block_idx": 472,
+      "type": "table",
+      "page": 69,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "caption": "器件 A 退化数据。",
+      "content": "<table><tr><td rowspan=\"2\">某量样本</td><td rowspan=\"2\">0</td><td rowspan=\"2\">50</td><td rowspan=\"2\">100</td><td rowspan=\"2\">150</td><td rowspan=\"2\">200</td><td rowspan=\"2\">250</td><td rowspan=\"2\">300</td><td>350</td><td rowspan=\"2\">400</td><td rowspan=\"2\">备注</td></tr><tr><td></td></tr><tr><td>A1</td><td>1.515</td><td>1.426</td><td>1.325</td><td>1.228</td><td>1.154</td><td>1.062</td><td>1.01</td><td>0.924</td><td>0.885</td><td></td></tr><tr><td>A2</td><td>1.54</td><td>1.45</td><td>1.353</td><td>1.256</td><td>1.183</td><td>1.092</td><td>1.04</td><td>0.955</td><td>0.917</td><td></td></tr><tr><td>A3</td><td>1.478</td><td>1.387</td><td>1.292</td><td>1.192</td><td>1.12</td><td>1.032</td><td>0.981</td><td>0.898</td><td>0.863</td><td></td></tr><tr><td>A4</td><td>1.542</td><td>1.447</td><td>1.352</td><td>1.248</td><td>1.174</td><td>1.089</td><td>1.03</td><td>0.941</td><td>0.909</td><td></td></tr><tr><td>A5</td><td>1.4527</td><td>1.3371</td><td>1.2759</td><td>1.1284</td><td>1.1109</td><td>1.0354</td><td>0.8957</td><td>0.9295</td><td>0.9231</td><td></td></tr><tr><td>A6</td><td>1.4097</td><td>1.4411</td><td>1.1960</td><td>1.2126</td><td>1.1951</td><td>0.9837</td><td>0.7935</td><td>0.8975</td><td>0.7591</td><td></td></tr><tr><td>A7</td><td>1.5139</td><td>1.4135</td><td>1.4387</td><td>1.3843</td><td>1.2311</td><td>1.1189</td><td>1.1146</td><td>1.0397</td><td>0.9654</td><td></td></tr><tr><td>A8</td><td>1.5570</td><td>1.3102</td><td>1.2587</td><td>1.2271</td><td>1.3706</td><td>1.2188</td><td>0.9630</td><td>0.7410</td><td>1.0568</td><td></td></tr><tr><td>A9</td><td>1.4854</td><td>1.5469</td><td>1.3294</td><td>1.3547</td><td>1.0210</td><td>1.0137</td><td>1.0482</td><td>0.9726</td><td>0.8239</td><td></td></tr><tr><td>A10</td><td>1.4683</td><td>1.4256</td><td>1.3304</td><td>1.1608</td><td>1.0547</td><td>0.9834</td><td>1.0388</td><td>1.0196</td><td>0.9798</td><td></td></tr><tr><td>A11</td><td>1.5151</td><td>1.4816</td><td>1.3054</td><td>1.2318</td><td>1.2623</td><td>1.0439</td><td>1.0174</td><td>1.0030</td><td>1.0197</td><td></td></tr><tr><td>A12</td><td>1.5011</td><td>1.3553</td><td>1.3705</td><td>1.1521</td><td>1.1185</td><td>1.1356</td><td>0.9142</td><td>0.9876</td><td>0.7332</td><td></td></tr><tr><td>A13</td><td>1.4222</td><td>1.3614</td><td>1.3039</td><td>1.2902</td><td>1.0185</td><td>0.9827</td><td>0.9199</td><td>0.9336</td><td>0.7485</td><td></td></tr><tr><td>A14</td><td>1.6492</td><td>1.4592</td><td>1.1627</td><td>1.2057</td><td>1.1894</td><td>0.9477</td><td>0.9776</td><td>0.9976</td><td>0.9510</td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 473,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 70,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "content": "5.1 试验数据的预处理"
+    },
+    {
+      "block_idx": 474,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 70,
+      "breadcrumb": "可靠性 专业培训 > 异常点的统计处理方法",
+      "content": "异常点的统计处理方法"
+    },
+    {
+      "block_idx": 475,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 71,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "content": "5.1 试验数据的预处理"
+    },
+    {
+      "block_idx": 476,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 71,
+      "breadcrumb": "可靠性 专业培训 > 倒挂数据的处理方法",
+      "content": "倒挂数据的处理方法"
+    },
+    {
+      "block_idx": 477,
+      "type": "table",
+      "page": 71,
+      "breadcrumb": "可靠性 专业培训 > 倒挂数据的处理方法",
+      "caption": "表1 某产品加速试验数据",
+      "content": "<table><tr><td>302.9</td><td>303.3</td><td>304.3</td><td>305</td><td>304.6</td><td>304.6</td><td>303.4</td><td>300.9</td><td>299.3</td><td>299.8</td><td>298.7</td></tr><tr><td>586.85</td><td>586.6</td><td>587.65</td><td>588.1</td><td>587.25</td><td>586.95</td><td>585.8</td><td>583.75</td><td>582.25</td><td>582.7</td><td>581.85</td></tr><tr><td>573.6</td><td>572.9</td><td>574.2</td><td>575.4</td><td>574.4</td><td>573.6</td><td>572.4</td><td>570.3</td><td>569</td><td>569.3</td><td>568.2</td></tr><tr><td>557.5</td><td>556.8</td><td>558.2</td><td>558.4</td><td>558.1</td><td>557.3</td><td>556.2</td><td>554.4</td><td>552.9</td><td>553.5</td><td>552.4</td></tr><tr><td>292.5</td><td>293.1</td><td>293.1</td><td>289.8</td><td>288</td><td>291.6</td><td>290.3</td><td>286.6</td><td>286.2</td><td>286</td><td>284.8</td></tr><tr><td>571.9</td><td>572.05</td><td>572.2</td><td>568.35</td><td>566.8</td><td>570.1</td><td>568.7</td><td>565.35</td><td>564.8</td><td>564.75</td><td>563.2</td></tr><tr><td>556.6</td><td>556.3</td><td>557.3</td><td>552.6</td><td>551.7</td><td>554.9</td><td>553.5</td><td>550.2</td><td>549.3</td><td>549.4</td><td>547.6</td></tr><tr><td>569.4</td><td>569.2</td><td>569.8</td><td>566.1</td><td>564.4</td><td>567.6</td><td>565.8</td><td>563.2</td><td>562.1</td><td>562.1</td><td>560.4</td></tr><tr><td>318.7</td><td>316.3</td><td>314.8</td><td>314.3</td><td>313.6</td><td>313.1</td><td>312.8</td><td>312.6</td><td>313.2</td><td>312.2</td><td>311.1</td></tr><tr><td>615.45</td><td>612.45</td><td>610.75</td><td>609.6</td><td>609.6</td><td>608.9</td><td>608.3</td><td>608.05</td><td>609.2</td><td>607.9</td><td>606.6</td></tr><tr><td>600.4</td><td>597.6</td><td>595.3</td><td>594.8</td><td>594.6</td><td>594</td><td>592.9</td><td>592.7</td><td>594</td><td>592.5</td><td>590.9</td></tr><tr><td>602.8</td><td>600.1</td><td>598.7</td><td>597.5</td><td>597.8</td><td>596.7</td><td>596.3</td><td>596.1</td><td>597.3</td><td>596.1</td><td>594.4</td></tr><tr><td>310.5</td><td>306.4</td><td>309.1</td><td>308.9</td><td>310.4</td><td>310.6</td><td>304.4</td><td>305.6</td><td>301.4</td><td>302.1</td><td>302.4</td></tr><tr><td>605.35</td><td>600.9</td><td>603.5</td><td>603.6</td><td>605.35</td><td>604.9</td><td>598.75</td><td>600.05</td><td>596.35</td><td>597.35</td><td>596.95</td></tr><tr><td>593.2</td><td>589.1</td><td>591.4</td><td>591.8</td><td>593.5</td><td>593.1</td><td>586.9</td><td>587.9</td><td>584.1</td><td>585.6</td><td>585</td></tr><tr><td>599.6</td><td>595.2</td><td>597.2</td><td>597.6</td><td>599.3</td><td>598.7</td><td>592.4</td><td>594.2</td><td>590.2</td><td>591.6</td><td>590.5</td></tr><tr><td>310</td><td>309.1</td><td>307.5</td><td>309.1</td><td>309.9</td><td>308.9</td><td>308.4</td><td>306.5</td><td>305.9</td><td>305.6</td><td>305.2</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 478,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 72,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "content": "5.1 试验数据的预处理"
+    },
+    {
+      "block_idx": 479,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 72,
+      "breadcrumb": "可靠性 专业培训 > 倒挂数据的处理方法",
+      "content": "倒挂数据的处理方法"
+    },
+    {
+      "block_idx": 480,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 73,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "content": "5.1 试验数据的预处理"
+    },
+    {
+      "block_idx": 481,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 73,
+      "breadcrumb": "可靠性 专业培训 > 倒挂数据的处理方法",
+      "content": "倒挂数据的处理方法"
+    },
+    {
+      "block_idx": 482,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 74,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "content": "5.1 试验数据的预处理"
+    },
+    {
+      "block_idx": 483,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 74,
+      "breadcrumb": "可靠性 专业培训 > 非均匀测试数据的插值规则化方法",
+      "content": "非均匀测试数据的插值规则化方法"
+    },
+    {
+      "block_idx": 484,
+      "type": "table",
+      "page": 74,
+      "breadcrumb": "可靠性 专业培训 > 非均匀测试数据的插值规则化方法",
+      "caption": "表1 原始数据",
+      "content": "<table><tr><td>x</td><td>0.0000</td><td>0.1000</td><td>0.5000</td><td>0.8500</td><td>1.0000</td><td>1.5000</td><td>1.6000</td><td>2.0000</td><td>2.3500</td><td>2.5000</td></tr><tr><td>y</td><td>1.0000</td><td></td><td>0.8873</td><td></td><td>0.6664</td><td>0.5424</td><td></td><td>0.6143</td><td></td><td>0.8262</td></tr><tr><td>x</td><td>3.0000</td><td>3.1000</td><td>3.5000</td><td>3.8500</td><td>4.0000</td><td>4.5000</td><td>4.600</td><td>5.0000</td><td>5.3500</td><td>5.5000</td></tr><tr><td>y</td><td>0.9901</td><td></td><td>0.9391</td><td></td><td>0.7270</td><td>0.5591</td><td></td><td>0.5744</td><td></td><td>0.7613</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 485,
+      "type": "table",
+      "page": 74,
+      "breadcrumb": "可靠性 专业培训 > 非均匀测试数据的插值规则化方法",
+      "caption": "表2 插值后数据",
+      "content": "<table><tr><td>x</td><td>0.1000</td><td>0.8500</td><td>1.6000</td><td>2.3500</td><td>3.1000</td><td>3.8500</td><td>4.6000</td><td>5.3500</td></tr><tr><td>y = cos(sin x)</td><td>0.9950</td><td>0.7308</td><td>0.5407</td><td>0.7574</td><td>0.9991</td><td>0.7957</td><td>0.5456</td><td>0.6942</td></tr><tr><td>Lagrange 三次</td><td>0.9855</td><td>0.7280</td><td>0.5464</td><td>0.7600</td><td>0.9874</td><td>0.7952</td><td>0.5598</td><td>0.6943</td></tr><tr><td>非均匀 B 样条</td><td>0.9818</td><td>0.7388</td><td>0.5413</td><td>0.7569</td><td>0.9973</td><td>0.7974</td><td>0.5475</td><td>0.6973</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 486,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 75,
+      "breadcrumb": "可靠性 专业培训 > 5.1 试验数据的预处理",
+      "content": "5.1 试验数据的预处理"
+    },
+    {
+      "block_idx": 487,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 75,
+      "breadcrumb": "可靠性 专业培训 > 非均匀测试数据的插值规则化方法",
+      "content": "非均匀测试数据的插值规则化方法"
+    },
+    {
+      "block_idx": 488,
+      "type": "text",
+      "heading_level": null,
+      "page": 75,
+      "breadcrumb": "可靠性 专业培训 > 非均匀测试数据的插值规则化方法",
+      "content": "88"
+    },
+    {
+      "block_idx": 489,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 76,
+      "breadcrumb": "可靠性 专业培训 > 5.2 试验的有效性分析",
+      "content": "5.2 试验的有效性分析"
+    },
+    {
+      "block_idx": 490,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 76,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验有效性分析的三种方法",
+      "content": "加速寿命试验有效性分析的三种方法"
+    },
+    {
+      "block_idx": 491,
+      "type": "text",
+      "heading_level": null,
+      "page": 76,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验有效性分析的三种方法",
+      "content": "基于故障物理的方法"
+    },
+    {
+      "block_idx": 492,
+      "type": "text",
+      "heading_level": null,
+      "page": 76,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验有效性分析的三种方法",
+      "content": "基于数据统计的方法"
+    },
+    {
+      "block_idx": 493,
+      "type": "text",
+      "heading_level": null,
+      "page": 76,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验有效性分析的三种方法",
+      "content": "基于自然寿命数据验证的方法"
+    },
+    {
+      "block_idx": 494,
+      "type": "text",
+      "heading_level": null,
+      "page": 76,
+      "breadcrumb": "可靠性 专业培训 > 加速寿命试验有效性分析的三种方法",
+      "content": "89"
+    },
+    {
+      "block_idx": 495,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 77,
+      "breadcrumb": "可靠性 专业培训 > 5.2 试验的有效性分析",
+      "content": "5.2 试验的有效性分析"
+    },
+    {
+      "block_idx": 496,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 77,
+      "breadcrumb": "可靠性 专业培训 > 基于数据统计的加速寿命试验有效性分析",
+      "content": "基于数据统计的加速寿命试验有效性分析"
+    },
+    {
+      "block_idx": 497,
+      "type": "text",
+      "heading_level": null,
+      "page": 77,
+      "breadcrumb": "可靠性 专业培训 > 基于数据统计的加速寿命试验有效性分析",
+      "content": "方法一：观察加速模型的线性关系是否满足"
+    },
+    {
+      "block_idx": 498,
+      "type": "text",
+      "heading_level": null,
+      "page": 77,
+      "breadcrumb": "可靠性 专业培训 > 基于数据统计的加速寿命试验有效性分析",
+      "content": "方法二：失效机理一致性的检验"
+    },
+    {
+      "block_idx": 499,
+      "type": "text",
+      "heading_level": null,
+      "page": 77,
+      "breadcrumb": "可靠性 专业培训 > 基于数据统计的加速寿命试验有效性分析",
+      "content": "90"
+    },
+    {
+      "block_idx": 500,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 78,
+      "breadcrumb": "可靠性 专业培训 > 5.2 试验的有效性分析",
+      "content": "5.2 试验的有效性分析"
+    },
+    {
+      "block_idx": 501,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 78,
+      "breadcrumb": "可靠性 专业培训 > 基于数据统计的加速寿命试验有效性分析",
+      "content": "基于数据统计的加速寿命试验有效性分析"
+    },
+    {
+      "block_idx": 502,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 78,
+      "breadcrumb": "可靠性 专业培训 > 方法二：失效机理一致性的检验：基于加速试验数据统计分析",
+      "content": "方法二：失效机理一致性的检验：基于加速试验数据统计分析"
+    },
+    {
+      "block_idx": 503,
+      "type": "table",
+      "page": 78,
+      "breadcrumb": "可靠性 专业培训 > 方法二：失效机理一致性的检验：基于加速试验数据统计分析",
+      "caption": "表 6-1 各加速应力下的部分寿命样本。",
+      "content": "<table><tr><td>温度应力</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr><tr><td>300K</td><td>63230</td><td>76300</td><td>78640</td><td>93240</td><td>93490</td><td>93520</td><td>96150</td><td>103100</td></tr><tr><td>326K</td><td>5806</td><td>8103</td><td>8191</td><td>9778</td><td>12240</td><td>12280</td><td>12670</td><td>13450</td></tr><tr><td>357K</td><td>952</td><td>1061</td><td>1131</td><td>1241</td><td>1268</td><td>1585</td><td>1783</td><td>1941</td></tr><tr><td>395K</td><td>112</td><td>187</td><td>253</td><td>256</td><td>269</td><td>270</td><td>284</td><td>281</td></tr><tr><td>441K</td><td>0.411</td><td>0.420</td><td>0.439</td><td>0.440</td><td>0.537</td><td>0.540</td><td>0.642</td><td>0.653</td></tr><tr><td>500K</td><td>0.058</td><td>0.063</td><td>0.064</td><td>0.065</td><td>0.068</td><td>0.070</td><td>0.071</td><td>0.073</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 504,
+      "type": "text",
+      "heading_level": null,
+      "page": 78,
+      "breadcrumb": "可靠性 专业培训 > 方法二：失效机理一致性的检验：基于加速试验数据统计分析",
+      "content": "92"
+    },
+    {
+      "block_idx": 505,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 79,
+      "breadcrumb": "可靠性 专业培训 > 5.2 试验的有效性分析",
+      "content": "5.2 试验的有效性分析"
+    },
+    {
+      "block_idx": 506,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 79,
+      "breadcrumb": "可靠性 专业培训 > 基于自然贮存数据的加速贮存试验可信性评价",
+      "content": "基于自然贮存数据的加速贮存试验可信性评价"
+    },
+    {
+      "block_idx": 507,
+      "type": "text",
+      "heading_level": null,
+      "page": 79,
+      "breadcrumb": "可靠性 专业培训 > 基于自然贮存数据的加速贮存试验可信性评价",
+      "content": "自然贮存试验是检验加速试验结论是否可信的基线，但两者的吻合程度如何评判？吻合到什么程度才算可接受？目前国内外尚无相关研究成果。"
+    },
+    {
+      "block_idx": 508,
+      "type": "text",
+      "heading_level": null,
+      "page": 79,
+      "breadcrumb": "可靠性 专业培训 > 基于自然贮存数据的加速贮存试验可信性评价",
+      "content": "借鉴模型确认思想，提出了一种基于面积度量的加速贮存试验可信性验证与修正方法，可适用于极小样本、小样本、大样本等各种不同场合，具有极强的通用性。"
+    },
+    {
+      "block_idx": 509,
+      "type": "text",
+      "heading_level": null,
+      "page": 79,
+      "breadcrumb": "可靠性 专业培训 > 基于自然贮存数据的加速贮存试验可信性评价",
+      "content": "93"
+    },
+    {
+      "block_idx": 510,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 80,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 511,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 80,
+      "breadcrumb": "可靠性 专业培训 > 常见的三种方法",
+      "content": "常见的三种方法"
+    },
+    {
+      "block_idx": 512,
+      "type": "text",
+      "heading_level": null,
+      "page": 80,
+      "breadcrumb": "可靠性 专业培训 > 常见的三种方法",
+      "content": "基于伪失效寿命的加速试验评估方法"
+    },
+    {
+      "block_idx": 513,
+      "type": "text",
+      "heading_level": null,
+      "page": 80,
+      "breadcrumb": "可靠性 专业培训 > 常见的三种方法",
+      "content": "基于退化量分布的加速试验评估方法"
+    },
+    {
+      "block_idx": 514,
+      "type": "text",
+      "heading_level": null,
+      "page": 80,
+      "breadcrumb": "可靠性 专业培训 > 常见的三种方法",
+      "content": "基于随机过程的加速试验评估方法"
+    },
+    {
+      "block_idx": 515,
+      "type": "text",
+      "heading_level": null,
+      "page": 80,
+      "breadcrumb": "可靠性 专业培训 > 常见的三种方法",
+      "content": "94"
+    },
+    {
+      "block_idx": 516,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 81,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 517,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 81,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "基于伪失效寿命的加速试验评估方法"
+    },
+    {
+      "block_idx": 518,
+      "type": "text",
+      "heading_level": null,
+      "page": 81,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "■退化轨道与伪寿命"
+    },
+    {
+      "block_idx": 519,
+      "type": "text",
+      "heading_level": null,
+      "page": 81,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "95"
+    },
+    {
+      "block_idx": 520,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 82,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 521,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 82,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "基于伪失效寿命的加速试验评估方法"
+    },
+    {
+      "block_idx": 522,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 82,
+      "breadcrumb": "可靠性 专业培训 > 案例1",
+      "content": "案例1"
+    },
+    {
+      "block_idx": 523,
+      "type": "text",
+      "heading_level": null,
+      "page": 82,
+      "breadcrumb": "可靠性 专业培训 > 案例1",
+      "content": "☐ 某碳膜电阻器在三组不同温度（83℃，133℃，173℃）下进行加速寿命试验，数据如下图。假设该产品的失效阈值为阻值增加5%，该产品的工作温度为50℃，试用基于加速退化试验数据的可靠性评估方法对其进行评估。"
+    },
+    {
+      "block_idx": 524,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 83,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 525,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 83,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "基于伪失效寿命的加速试验评估方法"
+    },
+    {
+      "block_idx": 526,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 83,
+      "breadcrumb": "可靠性 专业培训 > 案例1",
+      "content": "案例1"
+    },
+    {
+      "block_idx": 527,
+      "type": "text",
+      "heading_level": null,
+      "page": 83,
+      "breadcrumb": "可靠性 专业培训 > 案例1",
+      "content": "☐ 采用线性拟合得到各个碳膜电阻在不同应力下的退化轨道"
+    },
+    {
+      "block_idx": 528,
+      "type": "text",
+      "heading_level": null,
+      "page": 83,
+      "breadcrumb": "可靠性 专业培训 > 案例1",
+      "content": "98"
+    },
+    {
+      "block_idx": 529,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 84,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 530,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 84,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "基于伪失效寿命的加速试验评估方法"
+    },
+    {
+      "block_idx": 531,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 84,
+      "breadcrumb": "可靠性 专业培训 > 案例1",
+      "content": "案例1"
+    },
+    {
+      "block_idx": 532,
+      "type": "text",
+      "heading_level": null,
+      "page": 84,
+      "breadcrumb": "可靠性 专业培训 > 案例1",
+      "content": "☐ 以5%为失效阈值，计算各个样本的伪失效寿命"
+    },
+    {
+      "block_idx": 533,
+      "type": "table",
+      "page": 84,
+      "breadcrumb": "可靠性 专业培训 > 案例1",
+      "caption": "表 1 不同应力水平下碳膜电阻器的伪失效寿命数据",
+      "content": "<table><tr><td>样本编号</td><td>T1=83°C下各样本的伪失效寿命(hour)</td><td>样本编号</td><td>T1=133°C下各样本的伪失效寿命(hour)</td><td>样本编号</td><td>T1=173°C下各样本的伪失效寿命(hour)</td></tr><tr><td>1</td><td>113252.2784</td><td>10</td><td>55429.8803</td><td>20</td><td>9383.0653</td></tr><tr><td>2</td><td>246065.3326</td><td>11</td><td>14485.1685</td><td>21</td><td>7479.3254</td></tr><tr><td>3</td><td>93470.6605</td><td>12</td><td>33263.0319</td><td>22</td><td>2422.9526</td></tr><tr><td>4</td><td>172816.5706</td><td>13</td><td>34954.2627</td><td>23</td><td>9472.3286</td></tr><tr><td>5</td><td>110962.6993</td><td>14</td><td>24221.8692</td><td>24</td><td>6167.3156</td></tr><tr><td>6</td><td>143436.4853</td><td>15</td><td>28537.5555</td><td>25</td><td>5773.9452</td></tr><tr><td>7</td><td>109065.8462</td><td>16</td><td>22627.0316</td><td>26</td><td>3721.4971</td></tr><tr><td>8</td><td>125205.6697</td><td>17</td><td>13713.0435</td><td>27</td><td>11609.8388</td></tr><tr><td>9</td><td>75389.6550</td><td>18</td><td>28924.3903</td><td>28</td><td>10121.3427</td></tr><tr><td></td><td></td><td>19</td><td>23892.9264</td><td>29</td><td>9100.0307</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 534,
+      "type": "text",
+      "heading_level": null,
+      "page": 84,
+      "breadcrumb": "可靠性 专业培训 > 案例1",
+      "content": "99"
+    },
+    {
+      "block_idx": 535,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 85,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 536,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 85,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "基于伪失效寿命的加速试验评估方法"
+    },
+    {
+      "block_idx": 537,
+      "type": "text",
+      "heading_level": null,
+      "page": 85,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "案例1"
+    },
+    {
+      "block_idx": 538,
+      "type": "text",
+      "heading_level": null,
+      "page": 85,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "☐ 估计不同应力水平下产品寿命模型分布参数："
+    },
+    {
+      "block_idx": 539,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 86,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 540,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 86,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "基于伪失效寿命的加速试验评估方法"
+    },
+    {
+      "block_idx": 541,
+      "type": "text",
+      "heading_level": null,
+      "page": 86,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "案例1"
+    },
+    {
+      "block_idx": 542,
+      "type": "text",
+      "heading_level": null,
+      "page": 86,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "☐ 假设产品寿命服从正态分布时各应力水平下产品的可靠性评估"
+    },
+    {
+      "block_idx": 543,
+      "type": "table",
+      "page": 86,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "caption": "表 3 失效寿命服从正态分布时各应力水平下分布参数的估计值",
+      "content": "<table><tr><td></td><td> $T_{1}=83^{\\circ}C$ </td><td> $T_{2}=133^{\\circ}C$ </td><td> $T_{3}=173^{\\circ}C$ </td></tr><tr><td> $\\mu$ </td><td>132185.0220</td><td>28004.9160</td><td>7525.1642</td></tr><tr><td> $\\sigma$ </td><td>51067.1154</td><td>11908.8284</td><td>2954.4924</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 544,
+      "type": "text",
+      "heading_level": null,
+      "page": 86,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "101"
+    },
+    {
+      "block_idx": 545,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 87,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 546,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 87,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "基于伪失效寿命的加速试验评估方法"
+    },
+    {
+      "block_idx": 547,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 87,
+      "breadcrumb": "可靠性 专业培训 > 案例1",
+      "content": "案例1"
+    },
+    {
+      "block_idx": 548,
+      "type": "text",
+      "heading_level": null,
+      "page": 87,
+      "breadcrumb": "可靠性 专业培训 > 案例1",
+      "content": "☐ 假设产品寿命服从威布尔分布时各应力水平下产品的可靠性评估"
+    },
+    {
+      "block_idx": 549,
+      "type": "table",
+      "page": 87,
+      "breadcrumb": "可靠性 专业培训 > 案例1",
+      "caption": "表 4 失效寿命服从 Weibull 分布时各应力水平下分布参数的估计值",
+      "content": "<table><tr><td></td><td> $T_{1}=83^{\\circ}C$ </td><td> $T_{2}=133^{\\circ}C$ </td><td> $T_{3}=173^{\\circ}C$ </td></tr><tr><td>m</td><td>2.8377</td><td>2.6042</td><td>3.0782</td></tr><tr><td> $\\eta$ </td><td>148407.0384</td><td>31566.3816</td><td>8432.7122</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 550,
+      "type": "text",
+      "heading_level": null,
+      "page": 87,
+      "breadcrumb": "可靠性 专业培训 > 案例1",
+      "content": "102"
+    },
+    {
+      "block_idx": 551,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 88,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 552,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 88,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "基于伪失效寿命的加速试验评估方法"
+    },
+    {
+      "block_idx": 553,
+      "type": "text",
+      "heading_level": null,
+      "page": 88,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "案例1"
+    },
+    {
+      "block_idx": 554,
+      "type": "text",
+      "heading_level": null,
+      "page": 88,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "☐ 利用外推法估计正常使用条件下产品的总体参数"
+    },
+    {
+      "block_idx": 555,
+      "type": "text",
+      "heading_level": null,
+      "page": 88,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "(2) 假设产品寿命服从威布尔分布"
+    },
+    {
+      "block_idx": 556,
+      "type": "text",
+      "heading_level": null,
+      "page": 88,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "采用Arrhenius模型，利用加速模型推出产品在正常使用条件下的分布参数："
+    },
+    {
+      "block_idx": 557,
+      "type": "equation",
+      "page": 88,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "$$\nR (t) = \\exp \\left(- \\left(\\frac {t}{\\eta_ {0}}\\right) ^ {m _ {0}}\\right) = \\exp \\left(- \\left(\\frac {t}{6 5 7 6 3 6 . 4 5 0 4}\\right) ^ {2. 8 4 0 1}\\right)\n$$"
+    },
+    {
+      "block_idx": 558,
+      "type": "text",
+      "heading_level": null,
+      "page": 88,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "103"
+    },
+    {
+      "block_idx": 559,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 89,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 560,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 89,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "基于伪失效寿命的加速试验评估方法"
+    },
+    {
+      "block_idx": 561,
+      "type": "text",
+      "heading_level": null,
+      "page": 89,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "案例1"
+    },
+    {
+      "block_idx": 562,
+      "type": "text",
+      "heading_level": null,
+      "page": 89,
+      "breadcrumb": "可靠性 专业培训 > 基于伪失效寿命的加速试验评估方法",
+      "content": "常温下碳膜电阻的寿命分布"
+    },
+    {
+      "block_idx": 563,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 90,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 564,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 90,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "基于退化量分布的加速试验评估方法"
+    },
+    {
+      "block_idx": 565,
+      "type": "text",
+      "heading_level": null,
+      "page": 90,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "■ 不同应力水平下性能退化量在不同时刻的分布"
+    },
+    {
+      "block_idx": 566,
+      "type": "figure",
+      "page": 90,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_004__p01/images/b78ce12a5551f9d131d8b80a21e36241721b4fdb3544dad1137f2538411449e8.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：该图为基于退化量分布的加速试验评估方法中的退化轨迹图，展示了在不同应力水平下，某电子元器件的退化量（y）随时间（t）变化的轨迹。图中显示了在应力水平1、2、3下，退化量随时间的增加而增加，且应力水平越高，退化速度越快。\n\n2) 坐标轴名称与单位：横轴为时间t，单位为时间单位（如小时、天等）；纵轴为退化量y，单位为退化量单位（如电阻值、电压值等）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：图中关键点包括t1、t2、tr，分别表示不同时间点。Df为失效阈值，表示当退化量达到Df时，器件失效。应力水平3 > 应力水平2 > 应力水平1，表示应力水平越高，退化速度越快。斜率趋势显示，随着应力水平的增加，退化轨迹的斜率增大，即退化速度加快。\n\n4) 体现的参数耦合或应力限制关系：图中体现了应力水平与退化速度之间的正相关关系，即应力水平越高，退化速度越快。同时，通过比较不同应力水平下的退化轨迹，可以评估不同应力水平对器件可靠性的影响，为加速试验提供依据。"
+    },
+    {
+      "block_idx": 567,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 91,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 568,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 91,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "基于退化量分布的加速试验评估方法"
+    },
+    {
+      "block_idx": 569,
+      "type": "text",
+      "heading_level": null,
+      "page": 91,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "案例3：对上述扼铁组件采用退化量分布的方法评估"
+    },
+    {
+      "block_idx": 570,
+      "type": "text",
+      "heading_level": null,
+      "page": 91,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "☐ Step1：不同时刻、不同应力水平下退化量分布的检验："
+    },
+    {
+      "block_idx": 571,
+      "type": "text",
+      "heading_level": null,
+      "page": 91,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "经检验，不同温度下,不同时刻样本性能退化量基本服从正态分布。"
+    },
+    {
+      "block_idx": 572,
+      "type": "text",
+      "heading_level": null,
+      "page": 91,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "106"
+    },
+    {
+      "block_idx": 573,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 92,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 574,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 92,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "基于退化量分布的加速试验评估方法"
+    },
+    {
+      "block_idx": 575,
+      "type": "text",
+      "heading_level": null,
+      "page": 92,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "案例3：对上述扼铁组件采用退化量分布的方法评估"
+    },
+    {
+      "block_idx": 576,
+      "type": "text",
+      "heading_level": null,
+      "page": 92,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "☐ Step2：计算不同应力水平下性能退化量均值与样本均方差："
+    },
+    {
+      "block_idx": 577,
+      "type": "text",
+      "heading_level": null,
+      "page": 92,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "107"
+    },
+    {
+      "block_idx": 578,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 93,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 579,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 93,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "基于退化量分布的加速试验评估方法"
+    },
+    {
+      "block_idx": 580,
+      "type": "text",
+      "heading_level": null,
+      "page": 93,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "案例3：对上述扼铁组件采用退化量分布的方法评估"
+    },
+    {
+      "block_idx": 581,
+      "type": "text",
+      "heading_level": null,
+      "page": 93,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "Step4：计算不同时刻正常应力水平下产品的均值和方差："
+    },
+    {
+      "block_idx": 582,
+      "type": "equation",
+      "page": 93,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "$$\n\\begin{array}{l} \\hat {u} (t) = \\exp \\{6. 3 6 8 6 - 7 \\times 1 0 ^ {- 6} t \\} \\\\ \\hat {\\sigma} = \\frac {1 4 . 4 6 9 8 + 1 3 . 0 9 4 1 + 3 2 . 8 0 5 2}{3} = 2 0. 1 2 3 \\end{array}\n$$"
+    },
+    {
+      "block_idx": 583,
+      "type": "text",
+      "heading_level": null,
+      "page": 93,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "109"
+    },
+    {
+      "block_idx": 584,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 94,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 585,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 94,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "基于退化量分布的加速试验评估方法"
+    },
+    {
+      "block_idx": 586,
+      "type": "text",
+      "heading_level": null,
+      "page": 94,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "案例3：对上述扼铁组件采用退化量分布的方法评估"
+    },
+    {
+      "block_idx": 587,
+      "type": "text",
+      "heading_level": null,
+      "page": 94,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "Step5: 计算贮存可靠度:"
+    },
+    {
+      "block_idx": 588,
+      "type": "equation",
+      "page": 94,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "$$\nR (t) = P \\{Y (t) \\geq D \\} = 1 - \\Phi \\left(\\frac {D - \\hat {u}}{\\sqrt {\\hat {\\sigma} ^ {2}}}\\right)\n$$"
+    },
+    {
+      "block_idx": 589,
+      "type": "text",
+      "heading_level": null,
+      "page": 94,
+      "breadcrumb": "可靠性 专业培训 > 基于退化量分布的加速试验评估方法",
+      "content": "110"
+    },
+    {
+      "block_idx": 590,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 95,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 591,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 95,
+      "breadcrumb": "可靠性 专业培训 > 基于Wiener过程的加速试验评估方法",
+      "content": "基于Wiener过程的加速试验评估方法"
+    },
+    {
+      "block_idx": 592,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 95,
+      "breadcrumb": "可靠性 专业培训 > Wiener过程",
+      "content": "Wiener过程"
+    },
+    {
+      "block_idx": 593,
+      "type": "text",
+      "heading_level": null,
+      "page": 95,
+      "breadcrumb": "可靠性 专业培训 > Wiener过程",
+      "content": "Wiener过程也称布朗运动过程，它是一种具有平稳、便于计算与分析特性的随机过程模型"
+    },
+    {
+      "block_idx": 594,
+      "type": "text",
+      "heading_level": null,
+      "page": 95,
+      "breadcrumb": "可靠性 专业培训 > Wiener过程",
+      "content": "本质上仍然是一种伪寿命评估方法，但适用面更广，可较好的描述参数的随机波动性"
+    },
+    {
+      "block_idx": 595,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 95,
+      "breadcrumb": "可靠性 专业培训 > 定义:",
+      "content": "定义:"
+    },
+    {
+      "block_idx": 596,
+      "type": "text",
+      "heading_level": null,
+      "page": 95,
+      "breadcrumb": "可靠性 专业培训 > 定义:",
+      "content": "对于应力水平 $L_{i}(i=1,2,\\cdots,s)$ 下的一组产品的退化数据，设其关键特征参数的退化量为 $X_{i}(t)$ （其中 t 为时间变量，且 $t \\geq 0$ ），若经检验满足 Wiener 过程，则 $X_{i}(t)$ 可表示为："
+    },
+    {
+      "block_idx": 597,
+      "type": "equation",
+      "page": 95,
+      "breadcrumb": "可靠性 专业培训 > 定义:",
+      "content": "$$\nX _ {i} (t) = \\mu_ {i} t + \\sigma_ {i} W _ {i} (t)\\tag{1}\n$$"
+    },
+    {
+      "block_idx": 598,
+      "type": "text",
+      "heading_level": null,
+      "page": 95,
+      "breadcrumb": "可靠性 专业培训 > 定义:",
+      "content": "式中， $\\mu_{i}$ 为漂移系数， $\\sigma_{i}$ 为扩散系数， $W_{i}(t)$ 为标准布朗运动。"
+    },
+    {
+      "block_idx": 599,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 96,
+      "breadcrumb": "可靠性 专业培训 > 5.3 加速试验数据分析",
+      "content": "5.3 加速试验数据分析"
+    },
+    {
+      "block_idx": 600,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 96,
+      "breadcrumb": "可靠性 专业培训 > 基于Wiener过程的加速试验评估方法",
+      "content": "基于Wiener过程的加速试验评估方法"
+    },
+    {
+      "block_idx": 601,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 96,
+      "breadcrumb": "可靠性 专业培训 > Wiener过程",
+      "content": "Wiener过程"
+    },
+    {
+      "block_idx": 602,
+      "type": "text",
+      "heading_level": null,
+      "page": 96,
+      "breadcrumb": "可靠性 专业培训 > Wiener过程",
+      "content": "Wiener过程的性质："
+    },
+    {
+      "block_idx": 603,
+      "type": "text",
+      "heading_level": null,
+      "page": 96,
+      "breadcrumb": "可靠性 专业培训 > Wiener过程",
+      "content": "（1）时刻 t 到时刻 $t + \\Delta t$ 之间的增量服从正态分布，即"
+    },
+    {
+      "block_idx": 604,
+      "type": "equation",
+      "page": 96,
+      "breadcrumb": "可靠性 专业培训 > Wiener过程",
+      "content": "$$\n\\Delta X _ {i} = X _ {i} (t + \\Delta t) - X _ {i} (t) \\sim N (\\mu_ {i} \\Delta t, \\sigma_ {i} ^ {2} \\Delta t)\\tag{2}\n$$"
+    },
+    {
+      "block_idx": 605,
+      "type": "text",
+      "heading_level": null,
+      "page": 96,
+      "breadcrumb": "可靠性 专业培训 > Wiener过程",
+      "content": "（2）对于任意两个不相交的时间区间 $[t_1, t_2], [t_3, t_4](t_1 < t_2 \\leq t_3 < t_4)$ ，增量 $X_i(t_4) - X_i(t_3)$ 与 $X_i(t_2) - X_i(t_1)$ 相互独立；"
+    },
+    {
+      "block_idx": 606,
+      "type": "text",
+      "heading_level": null,
+      "page": 96,
+      "breadcrumb": "可靠性 专业培训 > Wiener过程",
+      "content": "(3) $X_{i}(0) = 0$ 并且 $X_{i}(t)$ 在 $t = 0$ 连续。"
+    },
+    {
+      "block_idx": 607,
+      "type": "text",
+      "heading_level": null,
+      "page": 96,
+      "breadcrumb": "可靠性 专业培训 > Wiener过程",
+      "content": "112"
+    },
+    {
+      "block_idx": 608,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 97,
+      "breadcrumb": "可靠性 专业培训 > /06",
+      "content": "/06"
+    },
+    {
+      "block_idx": 609,
+      "type": "text",
+      "heading_level": null,
+      "page": 97,
+      "breadcrumb": "可靠性 专业培训 > /06",
+      "content": "如何开展整机产品的加速寿命试验"
+    },
+    {
+      "block_idx": 610,
+      "type": "text",
+      "heading_level": null,
+      "page": 98,
+      "breadcrumb": "可靠性 专业培训 > /06",
+      "content": "6.2 整机加速整体解决方案"
+    },
+    {
+      "block_idx": 611,
+      "type": "text",
+      "heading_level": null,
+      "page": 98,
+      "breadcrumb": "可靠性 专业培训 > /06",
+      "content": "(1) 薄弱环节失效竞争方案"
+    },
+    {
+      "block_idx": 612,
+      "type": "text",
+      "heading_level": null,
+      "page": 98,
+      "breadcrumb": "可靠性 专业培训 > /06",
+      "content": "(2) 整机截尾加速验证试验方案"
+    },
+    {
+      "block_idx": 613,
+      "type": "text",
+      "heading_level": null,
+      "page": 98,
+      "breadcrumb": "可靠性 专业培训 > /06",
+      "content": "115"
+    },
+    {
+      "block_idx": 614,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 99,
+      "breadcrumb": "可靠性 专业培训 > 6.2 整机加速整体解决方案",
+      "content": "6.2 整机加速整体解决方案"
+    },
+    {
+      "block_idx": 615,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 99,
+      "breadcrumb": "可靠性 专业培训 > (2) 整机截尾加速验证试验方案",
+      "content": "(2) 整机截尾加速验证试验方案"
+    },
+    {
+      "block_idx": 616,
+      "type": "text",
+      "heading_level": null,
+      "page": 99,
+      "breadcrumb": "可靠性 专业培训 > (2) 整机截尾加速验证试验方案",
+      "content": "整机截尾加速验证试验方案的要素"
+    },
+    {
+      "block_idx": 617,
+      "type": "text",
+      "heading_level": null,
+      "page": 99,
+      "breadcrumb": "可靠性 专业培训 > (2) 整机截尾加速验证试验方案",
+      "content": "综合应力剖面"
+    },
+    {
+      "block_idx": 618,
+      "type": "text",
+      "heading_level": null,
+      "page": 99,
+      "breadcrumb": "可靠性 专业培训 > (2) 整机截尾加速验证试验方案",
+      "content": "加速应力水平"
+    },
+    {
+      "block_idx": 619,
+      "type": "text",
+      "heading_level": null,
+      "page": 99,
+      "breadcrumb": "可靠性 专业培训 > (2) 整机截尾加速验证试验方案",
+      "content": "加速因子"
+    },
+    {
+      "block_idx": 620,
+      "type": "text",
+      "heading_level": null,
+      "page": 99,
+      "breadcrumb": "可靠性 专业培训 > (2) 整机截尾加速验证试验方案",
+      "content": "试验截止时间"
+    },
+    {
+      "block_idx": 621,
+      "type": "text",
+      "heading_level": null,
+      "page": 99,
+      "breadcrumb": "可靠性 专业培训 > (2) 整机截尾加速验证试验方案",
+      "content": "116"
+    },
+    {
+      "block_idx": 622,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 100,
+      "breadcrumb": "可靠性 专业培训 > 6.2 整机加速整体解决方案",
+      "content": "6.2 整机加速整体解决方案"
+    },
+    {
+      "block_idx": 623,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 100,
+      "breadcrumb": "可靠性 专业培训 > (2) 整机截尾加速验证试验方案",
+      "content": "(2) 整机截尾加速验证试验方案"
+    },
+    {
+      "block_idx": 624,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 100,
+      "breadcrumb": "可靠性 专业培训 > 加速应力水平设计",
+      "content": "加速应力水平设计"
+    },
+    {
+      "block_idx": 625,
+      "type": "text",
+      "heading_level": null,
+      "page": 100,
+      "breadcrumb": "可靠性 专业培训 > 加速应力水平设计",
+      "content": "两种方法："
+    },
+    {
+      "block_idx": 626,
+      "type": "text",
+      "heading_level": null,
+      "page": 100,
+      "breadcrumb": "可靠性 专业培训 > 加速应力水平设计",
+      "content": "☐应力调查法：对整机包含的元器件、材料所能承受的应力极限进行调查，以最低应力极限（适当降低）作为整机加速应力"
+    },
+    {
+      "block_idx": 627,
+      "type": "text",
+      "heading_level": null,
+      "page": 100,
+      "breadcrumb": "可靠性 专业培训 > 加速应力水平设计",
+      "content": "☐摸底试验法：有条件的可开展整机摸底试验，根据摸底试验的结果确定极限应力；或根据研制过程中可靠性强化试验的结果确定极限应力"
+    },
+    {
+      "block_idx": 628,
+      "type": "text",
+      "heading_level": null,
+      "page": 100,
+      "breadcrumb": "可靠性 专业培训 > 加速应力水平设计",
+      "content": "118"
+    },
+    {
+      "block_idx": 629,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 101,
+      "breadcrumb": "可靠性 专业培训 > /07",
+      "content": "/07"
+    },
+    {
+      "block_idx": 630,
+      "type": "text",
+      "heading_level": null,
+      "page": 101,
+      "breadcrumb": "可靠性 专业培训 > /07",
+      "content": "加速寿命试验工程案例分享"
+    },
+    {
+      "block_idx": 631,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 102,
+      "breadcrumb": "可靠性 专业培训 > 7.1 SnPb焊点加速贮存试验",
+      "content": "7.1 SnPb焊点加速贮存试验"
+    },
+    {
+      "block_idx": 632,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 102,
+      "breadcrumb": "可靠性 专业培训 > 试验总体流程",
+      "content": "试验总体流程"
+    },
+    {
+      "block_idx": 633,
+      "type": "text",
+      "heading_level": null,
+      "page": 102,
+      "breadcrumb": "可靠性 专业培训 > 试验总体流程",
+      "content": "特征性能参数"
+    },
+    {
+      "block_idx": 634,
+      "type": "text",
+      "heading_level": null,
+      "page": 102,
+      "breadcrumb": "可靠性 专业培训 > 试验总体流程",
+      "content": "摸底试验"
+    },
+    {
+      "block_idx": 635,
+      "type": "text",
+      "heading_level": null,
+      "page": 102,
+      "breadcrumb": "可靠性 专业培训 > 试验总体流程",
+      "content": "自然贮存试验"
+    },
+    {
+      "block_idx": 636,
+      "type": "text",
+      "heading_level": null,
+      "page": 102,
+      "breadcrumb": "可靠性 专业培训 > 试验总体流程",
+      "content": "加速贮存试验"
+    },
+    {
+      "block_idx": 637,
+      "type": "text",
+      "heading_level": null,
+      "page": 102,
+      "breadcrumb": "可靠性 专业培训 > 试验总体流程",
+      "content": "性能老化机理"
+    },
+    {
+      "block_idx": 638,
+      "type": "text",
+      "heading_level": null,
+      "page": 102,
+      "breadcrumb": "可靠性 专业培训 > 试验总体流程",
+      "content": "性能退化评估"
+    },
+    {
+      "block_idx": 639,
+      "type": "text",
+      "heading_level": null,
+      "page": 102,
+      "breadcrumb": "可靠性 专业培训 > 试验总体流程",
+      "content": "120"
+    },
+    {
+      "block_idx": 640,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 103,
+      "breadcrumb": "可靠性 专业培训 > 7.1 SnPb焊点加速贮存试验",
+      "content": "7.1 SnPb焊点加速贮存试验"
+    },
+    {
+      "block_idx": 641,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 103,
+      "breadcrumb": "可靠性 专业培训 > 加速摸底试验",
+      "content": "加速摸底试验"
+    },
+    {
+      "block_idx": 642,
+      "type": "text",
+      "heading_level": null,
+      "page": 103,
+      "breadcrumb": "可靠性 专业培训 > 加速摸底试验",
+      "content": "对SnPb焊点样品，通过开展摸底试验、施加典型环境应力，初步掌握研究对象的贮存薄弱环节，进一步确定其主要失效模式和失效机理，分析其关键特征参数，为开展SnPb焊点的正式加速贮存试验提供基础信息"
+    },
+    {
+      "block_idx": 643,
+      "type": "text",
+      "heading_level": null,
+      "page": 103,
+      "breadcrumb": "可靠性 专业培训 > 加速摸底试验",
+      "content": "121"
+    },
+    {
+      "block_idx": 644,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 104,
+      "breadcrumb": "可靠性 专业培训 > 7.1 SnPb焊点加速贮存试验",
+      "content": "7.1 SnPb焊点加速贮存试验"
+    },
+    {
+      "block_idx": 645,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 104,
+      "breadcrumb": "可靠性 专业培训 > 加速摸底试验",
+      "content": "加速摸底试验"
+    },
+    {
+      "block_idx": 646,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 104,
+      "breadcrumb": "可靠性 专业培训 > 试验方法",
+      "content": "试验方法"
+    },
+    {
+      "block_idx": 647,
+      "type": "text",
+      "heading_level": null,
+      "page": 104,
+      "breadcrumb": "可靠性 专业培训 > 试验方法",
+      "content": "➢ 开展摸底试验前，根据相关文献调研，确定Sn63Pb37焊点的熔点为183℃，因此确定摸底试验的温度耐受极限为170℃，按照以下原则开展高温摸底试验："
+    },
+    {
+      "block_idx": 648,
+      "type": "text",
+      "heading_level": null,
+      "page": 104,
+      "breadcrumb": "可靠性 专业培训 > 试验方法",
+      "content": "☐ 高温试验采用步进的方式，起始温度150℃，步进温度20℃"
+    },
+    {
+      "block_idx": 649,
+      "type": "text",
+      "heading_level": null,
+      "page": 104,
+      "breadcrumb": "可靠性 专业培训 > 试验方法",
+      "content": "□ 试验周期48小时"
+    },
+    {
+      "block_idx": 650,
+      "type": "text",
+      "heading_level": null,
+      "page": 104,
+      "breadcrumb": "可靠性 专业培训 > 试验方法",
+      "content": "☐ 当失效机理发生变化或者试验温度超出产品承受极限时停止试验；关键性能参数观察到明显的退化趋势时停止试验"
+    },
+    {
+      "block_idx": 651,
+      "type": "text",
+      "heading_level": null,
+      "page": 104,
+      "breadcrumb": "可靠性 专业培训 > 试验方法",
+      "content": "122"
+    },
+    {
+      "block_idx": 652,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 105,
+      "breadcrumb": "可靠性 专业培训 > 7.1 SnPb焊点加速贮存试验",
+      "content": "7.1 SnPb焊点加速贮存试验"
+    },
+    {
+      "block_idx": 653,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 105,
+      "breadcrumb": "可靠性 专业培训 > 加速摸底试验",
+      "content": "加速摸底试验"
+    },
+    {
+      "block_idx": 654,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 105,
+      "breadcrumb": "可靠性 专业培训 > 失效机理分析",
+      "content": "失效机理分析"
+    },
+    {
+      "block_idx": 655,
+      "type": "text",
+      "heading_level": null,
+      "page": 105,
+      "breadcrumb": "可靠性 专业培训 > 失效机理分析",
+      "content": "IMC层不仅有 $Cu_{6}Sn_{5}$ 合金相，同时也有 $Cu_{3}Sn$ 合金相的出现"
+    },
+    {
+      "block_idx": 656,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 106,
+      "breadcrumb": "可靠性 专业培训 > 7.1 SnPb焊点加速贮存试验",
+      "content": "7.1 SnPb焊点加速贮存试验"
+    },
+    {
+      "block_idx": 657,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 106,
+      "breadcrumb": "可靠性 专业培训 > 正式加速贮存试验",
+      "content": "正式加速贮存试验"
+    },
+    {
+      "block_idx": 658,
+      "type": "text",
+      "heading_level": null,
+      "page": 106,
+      "breadcrumb": "可靠性 专业培训 > 正式加速贮存试验",
+      "content": "\\- 试验截止时间预估"
+    },
+    {
+      "block_idx": 659,
+      "type": "table",
+      "page": 106,
+      "breadcrumb": "可靠性 专业培训 > 正式加速贮存试验",
+      "caption": "",
+      "content": "<table><tr><td rowspan=\"3\"></td><td>应力水平</td><td>T1</td><td>T2</td><td>T3</td><td>T4</td></tr><tr><td>温度</td><td>100°C</td><td>118°C</td><td>138°C</td><td>160°C</td></tr><tr><td>加速因子预估值</td><td>39.59</td><td>78</td><td>153</td><td>299</td></tr><tr><td colspan=\"6\"></td></tr><tr><td>温度</td><td>100°C</td><td>118°C</td><td></td><td>138°C</td><td>160°C</td></tr><tr><td>理论值</td><td>2212h</td><td>1123h</td><td></td><td>572h</td><td>293h</td></tr><tr><td>加速试验时间</td><td>576h</td><td>576h</td><td></td><td>576h</td><td>288h</td></tr><tr><td>周期</td><td>48h</td><td>48h</td><td></td><td>48h</td><td>24h</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 660,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 107,
+      "breadcrumb": "可靠性 专业培训 > 7.1 SnPb焊点加速贮存试验",
+      "content": "7.1 SnPb焊点加速贮存试验"
+    },
+    {
+      "block_idx": 661,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 107,
+      "breadcrumb": "可靠性 专业培训 > 正式加速贮存试验",
+      "content": "正式加速贮存试验"
+    },
+    {
+      "block_idx": 662,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 107,
+      "breadcrumb": "可靠性 专业培训 > 加速贮存试验数据——表观电阻",
+      "content": "加速贮存试验数据——表观电阻"
+    },
+    {
+      "block_idx": 663,
+      "type": "table",
+      "page": 107,
+      "breadcrumb": "可靠性 专业培训 > 加速贮存试验数据——表观电阻",
+      "caption": "100°C加速试验",
+      "content": "<table><tr><td>贮存时间</td><td>2天</td><td>...</td><td>12天</td><td>...</td><td>24天</td></tr><tr><td>电阻</td><td>0.5Ω</td><td>0.5Ω</td><td>0.5Ω</td><td>0.5Ω</td><td>0.5Ω</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 664,
+      "type": "table",
+      "page": 107,
+      "breadcrumb": "可靠性 专业培训 > 加速贮存试验数据——表观电阻",
+      "caption": "118°C加速试验",
+      "content": "<table><tr><td>贮存时间</td><td>2天</td><td>...</td><td>12天</td><td>...</td><td>24天</td></tr><tr><td>电阻</td><td>0.5Ω</td><td>0.5Ω</td><td>0.5Ω</td><td>0.5Ω</td><td>0.5Ω</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 665,
+      "type": "table",
+      "page": 107,
+      "breadcrumb": "可靠性 专业培训 > 加速贮存试验数据——表观电阻",
+      "caption": "138°C加速试验",
+      "content": "<table><tr><td>贮存时间</td><td>2天</td><td>...</td><td>12天</td><td>...</td><td>24天</td></tr><tr><td>电阻</td><td>0.5Ω</td><td>0.5Ω</td><td>0.5Ω</td><td>0.5Ω</td><td>0.5Ω</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 666,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 107,
+      "breadcrumb": "可靠性 专业培训 > 无明显变化",
+      "content": "无明显变化"
+    },
+    {
+      "block_idx": 667,
+      "type": "table",
+      "page": 107,
+      "breadcrumb": "可靠性 专业培训 > 无明显变化",
+      "caption": "",
+      "content": "<table><tr><td>贮存时间</td><td>电阻</td></tr><tr><td>1天</td><td>0.5Ω</td></tr><tr><td>...</td><td>0.5Ω</td></tr><tr><td>6天</td><td>0.5Ω</td></tr><tr><td>...</td><td>0.5Ω</td></tr><tr><td>12天</td><td>0.5Ω</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 668,
+      "type": "text",
+      "heading_level": null,
+      "page": 107,
+      "breadcrumb": "可靠性 专业培训 > 无明显变化",
+      "content": "160°C 加速试验"
+    },
+    {
+      "block_idx": 669,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 108,
+      "breadcrumb": "可靠性 专业培训 > 7.1 SnPb焊点加速贮存试验",
+      "content": "7.1 SnPb焊点加速贮存试验"
+    },
+    {
+      "block_idx": 670,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 108,
+      "breadcrumb": "可靠性 专业培训 > 正式加速贮存试验",
+      "content": "正式加速贮存试验"
+    },
+    {
+      "block_idx": 671,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 108,
+      "breadcrumb": "可靠性 专业培训 > 加速贮存试验数据——剪切强度",
+      "content": "加速贮存试验数据——剪切强度"
+    },
+    {
+      "block_idx": 672,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 109,
+      "breadcrumb": "可靠性 专业培训 > 7.1 SnPb焊点加速贮存试验",
+      "content": "7.1 SnPb焊点加速贮存试验"
+    },
+    {
+      "block_idx": 673,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 109,
+      "breadcrumb": "可靠性 专业培训 > 正式加速贮存试验",
+      "content": "正式加速贮存试验"
+    },
+    {
+      "block_idx": 674,
+      "type": "text",
+      "heading_level": null,
+      "page": 109,
+      "breadcrumb": "可靠性 专业培训 > 正式加速贮存试验",
+      "content": "加速贮存试验数据——IMC厚度"
+    },
+    {
+      "block_idx": 675,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 110,
+      "breadcrumb": "可靠性 专业培训 > 7.1 SnPb焊点加速贮存试验",
+      "content": "7.1 SnPb焊点加速贮存试验"
+    },
+    {
+      "block_idx": 676,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 110,
+      "breadcrumb": "可靠性 专业培训 > 加速贮存试验评估",
+      "content": "加速贮存试验评估"
+    },
+    {
+      "block_idx": 677,
+      "type": "figure",
+      "page": 110,
+      "breadcrumb": "可靠性 专业培训 > 加速贮存试验评估",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_mech_004__p01/images/f1fcc740efb4e13ee2212d715913f6e37a15123f0f6767a9303602b869a783de.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：该图为加速退化试验数据处理流程图，用于通过加速试验数据推断产品在自然贮存条件下的可靠性寿命。其核心是利用伪失效阈值和最小二乘法拟合加速模型，外推正常温度下的关键性能参数变化规律。\n\n2) 坐标轴名称与单位：图中左侧的坐标系为标准坐标系，横轴为时间（单位未明确，但刻度为600和700），纵轴为性能参数（单位未明确）。另有一个log坐标系，用于绘制数据点状图。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- 伪失效阈值：随机抽样一个伪失效阈值P₁。\n- 正常温度：外推正常温度下的一个μ₀(T₀)。\n- 抽样次数：设定抽样次数n。\n- 关键性能参数：根据(P₁, μ₀(T₀))拟合，得到自然贮存条件下关键性能参数的变化规律。\n- 贮存寿命：图中明确标注“贮存寿命为11.6a”。\n\n4) 体现的参数耦合或应力限制关系：\n- 通过加速模型参数估计及假设检验，选择合适的退化模型。\n- 利用最小二乘法求解加速模型参数，实现从加速试验数据到正常条件下的外推。\n- 伪失效阈值P₁与正常温度下的μ₀(T₀)共同决定关键性能参数的变化规律。\n- 抽样次数n决定了数据处理的精度和可靠性。"
+    },
+    {
+      "block_idx": 678,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 111,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "7.11 加速寿命试验的进一步讨论"
+    },
+    {
+      "block_idx": 679,
+      "type": "text",
+      "heading_level": null,
+      "page": 111,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "要保证原始信息的质量，需要重点考虑以下两方面："
+    },
+    {
+      "block_idx": 680,
+      "type": "text",
+      "heading_level": null,
+      "page": 111,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "第二：加速应力下产品失效机理保持不变是加速试验成立的前提条件，然而，在实际中失效机理不变不一定能保证"
+    },
+    {
+      "block_idx": 681,
+      "type": "text",
+      "heading_level": null,
+      "page": 111,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "☐ 由于判定失效机理一致性的应力范围比较复杂、困难,加速试验经常是在不知道失效机理、不保证高应力下的失效机理与正常使用条件下的失效机理相同的情况下进行"
+    },
+    {
+      "block_idx": 682,
+      "type": "text",
+      "heading_level": null,
+      "page": 111,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "☐ 在常规的加速试验方法及标准中,由于不易判定失效机理一致性的应力范围,现有标准都不要求作失效机理一致性的鉴别（MIL-STD-883的可靠性试验、MIL-STD-810的耐久试验、GB-T2689.1恒定应力寿命及加速寿命试验方法总则等）"
+    },
+    {
+      "block_idx": 683,
+      "type": "text",
+      "heading_level": null,
+      "page": 111,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "132"
+    },
+    {
+      "block_idx": 684,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 112,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "7.11 加速寿命试验的进一步讨论"
+    },
+    {
+      "block_idx": 685,
+      "type": "text",
+      "heading_level": null,
+      "page": 112,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "要保证原始信息的质量，需要重点考虑以下两方面："
+    },
+    {
+      "block_idx": 686,
+      "type": "text",
+      "heading_level": null,
+      "page": 112,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "第二：加速应力下产品失效机理保持不变是加速试验成立的前提条件，然而，在实际中失效机理不变不一定能保证"
+    },
+    {
+      "block_idx": 687,
+      "type": "text",
+      "heading_level": null,
+      "page": 112,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "后果"
+    },
+    {
+      "block_idx": 688,
+      "type": "text",
+      "heading_level": null,
+      "page": 112,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "试验过程中失效机理可能发生改变，从而得到错误的可靠性数据，使试验无效、评估结果与实际情况相去甚远"
+    },
+    {
+      "block_idx": 689,
+      "type": "text",
+      "heading_level": null,
+      "page": 112,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "解决途径"
+    },
+    {
+      "block_idx": 690,
+      "type": "text",
+      "heading_level": null,
+      "page": 112,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "思路二：在结合故障机理分析的基础上，发展新的技术，从摸底试验和正式加速贮存试验信息中深度挖掘失效机理是否一致的证据，从而保证原始信息的有效性"
+    },
+    {
+      "block_idx": 691,
+      "type": "text",
+      "heading_level": null,
+      "page": 112,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "133"
+    },
+    {
+      "block_idx": 692,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 113,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "7.11 加速寿命试验的进一步讨论"
+    },
+    {
+      "block_idx": 693,
+      "type": "text",
+      "heading_level": null,
+      "page": 113,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "在保证原始信息质量的前提下，模型分析质量也很关键！"
+    },
+    {
+      "block_idx": 694,
+      "type": "text",
+      "heading_level": null,
+      "page": 113,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "135"
+    },
+    {
+      "block_idx": 695,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 114,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "7.11 加速寿命试验的进一步讨论"
+    },
+    {
+      "block_idx": 696,
+      "type": "text",
+      "heading_level": null,
+      "page": 114,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "在保证原始信息质量的前提下，模型分析质量也很关键！"
+    },
+    {
+      "block_idx": 697,
+      "type": "table",
+      "page": 114,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "caption": "",
+      "content": "<table><tr><td>研究人员</td><td>评估数据</td><td>评估方法</td><td colspan=\"2\">石英加表贮存寿命评估结论</td></tr><tr><td>牛跃听等人</td><td rowspan=\"3\">相同的自然贮存数据</td><td>极值分布评估</td><td>可靠度0.95</td><td>12.94年</td></tr><tr><td>罗赓等人</td><td>贝叶斯修正、极值分布评估</td><td>可靠度0.95</td><td>16.8年</td></tr><tr><td>王永南等人</td><td>保序回归、极值分布评估</td><td>可靠度0.95</td><td>17年</td></tr></table>",
+      "footnote": "相同的试验数据，不同的评估方法，结果差异很大！",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 698,
+      "type": "text",
+      "heading_level": null,
+      "page": 114,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "136"
+    },
+    {
+      "block_idx": 699,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 115,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "7.11 加速寿命试验的进一步讨论"
+    },
+    {
+      "block_idx": 700,
+      "type": "text",
+      "heading_level": null,
+      "page": 115,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "在保证原始信息质量的前提下，模型分析质量也很关键！"
+    },
+    {
+      "block_idx": 701,
+      "type": "text",
+      "heading_level": null,
+      "page": 115,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "☐ 多关键参数相关退化问题"
+    },
+    {
+      "block_idx": 702,
+      "type": "text",
+      "heading_level": null,
+      "page": 115,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "随机非单调退化过程建模问题"
+    },
+    {
+      "block_idx": 703,
+      "type": "text",
+      "heading_level": null,
+      "page": 115,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "加速试验数据预处理问题"
+    },
+    {
+      "block_idx": 704,
+      "type": "text",
+      "heading_level": null,
+      "page": 115,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "加速试验失效机理一致性检验问题"
+    },
+    {
+      "block_idx": 705,
+      "type": "text",
+      "heading_level": null,
+      "page": 115,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "☐ 多源数据融合评估问题"
+    },
+    {
+      "block_idx": 706,
+      "type": "text",
+      "heading_level": null,
+      "page": 115,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "137"
+    },
+    {
+      "block_idx": 707,
+      "type": "text",
+      "heading_level": null,
+      "page": 116,
+      "breadcrumb": "可靠性 专业培训 > 7.11 加速寿命试验的进一步讨论",
+      "content": "感谢聆听，欢迎批评指正！"
+    },
+    {
+      "block_idx": 708,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 116,
+      "breadcrumb": "可靠性 专业培训 > THANKS",
+      "content": "THANKS"
+    }
+  ]
+}

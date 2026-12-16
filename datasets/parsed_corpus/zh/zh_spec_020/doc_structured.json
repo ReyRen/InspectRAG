@@ -1,0 +1,2467 @@
+{
+  "doc_id": "zh_spec_020",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "G CT4L-3-2C1-100V-334K_成都宏科电子科技有限公司_详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/G CT4L-3-2C1-100V-334K_成都宏科电子科技有限公司_详细规范.pdf",
+  "total_pages": 19,
+  "num_parts": 1,
+  "size_bytes": 7790844,
+  "sha256": "61714e44792af9508421d732386f919970a410dbcdab160dc181e2b067521d5e",
+  "num_blocks": 303,
+  "num_vlm_transcribed": 3,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "G CT4L-3-2C1-100V-334K_成都宏科电子科技有限公司_详细规范.pdf",
+      "content": "Q/RQ"
+    },
+    {
+      "block_idx": 1,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "成都宏明电子科大新材料有限公司"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "企业军用标准"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "FL 6102 Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 4,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范",
+      "content": "CT4L 型多层瓷介电容器 详细规范"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范",
+      "content": "2016年3月31日 发布"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范",
+      "content": "2016年4月10日实施"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范",
+      "content": "成都宏明电子科大新材料有限公司 批准"
+    },
+    {
+      "block_idx": 8,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范 > 目录",
+      "content": "目录"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范 > 目录",
+      "content": "目录....I\n1 范围....1\n2 引用文件....1\n3 要求....1\n3.1 总则....1\n3.2 质量等级....1\n3.3 材料....1\n3.4 设计结构和外形尺寸....1\n3.5 温度冲击和电压处理....3\n3.6 电容量....3\n3.7 损耗角正切....3\n3.8 介质耐电压....3\n3.9 绝缘电阻(RJ)....3\n3.10 低气压(仅鉴定和C组试验)....3\n3.11 可焊性....3\n3.12 电压-温度特性....3\n3.13 振动....4\n3.14 浸渍....4\n3.15 盐雾....4\n3.16 密封....4\n3.17 冲击(规定脉冲)....4\n3.18 耐湿....4\n3.19 霉菌....4\n3.20 耐焊接热....5\n3.21 耐溶剂性....5\n3.22 高温寿命....5\n3.23 低温贮存....5\n3.24 引出端强度....5\n3.25 射线检查....5\n3.26 标志....5"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范 > 目录",
+      "content": "3.27 加工质量....6\n4 质量保证规定....6\n4.1 检验分类....6\n4.2 鉴定检验....6\n4.3 质量一致性检验....7\n4.5 检验方法....8\n4.4.1 外观和机械检查....8\n4.4.2 温度冲击和电压处理....9\n4.4.3 电容量....9\n4.4.4 损耗角正切....9\n4.4.5 介质耐电压....9\n4.4.6 绝缘电阻....9\n4.4.7 低气压....9\n4.4.8 可焊性....10\n4.4.9 随机振动....10\n4.4.10 冲击（规定脉冲）....10\n4.4.11 耐焊接热....10\n4.4.12 寿命....10\n4.4.13 低温贮存....10\n4.4.14 引出端强度....10\n5 包装....11\n5.1 总则....11\n5.2 包装标识....11\n6 说明事项....11\n6.1 预定用途....11\n6.2 型号....11\n6.3 订货文件内容....12\n6.4 术语和定义....12\n6.5 应用说明....12\n6.6 储存期....12\n附录 A....13"
+    },
+    {
+      "block_idx": 11,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范 > 前言",
+      "content": "本规范是 GJB924A-2012《2 类瓷介固定电容器通用规范》的相关详细规范。"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范 > 前言",
+      "content": "附录 A 为资料性附录。"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范 > 前言",
+      "content": "本规范起草单位：成都宏明电子科大新材料有限公司。"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范 > 前言",
+      "content": "本规范主要起草人：乔峰、张玲"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范 > 前言",
+      "content": "本规范标准化审核人：黄振娟"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CT4L 型多层瓷介电容器 详细规范 > 前言",
+      "content": "本规范批准人：谢波"
+    },
+    {
+      "block_idx": 18,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范",
+      "content": "CT4L 型多层瓷介电容器详细规范"
+    },
+    {
+      "block_idx": 19,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 1 范围",
+      "content": "本规范规定了七专（G）、普军（J）、工业级（M）CT4L型多层瓷介电容器的详细要求、质量保证规定和检验方法。"
+    },
+    {
+      "block_idx": 21,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "下列文件中的有关条款通过引用而成为本规范的条款。凡注日期或版次的引用文件，其后的任何修改单（不包含勘误的内容）或修订版本都不适用于本规范，但提倡使用本规范的各方探讨使用其最新版本的可能性。凡不注日期或版次的引用文件，其最新版本适用于本规范。"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "GB/T2471-1995 电阻器和电容器的优先数系"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB360B-2009 电子及电气元件试验方法"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB924A-2012 2类瓷介固定电容器通用规范"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "QZJ840624 军用电子元器件“七专”技术条件"
+    },
+    {
+      "block_idx": 27,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "3.1 总则"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "电容器应符合本规范和 GJB924A-2012《2 类瓷介固定电容器通用规范》的所有要求。当本规范的要求与 GJB924A-2012 通用规范不一致时，应以本规范为准。按本规范提交的电容器，应是经鉴定合格的产品。"
+    },
+    {
+      "block_idx": 30,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.2 质量等级",
+      "content": "3.2 质量等级"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.2 质量等级",
+      "content": "符合本规范要求的元件质量等级为七专（G）、普军（J）、工业级（M）。"
+    },
+    {
+      "block_idx": 32,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.3 材料",
+      "content": "3.3 材料"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.3 材料",
+      "content": "电容器所采用的材料应符合本规范的规定。但当某种材料未作明确规定时，应选用能使电容器满足本规范性能要求的材料。任何材料的验收或认可都不应认为是对成品的保证接收。"
+    },
+    {
+      "block_idx": 34,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4 设计结构和外形尺寸",
+      "content": "3.4 设计结构和外形尺寸"
+    },
+    {
+      "block_idx": 35,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.1 工艺结构",
+      "content": "3.4.1 工艺结构"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.1 工艺结构",
+      "content": "内部为多层瓷介电容器芯片，外部环氧树脂包封，引出端为径向铜镀锡铅引线。"
+    },
+    {
+      "block_idx": 37,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.2 引出端材料和涂覆",
+      "content": "3.4.2 引出端材料和涂覆"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.2 引出端材料和涂覆",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.2 引出端材料和涂覆",
+      "content": "1"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.2 引出端材料和涂覆",
+      "content": "锡铅（含铅至少4%的锡铅合金）或纯锡（100%锡）镀层铜引线。"
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.3 内电极及介质材料",
+      "content": "3.4.3 内电极及介质材料"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.3 内电极及介质材料",
+      "content": "介质材料介电常数不大于 3000。"
+    },
+    {
+      "block_idx": 43,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.4 外形尺寸",
+      "content": "3.4.4 外形尺寸"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.4 外形尺寸",
+      "content": "用游标卡尺进行尺寸测量（精度≤0.05mm），外形结构和尺寸应符合图1和表1规定。"
+    },
+    {
+      "block_idx": 45,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.4 外形尺寸",
+      "caption": "图 1 外形结构图",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_020__p00/images/f8ca903d9540cd9cca4faa601a9b104bbf82fd9f41cbab007761f08ecc672d3a.jpg",
+      "content": "图 1 外形结构图",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸公差图，展示CT4L型多层瓷介电容器的二维外形结构及其关键尺寸标注。\n\n2) 坐标轴名称与单位：无坐标轴，单位为mm。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- H：电容器总高度，未标注具体数值。\n- d：电容器底部直径，未标注具体数值。\n- L：电容器顶部宽度，未标注具体数值。\n- 2：电容器顶部两侧的宽度，未标注具体数值。\n- 30±5：电容器主体部分的高度，允许偏差±5mm。\n- 1：电容器底部的宽度，未标注具体数值。\n\n4) 体现的参数耦合或应力限制关系：无明显参数耦合或应力限制关系。"
+    },
+    {
+      "block_idx": 46,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.4 外形尺寸",
+      "caption": "表 1 外形尺寸",
+      "content": "<table><tr><td rowspan=\"2\">型号</td><td colspan=\"7\">外形尺寸(mm)</td></tr><tr><td colspan=\"2\">尺寸代号</td><td>Lmax</td><td>Bmax</td><td>Hmax</td><td>ta</td><td>d</td></tr><tr><td rowspan=\"8\">CT4L</td><td colspan=\"2\">1</td><td>4.6</td><td>5.6</td><td>4.5</td><td>2.5</td><td>0.5±0.1</td></tr><tr><td colspan=\"2\">2</td><td>5.8</td><td>6.8</td><td>5.0</td><td>3.5</td><td>0.5±0.1</td></tr><tr><td rowspan=\"3\">3</td><td>3a</td><td>8.0</td><td>8.0</td><td>6.0</td><td>5.0</td><td>0.6±0.1</td></tr><tr><td>3b</td><td>9.5</td><td>9.5</td><td>6.0</td><td>6.2</td><td>0.6±0.1</td></tr><tr><td>3c</td><td>9.5</td><td>11.0</td><td>6.0</td><td>6.2</td><td>0.6±0.1</td></tr><tr><td colspan=\"2\">4</td><td>11.5</td><td>13.0</td><td>8.0</td><td>8.4</td><td>0.8±0.1</td></tr><tr><td colspan=\"2\">5</td><td>15.0</td><td>16.0</td><td>10.0</td><td>11.3</td><td>0.8±0.1</td></tr><tr><td colspan=\"2\">6</td><td>24.0</td><td>24.0</td><td>13.0</td><td>15.5</td><td>0.8±0.1</td></tr><tr><td colspan=\"8\">a t为参考值,不考核</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 47,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.5 电性能参数",
+      "content": "3.4.5 电性能参数"
+    },
+    {
+      "block_idx": 48,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.5 电性能参数",
+      "caption": "表 2 电性能参数",
+      "content": "<table><tr><td rowspan=\"2\">型号</td><td colspan=\"5\">标称电容量范围a</td><td rowspan=\"2\">允许偏差</td></tr><tr><td colspan=\"2\">尺寸代号</td><td>25V</td><td>50V</td><td>100V</td></tr><tr><td rowspan=\"8\">CT4L</td><td colspan=\"2\">1</td><td>102~394</td><td>471~224</td><td>471~104</td><td rowspan=\"8\">J: ±5%K: ±10%M: ±20%</td></tr><tr><td colspan=\"2\">2</td><td>362~155</td><td>362~105</td><td>362~684</td></tr><tr><td rowspan=\"3\">3</td><td>3a</td><td>563~225</td><td>563~225</td><td>563~105</td></tr><tr><td>3b</td><td>244~475</td><td>244~335</td><td>244~225</td></tr><tr><td>3c</td><td>364~565</td><td>364~335</td><td>364~335</td></tr><tr><td colspan=\"2\">4</td><td>394~106</td><td>394~106</td><td>394~565</td></tr><tr><td colspan=\"2\">5</td><td>684~156</td><td>684~156</td><td>684~106</td></tr><tr><td colspan=\"2\">6</td><td>335~226</td><td>335~226</td><td>335~226</td></tr><tr><td colspan=\"7\">a标称电容量值应符合GB/T2471-1995中E24系列的数值。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.5 电性能参数",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.4.5 电性能参数",
+      "content": "2"
+    },
+    {
+      "block_idx": 51,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.5 温度冲击和电压处理",
+      "content": "3.5 温度冲击和电压处理"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.5 温度冲击和电压处理",
+      "content": "按本规范 4.4.2 规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.5 温度冲击和电压处理",
+      "content": "a）外观检查：应无明显机械损伤、标志清晰；"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.5 温度冲击和电压处理",
+      "content": "b）介质耐电压应符合本规范3.8条的规定；"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.5 温度冲击和电压处理",
+      "content": "c）绝缘电阻（25℃）：不小于本规范3.9条的初始要求值；"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.5 温度冲击和电压处理",
+      "content": "d）电容量变化：应符合本规范表2规定的允许偏差范围内；"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.5 温度冲击和电压处理",
+      "content": "e）损耗角正切：不超过本规范3.7条的规定。"
+    },
+    {
+      "block_idx": 58,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.6 电容量",
+      "content": "3.6 电容量"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.6 电容量",
+      "content": "按本规范 4.4.3 的规定测试时，电容量应在表 2 规定的允许偏差范围内。"
+    },
+    {
+      "block_idx": 60,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.7 损耗角正切",
+      "content": "3.7 损耗角正切"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.7 损耗角正切",
+      "content": "按本规范 4.4.4 的规定进行试验时， $tg\\delta \\leqslant 0.035$ 。"
+    },
+    {
+      "block_idx": 62,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.8 介质耐电压",
+      "content": "3.8 介质耐电压"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.8 介质耐电压",
+      "content": "按本规范 4.4.5 的规定进行试验时，电容器无击穿、飞弧和可见损伤。"
+    },
+    {
+      "block_idx": 64,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.9 绝缘电阻(Rj)",
+      "content": "3.9 绝缘电阻(Rj)"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.9 绝缘电阻(Rj)",
+      "content": "按本规范 4.4.6 的规定进行试验时，电容器应满足："
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.9 绝缘电阻(Rj)",
+      "content": "a）在 $25^{\\circ}C$ 下， $R_{j} \\geqslant 10000M\\Omega$ 或 $R_{j} \\times C_{R} \\geqslant 100M\\Omega \\cdot \\mu F$ ，取较小值；"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.9 绝缘电阻(Rj)",
+      "content": "b）在 $125^{\\circ}C$ 下， $R_{\\mathrm{j}} \\geqslant 1000M\\Omega$ 或 $R_{\\mathrm{j}} \\times C_{\\mathrm{R}} \\geqslant 10M\\Omega \\cdot \\mu F$ ，取较小值。"
+    },
+    {
+      "block_idx": 68,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.10 低气压(仅鉴定和C组试验)",
+      "content": "3.10 低气压(仅鉴定和C组试验)"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.10 低气压(仅鉴定和C组试验)",
+      "content": "按本规范 4.4.7 的规定进行试验时，电容器无击穿或飞弧。"
+    },
+    {
+      "block_idx": 70,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.11 可焊性",
+      "content": "3.11 可焊性"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.11 可焊性",
+      "content": "按本规范 4.4.8 的规定进行试验时，电容器引线浸镀表面至少 95% 应覆盖有新的光滑的焊料，其余 5% 允许有针孔和粗糙斑点，但不应集中在一处。"
+    },
+    {
+      "block_idx": 72,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.12 电压-温度特性",
+      "content": "3.12 电压-温度特性"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.12 电压-温度特性",
+      "content": "按 GJB 924A-2012 中 4.5.9 的规定进行试验时，电容量变化应不超过表 3 的要求。"
+    },
+    {
+      "block_idx": 74,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.12 电压-温度特性",
+      "caption": "表 3 温度特性",
+      "content": "<table><tr><td rowspan=\"2\">特性代号</td><td colspan=\"2\">相对于25°C的电容量变化率</td></tr><tr><td>不加电压</td><td>加额定电压</td></tr><tr><td>BY</td><td>±15%</td><td>不要求</td></tr><tr><td>2C1</td><td>±20%</td><td>不要求</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.12 电压-温度特性",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.12 电压-温度特性",
+      "content": "3"
+    },
+    {
+      "block_idx": 77,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.13 振动",
+      "content": "3.13 振动"
+    },
+    {
+      "block_idx": 78,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.13.1 随机振动",
+      "content": "3.13.1 随机振动"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.13.1 随机振动",
+      "content": "按本规范 4.4.9 的规定进行试验时，电容器不应出现持续时间等于或大于 0.5ms 的间歇中断、开路或短路，且无击穿、飞弧或机械损伤。"
+    },
+    {
+      "block_idx": 80,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.13.2 高频振动",
+      "content": "3.13.2 高频振动"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.13.2 高频振动",
+      "content": "按 GJB 924A-2012 中 4.5.10.2 的规定进行试验时，电容器不应出现持续时间等于或大于 0.5ms 的间歇中断、开路或短路，且无击穿、飞弧或机械损伤。"
+    },
+    {
+      "block_idx": 82,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "3.14 浸渍"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "按 GJB 924A-2012 中 4.5.11 的规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "a）外观检查：应无腐蚀、机械损伤且标志清晰；"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "b）介质耐电压：符合本规范3.8规定；"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "c）绝缘电阻（25℃下）：不小于本规范3.9初始要求值的30%;"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "d) 电容量变化: 不超过初始测量值的±10%;"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.14 浸渍",
+      "content": "e）损耗角正切：符合本规范3.7的规定。"
+    },
+    {
+      "block_idx": 89,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.15 盐雾",
+      "content": "3.15 盐雾"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.15 盐雾",
+      "content": "按 GJB924A-2012 中 4.5.12 的规定进行试验时,电容器表面应无有害的或大面积腐蚀,电容器的绝缘表面应无机械损伤。试验后标志应保持清晰。"
+    },
+    {
+      "block_idx": 91,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.16 密封",
+      "content": "3.16 密封"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.16 密封",
+      "content": "不适用。"
+    },
+    {
+      "block_idx": 93,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.17 冲击（规定脉冲）",
+      "content": "3.17 冲击（规定脉冲）"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.17 冲击（规定脉冲）",
+      "content": "按本规范 4.4.10 的规定进行试验时, 不应出现持续时间等于或大于 0.5ms 的间歇接触,也不应出现任何开路或短路。无飞弧、击穿和机械损伤。"
+    },
+    {
+      "block_idx": 95,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.18 耐湿",
+      "content": "3.18 耐湿"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.18 耐湿",
+      "content": "按 GJB924A-2012 中 4.5.15 的规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.18 耐湿",
+      "content": "a）外观检查：应无腐蚀、机械损伤且标志清晰；"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.18 耐湿",
+      "content": "b) 电容量变化: 不超过初始测量值的±10%;"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.18 耐湿",
+      "content": "c）介质耐电压：符合本规范3.8规定；"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.18 耐湿",
+      "content": "d）绝缘电阻（25℃下）：不小于本规范3.9初始要求值的30%。"
+    },
+    {
+      "block_idx": 101,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.19 霉菌",
+      "content": "3.19 霉菌"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.19 霉菌",
+      "content": "按GJB924A-2012中4.5.16的规定进行试验，霉菌菌种选择第2组，评定等级为1级"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.19 霉菌",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.19 霉菌",
+      "content": "4"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.19 霉菌",
+      "content": "或承制方可提供防霉菌证书。"
+    },
+    {
+      "block_idx": 106,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.20 耐焊接热",
+      "content": "3.20 耐焊接热"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.20 耐焊接热",
+      "content": "按本规范 4.4.11 的规定进行试验时，电容器应满足："
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.20 耐焊接热",
+      "content": "a）电容量变化：不超过初始测量值的±10%;"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.20 耐焊接热",
+      "content": "b）损耗角正切：符合本规范3.7的规定；"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.20 耐焊接热",
+      "content": "c）绝缘电阻（25℃下）：符合本规范3.9的规定；"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.20 耐焊接热",
+      "content": "d）外观检查：应无可见损伤。"
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.21 耐溶剂性",
+      "content": "3.21 耐溶剂性"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.21 耐溶剂性",
+      "content": "按 GJB924A-2012 中 4.5.18 的规定进行试验时，电容器应无明显的机械损伤，标志应清晰。"
+    },
+    {
+      "block_idx": 114,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.22 高温寿命",
+      "content": "3.22 高温寿命"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.22 高温寿命",
+      "content": "按本规范 4.4.12 的规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.22 高温寿命",
+      "content": "a）外观检查：应无腐蚀或机械损伤；"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.22 高温寿命",
+      "content": "b）绝缘电阻："
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.22 高温寿命",
+      "content": "1）在 $125^{\\circ}$ C 下：不小于本规范 3.9 初始要求值的 30%;"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.22 高温寿命",
+      "content": "2）在 $25^{\\circ}$ C 下：不小于本规范 3.9 初始要求值的 30%;"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.22 高温寿命",
+      "content": "c）电容量变化：不超过初始测量值的±10%;"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.22 高温寿命",
+      "content": "d）损耗角正切：符合本规范3.7的规定。"
+    },
+    {
+      "block_idx": 122,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.23 低温贮存",
+      "content": "3.23 低温贮存"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.23 低温贮存",
+      "content": "按本规范 4.4.13 的规定进行试验时，电容器应能承受规定的低温而无明显的机械损伤。"
+    },
+    {
+      "block_idx": 124,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.24 引出端强度",
+      "content": "3.24 引出端强度"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.24 引出端强度",
+      "content": "按本规范 4.4.14 的规定进行试验时，引出端应无松动、断裂和永久性损伤。"
+    },
+    {
+      "block_idx": 126,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.25 射线检查",
+      "content": "3.25 射线检查"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.25 射线检查",
+      "content": "不适用"
+    },
+    {
+      "block_idx": 128,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26 标志",
+      "content": "3.26 标志"
+    },
+    {
+      "block_idx": 129,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26.1 标志内容",
+      "content": "3.26.1 标志内容"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26.1 标志内容",
+      "content": "按 GJB924A-2012 中的 3.26.1 的规定及下列要求，采用激光在电容器上标明："
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26.1 标志内容",
+      "content": "a）质量等级标志，七专质量等级标志G、普军及工业级不做标志；"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26.1 标志内容",
+      "content": "b）标称电容量，三标法（前两位数字表示有效数值，第三位数字表示0的个数；如果"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26.1 标志内容",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26.1 标志内容",
+      "content": "5"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26.1 标志内容",
+      "content": "电容量小于 $10 \\, pF$ ，则用 R 代替小数点);"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26.1 标志内容",
+      "content": "c）电容量的允许偏差代码；"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26.1 标志内容",
+      "content": "d）额定电压（在标称电容量标示符下划一横线代表额定电压 100V，不划横线代表 50V。）；"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26.1 标志内容",
+      "content": "e）特性代码。"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26.1 标志内容",
+      "content": "注：外形尺寸代号为“1”、“2”的产品只标a）、b）、d)项。"
+    },
+    {
+      "block_idx": 140,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26.2 标志清晰度",
+      "content": "3.26.2 标志清晰度"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.26.2 标志清晰度",
+      "content": "按 GJB924A-2012 中的 4.5.23 的规定进行试验时，电容器标志应保持清晰。"
+    },
+    {
+      "block_idx": 142,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.27 加工质量",
+      "content": "3.27 加工质量"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 3.27 加工质量",
+      "content": "按本规范4.4.1进行检验时，应符合GJB924A-2012中的3.27的规定。"
+    },
+    {
+      "block_idx": 144,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 145,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.1 检验分类",
+      "content": "4.1 检验分类"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.1 检验分类",
+      "content": "检验分类如下:"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.1 检验分类",
+      "content": "鉴定检验（见4.2）。"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.1 检验分类",
+      "content": "质量一致性检验（见4.3）。"
+    },
+    {
+      "block_idx": 149,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.2 鉴定检验",
+      "content": "4.2 鉴定检验"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.2 鉴定检验",
+      "content": "按 GJB924A-2012 中 4.3 及表 4 规定进行。"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.2 鉴定检验",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.2 鉴定检验",
+      "content": "6"
+    },
+    {
+      "block_idx": 153,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.2 鉴定检验",
+      "caption": "表 4 鉴定检验",
+      "content": "<table><tr><td rowspan=\"2\">检验</td><td>要求条款</td><td colspan=\"2\">方法条款</td><td rowspan=\"2\">样品数</td><td rowspan=\"2\">允许不合格品数</td></tr><tr><td>本规范</td><td>本规范</td><td>GJB924A</td></tr><tr><td>1组温度冲击和电压处理</td><td>3.5</td><td>4.4.2</td><td></td><td>123</td><td>0</td></tr><tr><td>2组外观和机械检查:材料、设计结构外形尺寸、标志和加工质量电容量损耗角正切介质耐电压低气压绝缘电阻</td><td>3.3、3.43.26、3.273.63.73.83.103.9</td><td>4.4.14.4.34.4.44.4.54.4.74.4.6</td><td></td><td> $123^b$ </td><td>1</td></tr><tr><td>3组低温贮存可焊性</td><td>3.233.11</td><td>4.4.134.4.8</td><td></td><td>6</td><td>0</td></tr><tr><td>4组电压-温度特性高频振动随机振动浸渍盐雾</td><td>3.123.13.23.13.13.143.15</td><td>4.4.9</td><td>4.5.94.5.10.24.5.114.5.12</td><td>18</td><td>0</td></tr><tr><td>5组冲击(规定脉冲)引出端强度耐焊接热耐湿</td><td>3.173.243.203.18</td><td>4.4.104.4.144.4.11</td><td></td><td>18</td><td>1</td></tr><tr><td>6组霉菌 $^c$ 耐溶剂性</td><td>3.193.21</td><td></td><td>4.5.164.5.18</td><td>46</td><td>0</td></tr><tr><td>7组寿命(加速条件)寿命(额定条件)</td><td>3.223.22</td><td>4.4.124.4.12</td><td></td><td>2050</td><td> $1^a$ </td></tr><tr><td colspan=\"6\"> $^a$ 不允许出现短、断路等严重不合格品。 $^b$ 每一组样品应包括一个附加样品,以便能替代2组允许失效的样品。 $^c$ 可采用防霉菌证书证明。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 154,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.3 质量一致性检验",
+      "content": "4.3 质量一致性检验"
+    },
+    {
+      "block_idx": 155,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.3.1 质量一致性检验的项目和要求",
+      "content": "4.3.1 质量一致性检验的项目和要求"
+    },
+    {
+      "block_idx": 156,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.3.1.1 A 组检验",
+      "content": "4.3.1.1 A 组检验"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.3.1.1 A 组检验",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.3.1.1 A 组检验",
+      "content": "7"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.3.1.1 A 组检验",
+      "content": "A 组检验的要求按照表 5 的规定。"
+    },
+    {
+      "block_idx": 160,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.3.1.1 A 组检验",
+      "caption": "表 5 A 组检验",
+      "content": "<table><tr><td>检验</td><td>要求条款</td><td>方法条款</td><td>样品数(只)</td><td>允许不合格品数</td></tr><tr><td>1分组温度冲击和电压处理a</td><td>3.5</td><td>4.4.2</td><td>100%检验</td><td rowspan=\"2\">PDA≤8%或1只(取较大者)</td></tr><tr><td>2分组电容量b损耗角正切b耐电压b绝缘电阻(25°C)b</td><td>3.63.73.83.9</td><td>4.4.34.4.44.4.54.4.6</td><td>125或100%检验(取较小者)</td></tr><tr><td>3分组外观和机械检查:材料、尺寸标志和加工质量</td><td>3.3、3.43.26、3.27</td><td>4.4.1</td><td>13或100%检验(取较小者)</td><td>0</td></tr><tr><td>4分组可焊性</td><td>3.11</td><td>4.4.8</td><td>5</td><td>0</td></tr><tr><td colspan=\"5\">a若A1分组检验方法和性能要求与生产时相同,分组检验数据可以用生产时数据代替。七专等级(G)产品在电压处理试验中已进行了该试验,故不考核,仅考核J、M等级产品。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 161,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.3.1.2 C组检验",
+      "content": "4.3.1.2 C组检验"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.3.1.2 C组检验",
+      "content": "按 GJB921A-2012 中 4.4.4 及表 6 所示的顺序进行，每 12 个月应从 A 组检验合格的检验批中按照每种电压随机抽取样品。已经通过 A 组的产品不必等待 C 组检验的结果而延期发货。"
+    },
+    {
+      "block_idx": 163,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.3.1.2 C组检验",
+      "caption": "表 6 C 组检验",
+      "content": "<table><tr><td rowspan=\"2\">检验</td><td>要求条款</td><td colspan=\"2\">方法条款</td><td rowspan=\"2\">样品数(只)</td><td rowspan=\"2\">允许不合格品数</td></tr><tr><td>本规范</td><td>本规范</td><td>GJB924A</td></tr><tr><td>1分组温度冲击和电压处理(仅G)</td><td>3.5</td><td>4.4.2</td><td></td><td rowspan=\"5\">18</td><td rowspan=\"5\">1</td></tr><tr><td>电压-温度特性</td><td>3.12</td><td></td><td>4.5.9</td></tr><tr><td>随机振动</td><td>3.13</td><td>4.4.9</td><td></td></tr><tr><td>浸渍</td><td>3.14</td><td></td><td>4.5.11</td></tr><tr><td>盐雾</td><td>3.15</td><td></td><td>4.5.12</td></tr><tr><td>2分组冲击(规定脉冲)</td><td>3.17</td><td>4.4.10</td><td></td><td rowspan=\"4\">18</td><td rowspan=\"4\">1</td></tr><tr><td>引出端强度</td><td>3.24</td><td>4.4.14</td><td></td></tr><tr><td>耐焊接热</td><td>3.20</td><td>4.4.11</td><td></td></tr><tr><td>耐湿(仅G)</td><td>3.18</td><td></td><td>4.5.15</td></tr><tr><td>3分组低气压</td><td>3.10</td><td>4.4.7</td><td></td><td>6</td><td>0</td></tr><tr><td>4分组标志清晰度</td><td>3.26.2</td><td></td><td>4.5.23</td><td rowspan=\"2\">4</td><td rowspan=\"2\">0</td></tr><tr><td>耐溶剂性</td><td>3.21</td><td></td><td>4.5.18</td></tr><tr><td>5分组寿命(加速)(仅G)</td><td>3.22</td><td>4.4.12</td><td></td><td>24</td><td> $1^a$ </td></tr><tr><td>6分组可焊性(仅G)</td><td>3.11</td><td>4.4.8</td><td></td><td>3</td><td>1</td></tr><tr><td colspan=\"6\"> $^a$ 不允许出现短、断路等严重不合格品。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 164,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.5 检验方法",
+      "content": "4.5 检验方法"
+    },
+    {
+      "block_idx": 165,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.1 外观和机械检查",
+      "content": "4.4.1 外观和机械检查"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.1 外观和机械检查",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.1 外观和机械检查",
+      "content": "8"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.1 外观和机械检查",
+      "content": "用10倍放大镜检查电容器的结构和外观质量，用卡尺检查外形尺寸。"
+    },
+    {
+      "block_idx": 169,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.2 温度冲击和电压处理",
+      "content": "4.4.2 温度冲击和电压处理"
+    },
+    {
+      "block_idx": 170,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.2.1 温度冲击",
+      "content": "4.4.2.1 温度冲击"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.2.1 温度冲击",
+      "content": "按GJB924A-2012中4.5.2的规定并符合下列要求："
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.2.1 温度冲击",
+      "content": "a）正极限温度为 $+125_{0}^{+4}\\mathrm{°C}$ ，负极限温度为 $-55_{0}^{-3}\\mathrm{°C}$ ，保温时间 $30\\mathrm{min}$ ，极限高低温间的转移时间不得大于 $1\\mathrm{min}$ ；"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.2.1 温度冲击",
+      "content": "b) 循环次数为 5 次;"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.2.1 温度冲击",
+      "content": "c）试验后进行外观检查电容器无机械损伤。循环前后不进行测试。"
+    },
+    {
+      "block_idx": 175,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.2.2 电压处理",
+      "content": "4.4.2.2 电压处理"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.2.2 电压处理",
+      "content": "按GJB924A-2012中4.5.2.2的规定进行试验，采用： $2U_{R}$ ， $+125_{0}^{+4}℃$ ， $96_{0}^{+4}h$ 。A1分组试验时可选择采用： $2.5U_{R}$ ， $+125_{0}^{+4}℃$ ， $50_{0}^{+4}h$ ，处理后进行高温绝缘电阻测试（仅鉴定检验），然后使其在室温下恢复6\\~24h并测量耐电压、绝缘电阻（25℃）、电容量和损耗角正切。"
+    },
+    {
+      "block_idx": 177,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.3 电容量",
+      "content": "4.4.3 电容量"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.3 电容量",
+      "content": "按 GJB924A-2012 中 4.5.3 的规定并符合下列要求，测试频率和测试电压如下："
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.3 电容量",
+      "content": "a）测试频率： $(1\\pm0.1)$ kHz;"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.3 电容量",
+      "content": "b）测试电压： $(1.0\\pm0.2)$ Vr.m.s。"
+    },
+    {
+      "block_idx": 181,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.4 损耗角正切",
+      "content": "4.4.4 损耗角正切"
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.4 损耗角正切",
+      "content": "按 GJB924A-2012 中 4.5.4 的规定并符合下列要求，测试频率和测试电压符合本规范 4.4.3 规定。"
+    },
+    {
+      "block_idx": 183,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.5 介质耐电压",
+      "content": "4.4.5 介质耐电压"
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.5 介质耐电压",
+      "content": "按 GJB924A-2012 中 4.5.5.1 的规定并符合下列要求："
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.5 介质耐电压",
+      "content": "在电容器两在两引出端之间施加 2.5 倍额定电压，持续时间为 $(5 \\pm 1)$ s，浪涌电流不超过 50mA。"
+    },
+    {
+      "block_idx": 186,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.6 绝缘电阻",
+      "content": "4.4.6 绝缘电阻"
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.6 绝缘电阻",
+      "content": "按 GJB924A-2012 中 4.5.6 的规定进行测量时，施加额定电压。"
+    },
+    {
+      "block_idx": 188,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.7 低气压",
+      "content": "4.4.7 低气压"
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.7 低气压",
+      "content": "按 GJB924A-2012 中 4.5.7 的规定并符合下列要求："
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.7 低气压",
+      "content": "a）安装方法：按其正常的安装方法牢固地固定；"
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.7 低气压",
+      "content": "b）试验条件 D（1.06kPa），试验样品在低气压条件下试验时间为 5min；"
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.7 低气压",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.7 低气压",
+      "content": "9"
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.7 低气压",
+      "content": "c）施加 $100\\%$ 的直流额定电压，持续时间为 $(5 \\pm 1) \\mathrm{~s}$ ;"
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.7 低气压",
+      "content": "d）试验电压应加在电容器的引出端之间；"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.7 低气压",
+      "content": "e）浪涌电流应不超过 $50 \\mathrm{~mA}$ ;"
+    },
+    {
+      "block_idx": 197,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.8 可焊性",
+      "content": "4.4.8 可焊性"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.8 可焊性",
+      "content": "按GJB924A-2012中的4.5.8的规定并符合下列要求："
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.8 可焊性",
+      "content": "焊槽法，老化条件为 GJB360B-2009 方法 208 的 1a（工业级不适用）；将引出端浸入焊液液面下距电容器本体约 1.5～2.0mm，焊锡温度为 $(245 \\pm 2)$ ℃，浸焊时间为 $(5 \\pm 0.5)$ s。"
+    },
+    {
+      "block_idx": 200,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.9 随机振动",
+      "content": "4.4.9 随机振动"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.9 随机振动",
+      "content": "按GJB360B-2009方法214随机振动试验规定，试验条件：试验条件I（E），试验持续时间：15min，相互垂直的三个方向各5min，电容器引出端间施加额定直流电压。"
+    },
+    {
+      "block_idx": 202,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.10 冲击（规定脉冲）",
+      "content": "4.4.10 冲击（规定脉冲）"
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.10 冲击（规定脉冲）",
+      "content": "按GJB924A-2012中的4.5.14的规定并符合下列要求：电容器引出端间施加额定直流电压。"
+    },
+    {
+      "block_idx": 204,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.11 耐焊接热",
+      "content": "4.4.11 耐焊接热"
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.11 耐焊接热",
+      "content": "按GJB924A-2012中的4.5.17规定并符合下列要求："
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.11 耐焊接热",
+      "content": "a）试验前对产品进行预处理：在 $125^{\\circ}\\mathrm{C}$ 下，保持1h，恢复24h。然后在 $25^{\\circ}\\mathrm{C}$ 下测量电容量；"
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.11 耐焊接热",
+      "content": "b) 预热: 试验前电容器须在 $125^{\\circ} \\mathrm{C}$ 下预热 $10 \\mathrm{~min}$ ;"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.11 耐焊接热",
+      "content": "c）试验条件：试验条件B，焊料温度为 $(260\\pm5)$ ℃，浸渍持续时间为 $(20\\pm1)$ s，引出端浸入焊液液面下距电容器本体至少1.3mm；"
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.11 耐焊接热",
+      "content": "d）试验后电容器须在常温下静置（10±1）min 后清洗，恢复 10min～24h，测量前检查电容器有无机械损伤，电容器在+25℃下分别测量电容量、损耗角正切和绝缘电阻。"
+    },
+    {
+      "block_idx": 210,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.12 寿命",
+      "content": "4.4.12 寿命"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.12 寿命",
+      "content": "按GJB924A-2012中的4.5.19规定并符合下列要求："
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.12 寿命",
+      "content": "试验条件： $+125_{0}^{+4}$ ℃，加速条件为2倍额定直流电压，额定工作条件为额定电压，试验时间为1000h。浪涌电流不超过50mA。试验后恢复（6～24）h。"
+    },
+    {
+      "block_idx": 213,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.13 低温贮存",
+      "content": "4.4.13 低温贮存"
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.13 低温贮存",
+      "content": "按 GJB924A-2012 中 4.5.20 规定进行试验时，持续时间 8h。"
+    },
+    {
+      "block_idx": 215,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.14 引出端强度",
+      "content": "4.4.14 引出端强度"
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.14 引出端强度",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.14 引出端强度",
+      "content": "10"
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 4.4.14 引出端强度",
+      "content": "按GJB924A-2012中的4.5.21规定并符合下列要求：试验条件A，电容器固定本体，两引出端分别进行试验，电容器引出端应施加径向10N拉力，持续时间10s。"
+    },
+    {
+      "block_idx": 219,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5 包装",
+      "content": "5 包装"
+    },
+    {
+      "block_idx": 220,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.1 总则",
+      "content": "5.1 总则"
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.1 总则",
+      "content": "电容器应包装在塑料袋中，每袋中只能装有相同批号、相同的型号和尺寸代号、同一额定电压、同一标称电容量和允许偏差、同一温度特性和气候类别的电容器，包装数量为1型至3型不超过100只/袋，4型至6型不超过50只/袋。"
+    },
+    {
+      "block_idx": 222,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2 包装标识",
+      "content": "5.2 包装标识"
+    },
+    {
+      "block_idx": 223,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2.1 内包装标识",
+      "content": "5.2.1 内包装标识"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2.1 内包装标识",
+      "content": "产品内包装及合格证上应标志生产日期（批次）、序号、型号规格、生产厂标志、质量等级标志。每袋内应放有承制单位产品合格证。合格证上应标明："
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2.1 内包装标识",
+      "content": "a）制造厂名称及商标；"
+    },
+    {
+      "block_idx": 226,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2.1 内包装标识",
+      "content": "b）产品型号、特性、额定电压、标称容量及允许误差；"
+    },
+    {
+      "block_idx": 227,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2.1 内包装标识",
+      "content": "c）产品批号和质量等级："
+    },
+    {
+      "block_idx": 228,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2.1 内包装标识",
+      "content": "d）每袋内电容器数量。"
+    },
+    {
+      "block_idx": 229,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2.1 内包装标识",
+      "content": "e）执行详细规范编号。"
+    },
+    {
+      "block_idx": 230,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2.2 外包装标识（运输包装）",
+      "content": "5.2.2 外包装标识（运输包装）"
+    },
+    {
+      "block_idx": 231,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2.2 外包装标识（运输包装）",
+      "content": "包装箱上除应在明显位置标识防潮防雨、防倒置、防振等标识外，还应注明："
+    },
+    {
+      "block_idx": 232,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2.2 外包装标识（运输包装）",
+      "content": "a）承制方名称；"
+    },
+    {
+      "block_idx": 233,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2.2 外包装标识（运输包装）",
+      "content": "b）承制方通信地址；"
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2.2 外包装标识（运输包装）",
+      "content": "c）使用方收件人姓名和联系电话；"
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 5.2.2 外包装标识（运输包装）",
+      "content": "d）使用方通信地址。"
+    },
+    {
+      "block_idx": 236,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6 说明事项",
+      "content": "6 说明事项"
+    },
+    {
+      "block_idx": 237,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.1 预定用途",
+      "content": "6.1 预定用途"
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.1 预定用途",
+      "content": "2 类多层瓷介引线电容器（CT4L）适用于重点工程和其它军用整机中对绝缘电阻和损耗要求不高的电路，或作旁路、滤波电路。"
+    },
+    {
+      "block_idx": 239,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.2 型号",
+      "content": "6.2 型号"
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.2 型号",
+      "content": "如： G CT4L - 1 - BY - 100V - 102 K\n6.2.1 6.2.2 6.2.3 6.2.4 6.2.5 6.2.6 6.2.7"
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.2 型号",
+      "content": "6.2.1 质量等级：G-七专质量等级；J-普军质量等级；M-工业级。"
+    },
+    {
+      "block_idx": 242,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.2 型号",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.2 型号",
+      "content": "11"
+    },
+    {
+      "block_idx": 244,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.2 型号",
+      "content": "6.2.2 电容器型号：CT4L多层瓷介电容器"
+    },
+    {
+      "block_idx": 245,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.2 型号",
+      "content": "6.2.3 尺寸代号：见表1规定。"
+    },
+    {
+      "block_idx": 246,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.2 型号",
+      "content": "6.2.4 温度特性（BY、2C1）。"
+    },
+    {
+      "block_idx": 247,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.2 型号",
+      "content": "6.2.5 额定电压：单位 V，见表 2。"
+    },
+    {
+      "block_idx": 248,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.2 型号",
+      "content": "6.2.6 标称电容量代码：见表 2。"
+    },
+    {
+      "block_idx": 249,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.2 型号",
+      "content": "6.2.7 电容量允许偏差：见表2。"
+    },
+    {
+      "block_idx": 250,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.3 订货文件内容",
+      "content": "6.3 订货文件内容"
+    },
+    {
+      "block_idx": 251,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.3 订货文件内容",
+      "content": "a) 详细规范的名称、编号和日期；"
+    },
+    {
+      "block_idx": 252,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.3 订货文件内容",
+      "content": "b) 完成的型号规格；"
+    },
+    {
+      "block_idx": 253,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.3 订货文件内容",
+      "content": "c) 质量保证等级；"
+    },
+    {
+      "block_idx": 254,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.3 订货文件内容",
+      "content": "d) 订货数量；"
+    },
+    {
+      "block_idx": 255,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.3 订货文件内容",
+      "content": "e) 验收要求；"
+    },
+    {
+      "block_idx": 256,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.3 订货文件内容",
+      "content": "f) 使用方特殊要求。"
+    },
+    {
+      "block_idx": 257,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.4 术语和定义",
+      "content": "6.4 术语和定义"
+    },
+    {
+      "block_idx": 258,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.4 术语和定义",
+      "content": "GJB 924A-2012 及 GJB360B-2009 确立的术语和定义及其引用的定义适用于本规范。"
+    },
+    {
+      "block_idx": 259,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.5 应用说明",
+      "content": "6.5 应用说明"
+    },
+    {
+      "block_idx": 260,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.5 应用说明",
+      "content": "应符合附录A的要求。"
+    },
+    {
+      "block_idx": 261,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.6 储存期",
+      "content": "6.6 储存期"
+    },
+    {
+      "block_idx": 262,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.6 储存期",
+      "content": "交货前储存期要求：除另有规定外，产品交货前的储存期不得多于 18 个月。如超过 18 个月，要重新进行 A 组的可焊性试验，合格后重新入库。"
+    },
+    {
+      "block_idx": 263,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.7 周期试验项目说明",
+      "content": "6.7 周期试验项目说明"
+    },
+    {
+      "block_idx": 264,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.7 周期试验项目说明",
+      "content": "针对 G 等级，C 组检验应按 QZJ840624 要求进行耐焊接热和可焊性试验，但本规范是参照 GJB924A-2012 总规范拟制。C 组检验中包括耐焊接热，同时在 C 组检验中已按 GJB924A-2012 增加可焊性试验，可替代 QZJ840624 中相应项目对产品的考核。"
+    },
+    {
+      "block_idx": 265,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.7 周期试验项目说明",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 266,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 6.7 周期试验项目说明",
+      "content": "12"
+    },
+    {
+      "block_idx": 267,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 附录 A",
+      "content": "附录 A"
+    },
+    {
+      "block_idx": 268,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CT4L 型多层瓷介电容器详细规范 > 附录 A",
+      "content": "(资料性附录)"
+    },
+    {
+      "block_idx": 269,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 17,
+      "breadcrumb": "元件应用指南",
+      "content": "元件应用指南"
+    },
+    {
+      "block_idx": 270,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.1 用途",
+      "content": "A.1 用途"
+    },
+    {
+      "block_idx": 271,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.1 用途",
+      "content": "2 类多层瓷介引线电容器（CT4L）适用于重点工程和其它军用整机中对绝缘电阻和损耗要求不高的电路，或作旁路、滤波电路。"
+    },
+    {
+      "block_idx": 272,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.2 使用要求",
+      "content": "A.2 使用要求"
+    },
+    {
+      "block_idx": 273,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.2.1 工作电压",
+      "content": "A.2.1 工作电压"
+    },
+    {
+      "block_idx": 274,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.2.1 工作电压",
+      "content": "施加在电容器上的直流电压小于额定电压，当施加的工作电压为直流电压上叠加交流或脉冲电压时，应确保峰值电压低于额定电压，依据 GJB35-93《元器件降额准则》对电容器额定电压进行降额使用，一般要求在电容器额定电压的 1/2 或 2/3 以内。"
+    },
+    {
+      "block_idx": 275,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.2.2 工作温度",
+      "content": "A.2.2 工作温度"
+    },
+    {
+      "block_idx": 276,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.2.2 工作温度",
+      "content": "电容器连续工作温度不能超过规定工作温度范围，否则可能会造成性能恶化。"
+    },
+    {
+      "block_idx": 277,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.2.3 工作频率",
+      "content": "A.2.3 工作频率"
+    },
+    {
+      "block_idx": 278,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.2.3 工作频率",
+      "content": "为保证电容器呈容性，其电容器的工作频率应远远小于其自谐振频率，同时应考虑二次谐波叠加的影响，2类多层瓷介引线电容器（CT4L）适用于重点工程和其它军用整机中对绝缘电阻和损耗要求不高的电路，或作旁路、滤波电路。"
+    },
+    {
+      "block_idx": 279,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.2.4 防静电要求",
+      "content": "A.2.4 防静电要求"
+    },
+    {
+      "block_idx": 280,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.2.4 防静电要求",
+      "content": "该电容器对静电不敏感。"
+    },
+    {
+      "block_idx": 281,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.2.5 贮存",
+      "content": "A.2.5 贮存"
+    },
+    {
+      "block_idx": 282,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.2.5 贮存",
+      "content": "电容器的贮存条件：温度-10～40℃，相对湿度20%～85%；"
+    },
+    {
+      "block_idx": 283,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.2.5 贮存",
+      "content": "电容器应在使用时才打开包装袋。避免电容器在含有硫、氯和酸碱气体等腐蚀性环境中存放；"
+    },
+    {
+      "block_idx": 284,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.2.5 贮存",
+      "content": "电容器应避免跌落，请勿使用跌落在地的电容器。"
+    },
+    {
+      "block_idx": 285,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.3 元件的安装",
+      "content": "A.3 元件的安装"
+    },
+    {
+      "block_idx": 286,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.3 元件的安装",
+      "content": "A.3.1 引线产品推荐波峰焊接"
+    },
+    {
+      "block_idx": 287,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.3 元件的安装",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 288,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "元件应用指南 > A.3 元件的安装",
+      "content": "13"
+    },
+    {
+      "block_idx": 289,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "元件应用指南 > A.3 元件的安装",
+      "content": "A 3.2 搪锡注意事项（引线类）：应监控锡锅温度和时间，温度不应超过 $260^{\\circ} \\mathrm{C}$"
+    },
+    {
+      "block_idx": 290,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "元件应用指南 > A.3 元件的安装",
+      "content": "A 3.3 针对锡铅引出端电容器时，禁止采用锡铋焊料，防止引出端焊点处形成锡铋铅低熔点化合物，影响电容器使用可靠性。"
+    },
+    {
+      "block_idx": 291,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "元件应用指南 > A.3 元件的安装",
+      "content": "A3.4对引线进行二次成型时，避免机械应力使产品根部出现裂纹，造成产品损伤或损坏。"
+    },
+    {
+      "block_idx": 292,
+      "type": "figure",
+      "page": 18,
+      "breadcrumb": "元件应用指南 > A.3 元件的安装",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_020__p00/images/992f50c84e99b2680ab1bf0b88d4cd92df04572bea429bc1edde53522c0d554d.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：该图为元件安装方向示意图，展示贴片元件（如电容器）在PCB板上的正确与错误安装方向。\n\n2) 坐标轴名称与单位：无坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：无具体数值或参数。\n\n4) 体现的参数耦合或应力限制关系：图中显示元件引脚应垂直于PCB板面，错误安装（引脚弯曲或倾斜）可能导致焊接不良或机械应力，影响可靠性。正确安装（引脚垂直）可确保良好焊接和机械稳定性。"
+    },
+    {
+      "block_idx": 293,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "元件应用指南 > A.3 元件的安装",
+      "content": "C 3.5 引线线产品可经受一定径向应力，轴向应力容易导致引线跟部开裂，包封料裂纹，从而引起电性能下降。"
+    },
+    {
+      "block_idx": 294,
+      "type": "figure",
+      "page": 18,
+      "breadcrumb": "元件应用指南 > A.3 元件的安装",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_020__p00/images/cd2a3d31cfdd844572fb82ac0522c930b2ffe82da347f0772503c588ff9f3865.jpg",
+      "content": "",
+      "vlm_transcription": "图示为元件安装应力示意图，展示了三种不同的安装方式及其对应的应力方向。\n\n1) **图表类型与物理含义**：  \n   该图为元件安装应力示意图，用于说明在安装过程中，元件引脚可能受到的机械应力类型，包括垂直方向的拉伸/压缩应力和水平方向的剪切应力。\n\n2) **坐标轴名称与单位**：  \n   无坐标轴。\n\n3) **所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数**：  \n   - **图1**：元件垂直安装，引脚无外力作用，处于自然状态。\n   - **图2**：元件垂直安装，引脚受到向下的力F，导致引脚受压，可能引起引脚弯曲或断裂。\n   - **图3**：元件水平安装，引脚受到水平方向的力F，导致引脚受剪切力，可能引起引脚与焊盘的剥离或断裂。\n\n4) **体现的参数耦合或应力限制关系**：  \n   - **垂直应力**：在图2中，力F作用于引脚，导致引脚受压，可能引起引脚弯曲或断裂。应力大小与力F成正比。\n   - **水平应力**：在图3中，力F作用于引脚，导致引脚受剪切力，可能引起引脚与焊盘的剥离或断裂。应力大小与力F成正比。\n   - **应力限制**：图3中引脚与焊盘的连接处标有“开裂”，表明在水平力F作用下，连接处可能发生开裂，这是应力限制的体现。"
+    },
+    {
+      "block_idx": 295,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "元件应用指南 > A.4 元件的使用",
+      "content": "A.4 元件的使用"
+    },
+    {
+      "block_idx": 296,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "元件应用指南 > A.4 元件的使用",
+      "content": "a) 测试或筛选时应严格按规定条件、方法进行，应使用合格的设备、仪器仪表，并对其进行校验；操作人员必要时要进行专门培训。"
+    },
+    {
+      "block_idx": 297,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "元件应用指南 > A.4 元件的使用",
+      "content": "b) 严格禁止超规范使用，轻拿轻放、防潮、防尘。"
+    },
+    {
+      "block_idx": 298,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "元件应用指南 > A.4 元件的使用",
+      "content": "c) CT4L型电容器由于介质特性所致, 电容量会随着放置时间的延长而缓慢减小, 通常这种现象称为 “二类瓷介电容器电容量的老化”。电容器其储存时间超过 $1000 \\mathrm{~h}$ 后或受过老化筛选及耐电压试验后, 对电容量进行检测时, 电容器的电容值超出规范要求范围时应进行去老化处理: 即将电容器加热至高于居里温度的某一温度, 则会起到去老化的作用, 电容器的老化现象消失, 当电容器再次冷却时, 老化会重新开始。一般去老化的方法：在上极限温度（或高于上极限温度，最高可至 $150^{\\circ} \\mathrm{C}$ ）下放置 $1 \\mathrm{~h}$ ，然后在室温中保持 $24 \\mathrm{~h}$ 后，再进行检测。"
+    },
+    {
+      "block_idx": 299,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "元件应用指南 > A.4 元件的使用",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 300,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "元件应用指南 > A.4 元件的使用",
+      "content": "14"
+    },
+    {
+      "block_idx": 301,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "元件应用指南 > A.4 元件的使用",
+      "content": "Q/RQ143A-2014"
+    },
+    {
+      "block_idx": 302,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "元件应用指南 > A.4 元件的使用",
+      "content": "15"
+    }
+  ]
+}

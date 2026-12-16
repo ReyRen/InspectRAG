@@ -1,0 +1,1429 @@
+{
+  "doc_id": "en_spec_006",
+  "lang": "en",
+  "space": "normative_spec",
+  "subdir": "specifications",
+  "filename": "NASA_EEE-INST-002_003_Revision_Overview.pdf",
+  "rel_path": "datasets/english_open/specifications/NASA_EEE-INST-002_003_Revision_Overview.pdf",
+  "total_pages": 19,
+  "num_parts": 1,
+  "size_bytes": 1115013,
+  "sha256": "d4a592e2d7b52674eb07a72b81492783d97db24fdf2c75088a82c1aab42c0ff6",
+  "num_blocks": 174,
+  "num_vlm_transcribed": 0,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "EEE-INST-002/003 Revision"
+    },
+    {
+      "block_idx": 1,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_spec_006__p00/images/9a548676fc0ec2bb0fb3716648ee2e7caa7bfcd6f0bc74a823341793980b844b.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "Chris Green\nDr. Kusum Sahu"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "NEPP ETW June 23-25, 2015"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "NASA Goddard Space Flight Center"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "Code 562: Parts, Packaging, and Assembly Technologies Branch"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "Code 562"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "1"
+    },
+    {
+      "block_idx": 10,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "caption": "",
+      "content": "<table><tr><td>Acronym</td><td>Definition</td></tr><tr><td>DPA</td><td>Destructive Physical Analysis</td></tr><tr><td>EEE</td><td>Electrical, Electronic, and Electromechanical</td></tr><tr><td>GSFC</td><td>Goddard Space Flight Center</td></tr><tr><td>INST</td><td>Instruction</td></tr><tr><td>LAT</td><td>Lot Acceptance Testing</td></tr><tr><td>NASA</td><td>National Aeronautics and Space Administration</td></tr><tr><td>NEPP</td><td>NASA Electronic Parts and Packaging</td></tr><tr><td>NPR</td><td>NASA Procedural Requirements</td></tr><tr><td>PCB</td><td>Parts Control Board</td></tr><tr><td>PCB</td><td>Parts Control Board</td></tr><tr><td>Qual</td><td>Qualification</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "Acronyms"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "2"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•GSFC owned document, widely used throughout NASA and industry"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "-003 will also be GSFC owned document"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "-NOT NECESSARILY used/accepted by all NASA centers"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Instructions for EEE Parts Selection, Screening, Qualification, and Derating"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•Authored in May 2003"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Addendum 1 added in 2008"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•18 sections"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Corrections and revisions needed"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "EEE-INST-002"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "3"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Update to latest screening practices"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Standardize format across sections"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Include new MIL standards"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- New part technologies/sections"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Revision control for individual sections"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•Online format to maintain updates"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Better differentiation between Level 1, 2, 3"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Correct errors/inconsistencies"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "Goals for the Revision"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "4"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- “Lot Acceptance Testing” replaces “Qualification”"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- LAT/Qual by “Heritage” or “Similarity”"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Requires relevant test data and application information"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•DPA requirement specified in Table 1"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•GSFC S-311-M-70 for prohibited materials assessment"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Counterfeit Parts Avoidance Plan required"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Use of authorized supply chain required\n  –Prior review/approval required for unauthorized sources - Capacitors, Base Metal Electrode"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "Philosophical Changes"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "5"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•Fiber Optics and and Passive Components"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Microcircuits, ASICs and Programmable Devices"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•Optoelectronic Devices"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•Printed Circuit Boards"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- RF devices"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "-Guidance for GaAs and other devices"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Semiconductor Devices, Plastic Encapsulated (PES)"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•Temperature Sensors\n-Thermistors and Platinum Resistance Sensors - Specific introduction for each section"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "Potential New Sections"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "6"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Table 1: Use-as-is, Screen, LAT, DPA"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•Table 2A, 2B, ...: Screening Tests"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•Table 3A, 3B, ...: Lot Acceptance Tests"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•Table 4A, 4B, ...: Derating Requirements"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "Section Layout"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "7"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- EEE-INST-003 implemented for new projects"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- EEE-INST-002 to remain published for existing projects"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Both will be available on NEPP"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Individual Section version control"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "-Example: EEE-INST-003, Section M1, Rev B"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "-Website will maintain version history:"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Enter a date, print out list of current versions on that date"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- List can be included in project plans, as baseline requirements"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Older versions will be available/searchable –Intent to provide accurate guidance, not add requirements"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "Version Control"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "8"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Most existing 002 sections getting reformatting, corrections, and requirement changes"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Internal review within 562/GSFC before larger audience"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Few sections are ready for review"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Many more sections in writing, not ready for review"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Release date: TBD"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "Current Status"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "9"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "•Sections to be reviewed by GSFC Code 562 Parts Engineers and GSFC Commodity Experts"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Widespread external review outside of GSFC is NOT planned prior to release"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "-Funding for external review is not available"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "—Schedule for external review is not available"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "-Individuals may be contacted where expertise is needed"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "\\- Sections will be easier to revise/amend"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "Review Schedule"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "EEE-INST-002/003 Revision",
+      "content": "10"
+    },
+    {
+      "block_idx": 102,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "UNOFFICIAL EEE-INST-003 for Review"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Part Category"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Document Section"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "FSC"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Parts Specialists"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Section 1: General Instructions for All Part Categories"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Section C1: Capacitors"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Section C2: Capacitors, Base Metal Electrode"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Section C3: Connectors and Contacts"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Section C4: Crystals"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Section C5: Crystal Oscillators"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Section F1: Fiber Optics and Passive Components (Fiber, Cables, Connectors, and Assemblies)"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Section F2: Filters"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Section F3: Fuses"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Fuses"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "F3"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "5920"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Lou Fetter"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Click Here to View Section F3"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "Teaser/test site"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "EEE-INST-002/003 Revision > UNOFFICIAL EEE-INST-003 for Review",
+      "content": "11"
+    },
+    {
+      "block_idx": 125,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "EEE-INST-002/003 Revision > INTRODUCTION",
+      "content": "INTRODUCTION"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "EEE-INST-002/003 Revision > INTRODUCTION",
+      "content": "A fuse is a metal strip or thin wire mounted in a non-conducting and non-combustible housing. The fusable element, the metal strip or thin wire, has a small cross-section compared with the rest of the circuit. The resistance of this element is designed so that it does not produce much heat in normal use but produces enough heat to quickly melt the fusable element when the current limit is exceeded. The fuse is placed in series with the circuitry it is intended to protect."
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "EEE-INST-002/003 Revision > INTRODUCTION",
+      "content": "For both solid and hollow body fuses, the current de-rating factors are based on data from fuses mounted on printed circuit boards and conformally coated. Other types of mountings require Parts Control Board approval. It should be noted that the lifetime of the fuses is controlled by two factors: cold resistance of the fuse, and the heat sinking provided by the installer. The thermal resistance of the fuse to the thermal ground is very important, as is the case with power transistors and power diodes mounted on circuit boards. Electrical transients produce thermal cycling and mechanical fatigue that could affect the life of the fuse. For each application, the capability of the fuse to withstand the expected pulse conditions should be established by considering the pulse cycle withstanding capability for nominal $I^{2}t$ (energy let through the fuse) specified by the manufacturer."
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "EEE-INST-002/003 Revision > INTRODUCTION",
+      "content": "Introduction - Fuses"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "EEE-INST-002/003 Revision > INTRODUCTION",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "EEE-INST-002/003 Revision > INTRODUCTION",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "EEE-INST-002/003 Revision > INTRODUCTION",
+      "content": "12"
+    },
+    {
+      "block_idx": 132,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 1. FUSE REQUIREMENTS 1/",
+      "content": "Table 1. FUSE REQUIREMENTS 1/"
+    },
+    {
+      "block_idx": 133,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 1. FUSE REQUIREMENTS 1/",
+      "caption": "",
+      "content": "<table><tr><td>Quality Level</td><td>Fuse Style and Type</td><td>Specification</td><td>Use as Is</td><td>Screening</td><td>LAT</td><td>DPA</td></tr><tr><td rowspan=\"6\">Level 1</td><td>FM04 Fuse, Cartridge, Instrument Type, Hollow Body</td><td>MIL-PRF-23419/4</td><td></td><td>X 2/</td><td></td><td>X</td></tr><tr><td>FM08 Fuse, Cartridge, Instrument Type, Hollow Body</td><td>MIL-PRF-23419/8</td><td></td><td>X 2/</td><td></td><td>X</td></tr><tr><td>FM12 Fuse, Instrument Type, Solid</td><td>MIL-PRF-23419/12</td><td>X</td><td></td><td></td><td></td></tr><tr><td>Hollow Body, Cartridge</td><td>VICD, SCD &amp; Commercial</td><td></td><td>X 2/</td><td>X 3/</td><td>X</td></tr><tr><td>Solid Body, Leaded</td><td>VICD, SCD &amp; Commercial</td><td></td><td>X 4/</td><td>X 5/</td><td>X</td></tr><tr><td>Solid Body, Surface Mount</td><td>VICD, SCD &amp; Commercial</td><td></td><td>X 6/</td><td>X 7/</td><td>X</td></tr><tr><td rowspan=\"6\">Level 2</td><td>FM04 Fuse, Cartridge, Instrument Type, Hollow Body</td><td>MIL-PRF-23419/4</td><td></td><td>X 2/</td><td></td><td>X</td></tr><tr><td>FM08 Fuse, Cartridge, Instrument Type, Hollow Body</td><td>MIL-PRF-23419/8</td><td></td><td>X 2/</td><td></td><td>X</td></tr><tr><td>FM12 Fuse, Instrument Type, Solid</td><td>MIL-PRF-2319/12</td><td>X</td><td></td><td></td><td></td></tr><tr><td>Hollow Body, Cartridge</td><td>VICD, SCD &amp; Commercial</td><td></td><td>X 2/</td><td>X 3/</td><td>X</td></tr><tr><td>Solid Body, Leaded</td><td>VICD, SCD &amp; Commercial</td><td></td><td>X 4/</td><td>X 5/</td><td>X</td></tr><tr><td>Solid Body, Surface Mount</td><td>VICD, SCD &amp; Commercial</td><td></td><td>X 6/</td><td>X 7/</td><td></td></tr><tr><td rowspan=\"6\">Level 3</td><td>FM04 Fuse, Cartridge, Instrument Type, Hollow Body</td><td>MIL-PRF-23419/4</td><td></td><td>X 2/</td><td></td><td></td></tr><tr><td>FM08 Fuse, Cartridge, Instrument Type, Hollow Body</td><td>MIL-PRF-23419/8</td><td></td><td>X 2/</td><td></td><td></td></tr><tr><td>FM12 Fuse, Instrument Type, Solid</td><td>MIL-PRF-23419/12</td><td>X</td><td></td><td></td><td></td></tr><tr><td>Hollow Body, Cartridge</td><td>VICD, SCD &amp; Commercial</td><td></td><td>X 2/</td><td>X 3/</td><td>X</td></tr><tr><td>Solid Body, Leaded</td><td>VICD, SCD &amp; Commercial</td><td></td><td>X 4/</td><td>X 5/</td><td>X</td></tr><tr><td>Solid body, Surface Mount</td><td>VICD, SCD &amp; Commercial</td><td></td><td>X 6/</td><td>X 7/</td><td>X</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 1. FUSE REQUIREMENTS 1/",
+      "content": "Table 1 - Requirements"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 1. FUSE REQUIREMENTS 1/",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 1. FUSE REQUIREMENTS 1/",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 1. FUSE REQUIREMENTS 1/",
+      "content": "13"
+    },
+    {
+      "block_idx": 138,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 2C. SOLID BODY, SURFACE-MOUNT FUSE SCREENING",
+      "content": "Table 2C. SOLID BODY, SURFACE-MOUNT FUSE SCREENING"
+    },
+    {
+      "block_idx": 139,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 2C. SOLID BODY, SURFACE-MOUNT FUSE SCREENING",
+      "caption": "[Continued Table] EEE-INST-002/003 Revision > Table 1. FUSE REQUIREMENTS 1/",
+      "content": "<table><tr><td>Quality Level</td><td>Fuse Style and Type</td><td>Specification</td><td>Use as Is</td><td>Screening</td><td>LAT</td><td>DPA</td></tr><tr><td rowspan=\"2\">Inspection/Test</td><td rowspan=\"2\">Test Methods, Conditions, and Requirements</td><td colspan=\"3\">Quality Level</td></tr><tr><td>1</td><td>2</td><td>3</td></tr><tr><td>1. Visual and Mechanical Inspections</td><td>Verify materials, interface, marking, and workmanship.Verify conformance to mechanical dimensions on minimum of three fuses.</td><td>X</td><td>X</td><td>X</td></tr><tr><td>2. DC Resistance (DC-Initial)</td><td>MIL-STD-202, Method 303Source current ≤ 10% of nominal current rating at room temperatureResistance to specification</td><td>X</td><td>X</td><td>X</td></tr><tr><td>3. Thermal Shock</td><td>MIL-STD-202, Method 107, Test Condition BPost-test parts shall show no evidence of mechanical damage nor any loosening of terminals or other parts.</td><td>X</td><td>X</td><td>X</td></tr><tr><td>4. DC Resistance (DC-Final)</td><td>MIL-STD-202, Method 303Source current ≤ 10% of nominal current rating at room temperatureResistance to specification</td><td>X</td><td>X</td><td>X</td></tr><tr><td>5. DC Resistance Ratio</td><td>Allowable change from DC-Initial to DC-Final</td><td>≤10%</td><td>≤10%</td><td>≤10%</td></tr><tr><td>6. Percent Defective Allowable (PDA)</td><td>Verified failures from Steps 3-5 divided by the number of fuses submitted to Step 3</td><td>≤5%</td><td>≤10%</td><td>≤10%</td></tr><tr><td>7. Overload Characterization</td><td>MIL-PRF-23419, Section 4.7.6.1, at 25°C20 fuses minimum from the extremes of the truncated lot based on voltage drop ratio Subjected to 250%, 400%, and 600% overload interrupt testing</td><td>X</td><td>X</td><td>X</td></tr><tr><td>8. Radiographic Inspection</td><td>MIL-STD-202, Method 209, 2 views (0° and 90)Inspection per MIL-PRF-23419/12</td><td>X</td><td>X</td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 2C. SOLID BODY, SURFACE-MOUNT FUSE SCREENING",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 2C. SOLID BODY, SURFACE-MOUNT FUSE SCREENING",
+      "content": "Table 2 – Screening"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 2C. SOLID BODY, SURFACE-MOUNT FUSE SCREENING",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 2C. SOLID BODY, SURFACE-MOUNT FUSE SCREENING",
+      "content": "14"
+    },
+    {
+      "block_idx": 144,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/"
+    },
+    {
+      "block_idx": 145,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "caption": "[Continued Table] [Continued Table] EEE-INST-002/003 Revision > Table 1. FUSE REQUIREMENTS 1/",
+      "content": "<table><tr><td>Quality Level</td><td>Fuse Style and Type</td><td>Specification</td><td>Use as Is</td><td>Screening</td><td>LAT</td><td>DPA</td></tr><tr><td rowspan=\"2\">Inspection/Test</td><td rowspan=\"2\">Test Methods, Conditions, and Requirements</td><td colspan=\"3\">Quantity (Accept Number)</td></tr><tr><td>Level 1</td><td>Level 2</td><td>Level 3</td></tr><tr><td>Group 1Overload Interrupt</td><td>Rated voltage and 25°C case temperatureFour fuses per percent rated current 250%, 400%, 600%Temperature soak time: 30 minutes minimum before application to test currentBlow time per specificationLoad time: 1 minute after fuse blow</td><td>12(0)X</td><td>12(0)X</td><td></td></tr><tr><td>Resistance after Firing</td><td>Rated DC voltage across terminalsMeasurement after 1 minuteResistance ≥ 1 megohm</td><td>X</td><td>X</td><td></td></tr><tr><td>Group 2Solderability</td><td>MIL-STD-202, Method 208</td><td>4(0)X</td><td>4(0)X</td><td></td></tr><tr><td>Group 3Terminal Strength /2</td><td>MIL-STD-202, Method 211 Test Condition A5 pounds pull for fuses rated ≥ 1.0 A; 4 pound pull for fuses rated &lt; 1.0 AApplied axially to each lead wire individuallyPre-Terminal Strength Test Measurement:DC Resistance per MIL-STD-202, Method 303, source current ≤ 10% of nominal current rating at room temperature; resistance to specificationPost-Terminal Strength Test Measurement:DC Resistance per MIL-STD-202, Method 303, source current ≤ 10% of nominal current rating at room temperature; resistance to specification</td><td>4(0)X</td><td>4(0)X</td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "Table 3 -LAT"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "15"
+    },
+    {
+      "block_idx": 150,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "caption": "Table 4A. HOLLOW BODY FUSE DERATING REQUIREMENTS",
+      "content": "<table><tr><td>Parameter</td><td>Limit</td><td>Special Conditions</td></tr><tr><td>Current Rating @ 25°C: ≥ 2 A</td><td>Derating Factor 50% minus 0.2%/°C for an increase in fuse body temperature above 25°C</td><td></td></tr><tr><td>Current Rating @ 25°C: ≥ 1A and &lt; 2 A</td><td>Derating Factor 45% minus 0.2%/°C for an increase in fuse body temperature above 25°C</td><td></td></tr><tr><td>Current Rating @ 25°C: ≥ 0.5A and &lt; 1 A</td><td>Derating Factor 40% minus 0.2%/°C for an increase in fuse body temperature above 25°C</td><td rowspan=\"4\">The flight use of fuses rated ≤0.5 A require application approval by project Parts Control Board.</td></tr><tr><td>Current Rating @ 25°C: ≥ 0.375A and &lt; 0.5 A</td><td>Derating Factor 35% minus 0.2%/°C for an increase in fuse body temperature above 25°C</td></tr><tr><td>Current Rating @ 25°C: ≥ 0.25A and &lt; 0.375 A</td><td>Derating Factor 30% minus 0.2%/°C for an increase in fuse body temperature above 25°C</td></tr><tr><td>Current Rating @ 25°C: &lt; 0.25 A</td><td>Derating Factor 25%</td></tr><tr><td>Operating Temperature</td><td>110°C</td><td></td></tr><tr><td>Voltage Rating</td><td>Derating Factor 80% minus 0.2%/°C for an increase in fuse body temperature above 25°C</td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 151,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "caption": "Table 4B. SOLID BODY LEADED AND SURFACE MOUNT FUSE DERATING REQUIREMENTS",
+      "content": "<table><tr><td>Parameter</td><td>Limit</td><td>Special Conditions</td></tr><tr><td>Voltage</td><td>Maximum rated voltage</td><td></td></tr><tr><td>Current</td><td>80% of manufacturer&#x27;s rating</td><td></td></tr><tr><td>Operating Temperature</td><td>Manufacturer maximum operating temperature or 125°C, whichever is lower</td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "Table 4 – Derating"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "16"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "Christopher Green\nAssociate Branch Head Code 562\nParts Packaging and Assembly Technologies Branch\nChristopher.M.Green-1@nasa.gov"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "Questions?"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "17"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "1.1 Scope. The EEE-INST-003 document establishes the minimum set of quality assurance requirements for the selection, testing, and derating of all EEE parts for use on NASA GSFC space flight projects. This document serves as the core element to be used in the parts selection and Parts Control Board (PCB) approval process. Three (3) part quality levels, derived from the payload reliability classifications of NASA NPR 8705.4, are defined in paragraph 3.0, herein."
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "1.1.1 Applicability. GSFC flight projects and GSFC hardware developers shall reference the EEE-INST-003 instructions in their Project Parts Control Plan (PCP). EEE-INST-003 shall be fully implemented when specified in NASA GSFC Statements of Work (SOWs), Mission Assurance Requirements (MARs), or their equivalents. Henceforth, any use of the word “requirement” assumes compliance to this document is mandatory."
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "1.1.2 Not Covered. This document does not explicitly address material or mechanical evaluations, radiation testing and requirements, or reliability, but may guide the PCB's assessment during the EEE part approval process. See Section 7.0 for references to the appropriate organizations to consult in technical areas other than EEE parts."
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "BACKUP- Scope"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "18"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "Lot Acceptance Testing (LAT). Lot acceptance testing consists of mechanical, electrical, and environmental inspections and is intended to verify that the materials, design, performance, and demonstrated reliability of a EEE part lot is consistent with its specifications, intended application, and mission life requirement. This testing is performed on a prescribed sample quantity of parts from the lot which has been procured for flight."
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "5.4 Lot Acceptance Tests (LAT). The term Lot Acceptance Testing in this document is used to encompass more generally what the minimum acceptance requirement is for any proposed part at a given mission assurance level. For most commodity types, the required testing closely mimics the Quality Conformance Inspection or verification inspection requirements of their fully qualified military or NASA counterparts. Table 3 in each part category lists the required tests for lot acceptance and shall be performed on a sample of parts from the proposed flight lot. A required test condition is designated with an “X”. The sample size and failure accept criteria, is listed at the beginning of each group or subgroup of tests. Samples submitted to LAT testing shall have successfully completed the screening requirements of the associated Table 2. The tests shall be performed in the order shown within each subgroup. Samples used for lot acceptance testing are considered to be destructively tested and shall not be supplied as flight devices."
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "BACKUP - LAT"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "To be presented by Christopher M. Green at the NASA Electronic Parts and Packaging Program (NEPP) Electronics Technology Workshop (ETW), NASA Goddard Space Flight Center in Greenbelt, MD, June 23-26, 2015."
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "EEE-INST-002/003 Revision > Table 3C. SOLID BODY, SURFACE MOUNT FUSE LOT ACCEPTANCE TEST 1/",
+      "content": "19"
+    }
+  ]
+}

@@ -1,0 +1,2746 @@
+{
+  "doc_id": "zh_spec_023",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "G SMA-KFD535-西安艾力特-详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/G SMA-KFD535-西安艾力特-详细规范.pdf",
+  "total_pages": 23,
+  "num_parts": 1,
+  "size_bytes": 10442977,
+  "sha256": "c6e862f5ec16d8a08efa8b22818668f1c771e92d68c0dd4d975f02205b14a550",
+  "num_blocks": 334,
+  "num_vlm_transcribed": 0,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "西安艾力特电子实业有限公司 企业标准",
+      "content": "西安艾力特电子实业有限公司 企业标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "西安艾力特电子实业有限公司 企业标准",
+      "content": "Q/EL011A-2010"
+    },
+    {
+      "block_idx": 2,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准",
+      "content": "SMA 型射频同轴连接器 企业标准"
+    },
+    {
+      "block_idx": 3,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_023__p00/images/69de9c9b5d0a80a2d1b9bd2d96d1a1df418204be06b9cfb1d8dd4bfedbabb4c1.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准",
+      "content": "2010-12-16 发布"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准",
+      "content": "2010-12-25 实施"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准",
+      "content": "西安艾力特电子实业有限公司"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准",
+      "content": "批准"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准",
+      "content": "©/EL"
+    },
+    {
+      "block_idx": 9,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 目录",
+      "content": "目录"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 目录",
+      "content": "目录....I\n签字页....III\n前言....IV\n1 范围....1\n1.1 总则....1\n1.2 适用范围....1\n2 引用文件....1\n3 要求....2\n3.1 材料....2\n4 额定值....2\n4.1 特性阻抗....2\n4.2 频率范围....2\n4.3 额定电压....3\n4.4 温度范围....3\n5 技术要求和试验方法....3\n5.1 尺寸、结构和互换性....3\n5.2 啮合力和分离力....3\n5.3 连接机构的耐力矩....4\n5.4 插合特性....4\n5.5 非磁性材料的导磁率....4\n5.6 气密封....4\n5.7 水密封....4\n5.8 绝缘电阻....4\n5.9 中心接触件固定性....4\n5.10 盐雾....4\n5.11 电压驻波比....5\n5.12 耐久性....5\n5.13 接触电阻....5\n5.14 介质耐电压....5\n5.15 随机振动....6\n5.16 冲击....6\n5.17 温度冲击....6\n5.18 耐湿....6\n5.19 电晕电平....7\n5.20 耐射频高电位电压....7\n5.21 电缆保持力....8"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 目录",
+      "content": "Q/ EL011A-2010"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 目录",
+      "content": "I"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 目录",
+      "content": "5.22 连接机构保持力....9\n5.23 射频泄漏....9\n5.24 射频插入损耗....9\n5.25 安全丝孔强度....9\n5.26 可焊性....9\n5.27 标志....9\n5.28 加工质量....9\n6 民品质量保证规定....10\n7 军品质量保证规定....10\n7.1 检验的分类....10\n7.2 检验条件....10\n7.3 鉴定检验....10\n7.4 质量一致性检验....13\n8 交货准备....18\n8.1 包装....18\n8.2 运输和贮存....18"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 目录",
+      "content": "Q/EL011A-2010"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 目录",
+      "content": "II"
+    },
+    {
+      "block_idx": 16,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 签字页",
+      "content": "签字页"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 签字页",
+      "content": "本规范由研发部起草，是 GJB680A-2009《射频同轴连接器转接器通用规范》、GJB681A-2002《射频同轴连接器通用规范》及 GJB976A-2009《同轴、带状线或微带传输线用射频同轴连接器通用规范》的相关详细规范。"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 签字页",
+      "content": "本规范主要起草人：蒋学璋"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 签字页",
+      "content": "本规范主要审核人：刘诗。"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 签字页",
+      "content": "本规范质量会签："
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 签字页",
+      "content": "本规范标准化专职人：谢锦"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 签字页",
+      "content": "本规范标准化责任人：张颖丽"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 签字页",
+      "content": "本规范批准人：郑志军"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 签字页",
+      "content": "Q/ EL011A-2010"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 签字页",
+      "content": "III"
+    },
+    {
+      "block_idx": 26,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 前言",
+      "content": "本规范由研发部起草, 是 GJB680A-2009《射频同轴连接器转接器通用规范》、GJB681A-2002《射频同轴连接器通用规范》及 GJB976A-2009《同轴、带状线或微带传输线用射频同轴连接器通用规范》的相关详细规范。"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 前言",
+      "content": "本规范主要起草人：蒋军璋"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 前言",
+      "content": "本规范主要审核人：刘清"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 前言",
+      "content": "本规范质量会签: 任晓军"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 前言",
+      "content": "本规范标准化专职人:谢锦"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 前言",
+      "content": "本规范标准化责任人:张新丽"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 前言",
+      "content": "本规范批准人: 郑志军"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 前言",
+      "content": "Q/EL011A-2010"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "SMA 型射频同轴连接器 企业标准 > 前言",
+      "content": "IV"
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准",
+      "content": "SMA 型射频同轴连接器企业标准"
+    },
+    {
+      "block_idx": 37,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 38,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 1.1 总则",
+      "content": "1.1 总则"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 1.1 总则",
+      "content": "本标准所规定的 SMA 型 2 级射频同轴连接器、转接器及微带连接器，其全部要求由本标准和 GJB681A《射频同轴连接器通用规范》、GJB680A《射频同轴连接器转接器通用规范》及 GJB976A《同轴、带状线或微带传输线用的射频同轴连接器通用规范》三者之一一起作出规定。"
+    },
+    {
+      "block_idx": 40,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 1.2 适用范围",
+      "content": "1.2 适用范围"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 1.2 适用范围",
+      "content": "本标准适用于 SMA 型 2 级射频同轴连接器、转接器及微带连接器，本标准同 GJB681A《射频同轴连接器通用规范》、GJB680A《射频同轴连接器转接器通用规范》及 GJB976A《同轴、带状线或微带传输线用射频同轴连接器通用规范》三者之一一起使用，当本标准与通用规范发生矛盾时应以本标准为准，如使用方有特殊要求时，遵照协议执行。"
+    },
+    {
+      "block_idx": 42,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 1.3 名称及型号命名",
+      "content": "1.3 名称及型号命名"
+    },
+    {
+      "block_idx": 43,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 1.3.1 名称",
+      "content": "1.3.1 名称"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 1.3.1 名称",
+      "content": "a) 插头: 中心接触件为插针的电连接器称为插头。"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 1.3.1 名称",
+      "content": "b) 插座: 中心接触件为插孔的电连接器称为插座。"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 1.3.1 名称",
+      "content": "c) 转接器：两个（或多个）同轴接口之间的转换电连接器称为转接器"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 1.3.1 名称",
+      "content": "d) 反极性电连接器：带螺套连接器所装中心接触为插孔，或者不带螺套的连接器中所装中心接触件为插针的电连接器，称为反极性连接器，主称代号为：RPSMA"
+    },
+    {
+      "block_idx": 48,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "型号命名"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "连接器的型号应为："
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "SMA 或 RPSMA+(特殊用途)——特性阻抗+中心接触件+结构形式+安装方式+接线类别+外导体材料"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "特殊用途: 气密封 M 、水密封 S 、防辐照 F;"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "特性阻抗：50 表示 $50 \\Omega$ (可不标示)"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "中心接触件：插针 J; 插孔 K"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "结构形式：直式（不标示）或弯式 W"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "安装方式：法兰盘 F; 螺纹安装 Y; 焊接(印制板)H"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "接线类别：接电缆（电缆代号）；微带线（或带状线）D；高频线（不标示）"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "外导体材料：黄铜不标示；不锈钢 G"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "SMA 系列内转接器型号应为:"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "SMA（或 RPSMA）-J（或 K）+安装及结构形式+J（或 K）"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "T型转接器"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 型号命名",
+      "content": "SMA（或RPSMA）-KJK SMA-J..."
+    },
+    {
+      "block_idx": 62,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 2 引用文件",
+      "content": "GB/T1031-1995 表面粗糙度参数及其数值"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 2 引用文件",
+      "content": "Q/ EL011A-2010"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 2 引用文件",
+      "content": "1"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 2 引用文件",
+      "content": "GB/T191-2008 包装储运图示标志  \nGJB179A-1996 计数抽样检验程序及表  \nGJB360B-2009 电子及电气元件试验方法  \nGJB680A-2009 射频同轴连接器转接器通用规范  \nGJB681A-2002 射频同轴连接器通用规范  \nGJB973A-2004 柔软和半硬射频电缆通用规范  \nGJB976A-2009 同轴、带状线或微带传输线用射频同轴连接器通用规范  \nGJB1217A-2009 电连接器试验方法  \nGJB5246-2004 射频连接器界面"
+    },
+    {
+      "block_idx": 67,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 68,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1 材料",
+      "content": "3.1 材料"
+    },
+    {
+      "block_idx": 69,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.1 材料及工艺",
+      "content": "3.1.1 材料及工艺"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.1 材料及工艺",
+      "content": "材料及工艺的选用应能使产品符合本规范的要求。"
+    },
+    {
+      "block_idx": 71,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.2 关键界面材料和表面处理（军品）：",
+      "content": "3.1.2 关键界面材料和表面处理（军品）："
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.2 关键界面材料和表面处理（军品）：",
+      "content": "a) 中心接触件：插针接触件应在镀镍底层上镀金，在沿着插合表面的任何地方测量，镀镍底层最薄厚度为 $1.27 \\mu m$ ，镀金厚度最薄为 $1.27 \\mu m$ 。插孔接触件应在镀镍底层上镀金，镀镍底层最薄厚度为 $1.27 \\mu m$ ，外表面镀金层最薄厚度为 $1.27 \\mu m$ 。内径表面镀层应有足够的厚度以保证镀层的连续、均匀和保护作用，此镀层可以仅由底层组成。在任何接触件（插针和插孔）上，不允许采用镀银底层。"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.2 关键界面材料和表面处理（军品）：",
+      "content": "b) 壳体材料：所有连接器壳体均应进行表面处理，应能使产品符合本规范的要求。"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.2 关键界面材料和表面处理（军品）：",
+      "content": "注：镀镍连接器可能会引起无源交调（PIM）问题，当选择镍层时，建议查清其有关使用场合。"
+    },
+    {
+      "block_idx": 75,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.3 不相容金属",
+      "content": "3.1.3 不相容金属"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.3 不相容金属",
+      "content": "彼此之间可能产生电动势的不相容金属不应相互接触配置。"
+    },
+    {
+      "block_idx": 77,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.4 非磁性材料",
+      "content": "3.1.4 非磁性材料"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.4 非磁性材料",
+      "content": "所有零件（气密封连接器和附件除外），都应采用非磁性材料。"
+    },
+    {
+      "block_idx": 79,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.5 弹性零件",
+      "content": "3.1.5 弹性零件"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.5 弹性零件",
+      "content": "中心接触件的弹性零件应采用铍青铜制造。"
+    },
+    {
+      "block_idx": 81,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.6 可回收、再生或环保材料",
+      "content": "3.1.6 可回收、再生或环保材料"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 3.1.6 可回收、再生或环保材料",
+      "content": "只要材料能满足或超过工作和维护要求，并能经济地改进产品寿命周期成本，应尽最大可能使用可回收、再生或环保材料。"
+    },
+    {
+      "block_idx": 83,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4 额定值",
+      "content": "4 额定值"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4 额定值",
+      "content": "4.1 特性阻抗： $50\\Omega$"
+    },
+    {
+      "block_idx": 85,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.2 频率范围",
+      "content": "4.2 频率范围"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.2 频率范围",
+      "content": "4.2.1 SMA 系列内转接器、微带连接器、配接电缆连接器：0～18GHz"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.2 频率范围",
+      "content": "注：配接电缆连接器的工作频率应小于电缆最高工作频率的 80%"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.2 频率范围",
+      "content": "4.2.2 印制板连接器、接高频线的连接器、气密封及水密封连接器暂不作规定"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.2 频率范围",
+      "content": "Q/EL011A-2010"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.2 频率范围",
+      "content": "2"
+    },
+    {
+      "block_idx": 91,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.3 额定电压",
+      "content": "4.3 额定电压"
+    },
+    {
+      "block_idx": 92,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.3.1 常用型连接器、转接器",
+      "content": "4.3.1 常用型连接器、转接器"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.3.1 常用型连接器、转接器",
+      "content": "在海平面时:335V（AC 有效值）。"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.3.1 常用型连接器、转接器",
+      "content": "在海拔 21000 米:85V（AC 有效值）。"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.3.1 常用型连接器、转接器",
+      "content": "4.3.2 配接常用细电缆连接器额定电压应符合表 1 规定，配接其它细电缆(外径小于 6mm) 的连接器额定电压值，以电缆介质与表 1 电缆介质对比；"
+    },
+    {
+      "block_idx": 96,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.3.1 常用型连接器、转接器",
+      "caption": "表 1 电压额定值",
+      "content": "<table><tr><td>电缆</td><td>海平面时(AC有效值)</td><td>在海拔21336米处(AC有效值)</td></tr><tr><td>2#SYV-50-1 SFF-50-13#SYV-50-2-1 SFF-50-1.5-1RG316 CXN3506 UFF092F注:电缆介质外径Φ: $\\Phi \\leqslant 1.6mm$ 护套直径一般不大于 $\\Phi 3.2mm$ </td><td>170 V</td><td>45 V</td></tr><tr><td>4#SYV-50-2-41 SFF-50-2-2、B2#SFT-50-2-1SF102E Flex402注:电缆介质外径Φ: $1.6mm < \\Phi \\leqslant 3.2mm$ 护套直径一般不大于 $\\Phi 4.5毫米$ </td><td>250 V</td><td>65 V</td></tr><tr><td>5#SYV-50-3-4 SFF-50-3-1B3#SFT-50-3-1CXN3449 SFT205 UFB205ARG142 SF104E S04212BSFT-142 SFCJ-50-3-51注:电缆介质外径Φ: $\\Phi >3.2mm$ 护套直径一般小于 $\\Phi 6毫米$ </td><td>335 V</td><td>85 V</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 97,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.4 温度范围",
+      "content": "4.4 温度范围"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.4 温度范围",
+      "content": "4.4.1 常用型连接器、转接器： $-65^{\\circ}C \\sim +125^{\\circ}C$"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.4 温度范围",
+      "content": "4.4.2 气密封连接器： $-55^{\\circ}C \\sim +125^{\\circ}C$"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 4.4 温度范围",
+      "content": "水密封连接器： $-55^{\\circ}C \\sim +85^{\\circ}C$"
+    },
+    {
+      "block_idx": 101,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5 技术要求和试验方法",
+      "content": "5 技术要求和试验方法"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5 技术要求和试验方法",
+      "content": "若连接器试验要求在插合成对的连接器上进行时，试验前应给连接器对施加 0.79～1.13 N.m 的连接力矩。"
+    },
+    {
+      "block_idx": 103,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.1 尺寸、结构和互换性",
+      "content": "5.1 尺寸、结构和互换性"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.1 尺寸、结构和互换性",
+      "content": "连接器的外形尺寸和结构应符合设计图纸的要求；能同国际上的 SMA 型对接互换。"
+    },
+    {
+      "block_idx": 105,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.2 啮合力和分离力",
+      "content": "5.2 啮合力和分离力"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.2 啮合力和分离力",
+      "content": "Q/ EL011A-2010"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.2 啮合力和分离力",
+      "content": "3"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.2 啮合力和分离力",
+      "content": "完全啮合或完全分离所需的力矩最大值为: 0.23 N.m;"
+    },
+    {
+      "block_idx": 109,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.3 连接机构的耐力矩 （仅适用有连接机构的连接器）",
+      "content": "5.3 连接机构的耐力矩 （仅适用有连接机构的连接器）"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.3 连接机构的耐力矩 （仅适用有连接机构的连接器）",
+      "content": "将被测的连接器与其配接的连接器相啮合，并以最小为 1.69N.m 的力矩值将连接螺母拧紧。一分钟后将连接器和其配接的连接器分离，连接机构不应松脱，连接器应满足 5.2 的要求；连接器的界面尺寸应满足 GJB5246 的规定值。"
+    },
+    {
+      "block_idx": 111,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.4 插合特性",
+      "content": "5.4 插合特性"
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 中心接触件（插孔）",
+      "content": "中心接触件（插孔）"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 中心接触件（插孔）",
+      "content": "稳定尺寸试验：用表面粗糙度为 $0.4\\mu m$ ，直径为 $\\Phi0.95^{+0.005}_{0}$ 的钢制插针插拔三次，插入深度为 $0.76 \\sim 1.14mm$ 。"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 中心接触件（插孔）",
+      "content": "插入力试验：用表面粗糙度为 $0.4\\mu m$ ，直径为 $\\Phi0.94^{+0.005}_{0}$ 的钢制插针试验，插入深度为 $1.27 \\sim 1.91mm$ ，最大插入力为 13.3N。"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 中心接触件（插孔）",
+      "content": "拔出力试验：用表面粗糙度为 $0.4 \\mu m$ ，直径为 $\\Phi 0.90_{-0.005}^{0}$ 的钢制插针试验（插入深度为 $1.27 \\sim 1.91 mm$ ），拔出力应不小于 0.3N。"
+    },
+    {
+      "block_idx": 116,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.5 非磁性材料的导磁率",
+      "content": "5.5 非磁性材料的导磁率"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.5 非磁性材料的导磁率",
+      "content": "当连接器按通用规范的规定进行试验时其相对导磁率（ $\\mu$ ）应小于2。"
+    },
+    {
+      "block_idx": 118,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.6 气密封（仅气密封连接器）",
+      "content": "5.6 气密封（仅气密封连接器）"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.6 气密封（仅气密封连接器）",
+      "content": "气密封连接器的漏率应不超过 $1.01325 \\times 10^{-3}$ Pa.cm $^{3}$ /s。"
+    },
+    {
+      "block_idx": 120,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.7 水密封（仅水密封连接器）",
+      "content": "5.7 水密封（仅水密封连接器）"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.7 水密封（仅水密封连接器）",
+      "content": "5.7.1 要求：当水密封连接器按 5.7.2 的规定进行试验时，用逸出气泡法检测应无连续性气泡产生。"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.7 水密封（仅水密封连接器）",
+      "content": "5.7.2 试验方法：把连接器安装在试验用夹具上，然后在一端施加1个大气压，同时把受压连接器的暴露部分全部浸入无水乙醇或水和无水乙醇的混合液中，至少浸泡2分钟，应无连续气泡产生。"
+    },
+    {
+      "block_idx": 123,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.8 绝缘电阻",
+      "content": "5.8 绝缘电阻"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.8 绝缘电阻",
+      "content": "连接器内外导体间的绝缘电阻应不小于 $5000 M \\Omega$ 。"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.8 绝缘电阻",
+      "content": "5.9 中心接触件固定性（仅适用于过盈咬配中心接触件连接器）。"
+    },
+    {
+      "block_idx": 126,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.9.1 轴向力",
+      "content": "5.9.1 轴向力"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.9.1 轴向力",
+      "content": "5.9.1.1 在未接电缆连接器的两个方向上分别施加最小轴向力为 26.7N 力，最少保持 5 秒钟后，中心接触件不得偏离 GJB5246 规定的界面尺寸。"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.9.1 轴向力",
+      "content": "5.9.1.2 对于中心接触件的固定主要依靠对外导体施加点铆方式的连接器，在未接电缆连接器的两个方向上分别施加最小轴向力为 14N，最少保持 5 秒钟后,中心接触件不得偏离 GJB5246 规定的界面尺寸。"
+    },
+    {
+      "block_idx": 129,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.9.2 力矩",
+      "content": "5.9.2 力矩"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.9.2 力矩",
+      "content": "在未插合的连接器的中心接触件上施加 $0.02 ~N \\cdot m$ 的力矩时，并至少保持 10 秒钟，中心接触件不得转动。"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.10 盐雾(腐蚀)",
+      "content": "5.10 盐雾(腐蚀)"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.10 盐雾(腐蚀)",
+      "content": "连接器按 GJB360B-2009 方法 101 中试验条件 B 的规定进行试验后，界面不应露出基体金属，不应有严重的腐蚀、斑点现象，连接器还应满足 5.2 的要求。"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.10 盐雾(腐蚀)",
+      "content": "Q/EL011A-2010"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.10 盐雾(腐蚀)",
+      "content": "4"
+    },
+    {
+      "block_idx": 135,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.11 电压驻波比（VSWR）",
+      "content": "5.11 电压驻波比（VSWR）"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.11 电压驻波比（VSWR）",
+      "content": "a) 配接电缆连接器：在规定的频率范围内直式 VSWR≤1.25；弯式 VSWR≤1.35；"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.11 电压驻波比（VSWR）",
+      "content": "b) SMA 系列内常规转接器:"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.11 电压驻波比（VSWR）",
+      "content": "直式转接器：在 DC～18GHz 频率范围内，VSWR≤1.25；"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.11 电压驻波比（VSWR）",
+      "content": "弯式转接器：内导体一体弯结构，在 DC～18GHz 频率范围内，VSWR≤1.3；"
+    },
+    {
+      "block_idx": 140,
+      "type": "equation",
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.11 电压驻波比（VSWR）",
+      "content": "$$\n\\text { 内导体对焊结构，在 } \\mathrm{DC} \\sim 6 \\mathrm{GHz} \\text { 频率范围内，VSWR } \\leqslant 1. 2;\n$$"
+    },
+    {
+      "block_idx": 141,
+      "type": "equation",
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.11 电压驻波比（VSWR）",
+      "content": "$$\n\\text { 在 } \\mathrm{DC} \\sim 1 2. 4 \\mathrm{GHz} \\text { 频率范围内，VSWR } \\leqslant 1. 4;\n$$"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.11 电压驻波比（VSWR）",
+      "content": "c) T型转接器（SMA-KJK等）、接非同轴电缆、印制板、水密封连接器：暂不规定"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.11 电压驻波比（VSWR）",
+      "content": "d) 微带连接器: 当无相配的微带电路时, 不作此项试验"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.11 电压驻波比（VSWR）",
+      "content": "e) 气密封转接器: 在规定的频率范围内直式 VSWR≤1.4"
+    },
+    {
+      "block_idx": 145,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.12 耐久性",
+      "content": "5.12 耐久性"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.12 耐久性",
+      "content": "连接器在经受最大速率为 12 次 / 分，至少 500 次插拔后，连接器应无严重的机械损伤，应满足啮合力和分离力的要求并且连接机构应保持其功能。转接器还应满足 5.3 要求。"
+    },
+    {
+      "block_idx": 147,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.13 接触电阻",
+      "content": "5.13 接触电阻"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.13 接触电阻",
+      "content": "接触电阻应小于表 2 规定的数值。"
+    },
+    {
+      "block_idx": 149,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.13 接触电阻",
+      "caption": "表 2 接触电阻",
+      "content": "<table><tr><td rowspan=\"3\">连接器类型</td><td colspan=\"6\">接触电阻(最大毫欧值)</td></tr><tr><td colspan=\"2\">中心接触件</td><td colspan=\"2\">外导体</td><td colspan=\"2\">编织层至外导体</td></tr><tr><td>初始</td><td>环境试验后</td><td>初始</td><td>环境试验后</td><td>初始</td><td>环境试验后</td></tr><tr><td>常用型连接器</td><td>3.0</td><td>4.0</td><td>2.0</td><td>不适用</td><td>-</td><td>-</td></tr><tr><td>直式配电缆的连接器</td><td>3.0</td><td>4.0</td><td>2.0</td><td>不适用</td><td>0.5</td><td>不适用</td></tr><tr><td>弯式配电缆的连接器</td><td>4.0</td><td>6.0</td><td>2.0</td><td>不适用</td><td>0.5</td><td>不适用</td></tr><tr><td>弯式微带棒(片)连接器</td><td>4.0</td><td>6.0</td><td>2.0</td><td>不适用</td><td>-</td><td>不适用</td></tr><tr><td>直式转接器(两端之和)</td><td>4.0</td><td>6.0</td><td>2.0</td><td>不适用</td><td>-</td><td>不适用</td></tr><tr><td>弯式转接器(两端之和)</td><td>4.0</td><td>6.0</td><td>2.0</td><td>不适用</td><td>-</td><td>不适用</td></tr><tr><td>T型转接器(任意两端之和)</td><td>6.0</td><td>8.0</td><td>2.0</td><td>不适用</td><td>-</td><td>不适用</td></tr><tr><td>气密封连接器a</td><td>12.0</td><td>15.0</td><td>4.0</td><td>不适用</td><td>-</td><td>不适用</td></tr><tr><td>气密封转接器a</td><td>12.0</td><td>15.0</td><td>4.0</td><td>不适用</td><td>-</td><td>不适用</td></tr><tr><td colspan=\"7\">a.可伐合金材质的内导体长度不大于12mm.</td></tr></table>",
+      "footnote": "注：中心接触件接触电阻允许采用同批次零件替代测试",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 150,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.14 介质耐电压（在海平面时）",
+      "content": "5.14 介质耐电压（在海平面时）"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.14 介质耐电压（在海平面时）",
+      "content": "当连接器按下列规定进行试验时（漏电流设置应不大于2mA），应无击穿或闪络现象。"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.14 介质耐电压（在海平面时）",
+      "content": "a) 常用连接器的试验电压为 1000V（AC 有效值）。"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.14 介质耐电压（在海平面时）",
+      "content": "b) 配接常用细电缆连接器的试验电压详见表 3,，配接其它细电缆(外径不大于Φ6 毫米)"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.14 介质耐电压（在海平面时）",
+      "content": "Q/ EL011A-2010"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.14 介质耐电压（在海平面时）",
+      "content": "5"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.14 介质耐电压（在海平面时）",
+      "content": "的连接器要求试验电压值，以电缆介质与表 3 电缆介质外径对比；"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.14 介质耐电压（在海平面时）",
+      "content": "c) 内导体尾部较细（小于 $\\Phi 0.95$ ）的微带连接器的试验电压值，以连接器尾部介质与表3中电缆介质直径相比；"
+    },
+    {
+      "block_idx": 158,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.14 介质耐电压（在海平面时）",
+      "caption": "表 3 试验电压",
+      "content": "<table><tr><td>电缆</td><td>试验电压(AC有效值)</td></tr><tr><td>2#SYV-50-1 SFF-50-13#SYV-50-2-1 SFF-50-1.5-1RG316 CXN3506 UFF092F注:电缆介质外径 $\\Phi:\\Phi\\leqslant1.6mm$ 护套直径一般不大于 $\\Phi3.2mm$ </td><td>500V</td></tr><tr><td>4#SYV-50-2-41 SFF-50-2-2B2#SFT-50-2-1B3#SFF-50-3-1SFT-50-3-1Flex402 SF102E注:电缆介质外径 $\\Phi:1.6mm<\\Phi\\leqslant3.2mm$ 护套直径一般不大于 $\\Phi4.5毫米$ </td><td>750V</td></tr><tr><td>5#SYV-50-3-4CXN3449 SFT205 UFB205ARG142 SF104E S04212BSFT-142 SFCJ-50-3-51注:电缆介质外径 $\\Phi:\\Phi>3.2mm$ 护套直径一般小于 $\\Phi6毫米$ </td><td>1000V</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 159,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.15 随机振动（微带片连接器不适用）",
+      "content": "5.15 随机振动（微带片连接器不适用）"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.15 随机振动（微带片连接器不适用）",
+      "content": "5.15.1 要求：当连接器按 5.15.2 规定进行试验时，应无超过 $1 \\mu s$ 的电气中断及外观机械损伤现象，试验后中心接触件的接触电阻应满足 5.13 条的要求。"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.15 随机振动（微带片连接器不适用）",
+      "content": "5.15.2 试验方法：按 GJB360B-2009 规定方法 214-I 中试验条件 E 的规定进行，试验持续时间三个方向各 15 分钟。"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.15 随机振动（微带片连接器不适用）",
+      "content": "注：试验后接触电阻允许采用同批次零件替代测试"
+    },
+    {
+      "block_idx": 163,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.16 冲击（规定脉冲，微带片连接器不适用）",
+      "content": "5.16 冲击（规定脉冲，微带片连接器不适用）"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.16 冲击（规定脉冲，微带片连接器不适用）",
+      "content": "5.16.1 要求：当连接器按 GJB360B-2009 方法 213 中试验条件 I 进行试验时，应无超过 $1 \\mu s$ 的电气中断及外观机械损伤现象，试验后中心接触件的接触电阻应满足 5.13 条的要求，介质耐电压应满足 5.14 条的要求。"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.16 冲击（规定脉冲，微带片连接器不适用）",
+      "content": "5.16.2 试验方法：按 GJB360B-2009 方法 213 中试验条件 I 的规定进行。"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.16 冲击（规定脉冲，微带片连接器不适用）",
+      "content": "注：试验后接触电阻允许采用同批次零件替代测试。"
+    },
+    {
+      "block_idx": 167,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.17 温度冲击",
+      "content": "5.17 温度冲击"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.17 温度冲击",
+      "content": "当连接器按 GJB360B-2009 规定方法 107 中试验条件 B 试验时, 应无外观或机械损伤现象, 并且连接器介质耐电压应满足 5.14 的要求, 中心接触件的接触电阻应满足 5.13 的要求。"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.17 温度冲击",
+      "content": "注：试验后接触电阻允许采用同批次零件替代测试"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.17 温度冲击",
+      "content": "Q/EL011A-2010"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.17 温度冲击",
+      "content": "6"
+    },
+    {
+      "block_idx": 172,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.18 耐湿",
+      "content": "5.18 耐湿"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.18 耐湿",
+      "content": "当连接器按 GJB360B-2009 规定方法 106 进行试验时,应无损伤现象,在高湿条件下不测量,从潮湿箱中取出的 5 分钟内测量,其绝缘电阻至少为 200MΩ;干燥后连接器应满足 5.14 介质耐电压的要求"
+    },
+    {
+      "block_idx": 174,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.19 电晕电平",
+      "content": "5.19 电晕电平"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.19 电晕电平",
+      "content": "当连接器按下列规定进行试验时,应无持续的电晕放电现象。"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.19 电晕电平",
+      "content": "a) 常用连接器、转接器在海拔 21336 米处的电晕电平为 250V（有效值最小）。"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.19 电晕电平",
+      "content": "b) 配接常用细电缆连接器在海拔21336米处的电晕电平详见表4;配接其它细电缆(外径小于6mm)的连接器要求电晕电平值，以电缆介质与表4电缆介质对比，以最低者为准；"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.19 电晕电平",
+      "content": "c) 内导体尾部较细（小于 $\\Phi 0.95$ ）的微带连接器的电晕电平值，以连接器尾部介质与表4中电缆介质直径相比。"
+    },
+    {
+      "block_idx": 179,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.19 电晕电平",
+      "caption": "表 4 电晕电平",
+      "content": "<table><tr><td>电缆</td><td>电晕电平(有效值最小)</td></tr><tr><td>2# SYV-50-1 SFF-50-13# SYV-50-2-1 SFF-50-1.5-1RG316 CXN3506 UFF092F注:电缆介质外径 $\\Phi$ : $\\Phi \\leqslant 1.6mm$ 护套直径一般不大于 $\\Phi 3.2mm$ </td><td>125 V</td></tr><tr><td>4# SYV-50-2-41 SFF-50-2-2、B2# SFT-50-2-1SF102E Flex402注:电缆介质外径 $\\Phi$ : $1.6mm < \\Phi \\leqslant 3.2mm$ 护套直径一般不大于 $\\Phi 4.5毫米$ </td><td>190 V</td></tr><tr><td>5# SYV-50-3-4 SFF-50-3-1B3# SFT-50-3-1CXN3449 SFT205 UFB205ARG142 SF104E S04212BSFT-142 SFCJ-50-3-51注:电缆介质外径 $\\Phi$ : $\\Phi >3.2mm$ 护套直径一般小于 $\\Phi 6毫米$ </td><td>250V</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 180,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.20 耐射频高电位电压",
+      "content": "5.20 耐射频高电位电压"
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.20 耐射频高电位电压",
+      "content": "当连接器按下列规定进行试验时,应无击穿现象。"
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.20 耐射频高电位电压",
+      "content": "a) 常用连接器:频率在 5\\~7.5 MHz 时为 670V（有效值最小）。"
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.20 耐射频高电位电压",
+      "content": "b) 配接常用细电缆连接器:要求详见表 5;配接其它细电缆(外径不大于 $\\Phi6$ 毫米)的连接器要求耐射频高电位电压值，以电缆介质与表 5 电缆介质外径对比；"
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.20 耐射频高电位电压",
+      "content": "c) 内导体尾部较细（小于 $\\Phi 0.95$ ）的微带连接器的耐射频高电位电压值，以连接器尾部介质与表5中电缆介质直径相比；"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.20 耐射频高电位电压",
+      "content": "Q/ EL011A-2010"
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.20 耐射频高电位电压",
+      "content": "7"
+    },
+    {
+      "block_idx": 187,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.20 耐射频高电位电压",
+      "caption": "表 5 耐射频高电位电压",
+      "content": "<table><tr><td>电缆</td><td>频率(MHz)</td><td>电压(最小值)</td></tr><tr><td>2# SYV-50-1 SFF-50-13# SYV-50-2-1 SFF-50-1.5-1RG316 CXN3506 UFF092F注:电缆介质外径 $\\Phi:\\Phi\\leqslant1.6mm$ 护套直径一般不大于 $\\Phi3.2mm$ </td><td>5~7.5</td><td>335 V</td></tr><tr><td>4# SYV-50-2-41 SFF-50-2-2、B2# SFT-50-2-1SF102E Flex402注:电缆介质外径 $\\Phi:1.6mm<\\Phi\\leqslant3.2mm$ 护套直径一般不大于 $\\Phi4.5毫米$ </td><td>5~7.5</td><td>500 V</td></tr><tr><td>5# SYV-50-3-4 SFF-50-3-1B3# SFT-50-3-1CXN3449 SFT205 UFB205ARG142 SF104E S04212BSFT-142 SFCJ-50-3-51注:电缆介质外径 $\\Phi:\\Phi>3.2mm$ 护套直径一般小于 $\\Phi6毫米$ </td><td>5~7.5</td><td>670 V</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 188,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.21 电缆保持力（仅适用于接电缆连接器）",
+      "content": "5.21 电缆保持力（仅适用于接电缆连接器）"
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.21 电缆保持力（仅适用于接电缆连接器）",
+      "content": "当连接器按表 6 的规定进行试验,所加力矩为 $0.02 ~N \\cdot m$ 时,应无机械失效、松动、开裂和电的不连续性；不应把直接压接电缆护套作为电缆保持的主要办法。"
+    },
+    {
+      "block_idx": 190,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.21 电缆保持力（仅适用于接电缆连接器）",
+      "caption": "表 6 电缆保持力",
+      "content": "<table><tr><td colspan=\"4\">电缆</td><td>电缆保持力(最小值)</td></tr><tr><td>2#</td><td>SFF-50-1</td><td>SYV-50-1</td><td></td><td>44.5 N</td></tr><tr><td>3#</td><td>SFF-50-1.5-1</td><td>SYV-50-2-1</td><td>RG316</td><td>44.5 N</td></tr><tr><td>4#</td><td>SFF-50-2-2</td><td>SYV-50-2-41</td><td></td><td>68 N</td></tr><tr><td>5#</td><td>SYV-50-3-4</td><td>SFF-50-3-1</td><td></td><td rowspan=\"2\">89 N</td></tr><tr><td colspan=\"2\">SFCJ-50-3-51</td><td>S04212B</td><td>SF104E</td></tr><tr><td>B2#</td><td>SFT-50-2-1</td><td></td><td></td><td>133.4 N</td></tr><tr><td>B3#</td><td>SFT-50-3-1</td><td></td><td></td><td>166.8 N</td></tr><tr><td colspan=\"4\">除上述电缆外,配接其它软电缆连接器A:非压接装配电缆介质外径小于 $\\Phi 3.2$ 毫米电缆介质外径不小于 $\\Phi 3.2$ 毫米</td><td>68N166.8 N</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.21 电缆保持力（仅适用于接电缆连接器）",
+      "content": "Q/EL011A-2010"
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.21 电缆保持力（仅适用于接电缆连接器）",
+      "content": "8"
+    },
+    {
+      "block_idx": 193,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.21 电缆保持力（仅适用于接电缆连接器）",
+      "caption": "续表 6 电缆保持力",
+      "content": "<table><tr><td>电缆</td><td>电缆保持力(最小值)</td></tr><tr><td>B:压接装配</td><td></td></tr><tr><td>电缆介质外径小于Φ1.6毫米</td><td>30N</td></tr><tr><td>电缆介质外径在Φ1.6~Φ3.2毫</td><td>68N</td></tr><tr><td>电缆介质外径在Φ3.21~3.94毫米</td><td>89 N</td></tr><tr><td>电缆介质外径在3.95~4.81毫米</td><td>122.6 N</td></tr><tr><td>电缆介质外径在4.82~5.83毫米</td><td>166.8 N</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 194,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.22 连接机构保持力（仅适用有连接机构的连接器）",
+      "content": "5.22 连接机构保持力（仅适用有连接机构的连接器）"
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.22 连接机构保持力（仅适用有连接机构的连接器）",
+      "content": "当连接器按最小拉力为 266.9N 进行试验时，连接机构不应从连接器上松脱，试验后，立即检查应满足 5.2 的要求。"
+    },
+    {
+      "block_idx": 196,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.23 射频泄漏",
+      "content": "5.23 射频泄漏"
+    },
+    {
+      "block_idx": 197,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.23.1 要求",
+      "content": "5.23.1 要求"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.23.1 要求",
+      "content": "a) 接软电缆型连接器：在 2～3GHz 范围内测量时，应优于 -80dB。"
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.23.1 要求",
+      "content": "(若适配电缆的射频泄露差于-80dB，则以电缆的射频泄露参数值做为判定基准)"
+    },
+    {
+      "block_idx": 200,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.23.1 要求",
+      "content": "b) 配半刚性电缆的连接器: 在 2\\~3GHz 范围内测量时, 应优于 -90dB。"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.23.1 要求",
+      "content": "c) 常规转接器：在 2～3GHz 范围内测量时，应优于 -60dB。"
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.23.1 要求",
+      "content": "d) 接高频线、T型转接器、印制板连接器：不适用。"
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.23.1 要求",
+      "content": "e) 微带连接器：不适用。"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.23.1 要求",
+      "content": "5.23.2 测试方法：按 GJB1217A-2009 中方法 3008 的规定进行。"
+    },
+    {
+      "block_idx": 205,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.24 射频插入损耗",
+      "content": "5.24 射频插入损耗"
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.24 射频插入损耗",
+      "content": "a) 配电缆连接器、转接器：试验频率在 6GHz 时, 直式: 0.06 √F dB (最大值);"
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.24 射频插入损耗",
+      "content": "弯式： $0.15\\sqrt{\\mathrm{F}}$ dB(最大值),F的单位为GHz"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.24 射频插入损耗",
+      "content": "b) 微带连接器：当无相配的微带电路时，不需作此项试验"
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.24 射频插入损耗",
+      "content": "c) 接高频线、T型转接器、印制板连接器、气密封、水密封连接器:暂不规定。"
+    },
+    {
+      "block_idx": 210,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.25 安全丝孔强度(仅适用于有铅封孔的连接器或转接器)",
+      "content": "5.25 安全丝孔强度(仅适用于有铅封孔的连接器或转接器)"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.25 安全丝孔强度(仅适用于有铅封孔的连接器或转接器)",
+      "content": "5.25.1 要求: 当适用时; 连接器按 5.25.2 进行试验时, 应无撕破孔现象;"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.25 安全丝孔强度(仅适用于有铅封孔的连接器或转接器)",
+      "content": "5.25.2 试验方法：用直径为 $\\Phi 0.38$ 的不锈钢丝做成环状，通过安全丝孔并自我固定。在安全丝向连接器或转接器的两个方向面分别施加至少67N的力，一个力应平行于连接器或转接器的轴向，另一个力应垂直于连接器或转接器的轴向。本试验应在静态下进行，所有的孔应分别进行试验。"
+    },
+    {
+      "block_idx": 213,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.26 可焊性（当规定时，仅适用于带状线或微带传输线用连接器）",
+      "content": "5.26 可焊性（当规定时，仅适用于带状线或微带传输线用连接器）"
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.26 可焊性（当规定时，仅适用于带状线或微带传输线用连接器）",
+      "content": "当连接器按 GJB360B-2009 中规定 208 中 4.3.3 的方法进行试验，要求将焊接部分整体浸入焊锡槽中，浸入时间不长于 5S，目测带状线和微带片受试表面的新焊料覆盖层不小于 95%."
+    },
+    {
+      "block_idx": 215,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.27 标志",
+      "content": "5.27 标志"
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.27 标志",
+      "content": "连接器和有关附件上应有清晰的标志，标注有产品商标、型号和生产年月。标志的位置任意，但当实际可能时，应选择一个电缆装接或安装时不可能遮盖的位置。使用方不要求标志时，可不要求标志；产品尺寸较小时，可不要求标志或减少标志内容（优先标识商标）。"
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.27 标志",
+      "content": "Q/ EL011A-2010"
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.27 标志",
+      "content": "9"
+    },
+    {
+      "block_idx": 219,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.28 加工质量",
+      "content": "5.28 加工质量"
+    },
+    {
+      "block_idx": 220,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 5.28 加工质量",
+      "content": "连接器及其有关附件应采用使其在质量上相一致的方法进行加工，并且应无锐边、毛刺和其它影响耐久性、使用和外观的缺陷。"
+    },
+    {
+      "block_idx": 221,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 6 民品质量保证规定",
+      "content": "6 民品质量保证规定"
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 6 民品质量保证规定",
+      "content": "民品的检验项目及试验方法按表 7 所规定组成，抽样方案按 GJB 179A 中一般检查水平 II 的规定，可接收质量水平 AQL=0.65。质量保证规定的其它规定不要求。"
+    },
+    {
+      "block_idx": 223,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 6 民品质量保证规定",
+      "caption": "表 7 民品检验项目",
+      "content": "<table><tr><td>检查或检验</td><td>要求条款</td><td>试验方法条款</td></tr><tr><td>外观和机械检查</td><td>5.1 5.27 5.28 3.1.2 3.1.3</td><td rowspan=\"5\">按GJB976A要求</td></tr><tr><td>介质耐电压</td><td>5.14</td></tr><tr><td>气密封</td><td>5.6</td></tr><tr><td>水密封</td><td>5.7</td></tr><tr><td>绝缘电阻</td><td>5.8</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 224,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7 军品质量保证规定",
+      "content": "7 军品质量保证规定"
+    },
+    {
+      "block_idx": 225,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.1 检验的分类",
+      "content": "7.1 检验的分类"
+    },
+    {
+      "block_idx": 226,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.1 检验的分类",
+      "content": "本标准规定的检验分类如下："
+    },
+    {
+      "block_idx": 227,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.1 检验的分类",
+      "content": "a) 鉴定检验（见7.3条）；"
+    },
+    {
+      "block_idx": 228,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.1 检验的分类",
+      "content": "b) 质量一致性检验（见7.4条）"
+    },
+    {
+      "block_idx": 229,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.2 检验条件",
+      "content": "7.2 检验条件"
+    },
+    {
+      "block_idx": 230,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.2 检验条件",
+      "content": "除非另有规定，所有检验项目应按 GJB360B-2009 或 GJB1217A-2009 的一般要求中规定的试验条件下进行。对于连接器、转接器的每一种试验，需要在插合对上进行试验时，应拧紧连接螺母，使其力矩达到 0.79～1.13 N.m。"
+    },
+    {
+      "block_idx": 231,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3 鉴定检验",
+      "content": "7.3 鉴定检验"
+    },
+    {
+      "block_idx": 232,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3 鉴定检验",
+      "content": "鉴定检验应在有关部门认可的试验室进行。所采用的样本单位应是在生产中通常使用的设备和程序生产出来的产品。相同或相似结构的连接器的鉴定检验可以相互替代，但需要提供相同或结构连接器的鉴定检验报告。"
+    },
+    {
+      "block_idx": 233,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.1 样本大小",
+      "content": "7.3.1 样本大小"
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.1 样本大小",
+      "content": "a) 射频同轴连接器（GJB681A-2002）：取 18 个相同规格的 2 级连接器及其配对的连接器进行鉴定检验。"
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.1 样本大小",
+      "content": "b) 微带连接器（GJB976A-2009）：取 12 个相同规格的微带接器及其配对的连接器进行鉴定检验。"
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.1 样本大小",
+      "content": "c) 转接器（GJB680A-2009）：取 6 个相同规格的 2 级转接器及其配对的连接器进行鉴定检验。"
+    },
+    {
+      "block_idx": 237,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.2 分组鉴定",
+      "content": "7.3.2 分组鉴定"
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.2 分组鉴定",
+      "content": "本标准包括所有连接器、转接器的分组鉴定。对于每组连接器、转接器范围内的鉴定认为有必要时，主管部门有权批准对该组中的另外一些零件号的样品进行部分或全部的鉴定检验。"
+    },
+    {
+      "block_idx": 239,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3 检验程序",
+      "content": "7.3.3 检验程序"
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3 检验程序",
+      "content": "Q/EL011A-2010"
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3 检验程序",
+      "content": "10"
+    },
+    {
+      "block_idx": 242,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3.1 射频同轴连接器（依据 GJB681A-2092）",
+      "content": "7.3.3.1 射频同轴连接器（依据 GJB681A-2092）"
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3.1 射频同轴连接器（依据 GJB681A-2092）",
+      "content": "试验样本应经受表 8 所规定的检验。所有样本单位均应经受 I 组的检验。然后，把试验样本分为六组；2 级连接器每组三个样本单位。然后各组的样本单位应经受其所在组的检验。只要鉴定合格的连接器其设计和加工过程没有改变，带\\*试验仅在初始鉴定时进行。"
+    },
+    {
+      "block_idx": 244,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3.1 射频同轴连接器（依据 GJB681A-2092）",
+      "caption": "表 8 鉴定检验（依据 GJB681A）",
+      "content": "<table><tr><td>组别</td><td>检查或试验</td><td>要求条款</td><td>试验方法条款(按GJB681A)</td></tr><tr><td rowspan=\"8\">I</td><td>外观和机械检查a</td><td>5.1 5.27 5.283.1.2 3.1.3</td><td>4.5.2</td></tr><tr><td>啮合力和分离力</td><td>5.2</td><td>4.5.3.1</td></tr><tr><td>连接机构的耐力矩</td><td>5.3</td><td>4.5.4</td></tr><tr><td>插合特性</td><td>5.4</td><td>4.5.5</td></tr><tr><td>非磁性材料的导磁率b</td><td>5.5</td><td>4.5.6</td></tr><tr><td>气密封(仅气密封连接器)</td><td>5.6</td><td>4.5.7</td></tr><tr><td>水密封(仅水密封连接器)</td><td>5.7.1</td><td>5.7.2(本规范)</td></tr><tr><td>绝缘电阻</td><td>5.8</td><td>4.5.9</td></tr><tr><td rowspan=\"2\">II</td><td>中心接触件的固定性</td><td>5.9</td><td>4.5.10</td></tr><tr><td>盐雾(腐蚀)</td><td>5.10</td><td>4.5.11</td></tr><tr><td rowspan=\"3\">III</td><td>电压驻波比</td><td>5.11</td><td>4.5.12</td></tr><tr><td>耐久性</td><td>5.12</td><td>4.5.13</td></tr><tr><td>安全丝孔强度</td><td>5.25.1</td><td>5.25.2(本规范)</td></tr><tr><td rowspan=\"10\">IV</td><td>中心接触件的接触电阻</td><td>5.13</td><td>4.5.14</td></tr><tr><td>介质耐电压</td><td>5.14</td><td>4.5.15</td></tr><tr><td>随机振动*</td><td>5.15.1</td><td>5.15.2(本规范)</td></tr><tr><td>冲击(规定脉冲)*</td><td>5.16.1</td><td>4.5.17</td></tr><tr><td>温度冲击</td><td>5.17</td><td>4.5.18</td></tr><tr><td>耐湿</td><td>5.18</td><td>4.5.19</td></tr><tr><td>电晕电平*</td><td>5.19</td><td>4.5.20</td></tr><tr><td>耐射频高电位电压*</td><td>5.20</td><td>4.5.21</td></tr><tr><td>电缆的保持力</td><td>5.21</td><td>4.5.22</td></tr><tr><td>连接机构的保持力</td><td>5.22</td><td>4.5.23</td></tr><tr><td>V</td><td>射频泄漏*</td><td>5.23.1</td><td>5.23.2(本规范)</td></tr><tr><td>VI</td><td>射频插入损耗</td><td>5.24</td><td>4.5.25</td></tr><tr><td>VII</td><td>接触电阻</td><td>5.13</td><td>4.5.14</td></tr><tr><td colspan=\"4\">a 测量中心接触件镀层时,可用同批次零件代替b 可用同批次材料材质证明代替</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 245,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3.2 微带式连接器（依据 GJB976A）",
+      "content": "7.3.3.2 微带式连接器（依据 GJB976A）"
+    },
+    {
+      "block_idx": 246,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3.2 微带式连接器（依据 GJB976A）",
+      "content": "Q/ EL011A-2010"
+    },
+    {
+      "block_idx": 247,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3.2 微带式连接器（依据 GJB976A）",
+      "content": "11"
+    },
+    {
+      "block_idx": 248,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3.2 微带式连接器（依据 GJB976A）",
+      "content": "试验样本应经受表 9 所规定的检验。所有样本单位均应经受 I 组的检验。然后，把试验样本分为四组；2 级连接器每组三个样本单位。然后各组的样本单位应经受其所在组的检验，并按所示的顺序进行，表 9 中若只要鉴定合格的连接器其设计和加工过程没有改变，带\\*试验仅在初始鉴定时进行。"
+    },
+    {
+      "block_idx": 249,
+      "type": "table",
+      "page": 17,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3.2 微带式连接器（依据 GJB976A）",
+      "caption": "表 9 鉴定检验（依据 GJB976A）",
+      "content": "<table><tr><td>组别</td><td>检查或试验</td><td>要求条款</td><td>试验方法条款(按GJB976A)</td></tr><tr><td rowspan=\"9\">I</td><td>外观和机械检查a</td><td>5.1 5.27 5.283.1.2 3.1.3</td><td>4.5.2</td></tr><tr><td>啮合力和分离力</td><td>5.2</td><td>4.5.3</td></tr><tr><td>连接机构的耐力矩</td><td>5.3</td><td>4.5.4</td></tr><tr><td>插合特性</td><td>5.4</td><td>4.5.5</td></tr><tr><td>非磁性材料的导磁率b</td><td>5.5</td><td>4.5.6</td></tr><tr><td>加工质量</td><td>5.27</td><td>4.5.2</td></tr><tr><td>气密封(仅气密封连接器)</td><td>5.6</td><td>4.5.7</td></tr><tr><td>水密封(仅水密封连接器)</td><td>5.7.1</td><td>5.7.2(本规范)</td></tr><tr><td>绝缘电阻</td><td>5.8</td><td>4.5.9</td></tr><tr><td rowspan=\"3\">II</td><td>中心接触件的固定性(适用时)</td><td>5.9</td><td>4.5.10</td></tr><tr><td>介质耐电压</td><td>5.14</td><td>4.5.11</td></tr><tr><td>盐雾(腐蚀)</td><td>5.10</td><td>4.5.12</td></tr><tr><td rowspan=\"4\">III</td><td>电压驻波比</td><td>5.11</td><td>4.5.13</td></tr><tr><td>射频插入损耗*</td><td>5.24</td><td>4.5.14</td></tr><tr><td>射频泄漏*</td><td>5.23.1</td><td>5.23.2(本规范)</td></tr><tr><td>耐久性</td><td>5.12</td><td>4.5.16</td></tr><tr><td rowspan=\"7\">IV</td><td>接触电阻</td><td>5.13</td><td>4.5.17</td></tr><tr><td>随机振动*</td><td>5.15.1</td><td>5.15.2(本规范)</td></tr><tr><td>冲击(规定脉冲)*</td><td>5.16.1</td><td>5.16.2(本规范)</td></tr><tr><td>温度冲击</td><td>5.17</td><td>4.5.18</td></tr><tr><td>耐湿</td><td>5.18</td><td>4.5.19</td></tr><tr><td>耐射频高电位电压*</td><td>5.20</td><td>4.5.20</td></tr><tr><td>连接机构保持力</td><td>5.22</td><td>4.5.21</td></tr><tr><td>V</td><td>可焊性(仅带状线或微带传输线用连接器)</td><td>5.26</td><td>4.5.22</td></tr><tr><td colspan=\"4\">a 测量中心接触件镀层时,可用同批次零件代替b 可用同批次材料材质证明代替</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 250,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3.3 转接器（依据 GJB680A）",
+      "content": "7.3.3.3 转接器（依据 GJB680A）"
+    },
+    {
+      "block_idx": 251,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3.3 转接器（依据 GJB680A）",
+      "content": "试验样本应经受表 10 所规定的检验,所有样本单位均应经受 I 组的检验。然后，把试验样本分为两个组；每组三个样本单位。然后各组的样本单位应经受其所在组的检验，并按所示的顺序进行，表 10 中若只要鉴定合格的转接器其设计和加工过程没有改变，带\\*试验仅在初始鉴定时进行。"
+    },
+    {
+      "block_idx": 252,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3.3 转接器（依据 GJB680A）",
+      "content": "Q/EL011A-2010"
+    },
+    {
+      "block_idx": 253,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.3.3 转接器（依据 GJB680A）",
+      "content": "12"
+    },
+    {
+      "block_idx": 254,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.4 失效",
+      "content": "7.3.4 失效"
+    },
+    {
+      "block_idx": 255,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.4 失效",
+      "content": "一个或多个失效应成为拒绝授予鉴定批准的理由。"
+    },
+    {
+      "block_idx": 256,
+      "type": "table",
+      "page": 18,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.3.4 失效",
+      "caption": "表 10 鉴定检验（依据 GJB680A）",
+      "content": "<table><tr><td>组别</td><td>检查或试验</td><td>要求条款(本标准)</td><td>试验方法条款(按GJB680A)</td></tr><tr><td rowspan=\"9\">I</td><td>外观和机械检查a</td><td>5.1 5.27 5.283.1.2 3.1.3</td><td>4.5.2</td></tr><tr><td>中心接触件的固定性</td><td>5.9</td><td>4.5.3</td></tr><tr><td>啮合力和分离力</td><td>5.2</td><td>4.5.4</td></tr><tr><td>连接机构的耐力矩</td><td>5.3</td><td>4.5.5</td></tr><tr><td>插合特性</td><td>5.4</td><td>4.5.6</td></tr><tr><td>非磁性材料的导磁率b</td><td>5.5</td><td>4.5.7</td></tr><tr><td>气密封(仅气密封连接器)</td><td>5.6</td><td>4.5.8</td></tr><tr><td>水密封(仅水密封连接器)</td><td>5.7.1</td><td>5.7.2(本规范)</td></tr><tr><td>绝缘电阻</td><td>5.8</td><td>4.5.10</td></tr><tr><td rowspan=\"7\">II</td><td>电压驻波比</td><td>5.11</td><td>4.5.11</td></tr><tr><td>射频泄漏*</td><td>5.23.1</td><td>5.23.2(本规范)</td></tr><tr><td>射频插入损耗</td><td>5.24</td><td>4.5.13</td></tr><tr><td>耐久性</td><td>5.12</td><td>4.5.14</td></tr><tr><td>电压驻波比</td><td>5.11</td><td>4.5.11</td></tr><tr><td>介质耐电压</td><td>5.14</td><td>4.5.15</td></tr><tr><td>安全丝孔强度</td><td>5.25.1</td><td>5.25.2(本规范)</td></tr><tr><td rowspan=\"9\">III</td><td>接触电阻</td><td>5.13</td><td>4.5.16</td></tr><tr><td>随机振动*</td><td>5.15.1</td><td>5.15.2(本规范)</td></tr><tr><td>冲击(规定脉冲)*</td><td>5.16.1</td><td>4.5.18</td></tr><tr><td>温度冲击</td><td>5.17</td><td>4.5.19</td></tr><tr><td>耐湿</td><td>5.18</td><td>4.5.20</td></tr><tr><td>电晕电平*</td><td>5.19</td><td>4.5.21</td></tr><tr><td>耐射频高电位电压*</td><td>5.20</td><td>4.5.22</td></tr><tr><td>盐雾(腐蚀)</td><td>5.10</td><td>4.5.23</td></tr><tr><td>连接机构的保持力</td><td>5.22</td><td>4.5.24</td></tr><tr><td colspan=\"4\">a 测量中心接触件镀层时,可用同批次零件代替b 可用同批次材料材质证明代替</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 257,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4 质量一致性检验",
+      "content": "7.4 质量一致性检验"
+    },
+    {
+      "block_idx": 258,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4 质量一致性检验",
+      "content": "Q/ EL011A-2010"
+    },
+    {
+      "block_idx": 259,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4 质量一致性检验",
+      "content": "13"
+    },
+    {
+      "block_idx": 260,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1 产品的交货检验",
+      "content": "7.4.1 产品的交货检验"
+    },
+    {
+      "block_idx": 261,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1 产品的交货检验",
+      "content": "交货检验应由 A 组和 B 组检验组成。"
+    },
+    {
+      "block_idx": 262,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.1 检验批",
+      "content": "7.4.1.1 检验批"
+    },
+    {
+      "block_idx": 263,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.1 检验批",
+      "content": "一个检验批应由包含相同零件的、在基本相同条件下生产出来的，并同时提交检验的所有连接器或转接器组成。"
+    },
+    {
+      "block_idx": 264,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.2 A组检验",
+      "content": "7.4.1.2 A组检验"
+    },
+    {
+      "block_idx": 265,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.2.1 检验项目",
+      "content": "7.4.1.2.1 检验项目"
+    },
+    {
+      "block_idx": 266,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.2.1 检验项目",
+      "content": "A 组检验由表 11 所规定的检验项目组成，并且按所示顺序进行检验。"
+    },
+    {
+      "block_idx": 267,
+      "type": "table",
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.2.1 检验项目",
+      "caption": "表 11 A 组检验",
+      "content": "<table><tr><td>检查或试验</td><td>要求条款</td><td>试验方法条款</td></tr><tr><td>外观和机械检查</td><td>5.1 5.27 5.283.1.2 3.1.3</td><td rowspan=\"4\">按相应通用规范要求</td></tr><tr><td>介质耐电压</td><td>5.14</td></tr><tr><td>绝缘电阻</td><td>5.8</td></tr><tr><td>气密封(仅气密封连接器)</td><td>5.6</td></tr><tr><td>水密封(仅水密封连接器)</td><td>5.7.1</td><td>5.7.2(本规范)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 268,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.2.2 抽样方案",
+      "content": "7.4.1.2.2 抽样方案"
+    },
+    {
+      "block_idx": 269,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.2.2 抽样方案",
+      "content": "应逐批进行表 11 规定的试验，样品按 100% 抽取。如果发现一个或多个失效，则应对该批产品就此特定缺陷进行筛选，剔除不合格品。新的样本仍按 100% 抽取样品，并重新进行所有 A 组试验。如果在第二次抽样检查中又发现一个或多个失效，则该批产品应拒收。"
+    },
+    {
+      "block_idx": 270,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3 B组检验",
+      "content": "7.4.1.3 B组检验"
+    },
+    {
+      "block_idx": 271,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.1 射频同轴连接器（依据 GJB681A）",
+      "content": "7.4.1.3.1 射频同轴连接器（依据 GJB681A）"
+    },
+    {
+      "block_idx": 272,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.1 射频同轴连接器（依据 GJB681A）",
+      "content": "B 组检验按表 12 所规定的检验项目和顺序进行。并应使用已经通过 A 组检验的样本单位进行试验。具有相同零件的不同连接器可以组成批，并应与所生产的每种连接器的数量成比例。"
+    },
+    {
+      "block_idx": 273,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.2 微带式连接器（依据 GJB976A）",
+      "content": "7.4.1.3.2 微带式连接器（依据 GJB976A）"
+    },
+    {
+      "block_idx": 274,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.2 微带式连接器（依据 GJB976A）",
+      "content": "B 组检验按表 12 所规定的检验项目和顺序进行。并应使用已经通过 A 组检验的样本单位进行试验。具有相同零件的不同连接器可以组成批，并应与所生产的每种连接器的数量成比例。"
+    },
+    {
+      "block_idx": 275,
+      "type": "table",
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.2 微带式连接器（依据 GJB976A）",
+      "caption": "表 12 B 组检验（依据 GJB681A、GJB976A）",
+      "content": "<table><tr><td>检查或试验</td><td>要求条款</td><td>试验方法条款</td></tr><tr><td>啮合力和分离力</td><td>5.2</td><td rowspan=\"3\">按相应通用规范要求</td></tr><tr><td>连接机构的耐力矩</td><td>5.3</td></tr><tr><td>插合特性</td><td>5.4</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 276,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.3 转接器（依据 GJB680A）",
+      "content": "7.4.1.3.3 转接器（依据 GJB680A）"
+    },
+    {
+      "block_idx": 277,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.3 转接器（依据 GJB680A）",
+      "content": "B 组检验按表 13 所规定的检验项目和顺序进行。并应使用已经通过 A 组检验的样本单位进行试验。具有相同零件的不同连接器可以组成批，并应与所生产的每种连接器的数量成比例。"
+    },
+    {
+      "block_idx": 278,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.3 转接器（依据 GJB680A）",
+      "content": "Q/EL011A-2010"
+    },
+    {
+      "block_idx": 279,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.3 转接器（依据 GJB680A）",
+      "content": "14"
+    },
+    {
+      "block_idx": 280,
+      "type": "table",
+      "page": 20,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.3 转接器（依据 GJB680A）",
+      "caption": "表 13 B 组检验（依据 GJB680A）",
+      "content": "<table><tr><td>检查或试验</td><td>要求条款</td><td>试验方法条款</td></tr><tr><td>中心接触件的固定性</td><td>5.9</td><td rowspan=\"6\">按GJB680A要求</td></tr><tr><td>啮合力和分离力</td><td>5.2</td></tr><tr><td>连接机构的耐力矩</td><td>5.3</td></tr><tr><td>插合特性</td><td>5.4</td></tr><tr><td>电压驻波比</td><td>5.11</td></tr><tr><td>接触电阻</td><td>5.13</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 281,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.4 抽样方案",
+      "content": "7.4.1.3.4 抽样方案"
+    },
+    {
+      "block_idx": 282,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.4 抽样方案",
+      "content": "样品应按表 14 的规定抽取。如果发现一个或多个失效，则应对该批产品就此特定缺陷进行筛选，剔除不合格品。随机抽取新的样品，并经受表 12（同轴连接器或微带式连接器）或表 13（转接器）规定的所有试验。如果在第二次抽样检查中又发现一个或多个失效，则该批产品应拒收。"
+    },
+    {
+      "block_idx": 283,
+      "type": "table",
+      "page": 20,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.4 抽样方案",
+      "caption": "表 14 B 组抽样方案",
+      "content": "<table><tr><td>批量大小</td><td>样本大小</td></tr><tr><td>1~4</td><td>全部</td></tr><tr><td>5~15</td><td>5</td></tr><tr><td>16~50</td><td>5</td></tr><tr><td>51~90</td><td>5</td></tr><tr><td>91~150</td><td>11</td></tr><tr><td>151~280</td><td>13</td></tr><tr><td>281~500</td><td>16</td></tr><tr><td>501~1200</td><td>19</td></tr><tr><td>1201~3200</td><td>23</td></tr><tr><td>3201~10000</td><td>29</td></tr><tr><td>10001~35000</td><td>35</td></tr><tr><td>350001及以上</td><td>40</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 284,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.5 样本单位的处理",
+      "content": "7.4.1.3.5 样本单位的处理"
+    },
+    {
+      "block_idx": 285,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.1.3.5 样本单位的处理",
+      "content": "7.4.1.3.5 样本单位的处理\n\n如果该检验批被接收，则已通过全部 B 组检验的样本单位可以按合同或订单交货，但在试验过程中已经破坏或有损伤的连接器、转接器不得按合同或订单交货。"
+    },
+    {
+      "block_idx": 286,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2 周期检验",
+      "content": "7.4.2 周期检验"
+    },
+    {
+      "block_idx": 287,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2 周期检验",
+      "content": "7.4.2 周期检验\n周期检验应由 C 组检验组成。除非 C 组检验的结果表明产品不符合相应要求外，已经通过 A 组和 B 组检验的产品交货，不应推迟到这些周期检验得出结果后才进行。相同或相似结构的连接器的鉴定检验可以相互替代，但需要提供相同或结构连接器的鉴定检验报告。"
+    },
+    {
+      "block_idx": 288,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1 C组检验项目和顺序",
+      "content": "7.4.2.1 C组检验项目和顺序"
+    },
+    {
+      "block_idx": 289,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.1 射频同轴连接器（依据 GJB681A）",
+      "content": "7.4.2.1.1 射频同轴连接器（依据 GJB681A）"
+    },
+    {
+      "block_idx": 290,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.1 射频同轴连接器（依据 GJB681A）",
+      "content": "C 组检验应由表 15 所规定的检验项目和顺序进行。C 组检验应采取已经通过 A 组和 B 组检验的检验批中所选取的样本单位进行试验。只要鉴定合格的连接器其设计和加工过程没有改变，下表带\\*试验仅在初始鉴定时进行。"
+    },
+    {
+      "block_idx": 291,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.1 射频同轴连接器（依据 GJB681A）",
+      "content": "Q/EL011A-2010"
+    },
+    {
+      "block_idx": 292,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.1 射频同轴连接器（依据 GJB681A）",
+      "content": "15"
+    },
+    {
+      "block_idx": 293,
+      "type": "table",
+      "page": 21,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.1 射频同轴连接器（依据 GJB681A）",
+      "caption": "表 15 C 组检验（依据 GJB681A）",
+      "content": "<table><tr><td>组别</td><td>检查或试验</td><td>要求条款</td><td>试验方法条款(按GJB681A)</td></tr><tr><td rowspan=\"2\">C1分组</td><td>中心接触件的固定性</td><td>5.9</td><td>4.5.10</td></tr><tr><td>盐雾(腐蚀)</td><td>5.10</td><td>4.5.11</td></tr><tr><td rowspan=\"3\">C2分组</td><td>电压驻波比(接电缆)</td><td>5.11</td><td>4.5.12</td></tr><tr><td>耐久性</td><td>5.12</td><td>4.5.13</td></tr><tr><td>安全丝孔强度</td><td>5.25.1</td><td>5.25.2(本规范)</td></tr><tr><td rowspan=\"9\">C3分组</td><td>中心接触件的接触电阻</td><td>5.13</td><td>4.5.14</td></tr><tr><td>随机振动*</td><td>5.15.1</td><td>5.15.2(本规范)</td></tr><tr><td>冲击(规定脉冲)*</td><td>5.16.1</td><td>4.5.17</td></tr><tr><td>温度冲击</td><td>5.17</td><td>4.5.18</td></tr><tr><td>耐湿</td><td>5.18</td><td>4.5.19</td></tr><tr><td>电晕电平*</td><td>5.19</td><td>4.5.20</td></tr><tr><td>耐射频高电位电压*</td><td>5.20</td><td>4.5.21</td></tr><tr><td>电缆的保持力</td><td>5.21</td><td>4.5.22</td></tr><tr><td>连接机构的保持力</td><td>5.22</td><td>4.5.23</td></tr><tr><td>C4分组</td><td>射频泄漏*</td><td>5.23.1</td><td>5.23.2(本规范)</td></tr><tr><td>C5分组</td><td>射频插入损耗*</td><td>5.24</td><td>4.5.25</td></tr><tr><td>C6分组</td><td>接触电阻</td><td>5.13</td><td>4.5.14</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 294,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.2 射频同轴连接器抽样方案（依据 GJB681A）",
+      "content": "7.4.2.1.2 射频同轴连接器抽样方案（依据 GJB681A）"
+    },
+    {
+      "block_idx": 295,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.2 射频同轴连接器抽样方案（依据 GJB681A）",
+      "content": "C 组检验应在鉴定合格后生产的首批产品中抽取相同规格的 12 个样本单位进行检验。以后每生产 200000 个连接器也应从现行批中抽取相同规格的 12 个样本单位进行检验或每三年至少进行一次(三年未生产者除外)，以首先出现者为准。应把样本均分成 6 个组，并分别经受 6 个分组的检验。"
+    },
+    {
+      "block_idx": 296,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.3 微带式连接器（依据 GJB976A）",
+      "content": "7.4.2.1.3 微带式连接器（依据 GJB976A）"
+    },
+    {
+      "block_idx": 297,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.3 微带式连接器（依据 GJB976A）",
+      "content": "C 组检验应由表 16 所规定的检验项目和顺序进行。C 组检验应采取已经通过 A 组和 B 组检验的检验批中所选取的样本单位进行试验。只要鉴定合格的连接器其设计和加工过程没有改变，下表带\\*试验仅在初始鉴定时进行。"
+    },
+    {
+      "block_idx": 298,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.4 微带连接器抽样方案（依据 GJB976A）",
+      "content": "7.4.2.1.4 微带连接器抽样方案（依据 GJB976A）"
+    },
+    {
+      "block_idx": 299,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.4 微带连接器抽样方案（依据 GJB976A）",
+      "content": "C 组检验应在鉴定合格后生产的首批产品中抽取相同规格的 12 个样本单位进行检验。以后每生产 200000 个连接器也应从现行批中抽取相同规格的 12 个样本单位进行检验或每一年至少进行一次(一年未生产者除外)，以首先出现者为准。应把样本均分成 4 个组，并分别经受 4 个分组的检验。"
+    },
+    {
+      "block_idx": 300,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.4 微带连接器抽样方案（依据 GJB976A）",
+      "content": "Q/EL011A-2010"
+    },
+    {
+      "block_idx": 301,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.4 微带连接器抽样方案（依据 GJB976A）",
+      "content": "16"
+    },
+    {
+      "block_idx": 302,
+      "type": "table",
+      "page": 22,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.4 微带连接器抽样方案（依据 GJB976A）",
+      "caption": "表 16 C 组检验（依据 GJB3976A）",
+      "content": "<table><tr><td>组别</td><td>检查或试验</td><td>要求条款</td><td>试验方法条款(按GJB976A)</td></tr><tr><td rowspan=\"2\">C1分组</td><td>中心接触件的固定性(适用时)</td><td>5.9</td><td>4.5.10</td></tr><tr><td>盐雾(腐蚀)</td><td>5.10</td><td>4.5.12</td></tr><tr><td rowspan=\"5\">C2分组</td><td>电压驻波比</td><td>5.11</td><td>4.5.13</td></tr><tr><td>射频插入损耗*</td><td>5.24</td><td>4.5.14</td></tr><tr><td>射频泄漏*</td><td>5.23.1</td><td>5.23.2(本规范)</td></tr><tr><td>耐久性</td><td>5.12</td><td>4.5.16</td></tr><tr><td>插合特性</td><td>5.4</td><td>4.5.5</td></tr><tr><td rowspan=\"5\">C3分组</td><td>接触电阻</td><td>5.13</td><td>4.5.17</td></tr><tr><td>温度冲击</td><td>5.17</td><td>4.5.18</td></tr><tr><td>耐湿</td><td>5.18</td><td>4.5.19</td></tr><tr><td>耐射频高电位电压*</td><td>5.20</td><td>4.5.20</td></tr><tr><td>连接机构的保持力</td><td>5.22</td><td>4.5.21</td></tr><tr><td>C4分组</td><td>可焊性(适用时)</td><td>5.26</td><td>4.5.22</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 303,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.5 转接器（依据 GJB680A）",
+      "content": "7.4.2.1.5 转接器（依据 GJB680A）"
+    },
+    {
+      "block_idx": 304,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.5 转接器（依据 GJB680A）",
+      "content": "C 组检验应由表 17 所规定的检验项目和顺序进行。C 组检验应采取已经通过 A 组和 B 组检验的检验批中所选取的样本单位进行试验。只要鉴定合格的转接器其设计和加工过程没有改变，下表带\\*试验仅在初始鉴定时进行。"
+    },
+    {
+      "block_idx": 305,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.6 转接器抽样方案",
+      "content": "7.4.2.1.6 转接器抽样方案"
+    },
+    {
+      "block_idx": 306,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.6 转接器抽样方案",
+      "content": "C 组检验应在鉴定合格后生产的首批产品中抽取相同规格的 6 个样本单位进行检验。以后每生产 200000 个连接器也应从现行批中抽取相同规格的 6 个样本单位进行检验或每一年至少进行一次(一年未生产者除外)，以首先出现者为准。应把样本均分成 2 个组，并分别经受 2 个分组的检验。"
+    },
+    {
+      "block_idx": 307,
+      "type": "table",
+      "page": 22,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.6 转接器抽样方案",
+      "caption": "表 17 C 组检验（依据 GJB680A）",
+      "content": "<table><tr><td>组别</td><td>检查或试验</td><td>要求条款</td><td>试验方法条款(按GJB680A)</td></tr><tr><td rowspan=\"6\">C1分组</td><td>电压驻波比</td><td>5.11</td><td>4.5.11</td></tr><tr><td>射频泄漏*</td><td>5.23.1</td><td>5.23.2(本规范)</td></tr><tr><td>射频插入损耗</td><td>5.24</td><td>4.5.13</td></tr><tr><td>耐久性</td><td>5.12</td><td>4.5.14</td></tr><tr><td>电压驻波比</td><td>5.11</td><td>4.5.11</td></tr><tr><td>介质耐电压</td><td>5.14</td><td>4.5.15</td></tr><tr><td rowspan=\"2\">C2分组</td><td>接触电阻</td><td>5.13</td><td>4.5.16</td></tr><tr><td>随机振动*</td><td>5.15.1</td><td>5.15.2(本规范)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 308,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.6 转接器抽样方案",
+      "content": "Q/ EL011A-2010"
+    },
+    {
+      "block_idx": 309,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.6 转接器抽样方案",
+      "content": "17"
+    },
+    {
+      "block_idx": 310,
+      "type": "table",
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.6 转接器抽样方案",
+      "caption": "续表 17 C 组检验（依据 GJB680A）",
+      "content": "<table><tr><td>组别</td><td>检查或试验</td><td>要求条款</td><td>试验方法条款(按GJB680A)</td></tr><tr><td rowspan=\"7\">C2分组</td><td>冲击(规定脉冲)*</td><td>5.16.1</td><td>4.5.18</td></tr><tr><td>温度冲击</td><td>5.17</td><td>4.5.19</td></tr><tr><td>耐湿</td><td>5.18</td><td>4.5.20</td></tr><tr><td>电晕电平*</td><td>5.19</td><td>4.5.21</td></tr><tr><td>耐射频高电位电压*</td><td>5.20</td><td>4.5.22</td></tr><tr><td>盐雾(腐蚀)</td><td>5.10</td><td>4.5.23</td></tr><tr><td>连接机构的保持力</td><td>5.22</td><td>4.5.24</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 311,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.7 失效",
+      "content": "7.4.2.1.7 失效"
+    },
+    {
+      "block_idx": 312,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.7 失效",
+      "content": "若有一个或多个样本单位未能通过 C 组检验，则认为该样本已失效。"
+    },
+    {
+      "block_idx": 313,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.8 样本单位的处理",
+      "content": "7.4.2.1.8 样本单位的处理"
+    },
+    {
+      "block_idx": 314,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.8 样本单位的处理",
+      "content": "已经受过 C 组检验的样本单位不应按合同或订单交货。"
+    },
+    {
+      "block_idx": 315,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.9 不合格",
+      "content": "7.4.2.1.9 不合格"
+    },
+    {
+      "block_idx": 316,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 7.4.2.1.9 不合格",
+      "content": "如果样本单位未能通过 C 组检验，承制方应根据不合格的原因对材料或工艺或对两者采取纠正措施，而且认为适当时，对用基本相同的材料、工艺制造的，认为是相同失效机理的、可以修复的全部产品采取纠正措施。在没有采取纠正措施之前，应暂停产品验收和发货。在采取了纠正措施后，应对追加的样本单位重复 C 组检验。可以重新开始进行 A 组和 B 组检验，但在 C 组复验表明纠正措施是有效的之前，不得进行最后验收和发货。"
+    },
+    {
+      "block_idx": 317,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8 交货准备",
+      "content": "8 交货准备"
+    },
+    {
+      "block_idx": 318,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.1 包装",
+      "content": "8.1 包装"
+    },
+    {
+      "block_idx": 319,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.1.1 包装要求",
+      "content": "8.1.1 包装要求"
+    },
+    {
+      "block_idx": 320,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.1.1 包装要求",
+      "content": "电连接器应按详细规范的规定进行包装,包装材料和包装箱必须保持干燥、整洁、无腐蚀作用及其它有害影响，垫料的大小应以能恰好将箱子填紧、产品不晃动为准，箱内应放有装箱单。"
+    },
+    {
+      "block_idx": 321,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.1.2 装箱单和包装箱上应标明：",
+      "content": "8.1.2 装箱单和包装箱上应标明："
+    },
+    {
+      "block_idx": 322,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.1.2 装箱单和包装箱上应标明：",
+      "content": "a) 生产单位或其代号;"
+    },
+    {
+      "block_idx": 323,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.1.2 装箱单和包装箱上应标明：",
+      "content": "b) 制造日期: 年 月;"
+    },
+    {
+      "block_idx": 324,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.1.2 装箱单和包装箱上应标明：",
+      "content": "包装箱上应标明产品的数量，并应有符合 GB/T191 中规定的相应的运输要求标志。"
+    },
+    {
+      "block_idx": 325,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.2 运输和贮存",
+      "content": "8.2 运输和贮存"
+    },
+    {
+      "block_idx": 326,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.2 运输和贮存",
+      "content": "电连接器在运输、贮存中应注意下列事项："
+    },
+    {
+      "block_idx": 327,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.2 运输和贮存",
+      "content": "a) 防止水分、潮气侵入；"
+    },
+    {
+      "block_idx": 328,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.2 运输和贮存",
+      "content": "b) 防止高温、避免火星接近；"
+    },
+    {
+      "block_idx": 329,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.2 运输和贮存",
+      "content": "c) 防止挤压变形;"
+    },
+    {
+      "block_idx": 330,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.2 运输和贮存",
+      "content": "d) 防止任何机械损伤。"
+    },
+    {
+      "block_idx": 331,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.2 运输和贮存",
+      "content": "e) 贮存温度： $-20^{\\circ}C \\sim +50^{\\circ}C$"
+    },
+    {
+      "block_idx": 332,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.2 运输和贮存",
+      "content": "Q/EL011A-2010"
+    },
+    {
+      "block_idx": 333,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "SMA 型射频同轴连接器企业标准 > 8.2 运输和贮存",
+      "content": "18"
+    }
+  ]
+}

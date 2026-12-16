@@ -1,0 +1,1037 @@
+{
+  "doc_id": "en_mech_021",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_Useful_Life_and_Degradation_Models_of_Tantalum_Capacitors.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_Useful_Life_and_Degradation_Models_of_Tantalum_Capacitors.pdf",
+  "total_pages": 14,
+  "num_parts": 1,
+  "size_bytes": 1694872,
+  "sha256": "074635465079ed534ec04fa3a5e44119a2323340fb4cdb54d80731068389bb65",
+  "num_blocks": 125,
+  "num_vlm_transcribed": 5,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Useful Life of Tantalum Capacitors",
+      "content": "Useful Life of Tantalum Capacitors"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Useful Life of Tantalum Capacitors",
+      "content": "Alexander Teverovsky"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Useful Life of Tantalum Capacitors",
+      "content": "Jacobs Engineering, Inc."
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Useful Life of Tantalum Capacitors",
+      "content": "Work performed for EEE Parts, Photonics and Assembly Branch,"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Useful Life of Tantalum Capacitors",
+      "content": "NASA GSFC, Code 562"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Useful Life of Tantalum Capacitors",
+      "content": "Alexander.A.Teverovsky@nasa.gov"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Useful Life of Tantalum Capacitors",
+      "content": "NASA"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Useful Life of Tantalum Capacitors",
+      "content": "NASA Electronic Parts and Packaging (NEPP) Program"
+    },
+    {
+      "block_idx": 8,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Abstract",
+      "content": "Abstract"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Abstract",
+      "content": "Currently, the major reliability characteristic of tantalum capacitors is the failure rate, which is a constant used to characterize random failures of electronic components. However, contemporary MnO2 and polymer tantalum capacitors have both infant mortality (IM) and wear-out (WO) failures. This requires assessments of the useful life of the parts that is limited by the time of inception of WO failures that can be determined using an adequate reliability model and results of highly accelerated life testing (HALT). In this presentation, a modified time dependent dielectric breakdown (TDDB) model is used to describe both IM and WO failures during HALT. Specifics of physical processes resulting in degradation and failures in polymer and MnO2 tantalum capacitors are discussed, and the increase of IM failures with the level of stress is explained. The model justifies exponential dependence of the acceleration factors on voltage and predicts higher values of the voltage acceleration constant for IM compared to WO failures."
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Abstract",
+      "content": "CMSE April 25-29, 2022"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Abstract",
+      "content": "2"
+    },
+    {
+      "block_idx": 12,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > List of Acronyms",
+      "content": "List of Acronyms"
+    },
+    {
+      "block_idx": 13,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > List of Acronyms",
+      "caption": "",
+      "content": "<table><tr><td>AF</td><td>acceleration factor</td><td>PS</td><td>power supply</td></tr><tr><td>BI</td><td>burn in</td><td>ReRAM</td><td>resistive random-access memory</td></tr><tr><td>CPTC</td><td>chip polymer tantalum capacitor</td><td>Ta</td><td>Tantalum</td></tr><tr><td>FR</td><td>failure rate</td><td>TDDB</td><td>time dependent dielectric breakdown</td></tr><tr><td>HALT</td><td>highly accelerated life testing</td><td>TTF</td><td>time to failure</td></tr><tr><td>IM</td><td>infant mortality</td><td>SS</td><td>sample size</td></tr><tr><td>MIL-spec</td><td>military specification</td><td>WGT</td><td>Weibull grading test</td></tr><tr><td>PDA</td><td>percent defective allowable</td><td>WO</td><td>wear-out</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > List of Acronyms",
+      "content": "CMSE April 25-29, 2022"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > List of Acronyms",
+      "content": "3"
+    },
+    {
+      "block_idx": 16,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Outline",
+      "content": "Outline"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Outline",
+      "content": "Why are there no WO failures in MIL-spec Ta capacitors, but they exist in polymer capacitors?"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Outline",
+      "content": "What are life test failures and is there a life after death?"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Outline",
+      "content": "Classic reliability bathtub curve"
+    },
+    {
+      "block_idx": 20,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Outline",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_021__p00/images/6bbea986df0aa5cd5f4cd6ef65383ac5c449217c7995574f7b9e8ab518cec197.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a failure rate vs. time curve, illustrating the bathtub curve for component reliability, specifically outlining the useful life period of a component.\n\n2) Axes & units: \n- Vertical axis: failure rate (unitless, typically in FITs or failures per billion hours)\n- Horizontal axis: time (unitless, typically in hours or years)\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- The curve shows three distinct regions:\n  - Early failure region (left side): high initial failure rate that decreases over time.\n  - Useful life region (middle): low and relatively constant failure rate.\n  - Wear-out region (right side): increasing failure rate due to aging and degradation.\n- The inflection points are labeled as BI (Beginning of Useful Life) and WO (Wear-Out).\n- The useful life region is the flat portion of the curve between BI and WO.\n- No numerical values, slopes, or formulas are provided.\n\n4) Parameter coupling or stress constraints shown:\n- The curve indicates that the failure rate is a function of time, with different failure mechanisms dominating at different stages of a component's life.\n- The useful life is the period during which the component operates reliably with a low failure rate.\n- The transition points BI and WO are not quantified, but they represent the boundaries of the useful life period.\n- The curve implies that stress factors (e.g., temperature, voltage) may influence the position and shape of the curve, but no specific stress constraints are shown."
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Outline",
+      "content": "How does one assess useful life based on HALT?"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Outline",
+      "content": "☐ Can we eliminate IM failures and how does one select BI conditions?"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Outline",
+      "content": "Conclusion"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Outline",
+      "content": "CMSE April 25-29, 2022"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Outline",
+      "content": "4"
+    },
+    {
+      "block_idx": 26,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > MIL-grade Ta Capacitors",
+      "content": "MIL-grade Ta Capacitors"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > MIL-grade Ta Capacitors",
+      "content": "☐ Ideal BI conditions: monitor FR in the process and stop when the required level, $FR_{spec}$ , is reached"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > MIL-grade Ta Capacitors",
+      "content": "☐ WGT for MIL Ta capacitors:\n85C, \\~40hr, 300pcs $1.2 \\leq u_{BI} = V/VR \\leq 1.52$"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > MIL-grade Ta Capacitors",
+      "content": "☐ WGT allows for FR assessment at 85 °C and"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > MIL-grade Ta Capacitors",
+      "content": "$u = 1$ is based on $\\mathsf{AF}_{\\vee}$ : $AF_{V} = \\exp [B_{WGT}\\times (uBI - 1)], B_{WGT} = 18.77$"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > MIL-grade Ta Capacitors",
+      "content": "√ WO degradation without WO failures → unlimited useful life?"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > MIL-grade Ta Capacitors",
+      "content": "√ WGT is applicable when majority of failures are due to IM\n➢ The smaller the proportion of IM failures, the larger SS and $u_{BI}$ needed\n➢ PDA requirements cannot be determined"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > MIL-grade Ta Capacitors",
+      "content": "√ Historically, most failures were due to defects, so there were not enough samples during life testing to reach the WO region"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > MIL-grade Ta Capacitors",
+      "content": "CMSE April 25-29, 2022"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > MIL-grade Ta Capacitors",
+      "content": "5"
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > New Technology Ta Capacitors",
+      "content": "New Technology Ta Capacitors"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > New Technology Ta Capacitors",
+      "content": "☐ Polymer technology creates a lesser stress to the Ta2O5 dielectric → the parts have lower risk of IM and can live to WO failures"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > New Technology Ta Capacitors",
+      "content": "☐ High quality MnO2 capacitors also have WO failures"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > New Technology Ta Capacitors",
+      "content": "A general trend for advanced technology components"
+    },
+    {
+      "block_idx": 40,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > New Technology Ta Capacitors",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_021__p00/images/cc056ad2a57679a4fcc2047dafebff66bafada6f5aca228725779be3877b8dcb.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a reliability degradation model plot illustrating the failure rate over time for two different technologies (old and new) of tantalum capacitors, specifically to define the \"useful life\" period.\n\n2) Axes & units: \n- Vertical axis: failure rate (unitless, typically in failures per unit time, e.g., FITs or failures per billion hours).\n- Horizontal axis: time (unitless, typically in hours or years).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- The blue curve represents \"IM failures\" (Infant Mortality failures), which starts at a high failure rate and decreases exponentially over time.\n- The orange dotted curve represents \"WO failures\" (Wear-out failures), which starts at a low failure rate and increases exponentially over time.\n- The \"useful life\" is the period between the end of the infant mortality phase and the start of the wear-out phase, defined as the time interval where the failure rate is below the specified limit.\n- The \"FR_spec\" (Failure Rate specification) is a horizontal dashed line indicating the maximum allowable failure rate for the component.\n- The \"BI\" (Burn-in) period is the time interval from the start of life until the failure rate drops below FR_spec.\n- The \"useful life\" is the time interval from the end of the BI period until the failure rate begins to rise significantly due to wear-out.\n- The point where the blue curve intersects the FR_spec line marks the end of the BI period.\n- The point where the orange curve begins to rise significantly marks the start of the wear-out phase.\n- The \"new technology\" is indicated by a gray arrow pointing to the orange curve, suggesting that the new technology has a longer useful life and a lower wear-out failure rate.\n\n4) Parameter coupling or stress constraints shown:\n- The figure shows that the failure rate is a function of time, with different failure mechanisms dominating at different stages of the component's life.\n- The \"BI\" period is associated with early failures due to manufacturing defects or weak components.\n- The \"useful life\" is the period of stable operation where the failure rate is low and predictable.\n- The \"WO\" period is associated with aging and degradation mechanisms that lead to increased failure rates over time.\n- The \"new technology\" is shown to have a longer useful life, indicating improved reliability and longer operational life compared to the older technology."
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > New Technology Ta Capacitors",
+      "content": "√ Contemporary advanced capacitors have WO failures, so there is a need to assess useful life at application conditions"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > New Technology Ta Capacitors",
+      "content": "√ This can be done using HALT and developing adequate reliability models"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > New Technology Ta Capacitors",
+      "content": "CMSE April 25-29, 2022"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > New Technology Ta Capacitors",
+      "content": "6"
+    },
+    {
+      "block_idx": 45,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failure as a Powerful Scintillation",
+      "content": "Failure as a Powerful Scintillation"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failure as a Powerful Scintillation",
+      "content": "☐ Scintillation is a breakdown terminated by self-healing"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failure as a Powerful Scintillation",
+      "content": "☐ Breakdown occurs within \\~0.1 msec for MnO2 and \\~1 msec for polymer capacitors"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failure as a Powerful Scintillation",
+      "content": "Examples of scintillation events during life testing"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failure as a Powerful Scintillation",
+      "content": "√ Scintillations might not be detected during testing if currents are not continuously monitored"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failure as a Powerful Scintillation",
+      "content": "√ After scintillations, the parts might remain operational"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failure as a Powerful Scintillation",
+      "content": "CMSE April 25-29, 2022"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failure as a Powerful Scintillation",
+      "content": "7"
+    },
+    {
+      "block_idx": 53,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "content": "Failures During BI or Life Test"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "content": "☐ Per MIL-specs, failures are determined by blown 1 A fuses (a few seconds at 1A or msec at 20A)."
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "content": "☐ Typically, transient time of a PS is dozens of msec, so only permanent shorts can cause a fuse to blow by currents from the PS"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "content": "BI or life test set-up"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "content": "PS suppose to"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "content": "supply ≥ 1 A"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "content": "when a capacitor"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "content": "is shorted"
+    },
+    {
+      "block_idx": 61,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_021__p00/images/6886072fa7e5be64750224d3a213a24304d7b91042cb1b8f482613cd1ebe44f9.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Test circuit diagram illustrating a failure mechanism in a tantalum capacitor bank during a life test, specifically showing dielectric breakdown due to voltage stress.\n\n2) Axes & units: Not applicable (no plotted axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).\n\n4) Parameter coupling or stress constraints shown: \n- The circuit shows a voltage source (PS) connected to a series resistor and a bank of parallel tantalum capacitors.\n- A voltmeter (V) measures the voltage across the capacitor bank.\n- The yellow arcs represent voltage stress distribution across the capacitors.\n- The red lightning bolt indicates a dielectric breakdown failure at one capacitor, triggered by voltage stress.\n- The dashed lines suggest a series of capacitors, implying that the failure of one can affect the voltage distribution across the remaining capacitors.\n- The resistor in series with the voltage source likely serves to limit current during the test."
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "content": "√ Adjacent capacitors can deliver energy fast and blow a fuse in the case of scintillation breakdown"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "content": "√ Failure/self-healing conditions during operation and life test might be different"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "content": "√ Life test conditions are more stressful than during operation of a single part"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "content": "CMSE April 25-29, 2022"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Failures During BI or Life Test",
+      "content": "8"
+    },
+    {
+      "block_idx": 67,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Typical HALT Results",
+      "content": "Typical HALT Results"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Typical HALT Results",
+      "content": "☐ The shape factor in Weibull distribution of TTF determines the type of failures"
+    },
+    {
+      "block_idx": 69,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Typical HALT Results",
+      "content": "$$\nP (\\tau) = 1 - e x p \\left[ - \\left(\\frac {\\tau}{\\eta}\\right) ^ {\\beta} \\right]\n$$"
+    },
+    {
+      "block_idx": 70,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Typical HALT Results",
+      "content": "$$\n\\lambda (t) = \\frac {\\beta}{\\eta} \\left(\\frac {t}{\\eta}\\right) ^ {\\beta - 1} \\begin{array}{l l} \\beta <   1 = > \\text {IM failures} \\\\ \\beta = 1 = > \\text {random failures} \\\\ \\beta > 1 = > \\text {wear - out failures} \\end{array}\n$$"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Typical HALT Results",
+      "content": "☐ Interception between IM and WO failure lines gives proportion of IM failures"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Typical HALT Results",
+      "content": "TTF distributions\nduring HALT"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Typical HALT Results",
+      "content": "√ Anti-WO failures might be due to less stressful scintillation events when a small number of samples left at the end of HALT"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Typical HALT Results",
+      "content": "√ Another reason is solid-state oxidation during HALT that increases breakdown voltages with time of testing"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Typical HALT Results",
+      "content": "CMSE April 25-29, 2022"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Typical HALT Results",
+      "content": "9"
+    },
+    {
+      "block_idx": 77,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Modeling of HALT Results",
+      "content": "Modeling of HALT Results"
+    },
+    {
+      "block_idx": 78,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Weibull distributions of TTF during HALT for polymer and MnO2 capacitors",
+      "content": "Weibull distributions of TTF during HALT for polymer and MnO2 capacitors"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Weibull distributions of TTF during HALT for polymer and MnO2 capacitors",
+      "content": "Prediction of $TTF_{c\\_WO}$ for u = 1"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Weibull distributions of TTF during HALT for polymer and MnO2 capacitors",
+      "content": "√ Both types of capacitors had bimodal distributions indicating presence of IM and WO failures"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Weibull distributions of TTF during HALT for polymer and MnO2 capacitors",
+      "content": "√ A power model for CPTCs, $AF_{V} = u^{n}$ , gives a more optimistic prediction compared to the exponential model, $AF_{V} = \\exp(-B(u - 1))$"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Weibull distributions of TTF during HALT for polymer and MnO2 capacitors",
+      "content": "√ TDDB model validates exponential dependence $AF_{V}(u)$"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Weibull distributions of TTF during HALT for polymer and MnO2 capacitors",
+      "content": "CMSE April 25-29, 2022"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Weibull distributions of TTF during HALT for polymer and MnO2 capacitors",
+      "content": "10"
+    },
+    {
+      "block_idx": 85,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > TDDB Model",
+      "content": "TDDB Model"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > TDDB Model",
+      "content": "☐ TTF distributions can be calculated based on VBR distributions"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > TDDB Model",
+      "content": "☐ TDDB model: $TTF = t_{0} \\times exp[B \\times (u_{BR} - u)]$ , $B = \\Delta H / kTu_{BR}$"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > TDDB Model",
+      "content": "Experimental and calculated TTF distributions"
+    },
+    {
+      "block_idx": 89,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > TDDB Model",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_021__p00/images/06fc93e536aa26855be97886d987ee7c03abe30c66cefe249863b2688d079d2e.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 90,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > TDDB Model",
+      "caption": "",
+      "content": "<table><tr><td>u</td><td> $p_{exper.}$ , %</td><td> $p_{simul.}$ , %</td></tr><tr><td>1.8</td><td>14</td><td>17.5</td></tr><tr><td>2</td><td>21</td><td>17.5</td></tr><tr><td>2.2</td><td>39</td><td>17.5</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > TDDB Model",
+      "content": "√ Similarity between experimental and calculated TTF distributions validates TDDB model"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > TDDB Model",
+      "content": "√ Major discrepancy: the model predicts constant proportion of IM failures, whereas experiments show that it increases with the level of stress"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > TDDB Model",
+      "content": "CMSE April 25-29, 2022"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > TDDB Model",
+      "content": "11"
+    },
+    {
+      "block_idx": 95,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > IM Failures",
+      "content": "IM Failures"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > IM Failures",
+      "content": "☐ Degradation: Migration of $V_{0}^{++}$ leads to accumulation of positive charges at the cathode/Ta2O5 interface and formation of conductive filaments (redox-based ReRAM), which intensifies at a defect site"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > IM Failures",
+      "content": "Compensation: Generation of oxygen-containing species to compensate for positive charges and conductive filaments"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > IM Failures",
+      "content": "√ Probability of failure depends on the rates of degradation and compensation"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > IM Failures",
+      "content": "√ Slow degradation at low u can provide sufficient time for the compensation to prevent breakdown"
+    },
+    {
+      "block_idx": 100,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > IM Failures",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_021__p00/images/4a0ecc1ebea1b6c09c8cd124ad1ce7bf6b2cbcac042e637061e5cf273d499066.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram illustrating the failure physics of a tantalum capacitor, specifically the mechanism of oxygen vacancy migration and filament growth leading to dielectric breakdown.\n\n2) Axes & units: Not applicable. The diagram is a conceptual cross-section, not a plot with axes.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. The diagram is qualitative and does not provide numerical data.\n\n4) Parameter coupling or stress constraints shown: The diagram shows that oxygen vacancies (Vo++) in the Ta2O5 dielectric migrate under an applied electric field (indicated by the + and - terminals) towards the cathode. These vacancies can accumulate at defects, leading to the formation of conductive filaments (filament growth/compensation). This process represents a degradation mechanism that can cause failure in tantalum capacitors. The presence of defects and the electric field are key stress factors driving this failure."
+    },
+    {
+      "block_idx": 101,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > IM Failures",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_021__p00/images/78df43e7686d73ed7bfc1c2e0bffb170fb47be9b1fd38889e16d9ee41c5f9d92.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram illustrating the failure physics of a tantalum capacitor, specifically the mechanism of dielectric breakdown in a Ta2O5 layer.\n\n2) Axes & units: Not applicable. This is a conceptual diagram, not a plot.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. The diagram is qualitative and does not provide numerical data.\n\n4) Parameter coupling or stress constraints shown: The diagram shows that a breakdown event (indicated by a red lightning bolt) occurs in the Ta2O5 dielectric layer. This breakdown is associated with the migration of oxygen vacancies (Vo++) from the anode (Ta) side towards the cathode (MnO2 or PEDOT:PSS) side. The presence of oxygen (O2) and water (H2O) molecules at the cathode interface is shown, suggesting their role in the failure process. The positive charge (Ta, Vo++) migration indicates that the failure is driven by electrical stress, likely from overvoltage or reverse voltage conditions. The breakdown leads to a short circuit, which is a common failure mode in tantalum capacitors."
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > IM Failures",
+      "content": "√ The proportion of IM failures will increase with the stress voltage"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > IM Failures",
+      "content": "√ Some IM failures revealed during HALT might never happen at operating conditions"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > IM Failures",
+      "content": "CMSE April 25-29, 2022"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > IM Failures",
+      "content": "12"
+    },
+    {
+      "block_idx": 106,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Useful Life",
+      "content": "Useful Life"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Useful Life",
+      "content": "☐ Useful life is the time between end of screening (BI) and $TTF_{i}$"
+    },
+    {
+      "block_idx": 108,
+      "type": "equation",
+      "page": 13,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Useful Life",
+      "content": "$$\nT T F _ {i} (u) = T T F _ {W O} \\times \\exp [ B (1 - u) ] \\times [ - \\ln (0. 9 9 9) ] ^ {1 / \\beta}\n$$"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Useful Life",
+      "content": "☐ Modeling using a general log-linear Weibull distribution allows for predictions of WO failures at BI and usage conditions"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Useful Life",
+      "content": "☐ There might be a temptation to increase $u_{BI}$ to screen out more IM failures, but this might reduce the useful life of the parts"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Useful Life",
+      "content": "√ $TTF_{i}$ and BI conditions can be determined based on HALT results"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Useful Life",
+      "content": "Distributions of WO failures during HALT allow for assessments of the time to failure inception during the mission and BI conditions"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Useful Life",
+      "content": "CMSE April 25-29, 2022"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Useful Life",
+      "content": "13"
+    },
+    {
+      "block_idx": 115,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Conclusion",
+      "content": "Conclusion"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Conclusion",
+      "content": "√ Historically, HALT in MnO2 capacitors resulted mostly in IM failures. Contemporary MnO2 and polymer capacitors have both IM and WO failures."
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Conclusion",
+      "content": "√ Failures are due to powerful scintillation events that can be simulated using a TDDB model"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Conclusion",
+      "content": "√ Useful life of tantalum capacitors at operating conditions can be estimated based on the exponential model and results of HALT"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Conclusion",
+      "content": "√ The proportion of IM failures increases with the level of stress; however, increasing stress voltage during BI might be not effective:"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Conclusion",
+      "content": "1. Increased risk of damage by undetected scintillations"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Conclusion",
+      "content": "2. Reduction of useful life consumed during BI"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Conclusion",
+      "content": "3. BI failures might never happen at operating conditions"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Conclusion",
+      "content": "CMSE April 25-29, 2022"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Useful Life of Tantalum Capacitors > Conclusion",
+      "content": "14"
+    }
+  ]
+}

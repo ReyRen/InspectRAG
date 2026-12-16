@@ -1,0 +1,534 @@
+{
+  "doc_id": "en_mech_015",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_Reliability_Issues_with_PME_and_BME_Multilayer_Ceramic_Capacitors.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_Reliability_Issues_with_PME_and_BME_Multilayer_Ceramic_Capacitors.pdf",
+  "total_pages": 4,
+  "num_parts": 1,
+  "size_bytes": 632838,
+  "sha256": "fe1ac911a6d523ce2bce25ad03b25042322c741bc3df1722006dba6785f82867",
+  "num_blocks": 63,
+  "num_vlm_transcribed": 4,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors",
+      "content": "Reliability Issues with PME and BME Ceramic Capacitors"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors",
+      "content": "Alexander Teverovsky"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors",
+      "content": "ASRC Federal Space and Defense, NASA/GSFC Code 562, Greenbelt, MD, USA\nAlexander.a.teverovsky@nasa.gov"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors",
+      "content": "This work is a review of reliability issues specific for low-voltage precious metal electrode (PME) and base metal electrode (BME) multilayer ceramic capacitors (MLCC). A special attention is given to degradation and failures in capacitors with defects, in particular with cracks. Temperature and voltage reliability acceleration factors have been calculated based on approximation of distributions of degradation rates of leakage currents using a general log-linear Weibull model. Results show a substantial difference in behavior of BME and PME capacitors with defects. Mechanisms of degradation and failures in humid and dry environments and risks of overstressing capacitors during highly accelerated life testing (HALT) are discussed."
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors",
+      "content": "Key words: ceramic, capacitor, BME, PME, reliability, degradation, cracking."
+    },
+    {
+      "block_idx": 5,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 1. INTRODUCTION",
+      "content": "1. INTRODUCTION"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 1. INTRODUCTION",
+      "content": "Two major reliability issues with low-voltage (rated to below 200 V) MLCC are: (i) degradation of insulation resistance (IR) associated with migration of oxygen vacancies ( $Vo^{++}$ ), and (ii) failures related to cracking caused either by soldering or post-soldering stresses. The first one prevails for commercial BME capacitors, whereas the latter to PME capacitors that until recently were the only types of capacitors used for hi-reliability and in particular space applications. Insertion of BME capacitors into space systems requires a better understanding of degradation and failure mechanisms and their difference from the traditionally used PME capacitors."
+    },
+    {
+      "block_idx": 7,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 2. RELIABILITY ACCELERATION FACTORS",
+      "content": "2. RELIABILITY ACCELERATION FACTORS"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 2. RELIABILITY ACCELERATION FACTORS",
+      "content": "Intrinsic degradation of IR in different types of BME capacitors had been studied using monitored HALT. Current degradation at initial stages was approximated with linear functions (see Fig.1) to determine the rate of degradation, R."
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 2. RELIABILITY ACCELERATION FACTORS",
+      "content": "Distributions of R at different voltages and temperatures were approximated with Weibull functions, and results of HALT were analyzed using a general Weibull Log-Linear model that allowed estimations of activation energy $E_{a}$ and voltage acceleration constant, n, in the Prokopowicz-Vaskas (PV) model:"
+    },
+    {
+      "block_idx": 10,
+      "type": "equation",
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 2. RELIABILITY ACCELERATION FACTORS",
+      "content": "$$\nL = A \\times \\exp \\left(\\frac {E _ {a}}{k T}\\right) \\times V ^ {n}\n$$"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 2. RELIABILITY ACCELERATION FACTORS",
+      "content": "where L is the scale parameter of Weibull distributions, and A is a constant."
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 2. RELIABILITY ACCELERATION FACTORS",
+      "content": "Results of analyses for different types of X7R capacitors rated to 50 V are shown in Table I and indicate voltage acceleration constant $n = 3.9 \\pm 1.4$ for Mfr. A and $5.5 \\pm 0.2$ for Mfr. C. These values are greater than those typically accepted for PME capacitors, $n \\approx 3$ . Average activation energies are $1.8 \\pm 0.2$ and $2.4 \\pm 0.6$ eV for manufacturers A and C respectively. $E_{a}$ values are substantially greater than the values that are typically attributed to PME capacitors, 0.9 to 1 eV. The relatively large values can be partially explained by the fact that $E_{a}$ is a sum of activation energies of leakage currents, $E_{a\\_leak}$ , and migration of $V_{O}^{++}$ , $E_{a\\_migr}$ . Considering that $E_{a\\_leak}$ is $\\sim 0.8$ eV, $E_{a\\_migr}$ is in the range from 1 to 1.6 eV, which is close to the range of activation energies reported for migration of oxygen vacancies."
+    },
+    {
+      "block_idx": 13,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 2. RELIABILITY ACCELERATION FACTORS",
+      "caption": "Table I. Voltage acceleration constant and activation energy of degradation rate in BME capacitors rated to 50V. Based on modeling of HALT results, the probability of failures of BME capacitors at operating conditions was shown to be negligibly small in most cases. This means that the intrinsic degradation in BME capacitors does not pose a significant reliability risk and the major reason of failure is due to the presence of defects in the parts.",
+      "content": "<table><tr><td>Capacitor</td><td>n</td><td> $E_a$ , eV</td></tr><tr><td>BME_A, 0.33, 1210</td><td>5.6</td><td>1.5</td></tr><tr><td>BME_A, 0.33, 0805</td><td>4</td><td>1.8</td></tr><tr><td>BME_C, 0.33, 0805</td><td>5.3</td><td>2.4</td></tr><tr><td>BME_A, 2.2, 1210</td><td>3.8</td><td>1.7</td></tr><tr><td>BME_C, 2.2, 1210</td><td>5.4</td><td>2.9</td></tr><tr><td>BME_C, 2.2, 1206</td><td>5.7</td><td>2.8</td></tr><tr><td>BME_A, 2.2, 1812</td><td>2.1</td><td>2</td></tr><tr><td>BME_C, 0.1, 0603</td><td>-</td><td>1.6</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 2. RELIABILITY ACCELERATION FACTORS",
+      "content": "Submission pending acceptance to the 18th US-Japan Seminar on Dielectric and Piezoelectric Ceramics, Santa Fe, New Mexico, November 5-8, 2017."
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 2. RELIABILITY ACCELERATION FACTORS",
+      "content": "1"
+    },
+    {
+      "block_idx": 16,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 3. REVEALING DEFECTS IN MLCCs",
+      "content": "3. REVEALING DEFECTS IN MLCCs"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 3. REVEALING DEFECTS IN MLCCs",
+      "content": "Performance characteristics of low-voltage MLCCs (capacitance, dissipation factor, and IR) have insufficient sensitivity to the presence of local defects to reveal defective capacitors $[1, 2]$ . However, similar defects affect breakdown voltages (VBR) of the parts. In low-voltage BME capacitors VBR is typically dozens or hundreds times greater than the rated voltage (VR). This allows revealing and screening of structural defects that result in thinning of the dielectric by the low-voltage tails in distributions of VBR (see Fig.2). However, revealing capacitors with cracks is a more difficult task because cracking does not necessarily reduces IR or VBR $[3]$ . Considering that in low-voltage MLCCs VR $\\ll$ VBR, dielectric withstanding voltage (DWV) testing that is carried out for PME capacitors at 2.5xVR, is not effective for BME capacitors."
+    },
+    {
+      "block_idx": 18,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 4. FAILURES IN CAPACITORS WITH DEFECTS",
+      "content": "4. FAILURES IN CAPACITORS WITH DEFECTS"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 4. FAILURES IN CAPACITORS WITH DEFECTS",
+      "content": "Defects that result in thinning of the dielectric enhance local migration of $V_{0}^{++}$ due to increased electric field. As a result, degradation of leakage currents might increase substantially and cause infant mortality (IM) failures. Simulations [4] show that the same degradation processes that cause wear-out failures in capacitors without defects, can result in IM failures of the parts if defects are present. In this case, reliability acceleration factors determined for wear-out degradation can be also used to predict IM failures."
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 4. FAILURES IN CAPACITORS WITH DEFECTS",
+      "content": "Modeling thermal runaway processes in capacitors with defects [4] shows that in the range of typical HALT conditions (temperatures from 125 to 200 °C and voltages up to 10×VR), voltage increases the probability of catastrophic failures to a greater degree compared to temperature. However, the risk of overstressing during HALT by increasing test voltages is greater than by increasing temperature. Small size defects that would never cause failures at normal operating conditions can result in short circuit failures during testing at increased voltages, thus resulting in wrong acceleration factors and false reliability predictions."
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 4. FAILURES IN CAPACITORS WITH DEFECTS",
+      "content": "BME capacitors with defects are more likely to fail parametrically, whereas catastrophic failures are more likely for PME capacitors that have much lower leakage currents and the probability of thermal breakdown. Failures in PME capacitors are likely due to the time dependent dielectric breakdown (TDDB) caused by generation of electron traps or thermochemical processes in the dielectric. Instant release of energy in the defective area during breakdown results in adiabatic overheating and local melting causing short circuit failures. Contrary to PME, degradation in BME capacitors occurs gradually and energy generated at the defect can be balanced by the heat dissipation thus preventing catastrophic failures."
+    },
+    {
+      "block_idx": 22,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 5. MECHANICAL STRENGTH OF MLCCs",
+      "content": "5. MECHANICAL STRENGTH OF MLCCs"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 5. MECHANICAL STRENGTH OF MLCCs",
+      "content": "Cracking of MLCCs remains a serious problem for space systems. This problem increases substantially for large size capacitors and in cases when manual soldering is involved or the system experiences mechanical shock or vibration $[5]$ . In any case, a fracture occurs when a sum of external and internal mechanical stresses exceeds the strength of the part. To reduce the probability of cracking, the level of stress should be reduced, e.g. by optimizing the assembly workmanship and rules for board design, and the strength of the parts increased by selecting the most mechanically robust capacitors. The latter might be achieved by selecting MLCCs based on the in-situ measurements of mechanical characteristics."
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 5. MECHANICAL STRENGTH OF MLCCs",
+      "content": "Modulus of rupture (MOR) was measured in-situ for different lots of capacitors using a flexural strength method per AEC-Q200-003 that determines tensile strength at the surface of the parts [6]. Results show that MOR values depend on the size of capacitors, and case size 1206, on average, have tensile strength that is approximately twice the value for 2225 capacitors. This means, that only the same size capacitors can be used for comparative analysis of the lots. Mechanical strength is a lot-related characteristic of MLCCs and variations of MOR from lot to lot might exceed $50\\%$ . Lots with higher strength are less susceptible to cracking."
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 5. MECHANICAL STRENGTH OF MLCCs",
+      "content": "Comparison of MOR values for BME and PME capacitors (Fig.3) showed no substantial difference. There is a trend of decreasing strength with increasing size of the parts for both PME and BME capacitors. This might be one of the reasons for the smaller case size capacitors being less prone to assembly related cracking. Considering that the same value BME capacitors have a smaller size than the corresponding PME, replacement of PME with BME capacitors might be beneficial to reduce cracking."
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 5. MECHANICAL STRENGTH OF MLCCs",
+      "content": "Submission pending acceptance to the 18th US-Japan Seminar on Dielectric and Piezoelectric Ceramics, Santa Fe, New Mexico, November 5-8, 2017."
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 5. MECHANICAL STRENGTH OF MLCCs",
+      "content": "2"
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 6. CAPACITORS WITH CRACKS IN HUMID",
+      "content": "6. CAPACITORS WITH CRACKS IN HUMID"
+    },
+    {
+      "block_idx": 29,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > ENVIRONMENTS",
+      "content": "ENVIRONMENTS"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > ENVIRONMENTS",
+      "content": "Historically, moisture resistance of PME capacitors was evaluated using a humidity steady state low voltage (HSSLV) testing, when parts are stressed at $85\\ °C$ , $85\\%RH$ and voltage of 1.3 V. Experiments showed that this testing can detect failures in PME capacitors with cracks, but it is not effective for BME capacitors, for which a temperature-humidity-bias (THB) testing, where parts are stressed at the same temperature and humidity as HSSLV test, but at a rated voltage, is more effective."
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > ENVIRONMENTS",
+      "content": "Extensive testing of PME and BME capacitors with introduced cracks (using Vickers indenter, fracturing, or cross-sectioning) in humid environments $[7]$ showed that the probability of failures for PME capacitors with cracks is greater than for BME capacitors. All 57 tested PME MLCCs with cracks failed humidity testing whereas only 16% (out of 93 samples) failures were observed for similar value BME MLCCs with cracks. Failed BME capacitors had much greater IR than PME capacitors. The difference in resistance to humidity testing is due to the specifics of electro-chemical behavior of Ni and Ag/Pd electrodes and properties of formed products (conductive Ag-based deposits for PME and isolative Ni/C/O compositions for BME capacitors). Fig.4 shows examples of deposits on the surface of fractured BME and PME capacitors."
+    },
+    {
+      "block_idx": 32,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > ENVIRONMENTS",
+      "caption": "Fig. 4. SEM images and EDS mapping of fractured capacitors. a) BME, case size 1825, 1 $\\mu$ F, 50 V, capacitor, after testing at 22 ${}^{\\circ}$ C, 85% RH, and 15 V for 300 hours. b) PME, case size 1825, 0.1 $\\mu$ F, 100 V capacitor, after testing at 22 ${}^{\\circ}$ C, 85% RH, and 5 V.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_015__p00/images/ee14c43f0e107661614a6b339b4c52c4ba9f6e5e63375b8a8fdd7f12e94455c9.jpg",
+      "content": "Fig. 4. SEM images and EDS mapping of fractured capacitors. a) BME, case size 1825, 1 $\\mu$ F, 50 V, capacitor, after testing at 22 ${}^{\\circ}$ C, 85% RH, and 15 V for 300 hours. b) PME, case size 1825, 0.1 $\\mu$ F, 100 V capacitor, after testing at 22 ${}^{\\circ}$ C, 85% RH, and 5 V.",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph/plot showing SEM images and EDS elemental mapping of fractured multilayer ceramic capacitors (MLCCs) to analyze degradation mechanisms under environmental stress.\n\n2) Axes & units: Not applicable (images, not plots). Scale bars: 10 µm (top panels), 200 µm (bottom panels).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (images, not plots). No numerical data points or curves.\n\n4) Parameter coupling or stress constraints shown: \n- BME capacitor (1825, 1 µF, 50 V): Tested at 22°C, 85% RH, 15 V for 300 hours. EDS shows Ni (cyan) and Ag (cyan) migration into the dielectric, indicating moisture ingress and internal corrosion.\n- PME capacitor (1825, 0.1 µF, 100 V): Tested at 22°C, 85% RH, 5 V. EDS shows Ag (cyan) migration, indicating similar moisture-induced degradation.\n- Stress constraints: High humidity (85% RH) and voltage (15 V for BME, 5 V for PME) cause internal corrosion and metal migration, leading to failure. The lower voltage for PME suggests it may be more susceptible to degradation at lower voltages under high humidity."
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > ENVIRONMENTS",
+      "content": "High leakage currents in failed PME capacitors were due to formation of deposits caused by electro-chemical migration (ECM) of Ag. Silver oxide deposits are conductive (resistivity of Ag2O/Ag2O3 varies from $10^{-5}$ to $10^{-3}$ Ω-cm) and even a thin, 10 nm thick, Ag-oxide film in a 100 μm wide crack with a 10 μm spacing would have resistance from 1 to 100 Ω. For this reason, drying of the failed PME MLCC might not cause any substantial increase of IR."
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > ENVIRONMENTS",
+      "content": "Some degradation of IR in BME capacitors is due to formation of amorphous deposits at the anode electrodes as a result of Ni ions interaction with water and $CO_{2}$ that forms complex anions moving back to the anode. Drying of these deposits can increase IR substantially."
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > ENVIRONMENTS",
+      "content": "Pure stoichiometric NiO crystals are perfect insulators ( $\\sim10^{13}$ Ω-cm), and doped/non-stoichiometric oxides still have high resistivity (10 to $10^{6}$ Ω-cm). For this reason, composites that are formed on BME capacitors do not degrade IR substantially and do not cause failures."
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > ENVIRONMENTS",
+      "content": "Testing of cross-sectioned MLCCs having a thin 2 - 4 $\\mu$ m layers of water (water layer testing technique [8]) showed that metals most susceptible to ECM and dendrite growth are Pb > Sn $\\approx$ Ag for PME, and Pb > Sn $\\geq$ Cu, for BME capacitors. Pb, Sn, Ag and Cu ions are generated by anodic dissolution of the frit, termination finish, and solder. Although the products of Ni migration have high resistivity, anodic dissolution of Sn, Pb or Cu from terminations might provide materials to form conductive deposits or dendrites in cracks located close to terminations (see Fig.5)."
+    },
+    {
+      "block_idx": 37,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > ENVIRONMENTS",
+      "caption": "Fig.5. Schematic of failures in BME capacitors with cracks caused by ECM of termination metallization.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_015__p00/images/0b24710398126b86b4de32d74c2c2ed3f1f4322a6aedfe46c1535f9a549f231c.jpg",
+      "content": "Fig.5. Schematic of failures in BME capacitors with cracks caused by ECM of termination metallization.",
+      "vlm_transcription": "1) Figure type & purpose: Schematic diagram illustrating the failure physics of BME (Base Metal Electrode) ceramic capacitors, specifically showing the electrochemical migration (ECM) and subsequent short-circuiting mechanism caused by cracks in the termination metallization.\n\n2) Axes & units: Not applicable. This is a conceptual schematic, not a plot with axes.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. The diagram is qualitative and does not contain quantitative data, numerical limits, or formulas.\n\n4) Parameter coupling or stress constraints shown: The diagram shows the coupling of environmental stress (water ingress) with electrical stress (applied voltage, indicated by the '+' symbol on the Cu electrode). The process involves:\n- Water entering a crack in the termination metallization.\n- Dissolution of Sn/Pb (tin/lead) from the termination.\n- Diffusion of Sn²⁺/Pb²⁺ ions through the water-filled crack.\n- Migration of these cations towards the anode (Cu electrode).\n- Deposition of Sn/Pb metal at the anode, forming a conductive path.\n- This deposition leads to a short circuit (labeled \"short\") between the termination and the internal electrode, causing capacitor failure."
+    },
+    {
+      "block_idx": 38,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 7. CAPACITORS WITH CRACKS IN DRY ENVIRONMENTS",
+      "content": "7. CAPACITORS WITH CRACKS IN DRY ENVIRONMENTS"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 7. CAPACITORS WITH CRACKS IN DRY ENVIRONMENTS",
+      "content": "Results of monitored HALT using different types of BME capacitors with cracks showed that currents start increasing after a certain induction period of time, gradually rise up to two-three orders of magnitude to a maximum, and then are stabilizing and even decreasing with time of testing $[4]$ . Contrary to that, no degradation in PME capacitors was observed until the point at which currents sharply increase indicating a short circuit failure. Also, failures of PME capacitors with cracks occurs at much higher levels of stress compared to BME capacitors. Typical results of HALT in MLCCs with cracks are shown in Fig.6."
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 7. CAPACITORS WITH CRACKS IN DRY ENVIRONMENTS",
+      "content": "Capacitors with greater intrinsic degradation are more susceptible to degradation in the presence of cracks. These parts have also a more significant reduction of breakdown voltages after HALT."
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 7. CAPACITORS WITH CRACKS IN DRY ENVIRONMENTS",
+      "content": "Submission pending acceptance to the 18th US-Japan Seminar on Dielectric and Piezoelectric Ceramics, Santa Fe, New Mexico, November 5-8, 2017."
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 7. CAPACITORS WITH CRACKS IN DRY ENVIRONMENTS",
+      "content": "3"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 7. CAPACITORS WITH CRACKS IN DRY ENVIRONMENTS",
+      "content": "Contrary to humid environments, leakage currents in BME capacitors with cracks in dry conditions can degrade more noticeably compared to PME capacitors, but unlike PME capacitors, this degradation does not typically cause catastrophic failures. This behavior can be explained assuming accelerated transport of oxygen vacancies along the cracks."
+    },
+    {
+      "block_idx": 44,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 8. STRUCTURAL ANOMALIES IN MLCCs",
+      "content": "8. STRUCTURAL ANOMALIES IN MLCCs"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 8. STRUCTURAL ANOMALIES IN MLCCs",
+      "content": "Two types of anomalous structures were observed during SEM examinations of fractured capacitors after exposure to humid environments: thin platelets on the surface of PME and filaments on the surface of BME capacitors (see Fig.7)."
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 8. STRUCTURAL ANOMALIES IN MLCCs",
+      "content": "Energy dispersive spectroscopy (EDS) revealed the presence of lead, carbon, and oxygen in the composition of the platelets suggesting formation of hydrocerussite-like, Pb3(OH)2(CO3)2, structures. Only carbon was detected in the composition of the filaments that had curl morphology with a diameter $\\sim1\\ \\mu m$ , and length up to dozens of micrometers. The source of carbon is likely remnants of the binder burning process, and formation of the filaments is catalyzed by metal (Ni) that is used for electrodes. The thickness of the platelets was $\\sim0.1\\ \\mu m$ and the size $\\sim10\\ \\mu m$ . Both types of structures appeared to grow from the pores in the ceramic and are likely related to high mechanical stresses in the material."
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 8. STRUCTURAL ANOMALIES IN MLCCs",
+      "content": "The fractured surface of MLCCs is chemically active and in humid environments can facilitate formations of lead carbohydrates, or carbon filaments. The processes of growth, physical nature, origin, and significance for reliability of these anomalies require additional analysis."
+    },
+    {
+      "block_idx": 48,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 8. STRUCTURAL ANOMALIES IN MLCCs",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_015__p00/images/3985453e277a7e6248399eaf69646d778ae0f72cba598ee2c9da3207e2a0f497.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Scanning electron microscope (SEM) micrograph showing structural anomalies (delamination and cracking) in a multilayer ceramic capacitor (MLCC) dielectric layer.  \n2) Axes & units: No axes; scale bar indicates 3 µm.  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable.  \n4) Parameter coupling or stress constraints shown: The image illustrates delamination and cracking, which are structural defects that can lead to electrical failure in MLCCs under mechanical or thermal stress. The scale bar provides dimensional context for the defect size."
+    },
+    {
+      "block_idx": 49,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 8. STRUCTURAL ANOMALIES IN MLCCs",
+      "caption": "Fig. 7. Anomalous structures on the surface of fractured capacitors observed after humidity testing. a) hydrocerussite-like platelets, Pb3(OH)2(CO3)2, on the surface of 0.1 $\\mu$ F 100 V PME MLCCs. b) carbon filaments on the surface of BME MLCCs.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_015__p00/images/ca003b1ffc890057310cc4ec3584dd1892e99c94db4763f38401817df13efb99.jpg",
+      "content": "Fig. 7. Anomalous structures on the surface of fractured capacitors observed after humidity testing. a) hydrocerussite-like platelets, Pb3(OH)2(CO3)2, on the surface of 0.1 $\\mu$ F 100 V PME MLCCs. b) carbon filaments on the surface of BME MLCCs.",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing structural anomalies on the surface of fractured multilayer ceramic capacitors (MLCCs) after humidity testing, specifically carbon filaments on BME MLCCs.\n\n2) Axes & units: Not applicable (micrograph, no axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (qualitative micrograph).\n\n4) Parameter coupling or stress constraints shown: The image illustrates carbon filaments formed on the surface of BME MLCCs after humidity testing, indicating a failure mechanism related to environmental stress (humidity) leading to structural degradation. This suggests a coupling between moisture ingress and internal material breakdown, resulting in conductive paths (carbon filaments) that can cause short circuits."
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 9. ACKNOWLEDGMENT",
+      "content": "9. ACKNOWLEDGMENT"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 9. ACKNOWLEDGMENT",
+      "content": "This work was sponsored by the NASA Electronic Parts and Packaging (NEPP) program. The author is thankful to Michael Sampson, NEPP Program Manager, for support of this investigation, Bruce Meinhold, ASRC Federal Space and Defense, Group Lead, for a review and discussions."
+    },
+    {
+      "block_idx": 52,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 10. REFERENCES",
+      "content": "10. REFERENCES"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 10. REFERENCES",
+      "content": "[1] A. Teverovsky, \"Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors With Cracks,\" Components, Packaging and Manufacturing Technology, IEEE Transactions on, vol. 4, pp. 1169-1176, 2014."
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 10. REFERENCES",
+      "content": "[2] A. Teverovsky, \"Absorption Voltages and Insulation Resistance in Ceramic Capacitors with Cracks,\" IEEE Transactions on Dielectrics and Electrical Insulation, vol. 21, pp. 2020-2027, 2014."
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 10. REFERENCES",
+      "content": "[3] A. Teverovsky, \"Breakdown voltages in ceramic capacitors with cracks,\" IEEE Transactions on Dielectrics and Electrical Insulation, vol. 19, pp. 1448-1455, 2012."
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 10. REFERENCES",
+      "content": "[4] A. Teverovsky, \"Failure models for low-voltage BME ceramic capacitors with defects,\" in 2017 IEEE International Reliability Physics Symposium (IRPS), 2017, pp. 6C-5.1-6C-5.8."
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 10. REFERENCES",
+      "content": "[5] A. Teverovsky, \"Effect of thermal shock conditions on reliability of chip ceramic capacitors,\" in Microelectronics and Packaging Conference (EMPC), 2011 18th European, 2011, pp. 1-7."
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 10. REFERENCES",
+      "content": "[6] A. Teverovsky, \"Mechanical Testing of MLCCs,\" NASA/GSFC, Greenbelt, MD, NEPP report2016."
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 10. REFERENCES",
+      "content": "[7] A. Teverovsky and J. Herzberger, \"Humidity Testing of PME and BME Ceramic Capacitors with Cracks,\" in CARTS International, Santa Clara, CA, 2014, pp. 15-29."
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 10. REFERENCES",
+      "content": "[8] J. Herzberger and A. Teverovsky, \"Dendrite growth in PME and BME ceramic capacitors,\" in CARTS International, Houston, TX, 2013, pp. 3.3 1-25."
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 10. REFERENCES",
+      "content": "Submission pending acceptance to the 18th US-Japan Seminar on Dielectric and Piezoelectric Ceramics, Santa Fe, New Mexico, November 5-8, 2017."
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Issues with PME and BME Ceramic Capacitors > 10. REFERENCES",
+      "content": "4"
+    }
+  ]
+}

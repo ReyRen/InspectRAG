@@ -1,0 +1,2599 @@
+{
+  "doc_id": "en_manual_005",
+  "lang": "en",
+  "space": "normative_datasheet",
+  "subdir": "datasheets",
+  "filename": "Vishay_150D_MIL-PRF-39003_Hermetic_Tantalum_Datasheet.pdf",
+  "rel_path": "datasets/english_open/datasheets/Vishay_150D_MIL-PRF-39003_Hermetic_Tantalum_Datasheet.pdf",
+  "total_pages": 16,
+  "num_parts": 1,
+  "size_bytes": 176713,
+  "sha256": "197eeaedf55a47633246a565a73c8c078cc7da3a7246a472f0db4a48dbf523a7",
+  "num_blocks": 316,
+  "num_vlm_transcribed": 1,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead",
+      "content": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead"
+    },
+    {
+      "block_idx": 1,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_005__p00/images/04df0d51365bbeaf4c66c78c58be31185e9507ee5201089c11a25a700e740dc5.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of axial-lead hermetically-sealed tantalum capacitors, showing physical layout and labeling for identification and specification.\n\n2) Axes & units: Not applicable (no axes; this is a 2D schematic of physical components).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:  \n- Capacitance values: 22 µF, 47 µF  \n- Voltage rating: 150V (indicated as \"150D\")  \n- Tolerances: ±10%, ±20%  \n- Polarity: Marked with \"+\" and \"DC\" (direct current) on the body  \n- Lead configuration: Axial leads (two straight leads extending from opposite ends)  \n- Body material: Hermetically sealed (metal case)  \n- Markings: \"150D ±10%\", \"150D ±20%\", \"22 UF +\", \"47 UF +\", \"35 DC +\" (indicating voltage and polarity)  \n\n4) Parameter coupling or stress constraints shown:  \n- Voltage and capacitance are coupled via the \"150D\" designation (150V rating).  \n- Tolerance is specified for capacitance (±10% or ±20%).  \n- Polarity is explicitly marked, indicating the capacitor must be used with correct DC bias.  \n- Hermetic sealing implies high reliability and resistance to environmental stress (moisture, corrosion).  \n- No derating curves, test conditions, or failure physics are shown."
+    },
+    {
+      "block_idx": 2,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "PERFORMANCE CHARACTERISTICS"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "Operating Temperature: -55 °C to +125 °C (above 85 °C, voltage derating is required)"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "Capacitance Tolerance: at 120 Hz, +25 °C"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "± 20 %, ± 10 % standard. ± 5 % available as special"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "Dissipation Factor: at 120 Hz, +25 °C"
+    },
+    {
+      "block_idx": 7,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > DC Leakage Current (DCL Max.):",
+      "content": "DC Leakage Current (DCL Max.):"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > DC Leakage Current (DCL Max.):",
+      "content": "at +25 °C: leakage current shall not exceed the values listed in the Standard Ratings table"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > DC Leakage Current (DCL Max.):",
+      "content": "at +85 °C: leakage current shall not exceed 10 times the values listed in the Standard Ratings table"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > DC Leakage Current (DCL Max.):",
+      "content": "at +125 °C: leakage shall not exceed 15 times the values listed in the Standard Ratings table"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > DC Leakage Current (DCL Max.):",
+      "content": "Life Test: capacitors shall withstand rated DC voltage applied at +85 °C for 2000 h or derated DC voltage applied at +125 °C for 1000 h"
+    },
+    {
+      "block_idx": 12,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Following the life test:",
+      "content": "Following the life test:"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Following the life test:",
+      "content": "1. DCL shall not exceed 125 % of the initial requirement"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Following the life test:",
+      "content": "2. Dissipation factor shall meet the initial requirement"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Following the life test:",
+      "content": "3. Change in capacitance shall not exceed $\\pm$ 5 %"
+    },
+    {
+      "block_idx": 16,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > FEATURES",
+      "content": "FEATURES"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > FEATURES",
+      "content": "• Terminations: tin / lead (SnPb), 100 % tin (RoHS-compliant)"
+    },
+    {
+      "block_idx": 18,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > FEATURES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_005__p00/images/6f4407ddb8a081895085b7ada98f985b30672086388265245cfd5fce6b74dfab.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > FEATURES",
+      "content": "\\- These high performance, hermetically-sealed TANTALEX capacitors have set the standard for solid-electrolyte tantalum capacitors for more than three decades"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > FEATURES",
+      "content": "RoHS\\*\nAvailable\nHALOGEN\nFREE\nGREEN\n(5-2008)\nAvailable"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > FEATURES",
+      "content": "\\- High capacitance, low DCL, low dissipation factor and exceptional operating stability"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > FEATURES",
+      "content": "• Performance and reliability have been proven in commercial, industrial and military applications"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > FEATURES",
+      "content": "• Available in four case codes and capacitors and are supplied with plastic-film insulation"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > FEATURES",
+      "content": "\\- Terminals are solid, tinned nickel wire leads"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > FEATURES",
+      "content": "\\- The military equivalent of the 150D is the M39003/01 (style CSR13) which is qualified to MIL-PRF-39003/1"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > FEATURES",
+      "content": "\\- Material categorization: for definitions of compliance please see www.vishay.com/doc?99912"
+    },
+    {
+      "block_idx": 27,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Note"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "\\* This datasheet provides information about parts that are RoHS-compliant and / or parts that are non RoHS-compliant. For example, parts with lead (Pb) terminations are not RoHS-compliant. Please see the information / tables in this datasheet for details"
+    },
+    {
+      "block_idx": 29,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"8\">ORDERING INFORMATION</td></tr><tr><td>150D</td><td>224</td><td>X0</td><td>006</td><td>A</td><td>2</td><td>T</td><td>E3</td></tr><tr><td>MODEL</td><td>CAPACITANCE</td><td>CAPACITANCE TOLERANCE</td><td>DC VOLTAGE RATING AT 85 °C</td><td>CASE CODE</td><td>STYLE NUMBER</td><td>PACKAGING</td><td>RoHS-COMPLIANT</td></tr><tr><td></td><td>This is expressed in picofarads. The first two digits are the significant figures. The third is the number of zeros to follow.</td><td>X0 = ± 20 % X9 = ± 10 % X5 = ± 5 % * Special order</td><td>This is expressed in volts. To complete the three-digit block, zeros precede the voltage rating.</td><td>See Ratings and Case Codes table</td><td>0 = no sleeve 2 = insulated sleeve</td><td>B = bulk T = tape and reel G = ammo pack</td><td>E3 = 100 % tin termination (RoHS-compliant) Blank = SnPb termination</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "150D"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "1"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 38,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "caption": "[Continued Table] Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "<table><tr><td colspan=\"8\">ORDERING INFORMATION</td></tr><tr><td colspan=\"6\">DIMENSIONS in inches [millimeters]</td></tr><tr><td colspan=\"6\"><img src=\"images/48c91e477e9879f316d803e0ede02e4d22d0a4b303c8658fe11f6898291a219b.jpg\"/></td></tr><tr><td rowspan=\"2\">CASE CODE</td><td>D</td><td> $L_1$ </td><td rowspan=\"2\">J (MAXIMUM)</td><td colspan=\"2\">LEAD SIZE</td></tr><tr><td colspan=\"2\">WITH INSULATING SLEEVE (1)</td><td>AWG NO.</td><td>NOMINAL DIAMETER</td></tr><tr><td>A</td><td>0.135 ± 0.016 [3.43 ± 0.41]</td><td>0.286 ± 0.031 [7.26 ± 0.79]</td><td>0.422 [10.720]</td><td>24</td><td>0.020 [0.51]</td></tr><tr><td>B</td><td>0.185 ± 0.016 [4.70 ± 0.41]</td><td>0.474 ± 0.031 [12.04 ± 0.79]</td><td>0.610 [15.490]</td><td>24</td><td>0.020 [0.51]</td></tr><tr><td>R</td><td>0.289 ± 0.016 [7.34 ± 0.41]</td><td>0.686 ± 0.031 [17.42 ± 0.79]</td><td>0.822 [20.880]</td><td>22</td><td>0.025 [0.64]</td></tr><tr><td>S</td><td>0.351 ± 0.016 [8.92 ± 0.41]</td><td>0.786 ± 0.031 [19.96 ± 0.79]</td><td>0.922 [23.420]</td><td>22</td><td>0.025 [0.64]</td></tr></table>",
+      "footnote": "Note",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 39,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "caption": "(1) When a shrink-fitted insulation is used, it shall lap over the ends of the capacitor body",
+      "content": "<table><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td>CAPACITANCEAT +25 °C120 Hz(μF)</td><td>CASE CODE</td><td>PART NUMBER</td><td>MAX. DCLAT +25 °C(μA)</td><td>MAX. DFAT +25 °C120 Hz(%)</td></tr><tr><td></td><td colspan=\"4\">6 VDC AT +85 °C, SURGE = 8 V; 4 VDC AT +125 °C, SURGE = 5 V</td></tr><tr><td>0.22</td><td>A</td><td>150D224(1)006A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.27</td><td>A</td><td>150D274(1)006A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.33</td><td>A</td><td>150D334(1)006A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.39</td><td>A</td><td>150D394(1)006A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.47</td><td>A</td><td>150D474(1)006A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.56</td><td>A</td><td>150D564(1)006A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.68</td><td>A</td><td>150D684(1)006A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.82</td><td>A</td><td>150D824(1)006A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.0</td><td>A</td><td>150D105(1)006A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.2</td><td>A</td><td>150D125(1)006A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.5</td><td>A</td><td>150D155(1)006A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.8</td><td>A</td><td>150D185(1)006A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>2.2</td><td>A</td><td>150D225(1)006A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>2.7</td><td>A</td><td>150D275(1)006A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>3.3</td><td>A</td><td>150D335(1)006A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>3.9</td><td>A</td><td>150D395(1)006A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>4.7</td><td>A</td><td>150D475(1)006A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>5.6</td><td>A</td><td>150D565(1)006A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>6.8</td><td>A</td><td>150D685(1)006A(2)(3)(4)</td><td>0.5</td><td>6</td></tr><tr><td>8.2</td><td>B</td><td>150D825(1)006B(2)(3)(4)</td><td>0.5</td><td>6</td></tr><tr><td>10</td><td>B</td><td>150D106(1)006B(2)(3)(4)</td><td>0.5</td><td>6</td></tr><tr><td>12</td><td>B</td><td>150D126(1)006B(2)(3)(4)</td><td>0.5</td><td>6</td></tr><tr><td>15</td><td>B</td><td>150D156(1)006B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>18</td><td>B</td><td>150D186(1)006B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>22</td><td>B</td><td>150D226(1)006B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>27</td><td>B</td><td>150D276(1)006B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>33</td><td>B</td><td>150D336(1)006B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>39</td><td>B</td><td>150D396(1)006B(2)(3)(4)</td><td>1.0</td><td>6</td></tr></table>",
+      "footnote": "Note • Part number definitions: (1) For 10 % tolerance specify \"X9\"; for 20 % specify \"X0\"; for 5 % \"X5\" (special order) (2) Style number: 0 = no sleeve, 2 = insulated sleeve (3) Packaging options: B = bulk, T = tape and reel, G = ammo pack (4) Termination: E3 = 100 % tin, blank = SnPb",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "150D"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "2"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 49,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "caption": "[Continued Table] (1) When a shrink-fitted insulation is used, it shall lap over the ends of the capacitor body",
+      "content": "<table><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td>CAPACITANCEAT +25 °C120 Hz(μF)</td><td>CASE CODE</td><td>PART NUMBER</td><td>MAX. DCLAT +25 °C(μA)</td><td>MAX. DFAT +25 °C120 Hz(%)</td></tr><tr><td colspan=\"5\">6 VDC AT +85 °C, SURGE = 8 V; 4 VDC AT +125 °C, SURGE = 5 V</td></tr><tr><td>47</td><td>B</td><td>150D476(1)006B(2)(3)(4)</td><td>2.0</td><td>6</td></tr><tr><td>56</td><td>B</td><td>150D566(1)006B(2)(3)(4)</td><td>2.0</td><td>6</td></tr><tr><td>68</td><td>R</td><td>150D686(1)006R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>82</td><td>R</td><td>150D826(1)006R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>100</td><td>R</td><td>150D107(1)006R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>120</td><td>R</td><td>150D127(1)006R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>150</td><td>R</td><td>150D157(1)006R(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>180</td><td>R</td><td>150D187(1)006R(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>220</td><td>S</td><td>150D227(1)006S(2)(3)(4)</td><td>6.0</td><td>8</td></tr><tr><td>270</td><td>S</td><td>150D277(1)006S(2)(3)(4)</td><td>6.0</td><td>8</td></tr><tr><td>330</td><td>S</td><td>150D337(1)006S(2)(3)(4)</td><td>10.0</td><td>8</td></tr><tr><td colspan=\"5\">10 VDC AT +85 °C, SURGE = 13 V; 7 VDC AT +125 °C, SURGE = 9 V</td></tr><tr><td>0.22</td><td>A</td><td>150D224(1)010A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.27</td><td>A</td><td>150D274(1)010A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.33</td><td>A</td><td>150D334(1)010A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.39</td><td>A</td><td>150D394(1)010A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.47</td><td>A</td><td>150D474(1)010A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.56</td><td>A</td><td>150D564(1)010A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.68</td><td>A</td><td>150D684(1)010A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.82</td><td>A</td><td>150D824(1)010A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.0</td><td>A</td><td>150D105(1)010A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.2</td><td>A</td><td>150D125(1)010A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.5</td><td>A</td><td>150D155(1)010A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.8</td><td>A</td><td>150D185(1)010A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>2.2</td><td>A</td><td>150D225(1)010A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>2.7</td><td>A</td><td>150D275(1)010A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>3.3</td><td>A</td><td>150D335(1)010A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>3.9</td><td>A</td><td>150D395(1)010A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>4.7</td><td>A</td><td>150D475(1)010A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>5.6</td><td>B</td><td>150D565(1)010B(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>6.8</td><td>B</td><td>150D685(1)010B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>8.2</td><td>B</td><td>150D825(1)010B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>10</td><td>B</td><td>150D106(1)010B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>12</td><td>B</td><td>150D126(1)010B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>15</td><td>B</td><td>150D156(1)010B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>18</td><td>B</td><td>150D186(1)010B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>22</td><td>B</td><td>150D226(1)010B(2)(3)(4)</td><td>2.0</td><td>6</td></tr><tr><td>27</td><td>B</td><td>150D276(1)010B(2)(3)(4)</td><td>2.0</td><td>6</td></tr><tr><td>33</td><td>B</td><td>150D336(1)010B(2)(3)(4)</td><td>2.0</td><td>6</td></tr><tr><td>39</td><td>B</td><td>150D396(1)010B(2)(3)(4)</td><td>2.0</td><td>6</td></tr><tr><td>47</td><td>R</td><td>150D476(1)010R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>56</td><td>R</td><td>150D566(1)010R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>68</td><td>R</td><td>150D686(1)010R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>82</td><td>R</td><td>150D826(1)010R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>100</td><td>R</td><td>150D107(1)010R(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>120</td><td>R</td><td>150D127(1)010R(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>150</td><td>S</td><td>150D157(1)010S(2)(3)(4)</td><td>10.0</td><td>6</td></tr><tr><td>180</td><td>S</td><td>150D187(1)010S(2)(3)(4)</td><td>10.0</td><td>6</td></tr><tr><td>220</td><td>S</td><td>150D227(1)010S(2)(3)(4)</td><td>10.0</td><td>8</td></tr></table>",
+      "footnote": "Note • Part number definitions: (1) For 10 % tolerance specify \"X9\"; for 20 % specify \"X0\"; for 5 % \"X5\" (special order) (2) Style number: 0 = no sleeve, 2 = insulated sleeve (3) Packaging options: B = bulk, T = tape and reel, G = ammo pack (4) Termination: E3 = 100 % tin, blank = SnPb",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "150D"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "3"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 59,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "caption": "[Continued Table] [Continued Table] (1) When a shrink-fitted insulation is used, it shall lap over the ends of the capacitor body",
+      "content": "<table><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td>CAPACITANCEAT +25 °C120 Hz(μF)</td><td>CASE CODE</td><td>PART NUMBER</td><td>MAX. DCLAT +25 °C(μA)</td><td>MAX. DFAT +25 °C120 Hz(%)</td></tr><tr><td colspan=\"5\">15 VDC AT +85 °C, SURGE = 20 V; 10 VDC AT +125 °C, SURGE = 12 V</td></tr><tr><td>0.22</td><td>A</td><td>150D224(1)015A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.27</td><td>A</td><td>150D274(1)015A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.33</td><td>A</td><td>150D334(1)015A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.39</td><td>A</td><td>150D394(1)015A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.47</td><td>A</td><td>150D474(1)015A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.56</td><td>A</td><td>150D564(1)015A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.68</td><td>A</td><td>150D684(1)015A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.82</td><td>A</td><td>150D824(1)015A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.0</td><td>A</td><td>150D105(1)015A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.2</td><td>A</td><td>150D125(1)015A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.5</td><td>A</td><td>150D155(1)015A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.8</td><td>A</td><td>150D185(1)015A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>2.2</td><td>A</td><td>150D225(1)015A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>2.7</td><td>A</td><td>150D275(1)015A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>3.3</td><td>A</td><td>150D335(1)015A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>3.9</td><td>B</td><td>150D395(1)015B(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>4.7</td><td>B</td><td>150D475(1)015B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>5.6</td><td>B</td><td>150D565(1)015B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>6.8</td><td>B</td><td>150D685(1)015B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>8.2</td><td>B</td><td>150D825(1)015B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>10</td><td>B</td><td>150D106(1)015B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>12</td><td>B</td><td>150D126(1)015B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>15</td><td>B</td><td>150D156(1)015B(2)(3)(4)</td><td>2.0</td><td>6</td></tr><tr><td>18</td><td>B</td><td>150D186(1)015B(2)(3)(4)</td><td>2.0</td><td>6</td></tr><tr><td>22</td><td>B</td><td>150D226(1)015B(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>27</td><td>R</td><td>150D276(1)015R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>33</td><td>R</td><td>150D336(1)015R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>39</td><td>R</td><td>150D396(1)015R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>47</td><td>R</td><td>150D476(1)015R(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>56</td><td>R</td><td>150D566(1)015R(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>68</td><td>R</td><td>150D686(1)015R(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>82</td><td>S</td><td>150D826(1)015S(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>100</td><td>S</td><td>150D107(1)015S(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>120</td><td>S</td><td>150D127(1)015S(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>150</td><td>S</td><td>150D157(1)015S(2)(3)(4)</td><td>10.0</td><td>6</td></tr><tr><td colspan=\"5\">20 VDC AT +85 °C, SURGE = 26 V; 13 VDC AT +125 °C, SURGE = 16 V</td></tr><tr><td>0.033</td><td>A</td><td>150D333(1)020A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.039</td><td>A</td><td>150D393(1)020A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.047</td><td>A</td><td>150D473(1)020A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.056</td><td>A</td><td>150D563(1)020A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.068</td><td>A</td><td>150D683(1)020A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.082</td><td>A</td><td>150D823(1)020A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.10</td><td>A</td><td>150D104(1)020A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.12</td><td>A</td><td>150D124(1)020A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.15</td><td>A</td><td>150D154(1)020A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.18</td><td>A</td><td>150D184(1)020A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.22</td><td>A</td><td>150D224(1)020A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.27</td><td>A</td><td>150D274(1)020A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.33</td><td>A</td><td>150D334(1)020A(2)(3)(4)</td><td>0.5</td><td>2</td></tr></table>",
+      "footnote": "Note • Part number definitions: (1) For 10 % tolerance specify \"X9\"; for 20 % specify \"X0\"; for 5 % \"X5\" (special order) (2) Style number: 0 = no sleeve, 2 = insulated sleeve (3) Packaging options: B = bulk, T = tape and reel, G = ammo pack (4) Termination: E3 = 100 % tin, blank = SnPb",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "150D"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "4"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 69,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] (1) When a shrink-fitted insulation is used, it shall lap over the ends of the capacitor body",
+      "content": "<table><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td>CAPACITANCEAT +25 °C120 Hz(μF)</td><td>CASE CODE</td><td>PART NUMBER</td><td>MAX. DCLAT +25 °C(μA)</td><td>MAX. DFAT +25 °C120 Hz(%)</td></tr><tr><td colspan=\"5\">20 VDC AT +85 °C, SURGE = 26 V; 13 VDC AT +125 °C, SURGE = 16 V</td></tr><tr><td>0.39</td><td>A</td><td>150D394(1)020A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.47</td><td>A</td><td>150D474(1)020A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.56</td><td>A</td><td>150D564(1)020A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.68</td><td>A</td><td>150D684(1)020A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.82</td><td>A</td><td>150D824(1)020A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.0</td><td>A</td><td>150D105(1)020A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.2</td><td>A</td><td>150D125(1)020A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.5</td><td>A</td><td>150D155(1)020A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.8</td><td>A</td><td>150D185(1)020A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>2.2</td><td>A</td><td>150D225(1)020A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>2.7</td><td>B</td><td>150D275(1)020B(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>3.3</td><td>B</td><td>150D335(1)020B(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>3.9</td><td>B</td><td>150D395(1)020B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>4.7</td><td>B</td><td>150D475(1)020B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>5.6</td><td>B</td><td>150D565(1)020B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>6.8</td><td>B</td><td>150D685(1)020B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>8.2</td><td>B</td><td>150D825(1)020B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>10</td><td>B</td><td>150D106(1)020B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>12</td><td>B</td><td>150D126(1)020B(2)(3)(4)</td><td>1.0</td><td>6</td></tr><tr><td>15</td><td>B</td><td>150D156(1)020B(2)(3)(4)</td><td>2.0</td><td>6</td></tr><tr><td>18</td><td>R</td><td>150D186(1)020R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>22</td><td>R</td><td>150D226(1)020R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>27</td><td>R</td><td>150D276(1)020R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>33</td><td>R</td><td>150D336(1)020R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>39</td><td>R</td><td>150D396(1)020R(2)(3)(4)</td><td>3.0</td><td>6</td></tr><tr><td>47</td><td>R</td><td>150D476(1)020R(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>56</td><td>S</td><td>150D566(1)020S(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>68</td><td>S</td><td>150D686(1)020S(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>82</td><td>S</td><td>150D826(1)020S(2)(3)(4)</td><td>6.0</td><td>6</td></tr><tr><td>100</td><td>S</td><td>150D107(1)020S(2)(3)(4)</td><td>10.0</td><td>6</td></tr><tr><td colspan=\"5\">25 VDC AT +85 °C, SURGE = 32 V; 17 VDC AT +125 °C, SURGE = 21 V</td></tr><tr><td>1.2</td><td>A</td><td>150D125(1)025A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.5</td><td>A</td><td>150D155(1)025A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.8</td><td>A</td><td>150D185(1)025A(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>4.7</td><td>B</td><td>150D475(1)025B(2)(3)(4)</td><td>1.2</td><td>4</td></tr><tr><td>5.6</td><td>B</td><td>150D565(1)025B(2)(3)(4)</td><td>1.4</td><td>4</td></tr><tr><td>6.8</td><td>B</td><td>150D685(1)025B(2)(3)(4)</td><td>1.7</td><td>4</td></tr><tr><td>8.2</td><td>B</td><td>150D825(1)025B(2)(3)(4)</td><td>2.1</td><td>4</td></tr><tr><td>10</td><td>B</td><td>150D106(1)025B(2)(3)(4)</td><td>2.5</td><td>6</td></tr><tr><td>15</td><td>B</td><td>150D156(1)025B(2)(3)(4)</td><td>3.8</td><td>6</td></tr><tr><td>33</td><td>R</td><td>150D336(1)025R(2)(3)(4)</td><td>8.3</td><td>6</td></tr><tr><td>68</td><td>S</td><td>150D686(1)025S(2)(3)(4)</td><td>17</td><td>6</td></tr><tr><td>100</td><td>S</td><td>150D107(1)025S(2)(3)(4)</td><td>25</td><td>6</td></tr><tr><td colspan=\"5\">35 VDC AT +85 °C, SURGE = 46 V; 23 VDC AT +125 °C, SURGE = 28 V</td></tr><tr><td>0.033</td><td>A</td><td>150D333(1)035A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.039</td><td>A</td><td>150D393(1)035A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.047</td><td>A</td><td>150D473(1)035A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.056</td><td>A</td><td>150D563(1)035A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.068</td><td>A</td><td>150D683(1)035A(2)(3)(4)</td><td>0.1</td><td>2</td></tr></table>",
+      "footnote": "Note • Part number definitions: (1) For 10 % tolerance specify \"X9\"; for 20 % specify \"X0\"; for 5 % \"X5\" (special order) (2) Style number: 0 = no sleeve, 2 = insulated sleeve (3) Packaging options: B = bulk, T = tape and reel, G = ammo pack (4) Termination: E3 = 100 % tin, blank = SnPb",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "150D"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "5"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 79,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] (1) When a shrink-fitted insulation is used, it shall lap over the ends of the capacitor body",
+      "content": "<table><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td>CAPACITANCEAT +25 °C120 Hz(μF)</td><td>CASE CODE</td><td>PART NUMBER</td><td>MAX. DCL AT +25 °C(μA)</td><td>MAX. DF AT +25 °C120 Hz(%)</td></tr><tr><td colspan=\"5\">35 VDC AT +85 °C, SURGE = 46 V; 23 VDC AT +125 °C, SURGE = 28 V</td></tr><tr><td>0.082</td><td>A</td><td>150D823(1)035A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.10</td><td>A</td><td>150D104(1)035A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.12</td><td>A</td><td>150D124(1)035A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.15</td><td>A</td><td>150D154(1)035A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.18</td><td>A</td><td>150D184(1)035A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.22</td><td>A</td><td>150D224(1)035A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.27</td><td>A</td><td>150D274(1)035A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.33</td><td>A</td><td>150D334(1)035A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.39</td><td>A</td><td>150D394(1)035A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.47</td><td>A</td><td>150D474(1)035A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.56</td><td>A</td><td>150D564(1)035A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.68</td><td>A</td><td>150D684(1)035A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.82</td><td>A</td><td>150D824(1)035A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.0</td><td>A</td><td>150D105(1)035A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.2</td><td>B</td><td>150D125(1)035B(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.5</td><td>B</td><td>150D155(1)035B(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.8</td><td>B</td><td>150D185(1)035B(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>2.2</td><td>B</td><td>150D225(1)035B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>2.7</td><td>B</td><td>150D275(1)035B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>3.3</td><td>B</td><td>150D335(1)035B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>3.9</td><td>B</td><td>150D395(1)035B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>4.7</td><td>B</td><td>150D475(1)035B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>5.6</td><td>B</td><td>150D565(1)035B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>6.8</td><td>B</td><td>150D685(1)035B(2)(3)(4)</td><td>2.0</td><td>4</td></tr><tr><td>8.2</td><td>R</td><td>150D825(1)035R(2)(3)(4)</td><td>3.0</td><td>4</td></tr><tr><td>10</td><td>R</td><td>150D106(1)035R(2)(3)(4)</td><td>3.0</td><td>4</td></tr><tr><td>12</td><td>R</td><td>150D126(1)035R(2)(3)(4)</td><td>3.0</td><td>4</td></tr><tr><td>15</td><td>R</td><td>150D156(1)035R(2)(3)(4)</td><td>3.0</td><td>4</td></tr><tr><td>18</td><td>R</td><td>150D186(1)035R(2)(3)(4)</td><td>3.0</td><td>4</td></tr><tr><td>22</td><td>R</td><td>150D226(1)035R(2)(3)(4)</td><td>6.0</td><td>4</td></tr><tr><td>27</td><td>S</td><td>150D276(1)035S(2)(3)(4)</td><td>6.0</td><td>4</td></tr><tr><td>33</td><td>S</td><td>150D336(1)035S(2)(3)(4)</td><td>6.0</td><td>4</td></tr><tr><td>39</td><td>S</td><td>150D396(1)035S(2)(3)(4)</td><td>6.0</td><td>4</td></tr><tr><td>47</td><td>S</td><td>150D476(1)035S(2)(3)(4)</td><td>10.0</td><td>4</td></tr><tr><td colspan=\"5\">50 VDC AT +85 °C, SURGE = 65 V; 33 VDC AT +125 °C, SURGE = 40 V</td></tr><tr><td>0.056</td><td>A</td><td>150D563(1)050A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.068</td><td>A</td><td>150D683(1)050A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.082</td><td>A</td><td>150D823(1)050A(2)(3)(4)</td><td>0.1</td><td>2</td></tr><tr><td>0.10</td><td>A</td><td>150D104(1)050A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.12</td><td>A</td><td>150D124(1)050A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.15</td><td>A</td><td>150D154(1)050A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.18</td><td>A</td><td>150D184(1)050A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.22</td><td>A</td><td>150D224(1)050A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.27</td><td>A</td><td>150D274(1)050A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.33</td><td>A</td><td>150D334(1)050A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.39</td><td>A</td><td>150D394(1)050A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.47</td><td>A</td><td>150D474(1)050A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.56</td><td>A</td><td>150D564(1)050A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.68</td><td>A</td><td>150D684(1)050A(2)(3)(4)</td><td>0.5</td><td>2</td></tr></table>",
+      "footnote": "Note • Part number definitions: (1) For 10 % tolerance specify \"X9\"; for 20 % specify \"X0\"; for 5 % \"X5\" (special order) (2) Style number: 0 = no sleeve, 2 = insulated sleeve (3) Packaging options: B = bulk, T = tape and reel, G = ammo pack (4) Termination: E3 = 100 % tin, blank = SnPb",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "150D"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "6"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 89,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] (1) When a shrink-fitted insulation is used, it shall lap over the ends of the capacitor body",
+      "content": "<table><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td>CAPACITANCEAT +25 °C120 Hz(μF)</td><td>CASE CODE</td><td>PART NUMBER</td><td>MAX. DCLAT +25 °C(μA)</td><td>MAX. DFAT +25 °C120 Hz(%)</td></tr><tr><td colspan=\"5\">50 VDC AT +85 °C, SURGE = 65 V; 33 VDC AT +125 °C, SURGE = 40 V</td></tr><tr><td>0.82</td><td>A</td><td>150D824(1)050A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.0</td><td>A</td><td>150D105(1)050A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.2</td><td>B</td><td>150D125(1)050B(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.5</td><td>B</td><td>150D155(1)050B(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.8</td><td>B</td><td>150D185(1)050B(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>2.2</td><td>B</td><td>150D225(1)050B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>2.7</td><td>B</td><td>150D275(1)050B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>3.3</td><td>B</td><td>150D335(1)050B(2)(3)(4)</td><td>2.0</td><td>4</td></tr><tr><td>3.9</td><td>B</td><td>150D395(1)050B(2)(3)(4)</td><td>2.0</td><td>4</td></tr><tr><td>4.7</td><td>B</td><td>150D475(1)050B(2)(3)(4)</td><td>3.0</td><td>4</td></tr><tr><td>5.6</td><td>R</td><td>150D565(1)050R(2)(3)(4)</td><td>3.0</td><td>4</td></tr><tr><td>6.8</td><td>R</td><td>150D685(1)050R(2)(3)(4)</td><td>3.0</td><td>4</td></tr><tr><td>8.2</td><td>R</td><td>150D825(1)050R(2)(3)(4)</td><td>3.0</td><td>4</td></tr><tr><td>10</td><td>R</td><td>150D106(1)050R(2)(3)(4)</td><td>3.0</td><td>4</td></tr><tr><td>12</td><td>R</td><td>150D126(1)050R(2)(3)(4)</td><td>3.0</td><td>4</td></tr><tr><td>15</td><td>R</td><td>150D156(1)050R(2)(3)(4)</td><td>6.0</td><td>4</td></tr><tr><td>18</td><td>R</td><td>150D186(1)050R(2)(3)(4)</td><td>6.0</td><td>4</td></tr><tr><td>22</td><td>S</td><td>150D226(1)050S(2)(3)(4)</td><td>6.0</td><td>4</td></tr><tr><td colspan=\"5\">60 VDC AT +85 °C, SURGE = 78 V; 40 VDC AT +125 °C, SURGE = 49 V</td></tr><tr><td>0.10</td><td>A</td><td>150D104(1)060A(2)(3)(4)</td><td>0.5</td><td>4.0</td></tr><tr><td>0.12</td><td>A</td><td>150D124(1)060A(2)(3)(4)</td><td>0.5</td><td>4.0</td></tr><tr><td>0.15</td><td>A</td><td>150D154(1)060A(2)(3)(4)</td><td>0.5</td><td>4.0</td></tr><tr><td>0.18</td><td>A</td><td>150D184(1)060A(2)(3)(4)</td><td>0.5</td><td>4.0</td></tr><tr><td>0.22</td><td>A</td><td>150D224(1)060A(2)(3)(4)</td><td>0.5</td><td>4.0</td></tr><tr><td>0.27</td><td>A</td><td>150D274(1)060A(2)(3)(4)</td><td>0.5</td><td>4.0</td></tr><tr><td>0.33</td><td>A</td><td>150D334(1)060A(2)(3)(4)</td><td>0.5</td><td>4.0</td></tr><tr><td>0.39</td><td>A</td><td>150D394(1)060A(2)(3)(4)</td><td>0.5</td><td>4.0</td></tr><tr><td>0.47</td><td>A</td><td>150D474(1)060A(2)(3)(4)</td><td>0.5</td><td>4.0</td></tr><tr><td>0.56</td><td>A</td><td>150D564(1)060A(2)(3)(4)</td><td>0.5</td><td>4.0</td></tr><tr><td>0.68</td><td>A</td><td>150D684(1)060A(2)(3)(4)</td><td>0.5</td><td>4.0</td></tr><tr><td>1.0</td><td>B</td><td>150D105(1)060B(2)(3)(4)</td><td>0.5</td><td>4.0</td></tr><tr><td>2.2</td><td>B</td><td>150D225(1)060B(2)(3)(4)</td><td>1.0</td><td>4.0</td></tr><tr><td>4.7</td><td>R</td><td>150D475(1)060R(2)(3)(4)</td><td>3.0</td><td>6.0</td></tr><tr><td>5.6</td><td>R</td><td>150D565(1)060R(2)(3)(4)</td><td>3.0</td><td>6.0</td></tr><tr><td>6.8</td><td>R</td><td>150D685(1)060R(2)(3)(4)</td><td>4.0</td><td>6.0</td></tr><tr><td>8.2</td><td>R</td><td>150D825(1)060R(2)(3)(4)</td><td>5.0</td><td>6.0</td></tr><tr><td>10</td><td>R</td><td>150D106(1)060R(2)(3)(4)</td><td>6.0</td><td>6.0</td></tr><tr><td>12</td><td>S</td><td>150D126(1)060S(2)(3)(4)</td><td>6.0</td><td>6.0</td></tr><tr><td>15</td><td>S</td><td>150D156(1)060S(2)(3)(4)</td><td>9.0</td><td>6.0</td></tr><tr><td>18</td><td>S</td><td>150D186(1)060S(2)(3)(4)</td><td>10.0</td><td>6.0</td></tr><tr><td>22</td><td>S</td><td>150D226(1)060S(2)(3)(4)</td><td>12.0</td><td>6.0</td></tr><tr><td colspan=\"5\">75 VDC AT +85 °C, SURGE = 98 V; 50 VDC AT +125 °C, SURGE = 64 V</td></tr><tr><td>0.033</td><td>A</td><td>150D333(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.039</td><td>A</td><td>150D393(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.047</td><td>A</td><td>150D473(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.056</td><td>A</td><td>150D563(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.068</td><td>A</td><td>150D683(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.082</td><td>A</td><td>150D823(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.10</td><td>A</td><td>150D104(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr></table>",
+      "footnote": "Note • Part number definitions: (1) For 10 % tolerance specify \"X9\"; for 20 % specify \"X0\"; for 5 % \"X5\" (special order) (2) Style number: 0 = no sleeve, 2 = insulated sleeve (3) Packaging options: B = bulk, T = tape and reel, G = ammo pack (4) Termination: E3 = 100 % tin, blank = SnPb",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "150D"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "7"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 99,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] (1) When a shrink-fitted insulation is used, it shall lap over the ends of the capacitor body",
+      "content": "<table><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td>CAPACITANCEAT +25 °C120 Hz(μF)</td><td>CASE CODE</td><td>PART NUMBER</td><td>MAX. DCLAT +25 °C(μA)</td><td>MAX. DFAT +25 °C120 Hz(%)</td></tr><tr><td colspan=\"5\">75 VDC AT +85 °C, SURGE = 98 V; 50 VDC AT +125 °C, SURGE = 64 V</td></tr><tr><td>0.12</td><td>A</td><td>150D124(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.15</td><td>A</td><td>150D154(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.18</td><td>A</td><td>150D184(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.22</td><td>A</td><td>150D224(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.27</td><td>A</td><td>150D274(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.33</td><td>A</td><td>150D334(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.39</td><td>A</td><td>150D394(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.47</td><td>A</td><td>150D474(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.56</td><td>A</td><td>150D564(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.68</td><td>A</td><td>150D684(1)075A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.82</td><td>B</td><td>150D824(1)075B(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.0</td><td>B</td><td>150D105(1)075B(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.2</td><td>B</td><td>150D125(1)075B(2)(3)(4)</td><td>0.5</td><td>4</td></tr><tr><td>1.5</td><td>B</td><td>150D155(1)075B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>1.8</td><td>B</td><td>150D185(1)075B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>2.2</td><td>B</td><td>150D225(1)075B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>2.7</td><td>B</td><td>150D275(1)075B(2)(3)(4)</td><td>1.0</td><td>4</td></tr><tr><td>3.3</td><td>B</td><td>150D335(1)075B(2)(3)(4)</td><td>2.0</td><td>4</td></tr><tr><td>3.9</td><td>B</td><td>150D395(1)075B(2)(3)(4)</td><td>2.0</td><td>4</td></tr><tr><td>4.7</td><td>R</td><td>150D475(1)075R(2)(3)(4)</td><td>4.0</td><td>4</td></tr><tr><td>5.6</td><td>R</td><td>150D565(1)075R(2)(3)(4)</td><td>4.0</td><td>4</td></tr><tr><td>6.8</td><td>R</td><td>150D685(1)075R(2)(3)(4)</td><td>6.0</td><td>4</td></tr><tr><td>8.2</td><td>R</td><td>150D825(1)075R(2)(3)(4)</td><td>6.0</td><td>4</td></tr><tr><td>10</td><td>R</td><td>150D106(1)075R(2)(3)(4)</td><td>8.0</td><td>4</td></tr><tr><td>12</td><td>S</td><td>150D126(1)075S(2)(3)(4)</td><td>10.0</td><td>4</td></tr><tr><td>15</td><td>S</td><td>150D156(1)075S(2)(3)(4)</td><td>12.0</td><td>4</td></tr><tr><td colspan=\"5\">100 VDC AT +85 °C, SURGE = 130 V; 67 VDC AT +125 °C, SURGE = 86 V</td></tr><tr><td>0.033</td><td>A</td><td>150D333(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.039</td><td>A</td><td>150D393(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.047</td><td>A</td><td>150D473(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.056</td><td>A</td><td>150D563(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.068</td><td>A</td><td>150D683(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.082</td><td>A</td><td>150D823(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.10</td><td>A</td><td>150D104(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.12</td><td>A</td><td>150D124(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.15</td><td>A</td><td>150D154(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.18</td><td>A</td><td>150D184(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.22</td><td>A</td><td>150D224(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.27</td><td>A</td><td>150D274(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.33</td><td>A</td><td>150D334(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.39</td><td>A</td><td>150D394(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.47</td><td>A</td><td>150D474(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.56</td><td>A</td><td>150D564(1)100A(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.68</td><td>B</td><td>150D684(1)100B(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>0.82</td><td>B</td><td>150D824(1)100B(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.0</td><td>B</td><td>150D105(1)100B(2)(3)(4)</td><td>0.5</td><td>2</td></tr><tr><td>1.2</td><td>B</td><td>150D125(1)100B(2)(3)(4)</td><td>0.5</td><td>3</td></tr><tr><td>1.5</td><td>B</td><td>150D155(1)100B(2)(3)(4)</td><td>0.6</td><td>3</td></tr><tr><td>1.8</td><td>B</td><td>150D185(1)100B(2)(3)(4)</td><td>0.6</td><td>3</td></tr><tr><td>2.2</td><td>B</td><td>150D225(1)100B(2)(3)(4)</td><td>0.6</td><td>3</td></tr></table>",
+      "footnote": "Note • Part number definitions: (1) For 10 % tolerance specify \"X9\"; for 20 % specify \"X0\"; for 5 % \"X5\" (special order) (2) Style number: 0 = no sleeve, 2 = insulated sleeve (3) Packaging options: B = bulk, T = tape and reel, G = ammo pack (4) Termination: E3 = 100 % tin, blank = SnPb",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "150D"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "8"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 109,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] (1) When a shrink-fitted insulation is used, it shall lap over the ends of the capacitor body",
+      "content": "<table><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td colspan=\"5\">STANDARD RATINGS</td></tr><tr><td>CAPACITANCEAT +25 °C120 Hz(μF)</td><td>CASE CODE</td><td>PART NUMBER</td><td>MAX. DCLAT +25 °C(μA)</td><td>MAX. DFAT +25 °C120 Hz(%)</td></tr><tr><td colspan=\"5\">100 VDC AT +85 °C, SURGE = 130 V; 67 VDC AT +125 °C, SURGE = 86 V</td></tr><tr><td>2.7</td><td>B</td><td>150D275(1)100B(2)(3)(4)</td><td>0.6</td><td>3</td></tr><tr><td>3.3</td><td>R</td><td>150D335(1)100R(2)(3)(4)</td><td>2.5</td><td>3</td></tr><tr><td>3.9</td><td>R</td><td>150D395(1)100R(2)(3)(4)</td><td>3.0</td><td>3</td></tr><tr><td>4.7</td><td>R</td><td>150D475(1)100R(2)(3)(4)</td><td>4.0</td><td>3</td></tr><tr><td>5.6</td><td>R</td><td>150D565(1)100R(2)(3)(4)</td><td>4.0</td><td>3</td></tr><tr><td>6.8</td><td>R</td><td>150D685(1)100R(2)(3)(4)</td><td>6.0</td><td>3</td></tr><tr><td>8.2</td><td>S</td><td>150D825(1)100S(2)(3)(4)</td><td>6.0</td><td>3</td></tr><tr><td>10</td><td>S</td><td>150D106(1)100S(2)(3)(4)</td><td>6.0</td><td>3</td></tr><tr><td colspan=\"5\">125 VDC AT +85 °C, SURGE = 140 V; 82 VDC AT +125 °C, SURGE = 94 V</td></tr><tr><td>0.027</td><td>A</td><td>150D273(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.033</td><td>A</td><td>150D333(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.039</td><td>A</td><td>150D393(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.047</td><td>A</td><td>150D473(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.056</td><td>A</td><td>150D563(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.068</td><td>A</td><td>150D683(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.082</td><td>A</td><td>150D823(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.10</td><td>A</td><td>150D104(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.12</td><td>A</td><td>150D124(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.15</td><td>A</td><td>150D154(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.18</td><td>A</td><td>150D184(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.22</td><td>A</td><td>150D224(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.27</td><td>A</td><td>150D274(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.33</td><td>A</td><td>150D334(1)125A(2)(3)(4)</td><td>1.0</td><td>2</td></tr><tr><td>0.39</td><td>A</td><td>150D394(1)125A(2)(3)(4)</td><td>1.5</td><td>2</td></tr><tr><td>0.47</td><td>A</td><td>150D474(1)125A(2)(3)(4)</td><td>1.5</td><td>2</td></tr><tr><td>0.56</td><td>B</td><td>150D564(1)125B(2)(3)(4)</td><td>1.6</td><td>2</td></tr><tr><td>0.68</td><td>B</td><td>150D684(1)125B(2)(3)(4)</td><td>1.8</td><td>2</td></tr><tr><td>0.82</td><td>B</td><td>150D824(1)125B(2)(3)(4)</td><td>2.0</td><td>2</td></tr><tr><td>1.0</td><td>B</td><td>150D105(1)125B(2)(3)(4)</td><td>2.0</td><td>2</td></tr><tr><td>1.2</td><td>B</td><td>150D125(1)125B(2)(3)(4)</td><td>2.0</td><td>3</td></tr><tr><td>1.5</td><td>B</td><td>150D155(1)125B(2)(3)(4)</td><td>2.0</td><td>3</td></tr><tr><td>1.8</td><td>B</td><td>150D185(1)125B(2)(3)(4)</td><td>2.0</td><td>3</td></tr><tr><td>2.2</td><td>B</td><td>150D225(1)125B(2)(3)(4)</td><td>2.0</td><td>3</td></tr></table>",
+      "footnote": "Note • Part number definitions: (1) For 10 % tolerance specify \"X9\"; for 20 % specify \"X0\"; for 5 % \"X5\" (special order) (2) Style number: 0 = no sleeve, 2 = insulated sleeve (3) Packaging options: B = bulk, T = tape and reel, G = ammo pack (4) Termination: E3 = 100 % tin, blank = SnPb",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 110,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"3\">TAPE AND REEL PACKAGING in inches [millimeters]</td></tr><tr><td rowspan=\"2\"><img src=\"images/292c547fb23be20c1091f379cadf6febac1a8b4272ab2fd2787638b6fd12b6e0.jpg\"/></td><td><img src=\"images/ac915bc707256d34c3fdefeb52d64eca552c42c76c06487fa346a3ac50d65d9d.jpg\"/></td><td><img src=\"images/586411c1e7b8152cccccf8495d649f6c37b575dfbd6268a09f88925926246f2c.jpg\"/></td></tr><tr><td colspan=\"2\">Section “A” - “A”</td></tr></table>",
+      "footnote": "Revision: 26-Mar-2026 Document Number: 40015",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "150D"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "9"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 118,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "caption": "[Continued Table] Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > Note",
+      "content": "<table><tr><td colspan=\"3\">TAPE AND REEL PACKAGING in inches [millimeters]</td></tr><tr><td colspan=\"7\">STANDARD PACKAGING QUANTITY AND DIMENSIONS in inches [millimeters]</td></tr><tr><td rowspan=\"2\">CASE CODE</td><td rowspan=\"2\">COMPONENT SPACING A</td><td colspan=\"2\">TAPE AND REEL</td><td colspan=\"2\">AMMO PACK</td><td>BULK PACKAGING</td></tr><tr><td>TAPE SPACING B</td><td>UNITS PER REEL</td><td>TAPE SPACING B</td><td>UNITS PER BOX</td><td>UNITS QUANTITY</td></tr><tr><td>A</td><td>0.200 ± 0.015[5.08 ± 0.38]</td><td>2.500 ± 0.062[63.5 ± 1.57]</td><td>1000</td><td>2.063 ± 0.073[53 ± 2]</td><td>500</td><td>100 (box)</td></tr><tr><td>B</td><td>0.200 ± 0.015[5.08 ± 0.38]</td><td>2.500 ± 0.062[63.5 ± 1.57]</td><td>1000</td><td>2.063 ± 0.073[53 ± 2]</td><td>500</td><td>75 (box)</td></tr><tr><td>R</td><td>0.400 ± 0.015[10.16 ± 0.38]</td><td>2.875 ± 0.062[73.03 ± 1.57]</td><td>500</td><td>2.063 ± 0.073[53 ± 2]</td><td>250</td><td>50(plastic trays in box)</td></tr><tr><td>S</td><td>0.400 ± 0.015[10.16 ± 0.38]</td><td>2.875 ± 0.062[73.03 ± 1.57]</td><td>500</td><td>2.063 ± 0.073[53 ± 2]</td><td>250</td><td>25(plastic trays in box)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 119,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > STANDARD REEL PACKAGING INFORMATION",
+      "content": "STANDARD REEL PACKAGING INFORMATION"
+    },
+    {
+      "block_idx": 120,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 1. Component Leads",
+      "content": "1. Component Leads"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 1. Component Leads",
+      "content": "a. Component leads shall not be bent beyond 0.047\" [1.19 mm] maximum from their nominal position when measured from the leading edge of the component lead at the inside tape edge and at the lead egress from the component."
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 1. Component Leads",
+      "content": "b. The \"C\" dimension shall be governed by the overall length of the reel packaged component. The distance between flanges shall be 0.125\" to 0.250\" [3.18 mm to 6.35 mm] greater than the overall component length."
+    },
+    {
+      "block_idx": 123,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 2. Orientation",
+      "content": "2. Orientation"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 2. Orientation",
+      "content": "All polarized components must be oriented to one direction. The cathode lead tape shall be a color and the anode lead tape shall be white."
+    },
+    {
+      "block_idx": 125,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 3. Reeling",
+      "content": "3. Reeling"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 3. Reeling",
+      "content": "a. Components on any reel shall not represent more than two date codes when date code identification is required."
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 3. Reeling",
+      "content": "b. Component leads shall be positioned between pairs of 0.250\" [6.35 mm] tape."
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 3. Reeling",
+      "content": "c. The disposable reels have hubs and corrugated fibreboard flanges and core or equivalent."
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 3. Reeling",
+      "content": "d. A minimum of 12.0\" [304.8 mm] leader of tape shall be provided before the first and after the last component on the reel."
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 3. Reeling",
+      "content": "e. 50 lb or 60 lb. Kraft paper must be wound between layer of components as far as necessary for component protection. Width of paper to be 0.062\" to 0.250\" [1.57 mm to 6.35 mm] less than the \"C\" dimension of the reel. Solid-electrolyte TANTALEX capacitors hermetically-sealed, axial-lead."
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 3. Reeling",
+      "content": "f. A row of components must be centered between tapes $\\pm 0.047\"$ [1.19 mm]. In addition, individual components may deviate from center of component row $\\pm 0.031\"$ [0.79 mm]."
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 3. Reeling",
+      "content": "g. Staples shall not be used for splicing. Not more than 4 layers of tape shall be used in any splice area and no tape shall be offset from another by more than 0.031\" [0.79 mm] non-cumulative. Tape splices shall overlap at least 6.0\" [152.4 mm] for butt joints and at least 3.0\" [76.2 mm] for lap joints and shall not be weaker than unspliced tape. Universal splicing clips may also be used."
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 3. Reeling",
+      "content": "h. Quantity per reel shall be controlled so that tape components and cover shall not extend beyond the smallest dimension of the flange (either across flats or diameter). Once the quantity per reel for each part number has been established, future orders for that part number shall be packaged in that quantity. When order or release quantity is less than the established quantity, a standard commercial pack is to be used."
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 3. Reeling",
+      "content": "i. A maximum of 0.25 % of the components per reel quantity may be missing without consecutive missing components."
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 3. Reeling",
+      "content": "j. Adequate protection must be provided to prevent physical damage to both reel and components during shipment and storage."
+    },
+    {
+      "block_idx": 136,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 4. Marking",
+      "content": "4. Marking"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 4. Marking",
+      "content": "Minimum reel and carton marking shall consist of the following: customer part number, purchase order no., quantity, package date, manufacturer's name, electrical value, date code, Vishay Sprague part number and country of origin."
+    },
+    {
+      "block_idx": 138,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 4. Marking",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"2\">PRODUCT INFORMATION</td></tr><tr><td>Mounting of Through Hole Components</td><td>www.vishay.com/doc?40108</td></tr><tr><td>Solid Tantalum Capacitors (With  $MnO_{2}$  Electrolyte) Voltage Derating</td><td>www.vishay.com/doc?40246</td></tr><tr><td colspan=\"2\">SELECTOR GUIDES</td></tr><tr><td>Selector Guide</td><td>www.vishay.com/doc?49054</td></tr><tr><td colspan=\"2\">FAQ</td></tr><tr><td>Frequently Asked Questions</td><td>www.vishay.com/doc?40110</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 4. Marking",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 4. Marking",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 4. Marking",
+      "content": "150D"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 4. Marking",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 4. Marking",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 4. Marking",
+      "content": "10"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 4. Marking",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 4. Marking",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 147,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > TYPICAL CURVES AT +25 °C, IMPEDANCE AND ESR VS. FREQUENCY",
+      "content": "TYPICAL CURVES AT +25 °C, IMPEDANCE AND ESR VS. FREQUENCY"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > TYPICAL CURVES AT +25 °C, IMPEDANCE AND ESR VS. FREQUENCY",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > TYPICAL CURVES AT +25 °C, IMPEDANCE AND ESR VS. FREQUENCY",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > TYPICAL CURVES AT +25 °C, IMPEDANCE AND ESR VS. FREQUENCY",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > TYPICAL CURVES AT +25 °C, IMPEDANCE AND ESR VS. FREQUENCY",
+      "content": "150D"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > TYPICAL CURVES AT +25 °C, IMPEDANCE AND ESR VS. FREQUENCY",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > TYPICAL CURVES AT +25 °C, IMPEDANCE AND ESR VS. FREQUENCY",
+      "content": "11"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > TYPICAL CURVES AT +25 °C, IMPEDANCE AND ESR VS. FREQUENCY",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > TYPICAL CURVES AT +25 °C, IMPEDANCE AND ESR VS. FREQUENCY",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 156,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "PERFORMANCE CHARACTERISTICS"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "1. Operating Temperature: capacitors are designed to operate over the temperature range of $-55\\ ^{\\circ}C$ to $+85\\ ^{\\circ}C$ with no derating."
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "1.1 Capacitors may be operated up to +125 °C with voltage derating to two-thirds the +85 °C rating."
+    },
+    {
+      "block_idx": 159,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"2\">+85 °C RATING</td><td colspan=\"2\">+125 °C RATING</td></tr><tr><td>WORKING VOLTAGE (V)</td><td>SURGE VOLTAGE (V)</td><td>WORKING VOLTAGE (V)</td><td>SURGE VOLTAGE (V)</td></tr><tr><td>6</td><td>8</td><td>4</td><td>5</td></tr><tr><td>10</td><td>13</td><td>7</td><td>9</td></tr><tr><td>15</td><td>20</td><td>10</td><td>12</td></tr><tr><td>20</td><td>26</td><td>13</td><td>16</td></tr><tr><td>35</td><td>46</td><td>23</td><td>28</td></tr><tr><td>50</td><td>65</td><td>33</td><td>40</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "2. DC Working Voltage: the DC working voltage is the maximum operating voltage for continuous duty at the rated temperature."
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "3. Surge Voltage: the surge DC rating is the maximum voltage to which the capacitors may be subjected under any conditions, including transients and peak ripple at the highest line voltage."
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "3.1 Surge Voltage Test: capacitors shall withstand the surge voltage applied in series with a $33 \\Omega \\pm 5 \\%$ resistor at the rate of 1.5 min on, 1.5 min off at +85 °C, for 1000 successive test cycles."
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "3.2 Following the surge voltage test, the dissipation factor and the leakage current shall meet the initial requirements; the capacitance shall not have changed more than $\\pm10\\%$ ."
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "4. Capacitance Tolerance: the capacitance of all capacitors shall be within the specified tolerance limits of the nominal rating."
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "4.1 Capacitance measurements shall be made by means of polarized capacitance bridge. The polarizing voltage shall be of such magnitude that there shall be no reversal of polarity due to the AC component. The maximum DC bias voltage applied to capacitors during measurement shall be 2.2 V. Maximum AC voltage: 1 $V_{RMS}$ at 120 Hz at +25 °C. If the AC voltage applied is ≤ 0.5 $V_{RMS}$ , no DC bias is required. Measurement accuracy of the bridge shall be within ± 2 %."
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "5. Capacitance Change with Temperature: the capacitance change with temperature shall not exceed the following percentage of the capacitance measured at +25 %"
+    },
+    {
+      "block_idx": 167,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "caption": "",
+      "content": "<table><tr><td> $-55^{\\circ}C$ </td><td> $+85^{\\circ}C$ </td><td> $+125^{\\circ}C$ </td></tr><tr><td> $-10\\%$ </td><td> $+8\\%$ </td><td> $+12\\%$ </td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "6. Dissipation Factor: the dissipation factor shall not exceed values listed in the Standard Ratings table."
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "6.1 Measurements shall be made by the bridge method at frequency of 120 Hz and at temperature of +25 °C."
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "7. Leakage Current: capacitors shall be stabilized at the rated temperature for 30 min. Rated voltage shall be applied to capacitors for 5 min using a steady source of power (such as a regulated power supply) with 1000 $\\Omega$ resistor connected in series with the capacitor under test to limit the charging current. Leakage current shall then be measured."
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "Note that the leakage current varies with temperature and applied voltage. See graph below for the appropriate adjustment factor."
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "150D"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "12"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 180,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "PERFORMANCE CHARACTERISTICS (Continued)"
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "7.1 At +25 °C, the leakage current shall not exceed the value listed in the Standard Ratings table."
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "7.2 At +85 °C, the leakage current shall not exceed 10 times the value listed in the Standard Ratings table."
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "7.3 At +125 °C, the leakage current shall not exceed 15 times the value listed in the Standard Ratings table."
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "8. Life Test: capacitors shall withstand rated DC voltage applied at +85 °C for 2000 h or rated DC voltage applied at +125 °C for 1000 h."
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "8.1 Following the life test, the dissipation factor shall meet the initial requirement; the capacitance change shall not exceed $\\pm$ 2 %; the leakage current shall not exceed 125 % of the original requirement."
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "9. Shelf Test: capacitors shall withstand a shelf test for 5000 h at a temperature of +85 °C, with no voltage applied."
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "9.1 Following the shelf test, the leakage current shall meet the initial requirement; the dissipation factor shall not exceed 150 % of the initial requirement; the capacitance change shall not exceed ± 5 %."
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10. Vibration Tests: capacitors shall be subjected to vibration tests in accordance with the following criteria."
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.1 Capacitors shall be secured for test by means of a rigid mounting using suitable brackets."
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.2 Low Frequency Vibration: vibration shall consist of a simple harmonic motion having an amplitude of 0.03\" [0.76] and a maximum total excursion of 0.06\" [1.52], in a direction perpendicular to the major axis of the capacitor."
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.2.1 Vibration frequency shall be varied uniformly between the approximate limits of 10 Hz to 55 Hz during a period of approximately one minute, continuously for 1 h and 1.5 h."
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.2.2 A cathode ray oscilloscope or other comparable means shall be used in determining electrical intermittency during the final 30 minutes of the test. The AC voltage applied shall not exceed $2 V_{RMS}$ ."
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.2.3 Electrical tests shall show no evidence of intermittent contacts, open circuits or short circuits during these tests."
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.2.4 Following the low frequency vibration test, capacitors shall meet the original requirements for leakage current and dissipation factor; capacitance change shall not exceed $\\pm$ 5 % of the original measured value."
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.3 High Frequency Vibration: vibration shall consist of a simple harmonic motion having an amplitude of $0.06\"$ [1.52] ± 10 % maximum total excursion or 20 g peak, whichever is less."
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.3.1 Vibration frequency shall be varied logarithmically from 50 Hz to 2000 Hz and return to 50 Hz during a cycle period of 20 min."
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.3.2 The vibration shall be applied for 4 h in each of 2 directions, parallel and perpendicular to the major axis of the capacitors."
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.3.3 Rated DC voltage shall be applied during the vibration cycling."
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.3.4 A cathode ray oscilloscope or other comparable means shall be used in determining electrical intermittency during test. The AC voltage applied shall not exceed $2 V_{RMS}$ ."
+    },
+    {
+      "block_idx": 200,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.3.5 Electrical tests shall show no evidence of intermittent contacts, open circuits or short circuits during these tests."
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.3.6 There shall be no mechanical damage to these capacitors as a result of these tests."
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "10.3.7 Following the high frequency vibration test, capacitors shall meet the original limits for capacitance, dissipation factor and leakage current."
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "11. Acceleration Test:"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "11.1 Capacitors shall be rigidly mounted by means of suitable brackets."
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "11.2 Capacitors shall be subjected to a constant acceleration of 100 g for a period of 10 s in each of 2 mutually perpendicular planes."
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "11.2.1 The direction of motion shall be parallel to and perpendicular to the cylindrical axis of the capacitors."
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "11.3 Rated DC voltage shall be applied during acceleration test."
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "11.3.1 A cathode ray oscilloscope or other comparable means shall be used in determining electrical intermittency during test. The AC voltage applied shall not exceed $2 V_{RMS}$ ."
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "11.4 Electrical tests shall show no evidence of intermittent contacts, open circuits or short circuits during these tests."
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "11.5 There shall be no mechanical damage to these capacitors as a result of these tests."
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "11.6 Following the acceleration test, capacitors shall meet the original limits for capacitance, dissipation factor and leakage current."
+    },
+    {
+      "block_idx": 212,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "12. Shock Test:"
+    },
+    {
+      "block_idx": 213,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "12.1 Capacitors shall be rigidly mounted by means of suitable brackets. The test load shall be distributed uniformly on the test platform to minimize the effects of unbalanced loads."
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "12.1.1 Test equipment shall be adjusted to produce a shock of 100 g peak with a duration of 6 ms and a sawtooth waveform at a velocity change of 9.7 ft./s."
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "12.2 Capacitors shall be subjected to 3 shocks applied in each of 3 directions corresponding to the 3 mutually perpendicular axes of the capacitors."
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "12.3 Rated DC voltage shall be applied to capacitors during test."
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "12.3.1 A cathode ray oscilloscope or other comparable means shall be used in determining electrical intermittency during test. The AC voltage applied shall not exceed $2 V_{RMS}$ ."
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "12.4 Electrical tests shall show no evidence of intermittent contacts, open circuits or short circuits during these tests."
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "12.5 There shall be no mechanical damage to these capacitors as a result of these tests."
+    },
+    {
+      "block_idx": 220,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "12.6 Following the shock test, capacitors shall meet the original limits for capacitance, dissipation factor and leakage current."
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "150D"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 226,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "13"
+    },
+    {
+      "block_idx": 227,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 228,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 12. Shock Test:",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 229,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > PERFORMANCE CHARACTERISTICS (Continued)",
+      "content": "PERFORMANCE CHARACTERISTICS (Continued)"
+    },
+    {
+      "block_idx": 230,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 13. Moisture Resistance:",
+      "content": "13. Moisture Resistance:"
+    },
+    {
+      "block_idx": 231,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 13. Moisture Resistance:",
+      "content": "13.1 Capacitors shall be subjected to temperature cycling at 90 % to 98 % relative humidity, in a test chamber constructed of non-reactive materials (non-resiniferous and containing no formaldehyde or phenol). Steam or distilled, demineralized or deionized water having a pH value between 6.0 and 7.2 at +23 °C shall be used to obtain the required humidity. No rust, corrosive contaminants or dripping condensate shall be imposed on test specimens."
+    },
+    {
+      "block_idx": 232,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 13. Moisture Resistance:",
+      "content": "13.1.1 Capacitors shall be mounted by their normal mounting means in a normal mounting position and placed in a test chamber so that uniform and thorough exposure is obtained."
+    },
+    {
+      "block_idx": 233,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 13. Moisture Resistance:",
+      "content": "13.1.2 No conditioning or initial measurements will be performed prior to temperature cycling. Polarization and load voltages are not applicable."
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 13. Moisture Resistance:",
+      "content": "13.1.3 Capacitors shall be subjected to temperature cycling from +25 °C to +65 °C to +25 °C (+ 10 °C, - 2 °C) over a period of 8 h, at 90 % to 98 % relative humidity, for 20 cycles."
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 13. Moisture Resistance:",
+      "content": "13.1.4 Temperature cycling shall be stopped after an even number of cycles 5 times during the first 18 cycles, and the capacitor shall be allowed to stabilize at high humidity for 1 h to 4 h."
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 13. Moisture Resistance:",
+      "content": "13.1.5 After stabilization, capacitors shall be removed from the humidity chamber and shall be conditioned for 3 h at -10 °C ± 2 °C."
+    },
+    {
+      "block_idx": 237,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 13. Moisture Resistance:",
+      "content": "13.1.6 After cold conditioning, capacitors shall be subjected to vibration cycling consisting of a simple harmonic vibration having an amplitude of 0.03\" [0.76] and a maximum total excursion of 0.06\" [1.52] varied uniformly from 10 Hz to 55 Hz to 10 Hz over a period of 1 min, for 15 cycles."
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 13. Moisture Resistance:",
+      "content": "13.1.7 Capacitors shall then be returned to temperature/humidity cycling."
+    },
+    {
+      "block_idx": 239,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 13. Moisture Resistance:",
+      "content": "13.2 After completion of temperature cycling, capacitors shall be removed from the test chamber and stabilized at room temperature for 2 h to 6 h."
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 13. Moisture Resistance:",
+      "content": "13.3 Capacitors shall show no evidence of harmful or extensive corrosion, obliteration or marking or other visible damage."
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 13. Moisture Resistance:",
+      "content": "13.4 Following the moisture resistance test, capacitors shall meet the original limits for capacitance, dissipation factor and leakage current."
+    },
+    {
+      "block_idx": 242,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 14. Insulating Sleeves:",
+      "content": "14. Insulating Sleeves:"
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 14. Insulating Sleeves:",
+      "content": "14.1 Capacitors with insulating sleeves shall withstand a 2000 $V_{DC}$ potential applied for 1 min between the case and a metal “V” block in intimate contact with the insulating sleeve."
+    },
+    {
+      "block_idx": 244,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 14. Insulating Sleeves:",
+      "content": "14.2 Capacitors with insulating sleeves shall have the insulation resistance measured between the case and a metal \"V\" block in intimate contact with the insulating sleeve. The insulation resistance shall be at least 1000 MΩ."
+    },
+    {
+      "block_idx": 245,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "15. Thermal Shock And Immersion Cycling:"
+    },
+    {
+      "block_idx": 246,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "15.1 Capacitors shall be conditioned prior to temperature cycling for 15 min at +25 °C, at less than 50 % relative humidity and a barometric pressure at 28\" to 31\"."
+    },
+    {
+      "block_idx": 247,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "15.2 Capacitors shall be subjected to thermal shock in a cycle of exposure to ambient air at -65 °C (+ 0 °C, - 5 °C) for 30 min, then, +25 °C (+ 10 °C, - 5 °C) for 5 min, then +125 °C (+ 3 °C, - 0 °C) for 30 min, then +25 °C (+ 10 °C, - 5 °C) for 5 min, for 5 cycles."
+    },
+    {
+      "block_idx": 248,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "15.3 Between 4 h and 24 h after temperature cycling, capacitors shall be subjected to immersion in a bath of fresh tap water with the non-corrosive dye Rhodamine B added, at +65 °C (+ 5 °C, - 0 °C) for 15 min, then, within 3 s, immersed in a saturated solution of sodium chloride and water with Rhodamine B added, at a temperature of +25 °C (+10 °C, -5 °C) for 15 min, for 2 cycles."
+    },
+    {
+      "block_idx": 249,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "15.3.1 Capacitors shall be thoroughly rinsed and wiped or air-blasted dry immediately upon removal from immersion cycling."
+    },
+    {
+      "block_idx": 250,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "15.4 Capacitors shall show no evidence of harmful or extensive corrosion, obliteration of marking or other visible damage."
+    },
+    {
+      "block_idx": 251,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "15.5 Following the thermal shock immersion cycling test, capacitors shall meet the original requirements for leakage current and dissipation factor; capacitance change shall not exceed $\\pm$ 5 % of the original measured value."
+    },
+    {
+      "block_idx": 252,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "15.6 Capacitors shall be opened and examined. There shall be no evidence of dye penetration."
+    },
+    {
+      "block_idx": 253,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "16. Reduced Pressure Test:"
+    },
+    {
+      "block_idx": 254,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "16.1 Capacitors shall be stabilized at a reduced pressure of 0.315\" [8.0] of mercury, equivalent to an altitude of 100 000 feet [30.480 m], for a period of 5 min."
+    },
+    {
+      "block_idx": 255,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "16.2 Rated DC voltage shall be applied for 1 min."
+    },
+    {
+      "block_idx": 256,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "16.3 Capacitors shall not flash over nor shall end seals be damaged."
+    },
+    {
+      "block_idx": 257,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "16.4 Following the reduced pressure test, the capacitance, equivalent series resistance and leakage current shall meet the original requirements."
+    },
+    {
+      "block_idx": 258,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "17. Lead Pull Test: leads shall withstand a tensile stress of 3 pounds (1.4 kg) applied in any direction for 30 s."
+    },
+    {
+      "block_idx": 259,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "18. Marking: marking on metal case of hermetically sealed capacitors shows: series name, capacitance value in microfarads, capacitance tolerance, rated voltage in volts, date code (four digit: YYWW), Vishay marking (circled two), polarity signs (pluses)."
+    },
+    {
+      "block_idx": 260,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "18.1 For lead (Pb)-free capacitors capital letter L is added after date code. There is slight variation between different case sizes."
+    },
+    {
+      "block_idx": 261,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "18.2 Vishay Sprague reserves the right to furnish capacitors of higher working voltages than those ordered, where the physical size of the higher voltage units is identical to that of the units ordered."
+    },
+    {
+      "block_idx": 262,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 263,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 264,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "150D"
+    },
+    {
+      "block_idx": 265,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 266,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 267,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "14"
+    },
+    {
+      "block_idx": 268,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 269,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > 15. Thermal Shock And Immersion Cycling:",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 270,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "GUIDE TO APPLICATION"
+    },
+    {
+      "block_idx": 271,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "1. AC Ripple Current: the maximum allowable ripple current shall be determined from the formula:"
+    },
+    {
+      "block_idx": 272,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "$I_{RMS} = \\sqrt{\\frac{P}{R_{ESR}}}$"
+    },
+    {
+      "block_idx": 273,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "where,"
+    },
+    {
+      "block_idx": 274,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "P = power dissipation in W at +25 °C as given in the table in paragraph number 5 (Power Dissipation)"
+    },
+    {
+      "block_idx": 275,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "$R_{ESR}$ = the capacitor equivalent series resistance at the specified frequency"
+    },
+    {
+      "block_idx": 276,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "2. AC Ripple Voltage: the maximum allowable ripple voltage shall be determined from the formula:"
+    },
+    {
+      "block_idx": 277,
+      "type": "equation",
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "$$\nV _ {R M S} = Z \\sqrt {\\frac {P}{R _ {E S R}}}\n$$"
+    },
+    {
+      "block_idx": 278,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "or, from the formula:"
+    },
+    {
+      "block_idx": 279,
+      "type": "equation",
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "$$\nV _ {R M S} = I _ {R M S} \\times Z\n$$"
+    },
+    {
+      "block_idx": 280,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "where,"
+    },
+    {
+      "block_idx": 281,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "P = power dissipation in W at +25 °C as given in the table in paragraph number 5 (Power Dissipation)."
+    },
+    {
+      "block_idx": 282,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "$R_{ESR} =$ the capacitor equivalent series resistance at the specified frequency."
+    },
+    {
+      "block_idx": 283,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "Z = the capacitor Impedance at the specified frequency."
+    },
+    {
+      "block_idx": 284,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "2.1 The sum of the peak AC voltage plus the DC voltage shall not exceed the DC voltage rating of the capacitor."
+    },
+    {
+      "block_idx": 285,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "2.2 The sum of the negative peak AC voltage plus the applied DC voltage shall not allow a voltage reversal exceeding 15 % of the DC working voltage at +25 °C."
+    },
+    {
+      "block_idx": 286,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "3. Reverse Voltage: these capacitors are capable of withstanding peak voltages in the reverse direction equal to 15 % of the DC rating at +25 °C, 10 % of the DC rating at +55 °C; 5 % of the DC rating at +85 °C."
+    },
+    {
+      "block_idx": 287,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "4. Temperature Derating: if these capacitors are to be operated at temperatures above +25 °C, the permissible RMS ripple current or voltage shall be calculated using the derating factors as shown:"
+    },
+    {
+      "block_idx": 288,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "caption": "",
+      "content": "<table><tr><td>TEMPERATURE</td><td>DERATING FACTOR</td></tr><tr><td>+25 °C</td><td>1.0</td></tr><tr><td>+55 °C</td><td>0.8</td></tr><tr><td>+85 °C</td><td>0.6</td></tr><tr><td>+125 °C</td><td>0.4</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 289,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "5. Power Dissipation: the figures shown relate to an approximate +20 °C rise in case temperature measured in free air. Power dissipation will be affected by the heat sinking capability of the mounting surface. Non-sinusoidal ripple current may produce heating effects which differ from those shown. It is important that the equivalent $I_{RMS}$ value be established when calculating permissible operating levels."
+    },
+    {
+      "block_idx": 290,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "caption": "",
+      "content": "<table><tr><td>CASE CODE</td><td>POWER DISSIPATION AT +25 °C (W)</td></tr><tr><td>A</td><td>0.115</td></tr><tr><td>B</td><td>0.145</td></tr><tr><td>R</td><td>0.185</td></tr><tr><td>S</td><td>0.225</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 291,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 292,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 293,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "150D"
+    },
+    {
+      "block_idx": 294,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "Vishay Sprague"
+    },
+    {
+      "block_idx": 295,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "Revision: 26-Mar-2026"
+    },
+    {
+      "block_idx": 296,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "15"
+    },
+    {
+      "block_idx": 297,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 298,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Hermetically-Sealed, Axial-Lead > GUIDE TO APPLICATION",
+      "content": "Document Number: 40015"
+    },
+    {
+      "block_idx": 299,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "Disclaimer"
+    },
+    {
+      "block_idx": 300,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "ALL PRODUCT, PRODUCT SPECIFICATIONS AND DATA ARE SUBJECT TO CHANGE WITHOUT NOTICE TO IMPROVE RELIABILITY, FUNCTION OR DESIGN OR OTHERWISE."
+    },
+    {
+      "block_idx": 301,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay Intertechnology, Inc., its affiliates, agents, and employees, and all persons acting on its or their behalf (collectively, \"Vishay\"), disclaim any and all liability for any errors, inaccuracies or incompleteness contained in any datasheet or in any other disclosure relating to any product."
+    },
+    {
+      "block_idx": 302,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay makes no warranty, representation or guarantee regarding the suitability of the products for any particular purpose or the continuing production of any product. To the maximum extent permitted by applicable law, Vishay disclaims (i) any and all liability arising out of the application or use of any product, (ii) any and all liability, including without limitation special, consequential or incidental damages, and (iii) any and all implied warranties, including warranties of fitness for particular purpose, non-infringement and merchantability."
+    },
+    {
+      "block_idx": 303,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "Statements regarding the suitability of products for certain types of applications are based on Vishay's knowledge of typical requirements that are often placed on Vishay products in generic applications. Such statements are not binding statements about the suitability of products for a particular application. It is the customer's responsibility to validate that a particular product with the properties described in the product specification is suitable for use in a particular application. Parameters provided in datasheets and / or specifications may vary in different applications and performance may vary over time. All operating parameters, including typical parameters, must be validated for each customer application by the customer's technical experts. Product specifications do not expand or otherwise modify Vishay's terms and conditions of purchase, including but not limited to the warranty expressed therein."
+    },
+    {
+      "block_idx": 304,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "Hyperlinks included in this datasheet may direct users to third-party websites. These links are provided as a convenience and for informational purposes only. Inclusion of these hyperlinks does not constitute an endorsement or an approval by Vishay of any of the products, services or opinions of the corporation, organization or individual associated with the third-party website. Vishay disclaims any and all liability and bears no responsibility for the accuracy, legality or content of the third-party website or for that of subsequent links."
+    },
+    {
+      "block_idx": 305,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay products are not designed for use in life-saving or life-sustaining applications or any application in which the failure of the Vishay product could result in personal injury or death unless specifically qualified in writing by Vishay. Customers using or selling Vishay products not expressly indicated for use in such applications do so at their own risk. Please contact authorized Vishay personnel to obtain written terms and conditions regarding products designed for such applications."
+    },
+    {
+      "block_idx": 306,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "No license, express or implied, by estoppel or otherwise, to any intellectual property rights is granted by this document or by any conduct of Vishay. Product names and markings noted herein may be trademarks of their respective owners."
+    },
+    {
+      "block_idx": 307,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 308,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 309,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "Legal Disclaimer Notice"
+    },
+    {
+      "block_idx": 310,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 311,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "© 2026 VISHAY INTERTECHNOLOGY, INC. ALL RIGHTS RESERVED"
+    },
+    {
+      "block_idx": 312,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "Revision: 01-Jan-2026"
+    },
+    {
+      "block_idx": 313,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "1"
+    },
+    {
+      "block_idx": 314,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "Document Number: 91000"
+    },
+    {
+      "block_idx": 315,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Disclaimer",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    }
+  ]
+}

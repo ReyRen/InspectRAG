@@ -1,0 +1,1344 @@
+{
+  "doc_id": "en_mech_020",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_Thin_Film_Chip_Resistor_FIT_Rate_vs_MIL-PRF-55342_Failure_Rate_Analysis.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_Thin_Film_Chip_Resistor_FIT_Rate_vs_MIL-PRF-55342_Failure_Rate_Analysis.pdf",
+  "total_pages": 16,
+  "num_parts": 1,
+  "size_bytes": 1441479,
+  "sha256": "35d17c9221abc2617c986c292e3ec050c35776be14c9533254a7ae016bc958ba",
+  "num_blocks": 159,
+  "num_vlm_transcribed": 6,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "NASA_Thin_Film_Chip_Resistor_FIT_Rate_vs_MIL-PRF-55342_Failure_Rate_Analysis.pdf",
+      "content": "Discussion:"
+    },
+    {
+      "block_idx": 1,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation",
+      "content": "Susumu Thin Film Chip Resistor FIT Rate Calculation"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation",
+      "content": "Vs."
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation",
+      "content": "MIL-PRF-55342\nEstablished Reliability\nFailure Rate Level (FRL) Estimate\n(MIL-STD-690)"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation",
+      "content": "Jay Brusse/SSAI at NASA Goddard Code 562"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation",
+      "content": "5/29/2024"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation",
+      "content": "Susumu FIT rate vs. M55342 Failure Rate Approaches"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation",
+      "content": "1"
+    },
+    {
+      "block_idx": 8,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Acronyms",
+      "content": "Acronyms"
+    },
+    {
+      "block_idx": 9,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Acronyms",
+      "caption": "",
+      "content": "<table><tr><td>DC</td><td>Direct Current</td></tr><tr><td>ER</td><td>Established Reliability</td></tr><tr><td>ESA</td><td>European Space Agency</td></tr><tr><td>FIT</td><td>Failures In Time</td></tr><tr><td>FR</td><td>Failure Rate</td></tr><tr><td>FRL</td><td>Failure Rate Level</td></tr><tr><td>FRSP</td><td>Failure Rate Sampling Plan</td></tr><tr><td>NASA</td><td>National Aeronautics and Space Administration</td></tr><tr><td>RH</td><td>Relative Humidity</td></tr><tr><td>SSAI</td><td>Science Systems and Applications Incorporated</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Acronyms",
+      "content": "5/29/2024"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Acronyms",
+      "content": "Susumu FIT rate vs. M55342 Failure Rate Approaches"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Acronyms",
+      "content": "2"
+    },
+    {
+      "block_idx": 13,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Background",
+      "content": "Background"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Background",
+      "content": "\\- During Technical Exchanges between NASA and SUSUMU (thin film resistor manufacturer), Susumu provided documentation for their method of calculating Failures In Time (FIT) Rate."
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Background",
+      "content": "\\- Susumu method is based SOLELY upon tests involving ELEVATED TEMPERATURE and HUMIDITY"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Background",
+      "content": "• 85C/85% RH with 10% of Rated Power (1k hrs minimum)"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Background",
+      "content": "\\- 60C/95% RH with 10% of Rated Power (1k hrs minimum)"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Background",
+      "content": "\\- MIL-PRF-55342 Establishes (and Maintains) Reliability (i.e., failure rate level) based SOLELY on\n- Life Test with 100% rated power @ 70C (10k hrs minimum)"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Background",
+      "content": "• NASA asked Susumu if they also have Life Test (full rated power/high temp) data.\n• Susumu provided some Life Test data which is discussed herein"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Background",
+      "content": "5/29/2024"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Background",
+      "content": "Susumu FIT rate vs. M55342 Failure Rate Approaches"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Background",
+      "content": "3"
+    },
+    {
+      "block_idx": 23,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Comparing Susumu vs. M55342 FIT, FRL and Acceleration Factors Assumed",
+      "content": "Comparing Susumu vs. M55342 FIT, FRL and Acceleration Factors Assumed"
+    },
+    {
+      "block_idx": 24,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Comparing Susumu vs. M55342 FIT, FRL and Acceleration Factors Assumed",
+      "caption": "",
+      "content": "<table><tr><td>Definition of Std Usage Condition</td><td>Susumu</td><td>M55342</td></tr><tr><td>Temperature</td><td>20C</td><td>70C</td></tr><tr><td>Humidity</td><td>60% RH</td><td>Undefined</td></tr><tr><td>Power</td><td>Not Specified</td><td>1x rated power</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 25,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Comparing Susumu vs. M55342 FIT, FRL and Acceleration Factors Assumed",
+      "content": "$$\nA = 2 x\n$$"
+    },
+    {
+      "block_idx": 26,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Comparing Susumu vs. M55342 FIT, FRL and Acceleration Factors Assumed",
+      "caption": "",
+      "content": "<table><tr><td></td><td></td><td></td><td></td><td colspan=\"4\">Susumu</td><td colspan=\"4\">MIL-PRF-55342</td></tr><tr><td>Test</td><td>Temp (C)</td><td>Humidity (% RH)</td><td>Power (multiplier)</td><td>Used for FIT?</td><td>Temp Accel</td><td>Humidity Accel</td><td>Total Accel</td><td>Used for FRL?</td><td>Temp Accel</td><td>Humidity Accel</td><td>Total Accel</td></tr><tr><td>Biased 85/85</td><td>85</td><td>85</td><td>0.1</td><td>Yes</td><td>91</td><td>2</td><td>182</td><td>No</td><td></td><td></td><td></td></tr><tr><td>Moisture Resistance</td><td>60</td><td>90</td><td>0.1</td><td>Yes</td><td>16</td><td>2.5</td><td>40</td><td>No</td><td></td><td></td><td></td></tr><tr><td>Life Test5/29/2024</td><td>70</td><td>ambient</td><td>1</td><td>No</td><td colspan=\"3\"></td><td>Yes</td><td>1</td><td>1</td><td>1</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Comparing Susumu vs. M55342 FIT, FRL and Acceleration Factors Assumed",
+      "content": "DATA-Fixed metal thin film chip resistors rectangular type [High precision and reliability] RG Series"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Comparing Susumu vs. M55342 FIT, FRL and Acceleration Factors Assumed",
+      "content": "Failure rate estimated"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Comparing Susumu vs. M55342 FIT, FRL and Acceleration Factors Assumed",
+      "content": "1. Determination of the coefficient values for the calculation\n(1) STANDARD TEMPERATURE STANDARD TEMPERATURE 20°C 60%RH\n(2) ACCELERATION RATE Applied 10°C Law\n(3) Humidity acceleration factor Applied -2 power law\n(4) In terms of temperature rise due to power load factor Temperature rise of the terms (correction) was not done."
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Comparing Susumu vs. M55342 FIT, FRL and Acceleration Factors Assumed",
+      "content": "2. Calculation of FIT RATE (JIS C 5003 Attachment Table 1)\nIn the case of zero failure. FIT RATE shall be 0.917 with 60% Confidence level\nFit Rate= $\\lambda$ = 0.917/COMPONENTS HOURS (hrs·pcs)\nMTTF=Reverse of FIT RATE = 1 / $\\lambda$ FAILURE RATE for each USEFUL LIFE\n=0.917/(COMPONENTS HOURS/# of Years(8760hrs \\* #))"
+    },
+    {
+      "block_idx": 31,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Comparing Susumu vs. M55342 FIT, FRL and Acceleration Factors Assumed",
+      "caption": "[Continued Table] Susumu Thin Film Chip Resistor FIT Rate Calculation > Comparing Susumu vs. M55342 FIT, FRL and Acceleration Factors Assumed",
+      "content": "<table><tr><td></td><td></td><td></td><td></td><td colspan=\"4\">Susumu</td><td colspan=\"4\">MIL-PRF-55342</td></tr><tr><td rowspan=\"5\">FIT RATEMTTF</td><td colspan=\"2\">Less than 0.010 FitMore than 11651425 Years</td></tr><tr><td>USEFUL LIFE</td><td>FAILURE RATE(%)</td></tr><tr><td>5years</td><td>0.0001%</td></tr><tr><td>10years</td><td>0.0001%</td></tr><tr><td>20years</td><td>0.0002%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 32,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "Susumu Thin Film Chip Resistor FIT Rate Calculation > Comparing Susumu vs. M55342 FIT, FRL and Acceleration Factors Assumed",
+      "caption": "",
+      "content": "<table><tr><td>TEST ITEMS</td><td>TEST TEMP.(°C)</td><td>Test Humidity(%RH)</td><td>TEST DURATION(lms)</td><td># OF SAMPLES(pcs)</td><td># OFFAILURE(pcs)</td><td>Temperature acceleration</td><td>Humidity acceleration</td><td>ACCELERATION RATE(04)</td><td>COMPONENT HOURS( $\\times 10,000$  hrs·pcs)</td></tr><tr><td rowspan=\"12\">Biased Humidity85°C 85%RH</td><td>85</td><td>85</td><td>1,000</td><td>921</td><td>0</td><td>91</td><td>2.0</td><td>182</td><td>16,730</td></tr><tr><td>85</td><td>85</td><td>2,000</td><td>37,330</td><td>0</td><td>91</td><td>2.0</td><td>182</td><td>1,356,183</td></tr><tr><td>85</td><td>85</td><td>2,500</td><td>300</td><td>0</td><td>91</td><td>2.0</td><td>182</td><td>13,624</td></tr><tr><td>85</td><td>85</td><td>3,000</td><td>38,890</td><td>0</td><td>91</td><td>2.0</td><td>182</td><td>2,119,286</td></tr><tr><td>85</td><td>85</td><td>5,000</td><td>50,000</td><td>0</td><td>91</td><td>2.0</td><td>182</td><td>4,541,197</td></tr><tr><td>85</td><td>85</td><td>6,000</td><td>8,700</td><td>0</td><td>91</td><td>2.0</td><td>182</td><td>948,202</td></tr><tr><td>85</td><td>85</td><td>7,000</td><td>100</td><td>0</td><td>91</td><td>2.0</td><td>182</td><td>12,715</td></tr><tr><td>85</td><td>85</td><td>8,000</td><td>100</td><td>0</td><td>91</td><td>2.0</td><td>182</td><td>14,532</td></tr><tr><td>85</td><td>85</td><td>9,000</td><td>100</td><td>0</td><td>91</td><td>2.0</td><td>182</td><td>16,348</td></tr><tr><td>85</td><td>85</td><td>10,000</td><td>80</td><td>0</td><td>91</td><td>2.0</td><td>182</td><td>14,532</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"8\">Endurance(Lumpheat with load)60°C 95%RH</td><td>60</td><td>95</td><td>1,000</td><td>2,250</td><td>0</td><td>16</td><td>2.5</td><td>40</td><td>9,025</td></tr><tr><td>60</td><td>95</td><td>2,000</td><td>10,200</td><td>0</td><td>16</td><td>2.5</td><td>40</td><td>81,827</td></tr><tr><td>60</td><td>95</td><td>3,000</td><td>250</td><td>0</td><td>16</td><td>2.5</td><td>40</td><td>3,008</td></tr><tr><td>60</td><td>95</td><td>4,500</td><td>50</td><td>0</td><td>16</td><td>2.5</td><td>40</td><td>903</td></tr><tr><td>60</td><td>95</td><td>5,000</td><td>10,100</td><td>0</td><td>16</td><td>2.5</td><td>40</td><td>202,561</td></tr><tr><td>60</td><td>95</td><td>6,000</td><td>200</td><td>0</td><td>16</td><td>2.5</td><td>40</td><td>4,813</td></tr><tr><td>60</td><td>95</td><td>10,000</td><td>100</td><td>0</td><td>16</td><td>2.5</td><td>40</td><td>4,011</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"9\">total</td><td>9,359,496</td></tr></table>",
+      "footnote": "5/29/2024",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 33,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 5,
+      "breadcrumb": "Susumu method for FIT Estimation",
+      "content": "Susumu method for FIT Estimation"
+    },
+    {
+      "block_idx": 34,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Susumu method for FIT Estimation > Susumu states that this FIT rate data is comprised Of \\~ 20 years worth of testing",
+      "content": "Susumu states that this FIT rate data is comprised Of \\~ 20 years worth of testing"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Susumu method for FIT Estimation > Susumu states that this FIT rate data is comprised Of \\~ 20 years worth of testing",
+      "content": "Per Susumu:\n\"In the case of thin film resistors,\nthe main failure factor is due to moisture,\nso we calculate the FIT\nfrom biased humidity test data\n(85C/85%RH) and\nEndurance test data (60C/95%RH)\""
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Susumu method for FIT Estimation > Susumu states that this FIT rate data is comprised Of \\~ 20 years worth of testing",
+      "content": "SSMSUSUMU Thin Film Specialist and Innovator"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Susumu method for FIT Estimation > Susumu states that this FIT rate data is comprised Of \\~ 20 years worth of testing",
+      "content": "RGR-S22005E"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Susumu method for FIT Estimation > Susumu states that this FIT rate data is comprised Of \\~ 20 years worth of testing",
+      "content": "5"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Susumu method for FIT Estimation > Susumu states that this FIT rate data is comprised Of \\~ 20 years worth of testing",
+      "content": "Susumu FIT rate vs. M55342 Failure Rate Approaches"
+    },
+    {
+      "block_idx": 40,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > MIL-PRF-55342 Approach to Failure Rate Level",
+      "content": "MIL-PRF-55342 Approach to Failure Rate Level"
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-PRF-55342 uses ONLY Standard Life Test for Failure Rate Level (FRL)",
+      "content": "- MIL-PRF-55342 uses ONLY Standard Life Test for Failure Rate Level (FRL)"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-PRF-55342 uses ONLY Standard Life Test for Failure Rate Level (FRL)",
+      "content": "\\- No credit given for “MOISTURE-based” tests to compute failure rate levels"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-PRF-55342 uses ONLY Standard Life Test for Failure Rate Level (FRL)",
+      "content": "\\- Standard Life Test"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-PRF-55342 uses ONLY Standard Life Test for Failure Rate Level (FRL)",
+      "content": "• 1 x rated power (90 minutes ON/30 minutes OFF) @ 70C for 10k hours"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-PRF-55342 uses ONLY Standard Life Test for Failure Rate Level (FRL)",
+      "content": "• Per M55342 these life test conditions are considered MAX OPERATING CONDITIONS"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-PRF-55342 uses ONLY Standard Life Test for Failure Rate Level (FRL)",
+      "content": "\\- Failure Rate Level is based on USE CONDITION = MAX OPERATING CONDITION (i.e., 1x acceleration)"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-PRF-55342 uses ONLY Standard Life Test for Failure Rate Level (FRL)",
+      "content": "\\- M55342 Allows for “Grouping” of various chip sizes to extend qualification. For example, - Sizes 1206, 0805 and 0603 may be combined;"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-PRF-55342 uses ONLY Standard Life Test for Failure Rate Level (FRL)",
+      "content": "• 0402 is not grouped with the bigger sizes"
+    },
+    {
+      "block_idx": 49,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-STD-690 is used for Failure Rate Level Estimation",
+      "content": "- MIL-STD-690 is used for Failure Rate Level Estimation"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-STD-690 is used for Failure Rate Level Estimation",
+      "content": "• INITIAL QUALIFICATION based on 60% Confidence Level Failure Rate Sample Plan (FRSP)"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-STD-690 is used for Failure Rate Level Estimation",
+      "content": "\\- FAILURE RATE MAINTENANCE based on 10% Confidence Level FRSP"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-STD-690 is used for Failure Rate Level Estimation",
+      "content": "• Statistical sample sizes necessary to establish and maintain failure rates are defined by combination of M55342 and MIL-STD-690"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-STD-690 is used for Failure Rate Level Estimation",
+      "content": "5/29/2024"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-STD-690 is used for Failure Rate Level Estimation",
+      "content": "Susumu FIT rate vs. M55342 Failure Rate Approaches"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Susumu method for FIT Estimation > - MIL-STD-690 is used for Failure Rate Level Estimation",
+      "content": "6"
+    },
+    {
+      "block_idx": 56,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 7,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data",
+      "content": "Per NASA Request, Susumu Shared Some Standard Life Test Data"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data",
+      "content": "Susumu Life test is 1x rated power at 85C (90 minutes ON/30 minutes OFF) for a duration of 3000 hours"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data",
+      "content": "5/29/2024"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data",
+      "content": "Susumu FIT rate vs. M55342 Failure Rate Approaches"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data",
+      "content": "7"
+    },
+    {
+      "block_idx": 61,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Std Life Test Summary from Susumu",
+      "content": "Std Life Test Summary from Susumu"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Std Life Test Summary from Susumu",
+      "content": "Susumu provided Life Test Data for the following 4 chip sizes, 3 lots of 80 pcs per chip size, with low, medium and high resistance values per chip size and test duration of 3000 hours"
+    },
+    {
+      "block_idx": 63,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Std Life Test Summary from Susumu",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"6\">Susumu Life Test at 1x Rated Voltage at 85C for 90 mins ON/30 mins OFF</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Part Number</td><td>Resistance</td><td>English Size</td><td>Qt</td><td>Hour</td><td>Total Hour</td></tr><tr><td>RG1005N-121-B</td><td>120</td><td>0402</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG1005N-202-B</td><td>2000</td><td>0402</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG1005P-683-D</td><td>68000</td><td>0402</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG1608N-560-B</td><td>56</td><td>0603</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG1608P-272-D</td><td>2700</td><td>0603</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG1608P-2263-B</td><td>226000</td><td>0603</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG2012P-131-B</td><td>130</td><td>0805</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG2012P-202-B</td><td>2000</td><td>0805</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG2012P-514-D</td><td>510000</td><td>0805</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG3216N-50R0-B</td><td>50</td><td>1206</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG3216P-1242-B</td><td>12400</td><td>1206</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG3216N-8203-B</td><td>820000</td><td>1206</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td></td><td></td><td>Total</td><td>960</td><td></td><td>2.88E+06</td></tr></table>",
+      "footnote": "Susumu FIT rate vs. M55342 Failure Rate Approaches",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Std Life Test Summary from Susumu",
+      "content": "NOTE: Susumu Life Test is at 85C rather than 70C per M55342."
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Std Life Test Summary from Susumu",
+      "content": "Some might suggest allowing for some “acceleration” based on the 85C vs. 70C (e.g., 2x to 3x)"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Std Life Test Summary from Susumu",
+      "content": "If so, then total unit hours might go from 2.88M to 2x to 3x that value (5.76M to 8.64M hrs)"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Std Life Test Summary from Susumu",
+      "content": "5/29/2024"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Std Life Test Summary from Susumu",
+      "content": "8"
+    },
+    {
+      "block_idx": 69,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Std Life Test Summary from Susumu",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_020__p00/images/a2fe680c3765fd6673beceb9686f03e0071419aff51b862656f831ba80ba87fa.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 70,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Susumu Data shows excellent stability of resistance through 3k hours well within the assigned limits of +/- 0.25% delta ",
+      "content": "Susumu Data shows excellent stability of resistance through 3k hours well within the assigned limits of +/- 0.25% delta R"
+    },
+    {
+      "block_idx": 71,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Reference",
+      "content": "Reference"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Reference",
+      "content": "RGR-S21045E"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Reference",
+      "content": "Type : RG1005 Series (P=0.063W)\nRG1608 Series (P=0.1W)\nRG2012 Series (P=0.125W)\nRG3216 Series (P=0.25W)"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Reference",
+      "content": "Method : Temperature: $85 \\pm 2^{\\circ}C$ Subjected to a voltage cycle consisting of rated d.c. voltage application of 1 hr 30 min and rest of 30 min repeatedly."
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Reference",
+      "content": "Sample : 80 pcs"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Reference",
+      "content": "9"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Reference",
+      "content": "Susumu FIT rate vs. M55342 Failure Rate Approaches"
+    },
+    {
+      "block_idx": 78,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Std Life Test Summary from Susumu",
+      "content": "Std Life Test Summary from Susumu"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Std Life Test Summary from Susumu",
+      "content": "If following M55342 with 1x acceleration factor for standard life test conditions and using MIL-STD-690 approach with FRSP-60, then for this data set provided by Susumu with Total of 2.88M unit hours (up to 8.64M unit hrs if granting 3x acceleration for testing at 85C instead of 70C) would achieve somewhere between “P” and “R” failure rate level"
+    },
+    {
+      "block_idx": 80,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Std Life Test Summary from Susumu",
+      "caption": "Susumu Life Test at 1x Rated Voltage at 85C for 90 mins ON/30 mins OFI",
+      "content": "<table><tr><td>Part Number</td><td>Resistance</td><td>English Size</td><td>Qty</td><td>Hours</td><td>Total Hours</td></tr><tr><td>RG1005N-121-B</td><td>120</td><td>0402</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG1005N-202-B</td><td>2000</td><td>0402</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG1005P-683-D</td><td>68000</td><td>0402</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG1608N-560-B</td><td>56</td><td>0603</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG1608P-272-D</td><td>2700</td><td>0603</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG1608P-2263-B</td><td>226000</td><td>0603</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG2012P-131-B</td><td>130</td><td>0805</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG2012P-202-B</td><td>2000</td><td>0805</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG2012P-514-D</td><td>510000</td><td>0805</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG3216N-50R0-B</td><td>50</td><td>1206</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG3216P-1242-B</td><td>12400</td><td>1206</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td>RG3216N-8203-B</td><td>820000</td><td>1206</td><td>80</td><td>3000</td><td>2.40E+05</td></tr><tr><td></td><td></td><td>Total</td><td>960</td><td></td><td>2.88E+06</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 81,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > MIL-STD-690",
+      "content": "MIL-STD-690"
+    },
+    {
+      "block_idx": 82,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > MIL-STD-690",
+      "caption": "TABLE I. FRSP-60.",
+      "content": "<table><tr><td rowspan=\"2\">FR levelsymbol</td><td rowspan=\"2\">QualifiedFR level 1/</td><td colspan=\"8\">Cumulative unit hours in millions(c = number of failures permitted)</td></tr><tr><td>c=0</td><td>c=1</td><td>c=2</td><td>c=3</td><td>c=4</td><td>c=5</td><td>c=6</td><td>c=7</td></tr><tr><td></td><td>%/1,000 hrs.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>L</td><td>2/</td><td colspan=\"2\"></td><td colspan=\"6\">(“M” row divided by “L”)</td></tr><tr><td>M</td><td>1.0</td><td>0.0916</td><td>0.202</td><td>0.311</td><td>0.418</td><td>0.524</td><td>0.629</td><td>0.735</td><td>0.839</td></tr><tr><td>P</td><td>0.1</td><td>0.916</td><td>2.02</td><td>3.11</td><td>4.18</td><td>5.24</td><td>6.29</td><td>7.35</td><td>8.39</td></tr><tr><td>R or U 3/</td><td>0.01</td><td>9.16</td><td>20.2</td><td>31.1</td><td>41.8</td><td>52.4</td><td>62.9</td><td>73.5</td><td>83.9</td></tr><tr><td>S or V 3/</td><td>0.001</td><td>91.6</td><td>202</td><td>311</td><td>418</td><td>524</td><td>629</td><td>735</td><td>839</td></tr></table>",
+      "footnote": "1/ For PR level, expressed in terms other than %/1,000 hours, see 4.1c and 4.1d. 3/ See 4.1a. 2/ Where a FR level greater than 1.0 percent is required, level \"L\" shall be specified and the c computed as shown.",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > MIL-STD-690",
+      "content": "5/29/2024"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > MIL-STD-690",
+      "content": "Susumu FIT rate vs. M55342 Failure Rate Approaches"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > MIL-STD-690",
+      "content": "10"
+    },
+    {
+      "block_idx": 86,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Backup",
+      "content": "Backup"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Backup",
+      "content": "5/29/2024"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Backup",
+      "content": "Susumu FIT rate vs. M55342 Failure Rate Approaches"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Backup",
+      "content": "11"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Backup",
+      "content": "Conclusion: One bridge defect fractured during life test causing $\\Delta R\\sim 4200$ ppm Pulsed-Power Infrared Screen detected this bridge defect as a 'hot spot' BEFORE Life Test"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Backup",
+      "content": "Resistor Patterns with localized “constriction defects” (such as may occur due to photolithography processing issues) are prone to failure due to cyclical fatigue fracture of the constriction during power ON/OFF cycling such as used in long-term Std Life Testing"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Backup",
+      "content": "Source: Brusse, Panashchenko, “A Screening Method Using Pulsed Power Combined with Infrared Imaging to Detect Pattern Defects in Bulk Metal Foil or Thin Film Resistors”, ESA Space Passive Components Days, Oct. 2018\nhttps://nepp.nasa.gov/docs/tasks/018-Bulk-Metal%20Foil-Thin-Film-Resistors/NEPP-CP-2018-Brusse-ESA-SPCD-Presentation-TN61419.pdf"
+    },
+    {
+      "block_idx": 93,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "content": "Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern"
+    },
+    {
+      "block_idx": 94,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "caption": "Notches",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_020__p00/images/aff5cc72a48edbbce8341f49785dc8000d294bb8cadcfd4a30765428cbeb71dc.jpg",
+      "content": "Notches",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing a localized notch defect in a nichrome foil gridline of a thin-film chip resistor, illustrating a potential failure mechanism.\n\n2) Axes & units: Not applicable (micrograph, no plotted axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:  \n- Notch defect is clearly visible in the gridline pattern.  \n- EHT: 5.00 kV  \n- Signal: SE2  \n- Stage A: 50.0°  \n- WO: 14.8 mm  \n- Mag: 5.27 KX  \n- Date: 14 Jan 2013  \n- Scale bar: 2 µm  \n- Sample: Ron Wieschuck  \n\n4) Parameter coupling or stress constraints shown:  \n- The notch defect represents a localized constriction in the foil gridline, which can lead to increased current density and localized heating, potentially causing premature failure.  \n- The defect is a structural imperfection in the resistive element, which may result in higher resistance at the defect site and reduced reliability under operational stress.  \n- The image highlights a manufacturing defect that can impact the long-term reliability of foil resistors, particularly under thermal or electrical stress."
+    },
+    {
+      "block_idx": 95,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "caption": "Bridges",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_020__p00/images/3e50bfe20afcffba4156e6ff113af229a38a91bbe1ff85f132bb81f716d68116.jpg",
+      "content": "Bridges",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph (SEM image) showing localized defects in a thin-film resistor gridline pattern, specifically \"Bridge Defects\" that are potential failure sites.\n\n2) Axes & units: Not applicable (image is a 2D micrograph, not a plot). Scale bar indicates 10 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Scale: 10 µm.\n- Magnification: 1.54 K X.\n- Working distance: 4.8 mm.\n- Accelerating voltage: 10.00 kV.\n- Detector: SE2 (secondary electron).\n- No numerical data points or curves are present.\n\n4) Parameter coupling or stress constraints shown: \n- The image highlights \"Bridge Defects\" — localized constrictions in the gridline pattern — which are identified as potential failure mechanisms in foil resistors.\n- These defects are likely to cause increased current density and localized heating, leading to premature failure under electrical stress.\n- The presence of such defects may necessitate derating or quality control measures in reliability testing."
+    },
+    {
+      "block_idx": 96,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_020__p00/images/27e118a09ef611fe489d233a7e8a25445949484ea0c3843e6b494dd11571da83.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 97,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "caption": "",
+      "footnote": "Failure Analysis: 2010, 50kΩ, S/N 48, Type \"B\"",
+      "img_rel_path": "parts/en_mech_020__p00/images/13d902d0baf2e7ef4186fd0311d3040fe9c2b04d489a1e6563b8b9365133cb07.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph (SEM image) showing embedded particles in a foil resistor, illustrating a localized constriction defect in the NiCr gridline.\n\n2) Axes & units: Not applicable (image is a 2D micrograph, no plotted axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no curve or plot).\n\n4) Parameter coupling or stress constraints shown: The image shows an Al-N particle embedded in the NiCr gridline, which can cause a localized constriction defect. This defect may lead to increased resistance and potential failure under electrical stress. The particle is located within the gridline, indicating a manufacturing defect that could affect the reliability of the resistor. The scale bar indicates 10 nm, providing a size reference for the defect."
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "content": "1. Constriction defects contribute directly to the final resistance value (e.g., bridges provide parallel resistor pathway).\n2. Constriction defects are at risk of breaking due to thermomechanical fatigue fracture especially during power cycling\n1. Constrictions carry higher current density and develop localized 'hot spots' due to Joule heating\n2. Hot spots produce locally greater expansion of the NiCr foil\n3. If a constriction defect fractures, then a positive resistance shift, including open circuit, will occur."
+    },
+    {
+      "block_idx": 99,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_020__p00/images/c633651cc1715f7cd73bebbcdfd6da9ee1fe2aa4f7ea78a93ba935241ac70305.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Infrared thermal image (Pulsed-Power Infrared Screen) showing a localized hot spot on a thin-film resistor during a life test, used to demonstrate a failure physics mechanism related to a constriction defect in the gridline pattern.\n\n2) Axes & units: Not applicable (no plotted axes). The image is a grayscale thermal map where brightness corresponds to temperature (higher intensity = higher temperature).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- A single hot spot is identified and highlighted by a yellow square.\n- The label \"BEFORE Life 1 Hot Spot\" indicates this is a pre-failure condition observed during a life test.\n- No numerical temperature values, thermal gradients, or quantitative data are provided.\n\n4) Parameter coupling or stress constraints shown:\n- The test condition is pulsed-power, implying the resistor is subjected to transient thermal stress.\n- The presence of a localized hot spot suggests a defect (constriction in the gridline) that causes non-uniform current distribution and localized heating.\n- This defect leads to elevated temperature at a specific point, which is a precursor to failure under operational stress."
+    },
+    {
+      "block_idx": 100,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_020__p00/images/b49ca0df95c694cd597ef99e0688cbf6b0fddc9d62f4dd5f7200710c4efd5e03.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing a localized defect in a thin-film chip resistor after a life test, illustrating a hot spot that disrupted the component's operation.\n\n2) Axes & units: Not applicable (no plotted axes; this is a grayscale micrograph).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The image shows a yellow circle highlighting a \"Hot Spot\" at a specific location on the resistor's surface. The text indicates this occurred \"AFTER 4k hrs Life\" and that the \"Hot Spot Disrupted\" the component. No numerical values for temperature, resistance, or current are provided.\n\n4) Parameter coupling or stress constraints shown: The image implies that prolonged operation (4,000 hours) under electrical stress led to a localized defect (hot spot) in the gridline pattern, which caused failure. This suggests a failure mechanism related to thermal stress concentration at a manufacturing defect."
+    },
+    {
+      "block_idx": 101,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "caption": "",
+      "footnote": "To be presented by Jay Brusse at the 3 $^{rd}$ Space Passive Component Days (SPCD) Conference, Noordwijk, The Netherlands, October 9-12, 2018.",
+      "img_rel_path": "parts/en_mech_020__p00/images/e9114313c4823c462dbe555dc49f2d9db6cad0648ba7de2ba23d83dade333388.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph (SEM image) showing a fractured bridge in a thin-film resistor, illustrating a localized constriction defect in the gridline pattern that can lead to failure.\n\n2) Axes & units: Not applicable (micrograph, no plotted axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative plot).\n\n4) Parameter coupling or stress constraints shown: The image highlights a physical defect (fractured bridge) in the resistor's conductive path, which represents a localized constriction. This defect can lead to increased current density and localized heating, potentially causing thermal runaway and failure. The defect is a structural flaw in the gridline pattern, indicating a manufacturing imperfection that compromises reliability. The red box and arrow indicate the specific location of the fracture, emphasizing the site of failure initiation."
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "content": "5/29/2024"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "content": "Susumu FIT rate vs. M55342 Failure Rate Approaches"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > Foil Resistors Are Sometimes Produced with Localized Constriction Defects in the Gridline Pattern",
+      "content": "12"
+    },
+    {
+      "block_idx": 105,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - M55342 film resistor failure rate levels are based upon LIFE TEST performed as follows",
+      "content": "- M55342 film resistor failure rate levels are based upon LIFE TEST performed as follows"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - M55342 film resistor failure rate levels are based upon LIFE TEST performed as follows",
+      "content": "\\- Test Condition is NOT ACCELERATED (i.e., 1x max power at max op temp)"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - M55342 film resistor failure rate levels are based upon LIFE TEST performed as follows",
+      "content": "• Ambient Temp = 70C"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - M55342 film resistor failure rate levels are based upon LIFE TEST performed as follows",
+      "content": "• Power = 1x rated power"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - M55342 film resistor failure rate levels are based upon LIFE TEST performed as follows",
+      "content": "• Power 90 mins ON/30 mins OFF"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - M55342 film resistor failure rate levels are based upon LIFE TEST performed as follows",
+      "content": "• Test Duration = 10k hours"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - M55342 film resistor failure rate levels are based upon LIFE TEST performed as follows",
+      "content": "• Sample Size = sufficient to meet MIL-STD-690"
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "- Failure Rate based on MIL-STD-690"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "• 60% Confidence Level for INITIAL QUAL"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "• 10% Confidence Level for QUAL MAINTENANCE c. Initial resistance measurement of mounted resistors: Measurements may be made inside or outside the chamber. The DC resistance shall be measured in accordance with 4.8.2."
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "(1) Inside chamber: When measurements are to be made inside the chamber, the initial DC resistance shall be measured after mounting at the applicable test temperature, after a thirty minutes +90 minutes, -15 minutes stabilization period, and within 8 hours of exposure of the resistors to the test temperature. This initial measurement shall be used as the reference DC resistance for all subsequent measurements under the same condition."
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "(2) Outside chamber: When measurements are to be made outside the chamber, the initial DC resistance shall be measured after mounting at room temperature. This initial measurement shall be used as the reference DC resistance for all subsequent measurements under the same condition."
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "d. Operating conditions: Rated DC continuous working voltage, or filtered or non-filtered full wave rectified ac voltage, shall be applied intermittently, 90 minutes \"on\" and 30 minutes \"off\", for the applicable number of hours (see 4.8.11f(2)) and at the applicable test temperature. \"On time\" shall be three quarters of the total elapsed time. During the \"on\" cycle, the voltage shall be regulated and controlled to maintain ±5 percent of the rated continuous working voltage."
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "e. Test condition: Two thousand hours elapsed time for qualification inspection (ER only) with all samples continued to 10,000 hours. Ten thousand hours for FRL inspection group C."
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "f. Measurements during test: The DC resistance shall be measured in accordance with 4.8.2."
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "(1) Qualification inspection: DC resistance shall be measured at the end of the 30 minutes \"off\" periods after 250 hours +72 hours, -24 hours; 500 hours +72 hours, -24 hours; 1,000 hours +72 hours, -24 hours; and 2,000 hours +96 hours, -24 hours have elapsed."
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "(2) Extended life testing: DC resistance shall be measured at the end of the 30 minutes \"off\" periods. After 250 hours +72 hours, -24 hours; 500 hours +72 hours, -24 hours, 1,000 hours +72 hours, -24 hours; and 2,000 hours +96 hours, -24 hours, and every 2,000 hours +96 hours, -24 hours thereafter until the required 10,000 +120, -0 hours have elapsed. Measurements shall be made as near as possible to the specified time but may be adjusted so that measurements need not be made during other than normal workdays."
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "(3) Measurements outside of the chamber: When measurements are made outside the chamber, resistors shall be outside of the chamber, for a minimum of 45 minutes and stabilized at room temperature before measurement."
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "MIL-PRF-55342 Approach to \"Established Reliability\" (i.e., failure rate level)\nhttps://landandmaritimeapps.dla.mil/Downloads/MilSpec/Docs/MIL-PRF-55342/prf55342.pdf"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "5/29/2024"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "4.8.11 Life test (ER level system) (see 3.17). Resistors shall be tested in accordance with MIL-STD-202-108. The following details and exceptions shall apply:"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "a. Method of mounting: Termination B chip resistor sample units shall be mounted on a fiberglass test board as specified in 4.8.1.3a. Terminations G, U, T, C, and D shall be mounted on ceramic test boards as specified in 4.8.1.3b. Terminations W shall be mounted on ceramic test boards as specified in 4.8.1.3c."
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "b. Test temperature and tolerance: $70^{\\circ}$ C ±5°C."
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "Susumu FIT rate vs. M55342 Failure Rate Approaches"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "g. Examination after test: Resistors shall be examined for evidence of mechanical damage."
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Per NASA Request, Susumu Shared Some Standard Life Test Data > - Failure Rate based on MIL-STD-690",
+      "content": "13"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "4.8.11 Life test (ER level system) (see 3.17). Resistors shall be tested in accordance with MIL-STD-202-108. The following details and exceptions shall apply:"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "a. Method of mounting: Termination B chip resistor sample units shall be mounted on a fiberglass test board as specified in 4.8.1.3a. Terminations G, U, T, C, and D shall be mounted on ceramic test boards as specified in 4.8.1.3b. Terminations W shall be mounted on ceramic test boards as specified in 4.8.1.3c."
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "b. Test temperature and tolerance: $70^{\\circ}$ C $\\pm5^{\\circ}$ C."
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "c. Initial resistance measurement of mounted resistors: Measurements may be made inside or outside the chamber. The DC resistance shall be measured in accordance with 4.8.2."
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "(1) Inside chamber: When measurements are to be made inside the chamber, the initial DC resistance shall be measured after mounting at the applicable test temperature, after a thirty minutes +90 minutes, -15 minutes stabilization period, and within 8 hours of exposure of the resistors to the test temperature. This initial measurement shall be used as the reference DC resistance for all subsequent measurements under the same condition."
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "(2) Outside chamber: When measurements are to be made outside the chamber, the initial DC resistance shall be measured after mounting at room temperature. This initial measurement shall be used as the reference DC resistance for all subsequent measurements under the same condition."
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "d. Operating conditions: Rated DC continuous working voltage, or filtered or non-filtered full wave rectified ac voltage, shall be applied intermittently, 90 minutes \"on\" and 30 minutes \"off\", for the applicable number of hours (see 4.8.11f(2)) and at the applicable test temperature. \"On time\" shall be three quarters of the total elapsed time. During the \"on\" cycle, the voltage shall be regulated and controlled to maintain ±5 percent of the rated continuous working voltage."
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "e. Test condition: Two thousand hours elapsed time for qualification inspection (ER only) with all samples continued to 10,000 hours. Ten thousand hours for FRL inspection group C."
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "f. Measurements during test: The DC resistance shall be measured in accordance with 4.8.2."
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "(1) Qualification inspection: DC resistance shall be measured at the end of the 30 minutes \"off\" periods after 250 hours +72 hours, -24 hours; 500 hours +72 hours, -24 hours; 1,000 hours +72 hours, -24 hours; and 2,000 hours +96 hours, -24 hours have elapsed."
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "(2) Extended life testing: DC resistance shall be measured at the end of the 30 minutes \"off\" periods. After 250 hours +72 hours, -24 hours; 500 hours +72 hours, -24 hours, 1,000 hours +72 hours, -24 hours; and 2,000 hours +96 hours, -24 hours, and every 2,000 hours +96 hours, -24 hours thereafter until the required 10,000 +120, -0 hours have elapsed. Measurements shall be made as near as possible to the specified time but may be adjusted so that measurements need not be made during other than normal workdays."
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "(3) Measurements outside of the chamber: When measurements are made outside the chamber, resistors shall be outside of the chamber, for a minimum of 45 minutes and stabilized at room temperature before measurement."
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "5/29/2024"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "Susumu FIT rate vs. M55342 Failure Rate Approaches"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours",
+      "content": "14"
+    },
+    {
+      "block_idx": 147,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours > MIL-PRF-55342 Approach to “Established Reliability” (i.e., failure rate level) is based on MIL-STD-690 https://landandma",
+      "content": "MIL-PRF-55342 Approach to “Established Reliability” (i.e., failure rate level) is based on MIL-STD-690 https://landandmaritimeapps.dla.mil/Downloads/MilSpec/Docs/MIL-STD-690/std690.pdf"
+    },
+    {
+      "block_idx": 148,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours > MIL-PRF-55342 Approach to “Established Reliability” (i.e., failure rate level) is based on MIL-STD-690 https://landandma",
+      "caption": "TABLE I. FRSP-60.",
+      "content": "<table><tr><td rowspan=\"2\">FR levelsymbol</td><td rowspan=\"2\">QualifiedFR level 1/</td><td colspan=\"11\">Cumulative unit hours in millions(c = number of failures permitted)</td></tr><tr><td>c=0</td><td>c=1</td><td>c=2</td><td>c=3</td><td>c=4</td><td>c=5</td><td>c=6</td><td>c=7</td><td>c=8</td><td>c=9</td><td>c=10</td></tr><tr><td></td><td>%/1,000 hrs.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>L</td><td>2/</td><td colspan=\"11\">(&quot;M&quot; row divided by &quot;L&quot;)</td></tr><tr><td>M</td><td>1.0</td><td>0.0916</td><td>0.202</td><td>0.311</td><td>0.418</td><td>0.524</td><td>0.629</td><td>0.735</td><td>0.839</td><td>0.943</td><td>1.048</td><td>1.152</td></tr><tr><td>P</td><td>0.1</td><td>0.916</td><td>2.02</td><td>3.11</td><td>4.18</td><td>5.24</td><td>6.29</td><td>7.35</td><td>8.39</td><td>9.43</td><td>10.48</td><td>11.52</td></tr><tr><td>R or U 3/</td><td>0.01</td><td>9.16</td><td>20.2</td><td>31.1</td><td>41.8</td><td>52.4</td><td>62.9</td><td>73.5</td><td>83.9</td><td>94.3</td><td>104.8</td><td>115.2</td></tr><tr><td>S or V 3/</td><td>0.001</td><td>91.6</td><td>202</td><td>311</td><td>418</td><td>524</td><td>629</td><td>735</td><td>839</td><td>943</td><td>1048</td><td>1152</td></tr></table>",
+      "footnote": "1/ For FR level expressed in terms other than %/1,000 hours, see 4.1c and 4.1d. 2/ Where a FR level greater than 1.0 percent is required, level \"L\" shall be specified and the cumulative unit hours computed as shown. 3/ See 4.1a.",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 149,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours > MIL-PRF-55342 Approach to “Established Reliability” (i.e., failure rate level) is based on MIL-STD-690 https://landandma",
+      "caption": "TABLE IV. FRSP-10.",
+      "content": "<table><tr><td rowspan=\"2\">FR level symbol</td><td rowspan=\"2\">Qualified FR level 1/</td><td colspan=\"3\">Qualification maintenance period (in months)</td><td colspan=\"11\">Cumulative unit hours in millions (c = number of failures permitted)</td></tr><tr><td>A</td><td>B</td><td>C</td><td>c=0</td><td>c=1</td><td>c=2</td><td>c=3</td><td>c=4</td><td>c=5</td><td>c=6</td><td>c=7</td><td>c=8</td><td>c=9</td><td>c=10</td></tr><tr><td>L</td><td>2/</td><td>3</td><td>6</td><td>3/</td><td colspan=\"11\">(&quot;M&quot; row divided by &quot;L&quot;)</td></tr><tr><td>M</td><td>1.0</td><td>3</td><td>6</td><td>3/</td><td></td><td>0.0532</td><td>0.110</td><td>0.175</td><td>0.243</td><td>0.315</td><td>0.389</td><td>0.467</td><td>0.544</td><td>0.623</td><td>0.701</td></tr><tr><td>P</td><td>0.1</td><td>6</td><td>9</td><td>6</td><td></td><td>0.532</td><td>1.10</td><td>1.75</td><td>2.43</td><td>3.15</td><td>3.89</td><td>4.67</td><td>5.44</td><td>6.23</td><td>7.01</td></tr><tr><td>R or U 4/</td><td>0.01</td><td>9</td><td>12</td><td>24</td><td></td><td>5.32</td><td>11.0</td><td>17.5</td><td>24.3</td><td>31.5</td><td>38.9</td><td>46.7</td><td>54.4</td><td>62.3</td><td>70.1</td></tr><tr><td>S or V 4/</td><td>0.001</td><td>12</td><td>15</td><td></td><td>10.5 5/</td><td>53.2</td><td>110</td><td>175</td><td>243</td><td>315</td><td>389</td><td>467</td><td>544</td><td>623</td><td>701</td></tr></table>",
+      "footnote": "1/ Expressed in %/1,000 hours. For FR level expressed in terms other than %/1,000 hour, see 4.1c and 4.1d. 2/ Where a FR level greater than 1.0 percent is required, level \"L\" shall be specified and the cumulative unit hours computed as shown. 3/ Each lot. 4/ See 4.1a.",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours > MIL-PRF-55342 Approach to “Established Reliability” (i.e., failure rate level) is based on MIL-STD-690 https://landandma",
+      "content": "5/ Applicable to FR level \"S\" and \"V\" only."
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours > MIL-PRF-55342 Approach to “Established Reliability” (i.e., failure rate level) is based on MIL-STD-690 https://landandma",
+      "content": "5/29/2024"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours > MIL-PRF-55342 Approach to “Established Reliability” (i.e., failure rate level) is based on MIL-STD-690 https://landandma",
+      "content": "Susumu FIT rate vs. M55342 Failure Rate Approaches"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours > MIL-PRF-55342 Approach to “Established Reliability” (i.e., failure rate level) is based on MIL-STD-690 https://landandma",
+      "content": "15"
+    },
+    {
+      "block_idx": 154,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours > M55342 Allows for Grouping Chip Sizes during Qualification",
+      "content": "M55342 Allows for Grouping Chip Sizes during Qualification"
+    },
+    {
+      "block_idx": 155,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours > APPENDIX A",
+      "content": "APPENDIX A"
+    },
+    {
+      "block_idx": 156,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours > APPENDIX A",
+      "caption": "TABLE A-III. Extension of qualification.",
+      "content": "<table><tr><td>Style</td><td>Will qualify style 1 /</td></tr><tr><td>RM0201</td><td>RM0201, RM0302, RM0402</td></tr><tr><td>RM0302</td><td>RM0302</td></tr><tr><td>RM0402</td><td>RM0402, RM0302</td></tr><tr><td>RM0502</td><td>RM0502, RM0402, RM0302</td></tr><tr><td>RM0603</td><td>RM0603, RM0502, RM0402, RM0302</td></tr><tr><td>RM0505</td><td>RM0505</td></tr><tr><td>RM0705</td><td>RM0705, RM0505</td></tr><tr><td>RM1005</td><td>RM1005, RM0705, RM0505</td></tr><tr><td>RM1010</td><td>RM1010, RM1005, RM0705, RM0505</td></tr><tr><td>RM1505</td><td>RM1505, RM1005, RM0705, RM0505</td></tr><tr><td>RM2208</td><td>RM2208</td></tr><tr><td>RM1206</td><td>RM1206, RM1505, RM1010, RM1005, RM0705, RM0505</td></tr><tr><td>RM2010</td><td>RM2208, RM2010</td></tr><tr><td>RM2512</td><td>RM2010, RM2208, RM2512</td></tr></table>",
+      "footnote": "Susumu FIT rate vs. M55342 Failure Rate Approaches 5/29/2024",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours > APPENDIX A",
+      "content": "MIL-PRF-55342J\nw/ Amendment 1"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "MIL-PRF-55342 LIFE TEST Method Used to Establish Reliability/Failure Rate Requires testing up to 10k hours > APPENDIX A",
+      "content": "16"
+    }
+  ]
+}

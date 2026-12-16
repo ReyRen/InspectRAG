@@ -1,0 +1,3736 @@
+{
+  "doc_id": "zh_spec_015",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "CT41G0805X5R10V475KNT_福建火炬电子科技股份有限公司_详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/CT41G0805X5R10V475KNT_福建火炬电子科技股份有限公司_详细规范.pdf",
+  "total_pages": 28,
+  "num_parts": 1,
+  "size_bytes": 6804870,
+  "sha256": "4fa78c5306dd5d90efd36ad515dd3807a28c232af6c4b0884e317d194cd56d02",
+  "num_blocks": 456,
+  "num_vlm_transcribed": 3,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "福建火炬电子科技股份有限公司企业军用标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "FL 5910"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "航天二院空间型号专用\nCTK41 型、CTK41N 型、CT41G 型\n片式多层瓷介固定电容器详细规范"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "2014—09-10 发布"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "2014-10-01 实施"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "①"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "Q/HJ"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "福建火炬电子科技股份有限公司 批准"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "Q/HJ 20053-2014"
+    },
+    {
+      "block_idx": 11,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 2,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范",
+      "content": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范",
+      "content": "发布批准页"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范",
+      "content": "起草人： 海曦"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范",
+      "content": "审核：周文君"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范",
+      "content": "标准化专职人员：蒋建波"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范",
+      "content": "(证书编号：2012ZZ006)"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范",
+      "content": "标准化责任人："
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范",
+      "content": "(证书编号：2012ZR050)"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范",
+      "content": "会签：张涛"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范",
+      "content": "倪晔"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范",
+      "content": "郑忠荣"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范",
+      "content": "批准："
+    },
+    {
+      "block_idx": 23,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 目次",
+      "content": "目次"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 目次",
+      "content": "目次....II\n前言....IV\n1 范围....1\n2 引用文件....1\n3 要求....1\n3.1 总则....1\n3.2 设计、结构和工艺....1\n3.3 工作温度范围....1\n3.4 特性....5\n3.5 超声波检查....6\n3.6 温度冲击....6\n3.7 电压处理....6\n3.8 标称电容量及其允许偏差、额定电压....6\n3.9 损耗角正切....6\n3.10 绝缘电阻....6\n3.11 等效串联电阻（UHF）....6\n3.12 等效串联电阻（RF）....6\n3.13 介质耐电压....6\n3.14 可焊性....6\n3.15 电压-温度特性....6\n3.16 温度冲击和浸渍循环....6\n3.17 耐焊接热....7\n3.18 耐湿....7\n3.19 稳态湿热（低电压）....7\n3.20 高温寿命....7\n3.21 霉菌....7\n3.22 串联谐振....7\n3.23 引出端强度....7\n3.24 温度系数和循环漂移....7\n3.25 标志....7\n3.26 加工质量....8\n3.27 端面镀层结合强度....8\n3.28 安装牢固性....8\n3.29 剪切强度....8\n3.30 随机振动....8\n3.31 抗辐照（仅鉴定检验）....8\n4 质量保证规定....8\n4.1 总则....8\n4.2 鉴定检验....8\n4.3 过程检验....9\n4.4 质量一致性检验....9\n4.5 检验方法....10\n4.6 用户监制....13"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 目次",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 目次",
+      "content": "II"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 目次",
+      "content": "4.7 用户验收 ..... 13\n4.8 用户破坏性物理分析（DPA） ..... 13\n5 交货准备 ..... 13\n5.1 包装 ..... 13\n5.2 装箱 ..... 13\n5.3 贮存 ..... 13\n5.4 运输 ..... 13\n5.5 包装标志 ..... 13\n5.6 合格证书 ..... 14\n6 说明事项 ..... 14\n6.1 预定用途 ..... 14\n6.2 失效处理 ..... 14\n6.3 型号规格的组成形式 ..... 14\n6.4 订货文件内容 ..... 15\n附录 A 用户监制 ..... 16\n附录 B 用户验收 ..... 17\n附录 C 用户破坏性物理分析（DPA） ..... 18\n附录 D 超声波检查 ..... 19\n附录 E 电容器抗辐照鉴定试验 ..... 22"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 目次",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 目次",
+      "content": "III"
+    },
+    {
+      "block_idx": 30,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 前言",
+      "content": "本规范是GJB 192B-2011《有失效率等级的无包封多层瓷介固定电容器通用规范》的相关详细规范。"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 前言",
+      "content": "本规范的附录A、附录B、附录C、附录D、附录E是规范性附录。"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 前言",
+      "content": "本规范的起草单位：福建火炬电子科技股份有限公司。"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 前言",
+      "content": "本规范的主要起草人：张子山。"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 前言",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "航天二院空间型号专用 CTK41 型、CTK41N 型、CT41G 型 片式多层瓷介固定电容器详细规范 > 前言",
+      "content": "IV"
+    },
+    {
+      "block_idx": 37,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 6,
+      "breadcrumb": "航天二院空间型号专用",
+      "content": "航天二院空间型号专用"
+    },
+    {
+      "block_idx": 38,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范",
+      "content": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范"
+    },
+    {
+      "block_idx": 39,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 1 范围",
+      "content": "本规范规定了CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器(以下简称电容器)详细要求。"
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 2 引用文件",
+      "content": "下列文件中的有关条款通过引用而成为本规范的条款。凡注日期或版次的引用文件，其后的任何修改单（不包含勘误的内容）或修订版本都不适用于本规范，但提倡使用本规范的各方探讨使用其最新版本的可能性。凡不注日期或版次的引用文件，其最新版本适用于本规范。"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 2 引用文件",
+      "content": "GB/T 2693-2001 电子设备用固定电容器 第1部分：总规范"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 2 引用文件",
+      "content": "GJB 192B-2011 有失效率等级的无包封多层片式瓷介固定电容器通用规范"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 2 引用文件",
+      "content": "GJB 360B-2009 电子及电气元件试验方法"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 2 引用文件",
+      "content": "GJB 548B-2005 微电子器件试验方法和程序"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 2 引用文件",
+      "content": "GJB 841-1990 故障报告、分析和纠正措施系统"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 2 引用文件",
+      "content": "GJB 4027A-2006 军用电子元器件破坏性物理分析方法"
+    },
+    {
+      "block_idx": 49,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.1 总则",
+      "content": "3.1 总则"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.1 总则",
+      "content": "电容器应符合本规范和GJB 192B-2011规定的所有要求。当本规范的要求与GJB 192B-2011通用规范不一致时，应以本规范为准。"
+    },
+    {
+      "block_idx": 52,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.2 设计、结构和工艺",
+      "content": "3.2 设计、结构和工艺"
+    },
+    {
+      "block_idx": 53,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.2.1 主体结构",
+      "content": "3.2.1 主体结构"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.2.1 主体结构",
+      "content": "无包封、无引线的片式多层结构。"
+    },
+    {
+      "block_idx": 55,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.2.2 引出端型式",
+      "content": "3.2.2 引出端型式"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.2.2 引出端型式",
+      "content": "CTK41型、CTK41N型电容器的引出端型式为：Z。代码Z表示引出端材料为金属化底层-金属阻挡层（镍）-镀锡（含铅至少为4%的锡铅合金）。"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.2.2 引出端型式",
+      "content": "CT41G型电容器的引出端型式为：N。代码N表示引出端材料为金属化底层-金属阻挡层（镍）-镀锡（含铅至少为4%的锡铅合金）。"
+    },
+    {
+      "block_idx": 58,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.2.3 外形尺寸和外观",
+      "content": "3.2.3 外形尺寸和外观"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.2.3 外形尺寸和外观",
+      "content": "外形尺寸见图1、表1。外观质量应符合GJB 192B-2011附录B的规定。"
+    },
+    {
+      "block_idx": 60,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.2.4 工艺和材料",
+      "content": "3.2.4 工艺和材料"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.2.4 工艺和材料",
+      "content": "CTK41型电容器的内电极材料为钯银合金。"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.2.4 工艺和材料",
+      "content": "CTK41N型、CT41G型电容器的内电极材料为金属镍。"
+    },
+    {
+      "block_idx": 63,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "content": "3.3 工作温度范围"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "content": "$-55^{\\circ}C \\sim 125^{\\circ}C$"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "content": "1"
+    },
+    {
+      "block_idx": 67,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "caption": "图1 电容器结构图",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_015__p00/images/e3becc2e66b08e97d41106722f4a27bc335ae49e705e57448ec2a7e9aa21df2d.jpg",
+      "content": "图1 电容器结构图",
+      "vlm_transcription": "1) 图表类型与物理含义：该图为片式多层瓷介固定电容器的外形结构示意图，展示了电容器的三维几何形状及其关键尺寸参数。\n\n2) 坐标轴名称与单位：无坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- L：电容器的长度（单位：mm）\n- W：电容器的宽度（单位：mm）\n- T：电容器的厚度（单位：mm）\n- t：电容器的端子厚度（单位：mm）\n\n4) 体现的参数耦合或应力限制关系：图中展示了电容器的尺寸参数L、W、T和t，这些参数共同定义了电容器的物理尺寸和结构，影响其在电路中的安装和电气性能。尺寸参数之间的关系决定了电容器的机械强度和电气连接可靠性。"
+    },
+    {
+      "block_idx": 68,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "caption": "表1 电容器外形尺寸",
+      "content": "<table><tr><td rowspan=\"2\">尺寸代码</td><td colspan=\"4\">外形尺寸mm</td></tr><tr><td>L</td><td>W</td><td> $T_{max}$ </td><td>t</td></tr><tr><td>0402</td><td>1.00±0.05</td><td>0.50±0.05</td><td>0.55</td><td>0.25±0.10</td></tr><tr><td>0603</td><td>1.60±0.15</td><td>0.80±0.15</td><td>0.90</td><td>0.35±0.25</td></tr><tr><td>0805</td><td>2.00±0.20</td><td>1.25±0.20</td><td>1.45</td><td>0.50±0.25</td></tr><tr><td>1210</td><td>3.20±0.30</td><td>2.50±0.20</td><td>2.70</td><td>0.60±0.30</td></tr><tr><td>1812</td><td>4.50±0.40</td><td>3.20±0.30</td><td>3.50</td><td>0.90±0.60</td></tr><tr><td>2220</td><td>5.60±0.40</td><td>5.00±0.40</td><td>5.10</td><td>0.90±0.60</td></tr><tr><td>2225</td><td>5.70±0.40</td><td>6.50±0.40</td><td>5.10</td><td>0.90±0.60</td></tr><tr><td>3035</td><td>7.60±0.40</td><td>8.90±0.40</td><td>5.10</td><td>1.00±0.60</td></tr><tr><td>4045</td><td>10.20±0.40</td><td>11.40±0.40</td><td>5.10</td><td>1.00±0.60</td></tr><tr><td>5868</td><td>14.70±0.50</td><td>17.30±0.50</td><td>5.10</td><td>1.00±0.60</td></tr><tr><td>6575</td><td>16.50±0.50</td><td>19.10±0.50</td><td>5.10</td><td>1.00±0.60</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 69,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "caption": "表2 CTK41型电容器参数表",
+      "content": "<table><tr><td>型号及尺寸代码</td><td>最小容量值</td><td>最大容量值</td><td>允许偏差(代码)</td><td>特性</td><td>额定电压V</td><td>损耗角正切最大值</td></tr><tr><td rowspan=\"2\">CTK41 0603</td><td>1000 pF</td><td>0.022 μF</td><td>K、M</td><td>BY</td><td>50</td><td>3.0%</td></tr><tr><td>1000 pF</td><td>0.01 μF</td><td>K、M</td><td>BY</td><td>100</td><td>3.0%</td></tr><tr><td rowspan=\"6\">CTK41 0805</td><td>4700pF</td><td>0.047 μF</td><td>K、M</td><td>BX</td><td>25</td><td>2.5%</td></tr><tr><td>100 pF</td><td>0.022 μF</td><td>K、M</td><td>BX</td><td>50</td><td>2.5%</td></tr><tr><td>1000 pF</td><td>5600 pF</td><td>K、M</td><td>BX</td><td>100</td><td>2.5%</td></tr><tr><td>1000 pF</td><td>5600 pF</td><td>K、M</td><td>BR</td><td>100</td><td>2.5%</td></tr><tr><td>4700 pF</td><td>0.1 μF</td><td>K、M</td><td>BY</td><td>25、50</td><td>3.0%</td></tr><tr><td>4700 pF</td><td>0.068 μF</td><td>K、M</td><td>BY</td><td>100</td><td>2.5%</td></tr><tr><td rowspan=\"3\">CTK41 1210</td><td>0.047 μF</td><td>0.22 μF</td><td>K、M</td><td>BX</td><td>25</td><td>2.5%</td></tr><tr><td>0.012 μF</td><td>0.1 μF</td><td>K、M</td><td>BX</td><td>50</td><td>2.5%</td></tr><tr><td>0.0068 μF</td><td>0.047 μF</td><td>K、M</td><td>BX</td><td>100</td><td>2.5%</td></tr><tr><td rowspan=\"3\">CTK41 1210</td><td>0.0068 μF</td><td>0.1 μF</td><td>K、M</td><td>BR</td><td>100</td><td>2.5%</td></tr><tr><td>0.1 μF</td><td>0.33 μF</td><td>K、M</td><td>BY</td><td>25、50</td><td>3.0%</td></tr><tr><td>0.047 μF</td><td>0.22 μF</td><td>K、M</td><td>BY</td><td>100</td><td>2.5%</td></tr><tr><td rowspan=\"6\">CTK41 1812</td><td>0.1 μF</td><td>0.56 μF</td><td>K、M</td><td>BX</td><td>25</td><td>2.5%</td></tr><tr><td>0.015 μF</td><td>0.22 μF</td><td>K、M</td><td>BX</td><td>50</td><td>2.5%</td></tr><tr><td>0.047 μF</td><td>0.1 μF</td><td>K、M</td><td>BX</td><td>100</td><td>2.5%</td></tr><tr><td>0.047 μF</td><td>0.22 μF</td><td>K、M</td><td>BR</td><td>100</td><td>2.5%</td></tr><tr><td>0.22 μF</td><td>1 μF</td><td>K、M</td><td>BY</td><td>25、50</td><td>3.0%</td></tr><tr><td>0.22 μF</td><td>0.47 μF</td><td>K、M</td><td>BY</td><td>100</td><td>2.5%</td></tr><tr><td rowspan=\"2\">CTK41 2220</td><td>0.47 μF</td><td>1.5 μF</td><td>K、M</td><td>BY</td><td>25、50</td><td>3.0%</td></tr><tr><td>0.47 μF</td><td>1 μF</td><td>K、M</td><td>BY</td><td>100</td><td>2.5%</td></tr><tr><td rowspan=\"6\">CTK41 2225</td><td>0.33 μF</td><td>2.2 μF</td><td>K、M</td><td>BX</td><td>25</td><td>2.5%</td></tr><tr><td>0.12 μF</td><td>1 μF</td><td>K、M</td><td>BX</td><td>50</td><td>2.5%</td></tr><tr><td>0.1 μF</td><td>0.47 μF</td><td>K、M</td><td>BX</td><td>100</td><td>2.5%</td></tr><tr><td>0.1 μF</td><td>0.47 μF</td><td>K、M</td><td>BR</td><td>100</td><td>2.5%</td></tr><tr><td>0.47 μF</td><td>2.2 μF</td><td>K、M</td><td>BY</td><td>25、50</td><td>3.0%</td></tr><tr><td>0.47 μF</td><td>2.2 μF</td><td>K、M</td><td>BY</td><td>100</td><td>2.5%</td></tr><tr><td rowspan=\"2\">CTK41 3035</td><td>1 μF</td><td>4.7 μF</td><td>K、M</td><td>BY</td><td>25</td><td>3.0%</td></tr><tr><td>1 μF</td><td>3.3 μF</td><td>K、M</td><td>BY</td><td>50、100</td><td>2.5%</td></tr><tr><td rowspan=\"2\">CTK41 4045</td><td>3.3 μF</td><td>10 μF</td><td>K、M</td><td>BY</td><td>25</td><td>3.0%</td></tr><tr><td>3.3 μF</td><td>6.8 μF</td><td>K、M</td><td>BY</td><td>50、100</td><td>2.5%</td></tr><tr><td rowspan=\"2\">CTK41 5868</td><td>4.7 μF</td><td>22 μF</td><td>K、M</td><td>BY</td><td>25</td><td>3.0%</td></tr><tr><td>4.7 μF</td><td>15 μF</td><td>K、M</td><td>BY</td><td>50、100</td><td>2.5%</td></tr><tr><td rowspan=\"2\">CTK41 6575</td><td>10 μF</td><td>27 μF</td><td>K、M</td><td>BY</td><td>25</td><td>3.0%</td></tr><tr><td>10 μF</td><td>22 μF</td><td>K、M</td><td>BY</td><td>50、100</td><td>2.5%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "content": "2"
+    },
+    {
+      "block_idx": 72,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "caption": "[Continued Table] 表2 CTK41型电容器参数表",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 73,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "caption": "表3 CTK41N型电容器参数表",
+      "content": "<table><tr><td>型号及尺寸代码</td><td>最小容量值μF</td><td>最大容量值μF</td><td>允许偏差代码</td><td>特性</td><td>额定电压V</td><td>损耗角正切最大值</td></tr><tr><td rowspan=\"3\">CTK41N0603</td><td>0.01</td><td>0.068</td><td>K、M</td><td>BY</td><td>16</td><td>3.5%</td></tr><tr><td>0.01</td><td>0.056</td><td>K、M</td><td>BY</td><td>25</td><td>3.5%</td></tr><tr><td>0.01</td><td>0.047</td><td>K、M</td><td>BY</td><td>50</td><td>2.5%</td></tr><tr><td rowspan=\"3\">CTK41N0805</td><td>0.1</td><td>0.33</td><td>K、M</td><td>BY</td><td>16</td><td>3.5%</td></tr><tr><td>0.047</td><td>0.22</td><td>K、M</td><td>BY</td><td>25</td><td>3.5%</td></tr><tr><td>0.047</td><td>0.15</td><td>K、M</td><td>BY</td><td>50</td><td>2.5%</td></tr><tr><td rowspan=\"3\">CTK41N1210</td><td>0.22</td><td>2.2</td><td>K、M</td><td>BY</td><td>16</td><td>3.5%</td></tr><tr><td>0.22</td><td>1.5</td><td>K、M</td><td>BY</td><td>25</td><td>3.5%</td></tr><tr><td>0.22</td><td>1</td><td>K、M</td><td>BY</td><td>50</td><td>2.5%</td></tr><tr><td rowspan=\"3\">CTK41N1812</td><td>0.47</td><td>4.7</td><td>K、M</td><td>BY</td><td>16</td><td>3.5%</td></tr><tr><td>0.47</td><td>3.9</td><td>K、M</td><td>BY</td><td>25</td><td>3.5%</td></tr><tr><td>0.47</td><td>3.3</td><td>K、M</td><td>BY</td><td>50</td><td>2.5%</td></tr><tr><td rowspan=\"3\">CTK41N2220</td><td>1.0</td><td>10</td><td>K、M</td><td>BY</td><td>16</td><td>3.5%</td></tr><tr><td>1.0</td><td>8.2</td><td>K、M</td><td>BY</td><td>25</td><td>3.5%</td></tr><tr><td>1.0</td><td>4.7</td><td>K、M</td><td>BY</td><td>50</td><td>2.5%</td></tr><tr><td rowspan=\"3\">CTK41N2225</td><td>1.0</td><td>15</td><td>K、M</td><td>BY</td><td>16</td><td>3.5%</td></tr><tr><td>1.0</td><td>12</td><td>K、M</td><td>BY</td><td>25</td><td>3.5%</td></tr><tr><td>1.0</td><td>10</td><td>K、M</td><td>BY</td><td>50</td><td>2.5%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "content": "3"
+    },
+    {
+      "block_idx": 76,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "caption": "[Continued Table] 表3 CTK41N型电容器参数表",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 77,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "caption": "表4 CT41G型电容器参数表",
+      "content": "<table><tr><td>外形尺寸代码</td><td>最小容量值代码</td><td>最大容量值代码</td><td>允许偏差代码</td><td>特性</td><td>额定电压V</td><td>损耗角正切最大值a</td></tr><tr><td rowspan=\"5\">CT41G 0402</td><td>822</td><td>823</td><td>K、M</td><td>X7R</td><td>6.3</td><td>10.0%</td></tr><tr><td>562</td><td>104</td><td>K、M</td><td>X7R</td><td>10</td><td>10.0%</td></tr><tr><td>221</td><td>104</td><td>K、M</td><td>X7R</td><td>16</td><td>10.0%</td></tr><tr><td>221</td><td>473</td><td>K、M</td><td>X7R</td><td>25</td><td>10.0%</td></tr><tr><td>221</td><td>153</td><td>K、M</td><td>X7R</td><td>50</td><td>10.0%</td></tr><tr><td rowspan=\"6\">CT41G 0603</td><td>102</td><td>105</td><td>K、M</td><td>X7R</td><td>10</td><td>10.0%</td></tr><tr><td>102</td><td>105</td><td>K、M</td><td>X7R</td><td>16</td><td>10.0%</td></tr><tr><td>102</td><td>105</td><td>K、M</td><td>X7R</td><td>25</td><td>10.0%</td></tr><tr><td>102</td><td>104</td><td>K、M</td><td>X7R</td><td>50</td><td>10.0%</td></tr><tr><td>102</td><td>273</td><td>K、M</td><td>X7R</td><td>100</td><td>10.0%</td></tr><tr><td>151</td><td>103</td><td>K、M</td><td>X7R</td><td>200</td><td>10.0%</td></tr><tr><td rowspan=\"3\">CT41G 0805</td><td>102</td><td>106</td><td>K、M</td><td>X7R</td><td>10</td><td>10.0%</td></tr><tr><td>102</td><td>225</td><td>K、M</td><td>X7R</td><td>16</td><td>5.0%a</td></tr><tr><td>102</td><td>225</td><td>K、M</td><td>X7R</td><td>25</td><td>3.5%a</td></tr><tr><td rowspan=\"4\">CT41G 0805</td><td>102</td><td>105</td><td>K、M</td><td>X7R</td><td>50</td><td>3.5%</td></tr><tr><td>102</td><td>104</td><td>K、M</td><td>X7R</td><td>100</td><td>2.5%</td></tr><tr><td>101</td><td>223</td><td>K、M</td><td>X7R</td><td>200</td><td>2.5%</td></tr><tr><td>101</td><td>153</td><td>K、M</td><td>X7R</td><td>250</td><td>2.5%</td></tr><tr><td rowspan=\"8\">CT41G 1210</td><td>106</td><td>226</td><td>M</td><td>X7R</td><td>10</td><td>10.0%</td></tr><tr><td>103</td><td>226</td><td>K、M</td><td>X7R</td><td>16</td><td>5.0%a</td></tr><tr><td>103</td><td>226</td><td>K、M</td><td>X7R</td><td>25</td><td>3.5%a</td></tr><tr><td>103</td><td>475</td><td>K、M</td><td>X7R</td><td>50</td><td>3.5%a</td></tr><tr><td>103</td><td>225</td><td>K、M</td><td>X7R</td><td>100</td><td>2.5%a</td></tr><tr><td>101</td><td>224</td><td>K、M</td><td>X7R</td><td>200</td><td>2.5%</td></tr><tr><td>101</td><td>563</td><td>K、M</td><td>X7R</td><td>250</td><td>2.5%</td></tr><tr><td>101</td><td>103</td><td>K、M</td><td>X7R</td><td>500</td><td>2.5%</td></tr><tr><td rowspan=\"6\">CT41G 1812</td><td>103</td><td>226</td><td>K、M</td><td>X7R</td><td>25</td><td>3.5%a</td></tr><tr><td>103</td><td>475</td><td>K、M</td><td>X7R</td><td>50</td><td>3.5%a</td></tr><tr><td>103</td><td>225</td><td>K、M</td><td>X7R</td><td>100</td><td>2.5%a</td></tr><tr><td>221</td><td>474</td><td>K、M</td><td>X7R</td><td>200</td><td>2.5%</td></tr><tr><td>221</td><td>154</td><td>K、M</td><td>X7R</td><td>250</td><td>2.5%</td></tr><tr><td>221</td><td>333</td><td>K、M</td><td>X7R</td><td>500</td><td>2.5%</td></tr><tr><td rowspan=\"3\">CT41G 2220</td><td>102</td><td>684</td><td>K、M</td><td>X7R</td><td>200</td><td>2.5%</td></tr><tr><td>102</td><td>274</td><td>K、M</td><td>X7R</td><td>250</td><td>2.5%</td></tr><tr><td>102</td><td>473</td><td>K、M</td><td>X7R</td><td>500</td><td>2.5%</td></tr><tr><td rowspan=\"5\">CT41G 2225</td><td>103</td><td>155</td><td>K、M</td><td>X7R</td><td>50</td><td>3.5%a</td></tr><tr><td>103</td><td>125</td><td>K、M</td><td>X7R</td><td>100</td><td>2.5%a</td></tr><tr><td>102</td><td>824</td><td>K、M</td><td>X7R</td><td>200</td><td>2.5%</td></tr><tr><td>102</td><td>334</td><td>K、M</td><td>X7R</td><td>250</td><td>2.5%</td></tr><tr><td>102</td><td>563</td><td>K、M</td><td>X7R</td><td>500</td><td>2.5%</td></tr><tr><td colspan=\"7\">a电容量大于或等于1μF的电容器,损耗角正切值DF≤10.0%。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "content": "4"
+    },
+    {
+      "block_idx": 80,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.3 工作温度范围",
+      "caption": "[Continued Table] 表4 CT41G型电容器参数表",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 81,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.4 特性",
+      "content": "3.4 特性"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.4 特性",
+      "content": "电容器特性为BX、BR、BY、X7R，见GJB 192B-2011表2、本规范表5规定。"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.4 特性",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.4 特性",
+      "content": "5"
+    },
+    {
+      "block_idx": 85,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.4 特性",
+      "caption": "表5 电压温度极限",
+      "content": "<table><tr><td rowspan=\"2\">特性代码</td><td colspan=\"2\">电容量变化(以25°C的参数为基准)</td></tr><tr><td>不施加额定电压</td><td>施加额定电压</td></tr><tr><td>BX</td><td>±15%</td><td>15%~-25%</td></tr><tr><td>BR</td><td>±15%</td><td>15%~-40%</td></tr><tr><td>BY</td><td>±15%</td><td>不要求</td></tr><tr><td>X7R</td><td>±15%</td><td>不要求</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 86,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.5 超声波检查",
+      "content": "3.5 超声波检查"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.5 超声波检查",
+      "content": "按本规范第4.5.8的规定进行检查时，电容器应符合附录D的规定。"
+    },
+    {
+      "block_idx": 88,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.6 温度冲击",
+      "content": "3.6 温度冲击"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.6 温度冲击",
+      "content": "按本规范4.5.4规定进行时，电容器应无可见损伤。"
+    },
+    {
+      "block_idx": 90,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.7 电压处理",
+      "content": "3.7 电压处理"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.7 电压处理",
+      "content": "按本规范中 4.5.5 的规定试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.7 电压处理",
+      "content": "a）介质耐电压应符合本规范3.13的规定；"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.7 电压处理",
+      "content": "b) 电容量应在规定的允许偏差范围之内；"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.7 电压处理",
+      "content": "c）损耗角正切应符合本规范3.9的规定；"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.7 电压处理",
+      "content": "d) 绝缘电阻应符合本规范 3.10 的规定。"
+    },
+    {
+      "block_idx": 96,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.8 标称电容量及其允许偏差、额定电压",
+      "content": "3.8 标称电容量及其允许偏差、额定电压"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.8 标称电容量及其允许偏差、额定电压",
+      "content": "标称电容量及其允许偏差、额定电压见表2。电容量允许偏差代码K表示±10%，电容量允许偏差代码M表示±20%。当按GJB 192B-2011第4.5.4的规定测试时，电容量偏差应在规定的允许偏差范围之内。"
+    },
+    {
+      "block_idx": 98,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.9 损耗角正切",
+      "content": "3.9 损耗角正切"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.9 损耗角正切",
+      "content": "损耗角正切值不超过表2、表3、表4的规定。"
+    },
+    {
+      "block_idx": 100,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.10 绝缘电阻",
+      "content": "3.10 绝缘电阻"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.10 绝缘电阻",
+      "content": "绝缘电阻应符合下列规定："
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.10 绝缘电阻",
+      "content": "a) 在 $25^{\\circ}$ C 下:"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.10 绝缘电阻",
+      "content": "1) CTK41型、CTK41N型电容器，应不低于 $100000 \\mathrm{M} \\Omega$ 或 $1000 \\mathrm{M} \\Omega \\cdot \\mu \\mathrm{F}$ （取较小者）。"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.10 绝缘电阻",
+      "content": "2) CT41G 型电容器，应不低于 $20000 \\, M\\Omega$ 或 $200 \\, M\\Omega \\cdot \\mu F$ （取较小者）。"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.10 绝缘电阻",
+      "content": "b) 在 $125^{\\circ}$ C 下:"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.10 绝缘电阻",
+      "content": "1) CTK41型、CTK41N型电容器，应不低于 $10000\\mathrm{M}\\Omega$ 或 $100\\mathrm{M}\\Omega \\cdot \\mu \\mathrm{F}$ （取较小者）。"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.10 绝缘电阻",
+      "content": "2) CT41G型电容器，应不低于 $2000\\mathrm{M}\\Omega$ 或 $20\\mathrm{M}\\Omega \\cdot \\mu \\mathrm{F}$ （取较小者）。"
+    },
+    {
+      "block_idx": 108,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.11 等效串联电阻（UHF）",
+      "content": "3.11 等效串联电阻（UHF）"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.11 等效串联电阻（UHF）",
+      "content": "不要求。"
+    },
+    {
+      "block_idx": 110,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.12 等效串联电阻（RF）",
+      "content": "3.12 等效串联电阻（RF）"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.12 等效串联电阻（RF）",
+      "content": "不要求。"
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.13 介质耐电压",
+      "content": "3.13 介质耐电压"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.13 介质耐电压",
+      "content": "按GJB 192B-2011中4.5.9的规定试验时，电容器应无击穿、飞弧和可见损伤，漏电流不超过0.5mA。"
+    },
+    {
+      "block_idx": 114,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.14 可焊性",
+      "content": "3.14 可焊性"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.14 可焊性",
+      "content": "按本规范第4.5.6的规定试验时,经过浸渍的引出端表面至少应有95%的面积覆盖了一层新的光滑焊料。"
+    },
+    {
+      "block_idx": 116,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.15 电压-温度特性",
+      "content": "3.15 电压-温度特性"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.15 电压-温度特性",
+      "content": "按GJB 192B-2011第4.5.11的规定试验时，电容量变化应不超过本规范表4的规定。"
+    },
+    {
+      "block_idx": 118,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.16 温度冲击和浸渍循环",
+      "content": "3.16 温度冲击和浸渍循环"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.16 温度冲击和浸渍循环",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.16 温度冲击和浸渍循环",
+      "content": "6"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.16 温度冲击和浸渍循环",
+      "content": "按GJB 192B-2011第4.5.12和本规范4.5.10的规定试验时，应符合下列要求："
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.16 温度冲击和浸渍循环",
+      "content": "a）外观检查：应无腐蚀或机械损伤；"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.16 温度冲击和浸渍循环",
+      "content": "b) 介质耐电压：应符合本规范3.13的规定；"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.16 温度冲击和浸渍循环",
+      "content": "c）绝缘电阻（25℃）：不小于本规范3.10的初始要求值的30%；"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.16 温度冲击和浸渍循环",
+      "content": "d) 电容量变化：不超过初始测量值的±10%;"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.16 温度冲击和浸渍循环",
+      "content": "e）损耗角正切：应符合本规范3.9的规定。"
+    },
+    {
+      "block_idx": 127,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.17 耐焊接热",
+      "content": "3.17 耐焊接热"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.17 耐焊接热",
+      "content": "按本规范第4.5.7的规定试验时，应符合下列要求："
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.17 耐焊接热",
+      "content": "a) 外观检查：应无机械损伤、起层或内电极裸露现象，安装用表面的每个棱边的熔蚀应不超过25%;"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.17 耐焊接热",
+      "content": "b) 绝缘电阻（25℃）：不小于本规范3.10的初始要求值；"
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.17 耐焊接热",
+      "content": "c) 电容量变化:"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.17 耐焊接热",
+      "content": "1) CTK41型、CTK41N型电容器，应不大于初始测量值的±10%;"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.17 耐焊接热",
+      "content": "2）CT41G型电容器，应不大于初始测量值的 $^{+12.5}\\%$ ;"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.17 耐焊接热",
+      "content": "d) 损耗角正切：应符合本规范3.9的规定。"
+    },
+    {
+      "block_idx": 135,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.18 耐湿",
+      "content": "3.18 耐湿"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.18 耐湿",
+      "content": "按GJB 192B-2011第4.5.14的规定试验时，应符合下列要求："
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.18 耐湿",
+      "content": "a）外观检查：应无机械损伤且标志清晰；"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.18 耐湿",
+      "content": "b）介质耐电压：应符合本规范3.13的规定；"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.18 耐湿",
+      "content": "c) 电容量变化：应不大于初始测量值的±10%;"
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.18 耐湿",
+      "content": "d）绝缘电阻（25℃）：不小于本规范3.10的初始要求值的30%。"
+    },
+    {
+      "block_idx": 141,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.19 稳态湿热（低电压）",
+      "content": "3.19 稳态湿热（低电压）"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.19 稳态湿热（低电压）",
+      "content": "按GJB 192B-2011第4.5.15的规定试验时，应符合下列要求："
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.19 稳态湿热（低电压）",
+      "content": "a）外观检查：应无机械损伤且标志清晰；"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.19 稳态湿热（低电压）",
+      "content": "b) 绝缘电阻（25℃）：不小于本规范3.10的初始要求值；"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.19 稳态湿热（低电压）",
+      "content": "c) 电容量变化：应不大于初始测量值的±10%。"
+    },
+    {
+      "block_idx": 146,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.20 高温寿命",
+      "content": "3.20 高温寿命"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.20 高温寿命",
+      "content": "按GJB 192B-2011第4.5.16和本规范第4.5.14的规定试验时，应符合下列要求："
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.20 高温寿命",
+      "content": "a）外观检查：应无腐蚀和机械损伤；"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.20 高温寿命",
+      "content": "b) 绝缘电阻:"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.20 高温寿命",
+      "content": "在 $25^{\\circ}$ C 下不小于本规范 3.10 的初始要求值的 30%;"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.20 高温寿命",
+      "content": "在 $125^{\\circ}$ C 下不小于本规范 3.10 的初始要求值的 30%;"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.20 高温寿命",
+      "content": "c) 电容量变化: 应不大于初始测量值的±10%;"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.20 高温寿命",
+      "content": "d) 损耗角正切：不大于本规范3.9规定值的1.2倍。"
+    },
+    {
+      "block_idx": 154,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.21 霉菌",
+      "content": "3.21 霉菌"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.21 霉菌",
+      "content": "按GJB 192B-2011第4.5.17的规定试验时，经检查电容器不应出现长霉或损伤现象，等级达到0级要求。"
+    },
+    {
+      "block_idx": 156,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.22 串联谐振",
+      "content": "3.22 串联谐振"
+    },
+    {
+      "block_idx": 157,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 不适用。",
+      "content": "不适用。"
+    },
+    {
+      "block_idx": 158,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.23 引出端强度",
+      "content": "3.23 引出端强度"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.23 引出端强度",
+      "content": "不适用。"
+    },
+    {
+      "block_idx": 160,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.24 温度系数和循环漂移",
+      "content": "3.24 温度系数和循环漂移"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.24 温度系数和循环漂移",
+      "content": "不适用。"
+    },
+    {
+      "block_idx": 162,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.25 标志",
+      "content": "3.25 标志"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.25 标志",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.25 标志",
+      "content": "7"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.25 标志",
+      "content": "电容器本体不标志。用户要求时，对于外形尺寸1210及1210以上的电容器，可按GJB 192B-2011第3.24.2的规定在电容器本体上标志标称电容量。"
+    },
+    {
+      "block_idx": 166,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.26 加工质量",
+      "content": "3.26 加工质量"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.26 加工质量",
+      "content": "电容器的加工方式应使其质量均匀一致，并应按GJB 192B-2011附录B的规定进行检验且符合外观检查判据。检验的内容：引出端金属化和瓷片表面检查。"
+    },
+    {
+      "block_idx": 168,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.27 端面镀层结合强度",
+      "content": "3.27 端面镀层结合强度"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.27 端面镀层结合强度",
+      "content": "按本规范第4.5.1的规定试验时，电容量变化不大于±5%。"
+    },
+    {
+      "block_idx": 170,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.28 安装牢固性",
+      "content": "3.28 安装牢固性"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.28 安装牢固性",
+      "content": "按本规范第4.5.2的规定试验时，电容器应无机械损伤。"
+    },
+    {
+      "block_idx": 172,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.29 剪切强度",
+      "content": "3.29 剪切强度"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.29 剪切强度",
+      "content": "按本规范第 4.5.3 的规定试验时，剪切力应不小于 GJB 548B-2005 方法 2019.2 图 4 中 2.0X 标准。"
+    },
+    {
+      "block_idx": 174,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.30 随机振动",
+      "content": "3.30 随机振动"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.30 随机振动",
+      "content": "当按4.5.13的规定进行试验时，电容器不应出现持续时间等于或大于0.5ms的间歇接触，也不应出现开路、短路或机械损伤。并应符合下列要求："
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.30 随机振动",
+      "content": "a) 外观检查：应无机械损伤；"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.30 随机振动",
+      "content": "b) 电容量变化: 与初始测量值相比, 其变化量应不大于 $\\pm 10\\%$ ;"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.30 随机振动",
+      "content": "c）损耗角正切：应符合本规范3.9的规定。"
+    },
+    {
+      "block_idx": 179,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.31 抗辐照（仅鉴定检验）",
+      "content": "3.31 抗辐照（仅鉴定检验）"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.31 抗辐照（仅鉴定检验）",
+      "content": "当按附录E的规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.31 抗辐照（仅鉴定检验）",
+      "content": "a）外观检查：应无机械损伤；"
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.31 抗辐照（仅鉴定检验）",
+      "content": "b) 电容量变化: 与初始测量值相比, 其变化量应不大于 $\\pm 10\\%$ ;"
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.31 抗辐照（仅鉴定检验）",
+      "content": "c) 绝缘电阻（25℃）：不小于本规范3.10的初始要求值；"
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 3.31 抗辐照（仅鉴定检验）",
+      "content": "d) 损耗角正切：应符合本规范3.9的规定。"
+    },
+    {
+      "block_idx": 185,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 186,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.1 总则",
+      "content": "4.1 总则"
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.1 总则",
+      "content": "除下列规定外，其余应符合GJB 192B-2011第4条的规定。"
+    },
+    {
+      "block_idx": 188,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.2 鉴定检验",
+      "content": "4.2 鉴定检验"
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.2 鉴定检验",
+      "content": "应按表4所示的顺序进行鉴定检验。全部样品均应经受1组的检验。然后再将这些样品按表5所示分到2组至10组，进行各组的检验。"
+    },
+    {
+      "block_idx": 190,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.2 鉴定检验",
+      "caption": "表6 鉴定检验",
+      "content": "<table><tr><td rowspan=\"2\">检验项目</td><td colspan=\"2\">要求章条号</td><td colspan=\"2\">方法章条号</td><td rowspan=\"2\">检验样品数(只)</td><td rowspan=\"2\">允许不合格品数</td></tr><tr><td>本规范</td><td>GJB 192B-2011</td><td>本规范</td><td>GJB 192B-2011</td></tr><tr><td>1组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>电压处理</td><td>3.7</td><td>3.6</td><td>4.5.5</td><td>4.5.3</td><td></td><td></td></tr><tr><td>绝缘电阻(125°C)a</td><td>3.10</td><td>3.9</td><td></td><td>4.5.6</td><td></td><td></td></tr><tr><td>电容量a</td><td>3.8</td><td>3.7</td><td></td><td>4.5.4</td><td></td><td></td></tr><tr><td>损耗角正切a</td><td>3.9</td><td>3.8</td><td></td><td>4.5.5</td><td>118b</td><td>0</td></tr><tr><td>绝缘电阻a</td><td>3.10</td><td>3.9</td><td></td><td>4.5.6</td><td></td><td></td></tr><tr><td>介质耐电压a</td><td>3.13</td><td>3.12</td><td></td><td></td><td></td><td></td></tr><tr><td>外观和机械检查</td><td>3.2, 3.25,3.26</td><td>3.4, 3.5,3.24, 3.25</td><td></td><td>4.5.2</td><td></td><td></td></tr><tr><td>2组</td><td></td><td></td><td></td><td></td><td></td><td rowspan=\"2\">1</td></tr><tr><td>可焊性3组</td><td>3.14</td><td>3.10</td><td>4.5.6</td><td>4.5.10</td><td>6</td></tr><tr><td>电压-温度特性</td><td>3.15</td><td>3.14</td><td>4.5.9</td><td>4.5.11</td><td rowspan=\"2\">18</td><td rowspan=\"2\"></td></tr><tr><td>温度冲击和浸渍循环</td><td>3.16</td><td>3.15</td><td>4.5.10</td><td>4.5.12</td></tr><tr><td>4组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>耐焊接热</td><td>3.17</td><td>3.16</td><td>4.5.7</td><td>4.5.13</td><td>9</td><td></td></tr><tr><td>耐湿</td><td>3.18</td><td>3.17</td><td>4.5.11</td><td>4.5.14</td><td>9</td><td></td></tr><tr><td>5组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>高温寿命</td><td>3.20</td><td>3.19</td><td>4.5.14</td><td>4.5.16</td><td>25</td><td>1</td></tr><tr><td>6组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>霉菌b</td><td>3.21</td><td>3.20</td><td></td><td>4.5.17</td><td>6</td><td>0</td></tr><tr><td>7组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>端面镀层结合强度</td><td>3.27</td><td></td><td>4.5.1</td><td></td><td>6</td><td></td></tr><tr><td>安装牢固性</td><td>3.28</td><td></td><td>4.5.2</td><td></td><td>6</td><td>0</td></tr><tr><td>剪切强度</td><td>3.29</td><td></td><td>4.5.3</td><td></td><td></td><td></td></tr><tr><td>8组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>稳态湿热(低电压)</td><td>3.19</td><td>3.18</td><td>4.5.12</td><td>4.5.15</td><td>12</td><td>0</td></tr><tr><td>9组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>破坏性物理分析(DPA)</td><td>附录C</td><td></td><td>附录C</td><td></td><td>附录C</td><td>0</td></tr><tr><td>10组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>随机振动</td><td>3.30</td><td></td><td>4.5.13</td><td></td><td>10</td><td>0</td></tr><tr><td>11组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>抗辐照</td><td></td><td>3.31</td><td></td><td>附录E</td><td>6</td><td>0</td></tr><tr><td colspan=\"7\">a是电压处理的组成部分。b如果提供防霉菌证书,则只需112只样品。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.2 鉴定检验",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.2 鉴定检验",
+      "content": "8"
+    },
+    {
+      "block_idx": 193,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.2 鉴定检验",
+      "caption": "[Continued Table] 表6 鉴定检验",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 194,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.3 过程检验",
+      "content": "4.3 过程检验"
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.3 过程检验",
+      "content": "电容器的每个生产批应按表5的规定进行检验，剔除不合格品。"
+    },
+    {
+      "block_idx": 196,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.3 过程检验",
+      "caption": "表7 过程检验",
+      "content": "<table><tr><td>检验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>试验样品数(只)</td></tr><tr><td>超声波检查</td><td>本规范3.5</td><td>本规范4.5.8</td><td>100%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 197,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.4 质量一致性检验",
+      "content": "4.4 质量一致性检验"
+    },
+    {
+      "block_idx": 198,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.4.1 A组检验（逐批检验）",
+      "content": "4.4.1 A组检验（逐批检验）"
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.4.1 A组检验（逐批检验）",
+      "content": "A组检验应按表6规定的项目并按所示的顺序进行。A1分组检验即为筛选检验。"
+    },
+    {
+      "block_idx": 200,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.4.1 A组检验（逐批检验）",
+      "caption": "表8 A组检验（逐批检验）",
+      "content": "<table><tr><td rowspan=\"2\">检验项目</td><td colspan=\"2\">要求章条号a</td><td colspan=\"2\">方法章条号a</td><td rowspan=\"2\">抽样方案</td></tr><tr><td>本规范</td><td>GJB 192B-2011</td><td>本规范</td><td>GJB 192B-2011</td></tr><tr><td>A1分组</td><td></td><td></td><td></td><td></td><td>100%检验</td></tr><tr><td>温度冲击</td><td>3.6</td><td>3.15</td><td>4.5.4</td><td>4.5.12</td><td>PDA≤3%或1只</td></tr><tr><td>电压处理</td><td>3.7</td><td>3.6</td><td>4.5.5</td><td>4.5.3</td><td>(取较大者)</td></tr><tr><td>A2分组绝缘电组(125°C)外观和机械检查</td><td>3.103.2,3.25,3.26</td><td>3.93.4,3.5,3.24,3.25</td><td></td><td>4.5.64.5.2</td><td>按GJB192B-2011中表7的A栏按GJB192B-2011中表7的B栏</td></tr><tr><td>A4分组可焊性</td><td>3.14</td><td>3.13</td><td>4.5.6</td><td>4.5.10</td><td>13只,0失效</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.4.1 A组检验（逐批检验）",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.4.1 A组检验（逐批检验）",
+      "content": "9"
+    },
+    {
+      "block_idx": 203,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.4.1 A组检验（逐批检验）",
+      "caption": "[Continued Table] 表8 A组检验（逐批检验）",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 204,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.4.2 C组检验",
+      "content": "4.4.2 C组检验"
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.4.2 C组检验",
+      "content": "C组检验应由表7规定的项目并按所示的顺序组成。应从经过A组检验合格的检验批中随机抽取样品进行C组检验，抽样方案按GJB 192B-2011第4.4.2.2规定。"
+    },
+    {
+      "block_idx": 206,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.4.2 C组检验",
+      "caption": "表9 C组检验",
+      "content": "<table><tr><td rowspan=\"2\">检验项目</td><td colspan=\"2\">要求章条号</td><td colspan=\"2\">方法章条号</td><td rowspan=\"2\">检验样品数(只)</td><td rowspan=\"2\">允许不合格品数</td></tr><tr><td>本规范</td><td>GJB 192B-2011</td><td>本规范</td><td>GJB 192B-2011</td></tr><tr><td>C1分组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>电压-温度特性</td><td>3.15</td><td>3.14</td><td>4.5.9</td><td>4.5.11</td><td></td><td></td></tr><tr><td>温度冲击和浸渍</td><td>3.16</td><td>3.15</td><td>4.5.10</td><td>4.5.12</td><td>12</td><td>0</td></tr><tr><td>超声波检查</td><td>3.5.1</td><td></td><td>4.5.8</td><td></td><td></td><td></td></tr><tr><td>C2分组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>耐焊接热</td><td>3.17</td><td>3.16</td><td>4.5.7</td><td>4.5.13</td><td>12</td><td>0</td></tr><tr><td>耐湿</td><td>3.18</td><td>3.17</td><td>4.4.11</td><td>4.5.14</td><td></td><td></td></tr><tr><td>C3分组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>高温寿命</td><td>3.20</td><td>3.19</td><td>4.5.14</td><td>4.5.16</td><td>25</td><td>1</td></tr><tr><td>C4分组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>端面镀层结合强度</td><td>3.27</td><td></td><td>4.5.1</td><td></td><td>6</td><td></td></tr><tr><td>安装牢固性</td><td>3.28</td><td></td><td>4.5.2</td><td></td><td>6</td><td>0</td></tr><tr><td>剪切强度</td><td>3.29</td><td></td><td>4.5.3</td><td></td><td></td><td></td></tr><tr><td>C5分组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>稳态湿热(低电压)</td><td>3.19</td><td>3.18</td><td>4.5.12</td><td>4.5.15</td><td>12</td><td>0</td></tr><tr><td>C6分组</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>随机振动</td><td>3.30</td><td></td><td>4.5.13</td><td></td><td>10</td><td>0</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 207,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5 检验方法",
+      "content": "4.5 检验方法"
+    },
+    {
+      "block_idx": 208,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.1 端面镀层结合强度",
+      "content": "4.5.1 端面镀层结合强度"
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.1 端面镀层结合强度",
+      "content": "应按GB/T 2693-2001第4.35的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.1 端面镀层结合强度",
+      "content": "a) 电容器应安装在基板上, 基板材料应是 $1.6 \\mathrm{~mm}$ 厚的环树脂玻璃层压印制板, 而且应不影响任何试验和测量结果。"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.1 端面镀层结合强度",
+      "content": "b) 应按GJB 192B-2011第4.5.4的规定测量电容量（X7R特性产品测量条件按BY特性要求）。"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.1 端面镀层结合强度",
+      "content": "c) 弯曲深度 $1^{+0.2}_{0} \\mathrm{~mm}$ , 弯曲状态下测量电容量, 电容量的变化应不超过本规范3.27规定的极限。"
+    },
+    {
+      "block_idx": 213,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.2 安装牢固性",
+      "content": "4.5.2 安装牢固性"
+    },
+    {
+      "block_idx": 214,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.2.1 锡焊安装",
+      "content": "4.5.2.1 锡焊安装"
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.2.1 锡焊安装",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.2.1 锡焊安装",
+      "content": "10"
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.2.1 锡焊安装",
+      "content": "应按GB/T 2693-2001第4.34的规定进行试验，施加推力的时间至少为30s，施加的推力如下："
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.2.1 锡焊安装",
+      "content": "a）两端头总焊接面积不大于 $0.5\\mathrm{mm}^2$ ：10N；"
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.2.1 锡焊安装",
+      "content": "b) 两端头总焊接面积不大于 $5.12 \\mathrm{~mm}^{2}: 20 \\mathrm{~N}$ ;"
+    },
+    {
+      "block_idx": 220,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.2.1 锡焊安装",
+      "content": "c）两端头总焊接面积不大于 $20.16\\mathrm{mm}^2$ ：30N。"
+    },
+    {
+      "block_idx": 221,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.3 剪切强度",
+      "content": "4.5.3 剪切强度"
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.3 剪切强度",
+      "content": "应按GJB 548B-2005方法2019.2的规定，并应采用下列细则："
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.3 剪切强度",
+      "content": "a）施加的力应沿平行于基板和垂直于样品侧面方向施加。"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.3 剪切强度",
+      "content": "b) 推力工具应与试验样品的侧表面无冲击地相接触，应逐渐地并且以恒定速度施加推力到样品上，直到把样品剪切掉，记录下此时的推力。"
+    },
+    {
+      "block_idx": 225,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.4 温度冲击",
+      "content": "4.5.4 温度冲击"
+    },
+    {
+      "block_idx": 226,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.4 温度冲击",
+      "content": "按GJB 192B-2011第4.5.12的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 227,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.4 温度冲击",
+      "content": "a) 极限温度: $-55_{-3}^{0}\\mathrm{C}$ , $125_{0}^{+3}\\mathrm{C}$ , 极限温度下最短保持时间: $15 \\mathrm{~min}$ 。"
+    },
+    {
+      "block_idx": 228,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.4 温度冲击",
+      "content": "b) 极限温度间的转移时间为不超过1min。"
+    },
+    {
+      "block_idx": 229,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.4 温度冲击",
+      "content": "c) 循环次数: A1分组20次, 鉴定检验和C组检验100次。"
+    },
+    {
+      "block_idx": 230,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.5 电压处理",
+      "content": "4.5.5 电压处理"
+    },
+    {
+      "block_idx": 231,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.5 电压处理",
+      "content": "按GJB 192B-2011第4.5.3的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 232,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.5 电压处理",
+      "content": "a) 试验后去老化处理: 对于CTK41N型、CT41G型电容器, 应进行去老化处理, 去老化处理条件是: 样品在温度为 $150_{0}^{+4}\\mathrm{C}$ 下, 不施加电压放置 $1 \\mathrm{~h}$ 后, 在 $25^{\\circ} \\mathrm{C}$ 下恢复 $24 \\mathrm{~h}$ 。"
+    },
+    {
+      "block_idx": 233,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.5 电压处理",
+      "content": "b) 温度: $125_{0}^{+4} \\mathrm{C}$ , 施加电压: $2 \\mathrm{U}_{\\mathrm{R}}$ , 时间: $168 \\mathrm{~h}$ ; 或者温度: $125_{0}^{+4} \\mathrm{C}$ , 施加电压: $3 \\mathrm{U}_{\\mathrm{R}}$ , 时间: $50 \\mathrm{~h}$ 。"
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.5 电压处理",
+      "content": "c) 试验后在常温下测量耐电压、绝缘电阻、电容量和损耗角正切。"
+    },
+    {
+      "block_idx": 235,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.6 可焊性",
+      "content": "4.5.6 可焊性"
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.6 可焊性",
+      "content": "应按GJB 192B-2011第4.5.10的规定进行试验。采用焊槽法， $245^{\\circ}\\mathrm{C} \\pm 2^{\\circ}\\mathrm{C}$ 、5s, 老化条件1a: 1h蒸汽老化。"
+    },
+    {
+      "block_idx": 237,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.7 耐焊接热",
+      "content": "4.5.7 耐焊接热"
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.7 耐焊接热",
+      "content": "应按GJB 192B-2011第4.5.13的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 239,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.7 耐焊接热",
+      "content": "a) 初始测量之前, 对于CTK41N型、CT41G型电容器, 应进行去老化处理, 去老化处理条件是: 样品在温度为 $150_{0}^{+4} \\mathrm{C}$ 下, 不施加电压放置 $1 \\mathrm{~h}$ 后, 在室温 (25°C) 下恢复 $24 \\mathrm{~h}$ 。"
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.7 耐焊接热",
+      "content": "b) 试验条件B: $260^{\\circ} \\mathrm{C} \\pm 5^{\\circ} \\mathrm{C}, 10 \\mathrm{~s} \\pm 1 \\mathrm{~s}$ , 恢复 $1 \\mathrm{~h}$ 后进行测量。"
+    },
+    {
+      "block_idx": 241,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.8 超声波检查",
+      "content": "4.5.8 超声波检查"
+    },
+    {
+      "block_idx": 242,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.8 超声波检查",
+      "content": "电容器应按附录F的规定进行超声波检查，并应符合下列要求："
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.8 超声波检查",
+      "content": "a）采用水作为超声波检查时的介质。"
+    },
+    {
+      "block_idx": 244,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.8 超声波检查",
+      "content": "b) 采用频率为 $75 \\mathrm{MHz} \\pm 25 \\mathrm{MHz}$ 的探头进行扫描检查。"
+    },
+    {
+      "block_idx": 245,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.9 电压-温度特性",
+      "content": "4.5.9 电压-温度特性"
+    },
+    {
+      "block_idx": 246,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.9 电压-温度特性",
+      "content": "按GJB 192B-2011第4.5.11的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 247,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.9 电压-温度特性",
+      "content": "a) 试验之前, 对于CTK41N型、CT41G型电容器, 应进行去老化处理, 去老化处理条件是: 样品在温度为 ${150}_{0}^{+4}\\mathrm{C}$ 下,不施加电压放置 $1\\mathrm{\\;h}$ 后,在室温(25℃)下恢复 ${24}\\mathrm{\\;h}$ 。"
+    },
+    {
+      "block_idx": 248,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.9 电压-温度特性",
+      "content": "b) 电容器应按表10的规定进行试验。"
+    },
+    {
+      "block_idx": 249,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.9 电压-温度特性",
+      "content": "11"
+    },
+    {
+      "block_idx": 250,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.9 电压-温度特性",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 251,
+      "type": "table",
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.9 电压-温度特性",
+      "caption": "表10 电压—温度特性",
+      "content": "<table><tr><td>步骤a</td><td>直流电压</td><td>温度℃</td></tr><tr><td>A</td><td rowspan=\"4\">无</td><td>25±2</td></tr><tr><td>B</td><td>-55±2</td></tr><tr><td>Cb</td><td>25±2</td></tr><tr><td>D</td><td>125+40</td></tr><tr><td>E</td><td rowspan=\"3\">按表5规定</td><td>125+40</td></tr><tr><td>F</td><td>25±2</td></tr><tr><td>G</td><td>55±2</td></tr><tr><td colspan=\"3\">a BY、X7R特性仅做步骤A到D和步骤F(不加电压)。b 基准点。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 252,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.10 温度冲击和浸渍循环",
+      "content": "4.5.10 温度冲击和浸渍循环"
+    },
+    {
+      "block_idx": 253,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.10 温度冲击和浸渍循环",
+      "content": "按GJB 192B-2011第4.5.12的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 254,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.10 温度冲击和浸渍循环",
+      "content": "a) 初始测量之前, 对于CTK41N型、CT41G型电容器, 应进行去老化处理, 去老化处理条件是: 样品在温度为 $150_{0}^{+4} \\mathrm{C}$ 下, 不施加电压放置 $1 \\mathrm{~h}$ 后, 在室温 (25°C) 下恢复 $24 \\mathrm{~h}$ 。"
+    },
+    {
+      "block_idx": 255,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.10 温度冲击和浸渍循环",
+      "content": "b) 温度冲击试验时, 极限温度间的转移时间为不超过 $1 \\mathrm{~min}$ 。极限温度: $-55_{-3}^{0} \\mathrm{C}, 125_{0}^{+3} \\mathrm{C}$ , 极限温度下最短保持时间: $15 \\mathrm{~min}$ 。温度冲击试验循环次数: 100次。"
+    },
+    {
+      "block_idx": 256,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.10 温度冲击和浸渍循环",
+      "content": "c) 浸渍试验条件: B, $65_{0}^{+5} \\mathrm{C}$ 的水溶液、 $25_{-5}^{+10} \\mathrm{C}$ 饱和氯化纳水溶液各浸 $15 \\mathrm{~min}$ 为一个循环, 共2个循环。"
+    },
+    {
+      "block_idx": 257,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.11 耐湿",
+      "content": "4.5.11 耐湿"
+    },
+    {
+      "block_idx": 258,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.11 耐湿",
+      "content": "按GJB 192B-2011第4.5.14的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 259,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.11 耐湿",
+      "content": "a) 对初始测量之前, 对于CTK41N型、CT41G型电容器, 应进行去老化处理, 去老化处理条件是: 样品在温度为 ${150}_{0}^{+4}\\mathrm{C}$ 下,不施加电压放置 $1\\mathrm{\\;h}$ 后,在室温(25℃)下恢复 ${24}\\mathrm{\\;h}$ 。"
+    },
+    {
+      "block_idx": 260,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.11 耐湿",
+      "content": "b) 循环次数：20次连续循环，但步骤7a和7b应省略。"
+    },
+    {
+      "block_idx": 261,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.11 耐湿",
+      "content": "c) 负荷电压：在引出端间施加直流电压50V或额定电压，取较小者。"
+    },
+    {
+      "block_idx": 262,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.12 稳态湿热（低电压）",
+      "content": "4.5.12 稳态湿热（低电压）"
+    },
+    {
+      "block_idx": 263,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.12 稳态湿热（低电压）",
+      "content": "按GJB 192B-2011第4.5.15的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 264,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.12 稳态湿热（低电压）",
+      "content": "a) 初始测量之前, 对于CTK41N型、CT41G型电容器, 应进行去老化处理, 去老化处理条件是: 样品在温度为 ${150}_{0}^{+4}\\mathrm{C}$ 下,不施加电压放置 $1\\mathrm{\\;h}$ 后,在室温(25℃)下恢复 ${24}\\mathrm{\\;h}$ 。"
+    },
+    {
+      "block_idx": 265,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.12 稳态湿热（低电压）",
+      "content": "b) 电容器应加上引线以供安装和加负荷之用。"
+    },
+    {
+      "block_idx": 266,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.12 稳态湿热（低电压）",
+      "content": "c) 试验条件: A, 温度为 $85^{\\circ} \\mathrm{C}$ , 相对湿度为 $85 \\%$ ，时间 $240 \\mathrm{~h}$ 。不必采用循环，应通过 $100 \\mathrm{k} \\Omega$ 的电阻器持续施加（ $1.3 \\pm 0.25$ ）V的直流电压。"
+    },
+    {
+      "block_idx": 267,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.13 随机振动",
+      "content": "4.5.13 随机振动"
+    },
+    {
+      "block_idx": 268,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.13 随机振动",
+      "content": "电容器应按GJB 360B-2009方法214的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 269,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.13 随机振动",
+      "content": "a) 安装方法: 电容器应先安装在PCB板上, 将已安装完成的电容器基板刚性固定在试验支架上。试验夹具结构应使其在试验范围内不会发生任何谐振。应在振动设备上检查试验夹具, 若观察到任何谐振频率, 则必须采取适当的措施来阻尼谐振。"
+    },
+    {
+      "block_idx": 270,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.13 随机振动",
+      "content": "b) 试验条件: E, 按GJB 360B-2009表214-1规定。加速度谱密度 $20 \\left( \\mathrm{m} / \\mathrm{s}^{2} \\right)^{2} / \\mathrm{Hz}$ , 加速度总均方根值 $169.1 \\mathrm{~m} / \\mathrm{s}^{2}$ 。"
+    },
+    {
+      "block_idx": 271,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.13 随机振动",
+      "content": "c) 试验时间和方向：相互垂直的3个方向，每个方向各10 min。"
+    },
+    {
+      "block_idx": 272,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.13 随机振动",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 273,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.13 随机振动",
+      "content": "12"
+    },
+    {
+      "block_idx": 274,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.13 随机振动",
+      "content": "d) 振动期间的测量：应进行监测以确定是否存在时间大于0.5 ms的开路或短路。"
+    },
+    {
+      "block_idx": 275,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.13 随机振动",
+      "content": "e) 振动后的检查：检查外观应无机械损伤且标志清晰；然后分别按规定测量电容量和损耗角正切。"
+    },
+    {
+      "block_idx": 276,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.14 高温寿命",
+      "content": "4.5.14 高温寿命"
+    },
+    {
+      "block_idx": 277,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.14 高温寿命",
+      "content": "应按GJB 192B-2011第4.5.16的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 278,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.14 高温寿命",
+      "content": "a) 初始测量之前, 对于CTK41N型、CT41G型电容器, 应进行去老化处理, 去老化处理条件是: 样品在温度为 $150_{0}^{+4} \\mathrm{C}$ 下, 不施加电压放置 $1 \\mathrm{~h}$ 后, 在室温 (25°C) 下恢复 $24 \\mathrm{~h}$ 。"
+    },
+    {
+      "block_idx": 279,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.14 高温寿命",
+      "content": "b) 试验时间：2000h。"
+    },
+    {
+      "block_idx": 280,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.14 高温寿命",
+      "content": "c) 试验期间的测量: 在 $1000 \\mathrm{~h}$ 之后及试验结束时, 当电容器仍处于 $125^{\\circ} \\mathrm{C}$ 的情况下, 应按GJB 192B-2011第4.5.6规定测量绝缘电阻。"
+    },
+    {
+      "block_idx": 281,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.5.14 高温寿命",
+      "content": "d) 试验后去老化处理: 对于X7R特性电容器应进行去老化处理, 去老化处理条件是: 样品在温度为 $150_{0}^{+4} \\mathrm{C}$ 下, 不施加电压放置 $1 \\mathrm{~h}$ 后, 在 $25^{\\circ} \\mathrm{C}$ 下恢复 $24 \\mathrm{~h}$ 。"
+    },
+    {
+      "block_idx": 282,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.6 用户监制",
+      "content": "4.6 用户监制"
+    },
+    {
+      "block_idx": 283,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.6 用户监制",
+      "content": "用户监制按附录A规定。"
+    },
+    {
+      "block_idx": 284,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.7 用户验收",
+      "content": "4.7 用户验收"
+    },
+    {
+      "block_idx": 285,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.7 用户验收",
+      "content": "用户验收按附录B规定。"
+    },
+    {
+      "block_idx": 286,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.8 用户破坏性物理分析（DPA）",
+      "content": "4.8 用户破坏性物理分析（DPA）"
+    },
+    {
+      "block_idx": 287,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 4.8 用户破坏性物理分析（DPA）",
+      "content": "用户破坏性物理分析（DPA）按附录C规定。"
+    },
+    {
+      "block_idx": 288,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5 交货准备",
+      "content": "5 交货准备"
+    },
+    {
+      "block_idx": 289,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.1 包装",
+      "content": "5.1 包装"
+    },
+    {
+      "block_idx": 290,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.1.1 包装要求",
+      "content": "5.1.1 包装要求"
+    },
+    {
+      "block_idx": 291,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.1.1 包装要求",
+      "content": "电容器可编带或装在塑料袋（盒）中，每袋（盘）电容器应装在包装袋（盒）中，每袋内装同一型号、同一规格、同一批号的产品。"
+    },
+    {
+      "block_idx": 292,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.1.2 包装代码",
+      "content": "5.1.2 包装代码"
+    },
+    {
+      "block_idx": 293,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.1.2 包装代码",
+      "content": "T: 表示塑胶袋散包装;"
+    },
+    {
+      "block_idx": 294,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.1.2 包装代码",
+      "content": "E: 表示塑料带7\"盘卷装包装;"
+    },
+    {
+      "block_idx": 295,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.1.2 包装代码",
+      "content": "F: 表示纸带7\"盘卷盘包装。"
+    },
+    {
+      "block_idx": 296,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.1.2 包装代码",
+      "content": "注：如无特别说明，出厂前以塑胶袋散包装。"
+    },
+    {
+      "block_idx": 297,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.2 装箱",
+      "content": "5.2 装箱"
+    },
+    {
+      "block_idx": 298,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.2 装箱",
+      "content": "装有电容器的包装盒在运输时应装入包装箱中，箱内空隙处应填塞，箱盖下面应放有装箱单，其上应标明："
+    },
+    {
+      "block_idx": 299,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.2 装箱",
+      "content": "a）制造厂名称或商标；"
+    },
+    {
+      "block_idx": 300,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.2 装箱",
+      "content": "b) 电容器型号、规格、合同号、包装盒数及箱内电容器总数；"
+    },
+    {
+      "block_idx": 301,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.2 装箱",
+      "content": "c）本详细规范编号；"
+    },
+    {
+      "block_idx": 302,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.2 装箱",
+      "content": "d) 装箱人姓名或代号。"
+    },
+    {
+      "block_idx": 303,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.3 贮存",
+      "content": "5.3 贮存"
+    },
+    {
+      "block_idx": 304,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.3 贮存",
+      "content": "电容器应贮存在环境温度为 $-10^{\\circ} \\mathrm{C} \\sim 40^{\\circ} \\mathrm{C}$ 、相对湿度不大于 $80 \\%$ 、周围环境不应有酸性、碱性或其它有害气体的库房中。电容器贮存期应不超过 12 个月, 如超过 12 个月要重新进行 A 组的可焊性检验, 合格后重新入库。"
+    },
+    {
+      "block_idx": 305,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.4 运输",
+      "content": "5.4 运输"
+    },
+    {
+      "block_idx": 306,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.4 运输",
+      "content": "装有电容器的包装箱允许用任何方式运输，运输中应避免雨、雪的直接或间接淋袭及机械碰撞。"
+    },
+    {
+      "block_idx": 307,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.5 包装标志",
+      "content": "5.5 包装标志"
+    },
+    {
+      "block_idx": 308,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.5 包装标志",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 309,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.5 包装标志",
+      "content": "13"
+    },
+    {
+      "block_idx": 310,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.5 包装标志",
+      "content": "包装箱上应标明：“防潮”、“小心轻放”等字样或图案。箱上应写明收件人姓名、详细地址、邮编、制造厂名称及商标、详细地址、邮编；必要时用透明胶粘带覆盖。"
+    },
+    {
+      "block_idx": 311,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "5.6 合格证书"
+    },
+    {
+      "block_idx": 312,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "每批交付产品应出具合格证书，证书包括以下内容："
+    },
+    {
+      "block_idx": 313,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "a）承制方名称和地址；"
+    },
+    {
+      "block_idx": 314,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "b) 电容器型号和尺寸代码；"
+    },
+    {
+      "block_idx": 315,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "c) 标称电容量和允许偏差；"
+    },
+    {
+      "block_idx": 316,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "d) 额定电压；"
+    },
+    {
+      "block_idx": 317,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "e) 电压一温度特性；"
+    },
+    {
+      "block_idx": 318,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "f) 电容器数量；"
+    },
+    {
+      "block_idx": 319,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "g）产品生产批号；"
+    },
+    {
+      "block_idx": 320,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "h）航天二院专用标志：SAAE专用产品；"
+    },
+    {
+      "block_idx": 321,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 5.6 合格证书",
+      "content": "i）本详细规范编号。"
+    },
+    {
+      "block_idx": 322,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6 说明事项",
+      "content": "6 说明事项"
+    },
+    {
+      "block_idx": 323,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.1 预定用途",
+      "content": "6.1 预定用途"
+    },
+    {
+      "block_idx": 324,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.1 预定用途",
+      "content": "按GJB 192B-2011第6.1的规定。本规范规定的电容器，主要应用于空间电子设备中。"
+    },
+    {
+      "block_idx": 325,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.2 失效处理",
+      "content": "6.2 失效处理"
+    },
+    {
+      "block_idx": 326,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.2.1 严重失效",
+      "content": "6.2.1 严重失效"
+    },
+    {
+      "block_idx": 327,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.2.1 严重失效",
+      "content": "a）当出现严重锈蚀，短、断路，接触不良，功能不正常视为严重失效。"
+    },
+    {
+      "block_idx": 328,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.2.1 严重失效",
+      "content": "b) 如出现严重失效或出现GJB 192B-2011中规定的典型失效，应进行失效分析，并提供失效分析报告。若失效分析结果与批次有关，则该批不得交货。验收检验允许的严重失效数为0。"
+    },
+    {
+      "block_idx": 329,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.2.2 筛选中不合格品的处理",
+      "content": "6.2.2 筛选中不合格品的处理"
+    },
+    {
+      "block_idx": 330,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.2.2 筛选中不合格品的处理",
+      "content": "筛选中不合格品的处理应按下列规定："
+    },
+    {
+      "block_idx": 331,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.2.2 筛选中不合格品的处理",
+      "content": "a) 对于筛选中出现的不合格品必须严格进行隔离。"
+    },
+    {
+      "block_idx": 332,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.2.2 筛选中不合格品的处理",
+      "content": "b) 筛选过程中发现功能失效或参数严重超差的产品时，应进行失效分析并提交失效分析报告；如失效具有批次性，则整批产品不得交货。"
+    },
+    {
+      "block_idx": 333,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.2.2 筛选中不合格品的处理",
+      "content": "c) 对老炼试验后参数轻微超差的产品，应提交试验数据供用户审查。验收后，承制单位应将不合格品保存三个月，供使用方进行复测检查。"
+    },
+    {
+      "block_idx": 334,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.2.3 归零要求",
+      "content": "6.2.3 归零要求"
+    },
+    {
+      "block_idx": 335,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.2.3 归零要求",
+      "content": "应按GJB 841-1990规定，确立失效报告、失效分析和纠正措施系统；对于元件在验收检验及使用过程中出现的本质失效，承制方应按“定位准确、机理清楚、问题复现、措施有效、举一反三”的要求进行归零，并提供报告。"
+    },
+    {
+      "block_idx": 336,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.3 型号规格的组成形式",
+      "content": "6.3 型号规格的组成形式"
+    },
+    {
+      "block_idx": 337,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.3.1 CTK41型电容器",
+      "content": "6.3.1 CTK41型电容器"
+    },
+    {
+      "block_idx": 338,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.3.1 CTK41型电容器",
+      "content": "CTK41 2225 BX 50V 334 K Z M T\n型号 尺寸代码 特性 额定电压 标称标称电容量 引出端型式 失效率等级 包装代码\n电容量 允许偏差 型式 等级"
+    },
+    {
+      "block_idx": 339,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.3.1 CTK41型电容器",
+      "content": "6.3.2 CTK41N型电容器\nCTK41N 1210 BY 50V 105 K Z M T\n型号 尺寸代码 特性 额定电压 标称 标称电容量 引出端 型式 失效率 包装代码\n电容量 允许偏差 型式 等级"
+    },
+    {
+      "block_idx": 340,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.3.3 CT41G型电容器",
+      "content": "6.3.3 CT41G型电容器"
+    },
+    {
+      "block_idx": 341,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.3.3 CT41G型电容器",
+      "content": "CT41G 1210 X7R 50V 105 K N T\n型号 尺寸代码 特性 额定电压 标称 标称电容量 引出端 型式 包装代码\n电容量 允许偏差"
+    },
+    {
+      "block_idx": 342,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.3.3 CT41G型电容器",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 343,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.3.3 CT41G型电容器",
+      "content": "14"
+    },
+    {
+      "block_idx": 344,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.4 订货文件内容",
+      "content": "6.4 订货文件内容"
+    },
+    {
+      "block_idx": 345,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.4 订货文件内容",
+      "content": "订货文件应列出下列内容："
+    },
+    {
+      "block_idx": 346,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.4 订货文件内容",
+      "content": "a）本规范的编号、名称、日期；"
+    },
+    {
+      "block_idx": 347,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.4 订货文件内容",
+      "content": "b) 完整的型号规格；"
+    },
+    {
+      "block_idx": 348,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.4 订货文件内容",
+      "content": "c）对电容器是否有特别要求；"
+    },
+    {
+      "block_idx": 349,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.4 订货文件内容",
+      "content": "d) 包装要求。"
+    },
+    {
+      "block_idx": 350,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.4 订货文件内容",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 351,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CTK41型、CTK41N型、CT41G型片式多层瓷介固定电容器详细规范 > 6.4 订货文件内容",
+      "content": "15"
+    },
+    {
+      "block_idx": 352,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 21,
+      "breadcrumb": "附录A",
+      "content": "附录A"
+    },
+    {
+      "block_idx": 353,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 354,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "用户监制"
+    },
+    {
+      "block_idx": 355,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "除另有协议外，用户监制按下列规定进行："
+    },
+    {
+      "block_idx": 356,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "A. 1 用户或其委托单位可以对承制方的质量保证体系、产品设计与结构、原材料、外购件、制造工艺等进行监督检查，并对与产品技术、质量及可靠性要求有关的任何试验和检验进行检查，但产品的最终质量由承制方负责。"
+    },
+    {
+      "block_idx": 357,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "A. 2 如果用户未按双方约定时间派人复检，则视为自动放弃。"
+    },
+    {
+      "block_idx": 358,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 359,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "16"
+    },
+    {
+      "block_idx": 360,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "附录A > 附录B",
+      "content": "附录B"
+    },
+    {
+      "block_idx": 361,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 362,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "用户验收"
+    },
+    {
+      "block_idx": 363,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "除另有协议外，用户验收按下列规定进行："
+    },
+    {
+      "block_idx": 364,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "B.1 用户或其委托单位到承制方按照规范要求进行试验（检验）、文件与数据审查等工作，并决定是否接受产品。验收时承制方提供的文件包括筛选报告、质量一致性检验报告、DPA报告、失效元器件清单及分析报告、相关数据、产品设计及工艺文件的报告等。对于攻关项目，应提供攻关项目鉴定报告和相关工艺文件。"
+    },
+    {
+      "block_idx": 365,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "B. 2 除另有规定外，验收要求如下："
+    },
+    {
+      "block_idx": 366,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "a) 验收检验按GJB 179A-1996中的一次正常检验抽样方案, 一般检验水平II, 可接收质量水平 (AQL) 0.01, 除个别外观轻缺陷允许剔除外, 其余的接受判定数 ${\\mathrm{A}}_{\\mathrm{c}} = 0$ 。"
+    },
+    {
+      "block_idx": 367,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "b) 常温电性能测试项目应包括：外观目检、介质耐电压、绝缘电阻（25℃）、电容量、损耗角正切。"
+    },
+    {
+      "block_idx": 368,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "c) DPA按附录C规定进行。"
+    },
+    {
+      "block_idx": 369,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "B.3 当需要时，用户可“逐批进行质量一致性检验”验收产品。"
+    },
+    {
+      "block_idx": 370,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "B.4 用户验收时，不允许电参数失效。"
+    },
+    {
+      "block_idx": 371,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 372,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "附录A > (规范性附录)",
+      "content": "17"
+    },
+    {
+      "block_idx": 373,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 23,
+      "breadcrumb": "附录C",
+      "content": "附录C"
+    },
+    {
+      "block_idx": 374,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "附录C > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "（规范性附录） 用户破坏性物理分析（DPA）"
+    },
+    {
+      "block_idx": 375,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "附录C > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "除另有协议外，破坏性物理分析按下列规定进行："
+    },
+    {
+      "block_idx": 376,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "附录C > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "C.1 DPA 按 GJB 4027A—2006 工作项目 0202 的规定进行。"
+    },
+    {
+      "block_idx": 377,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "附录C > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "C.2 破坏性物理分析（DPA）应在用户指定的机构进行。当在承制方进行时，应有指定机构的分析人员或其委托人现场监督或进行试验。"
+    },
+    {
+      "block_idx": 378,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "附录C > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "C. 3 抽样方案：按电容器批量的 $10\\%$ 抽取样品，但最多不超过 10 只，最少 5 只，允许失效数 0。"
+    },
+    {
+      "block_idx": 379,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "附录C > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 380,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "附录C > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "18"
+    },
+    {
+      "block_idx": 381,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 24,
+      "breadcrumb": "附录D",
+      "content": "附录D"
+    },
+    {
+      "block_idx": 382,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 24,
+      "breadcrumb": "(规范性附录)",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 383,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 24,
+      "breadcrumb": "超声波检查",
+      "content": "超声波检查"
+    },
+    {
+      "block_idx": 384,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D.1 范围",
+      "content": "D.1 范围"
+    },
+    {
+      "block_idx": 385,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D.1 范围",
+      "content": "本附录规定了电容器超声波检查的程序、方法和判据。"
+    },
+    {
+      "block_idx": 386,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D.2 引用文件",
+      "content": "D.2 引用文件"
+    },
+    {
+      "block_idx": 387,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D.2 引用文件",
+      "content": "本章无内容。"
+    },
+    {
+      "block_idx": 388,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 3 设备",
+      "content": "D. 3 设备"
+    },
+    {
+      "block_idx": 389,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 3 设备",
+      "content": "超声波无损检测的原理是利用超声波的穿透与反射的特性来检测物体中的缺陷。超声波检测仪可选用A-Scan、C-Scan、Q-Ban、T-Scan、3V等扫描方式，将电容器芯片内部空洞、分层、裂纹等缺陷，以波形信号和黑白明暗反差的图像将扫描结果显示出来（图像显示选用对称的黑白颜色图）。通过黑白颜色的渐变和反差，结合波形信号和扫描图像，来判定和测量缺陷。"
+    },
+    {
+      "block_idx": 390,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 4 检查方法",
+      "content": "D. 4 检查方法"
+    },
+    {
+      "block_idx": 391,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D.4.1 备扫阶段",
+      "content": "D.4.1 备扫阶段"
+    },
+    {
+      "block_idx": 392,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D.4.1 备扫阶段",
+      "content": "将电容器样品整齐有序地水平排布在环树脂玻璃层压板或玻璃平板等载板上, 然后将排布好的载板放入超声波检测仪水槽中, 用吹瓶驱除电容器表面或边缘气泡。耦合流体应是去离子水或纯净水。选择75MHz的探头, 安装到超声波检测仪上。"
+    },
+    {
+      "block_idx": 393,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 4.2 扫描阶段",
+      "content": "D. 4.2 扫描阶段"
+    },
+    {
+      "block_idx": 394,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 4.2 扫描阶段",
+      "content": "a) 将探头降至水中，移到样品的上方，初步扫描确认样品位置。"
+    },
+    {
+      "block_idx": 395,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 4.2 扫描阶段",
+      "content": "b) 将光标点击在样品上, 先聚焦产品上表面的 $\\mathrm{TOF}_{\\perp}$ 值, 把 “绿色门线” 移到上表面波形处, 上、下调节探头高度 (同时调节能量大小), 直到找出上表面正波最大值的 $\\mathrm{TOF}_{\\perp}$ 值。此时扫描能得到样品表面超声图像。"
+    },
+    {
+      "block_idx": 396,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 4.2 扫描阶段",
+      "content": "c) 聚焦产品下表面的TOF $_{T}$ 值，把“绿色门线”移到下表面波形处(上表面正波后面出现的第一个负波)，调节能量大小并上、下调节探头高度，直到找出下表面负波绝对值最大的TOF $_{T}$ 值。"
+    },
+    {
+      "block_idx": 397,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 4.2 扫描阶段",
+      "content": "d) 若向下聚焦一直不能找出负波绝对值的最大值，说明产品较厚不能穿透，需要更换穿透能力更强的探头或对产品正、反两面分别聚焦扫描。"
+    },
+    {
+      "block_idx": 398,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 4.2 扫描阶段",
+      "content": "e) 计算TOF= $\\left(\\mathrm{TOF}_{\\text{上}}+\\mathrm{TOF}_{\\text{下}}\\right)/2$ ，将探头调到TOF值处，把“绿色门线”移到产品上、下表面之间的整个内部区域，然后设置扫描面积、扫描中心点、速度等参数，最后开始扫描。"
+    },
+    {
+      "block_idx": 399,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 4.3 观察判定",
+      "content": "D. 4.3 观察判定"
+    },
+    {
+      "block_idx": 400,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 4.3 观察判定",
+      "content": "依据D.5 超声波检查判据，对扫描得出的图像进行判定，剔除载板上的不良品。"
+    },
+    {
+      "block_idx": 401,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 4.4 样品处理",
+      "content": "D. 4.4 样品处理"
+    },
+    {
+      "block_idx": 402,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 4.4 样品处理",
+      "content": "超声波检测结束后，合格品用酒精进行清洗，然后置于85℃的烘箱中烘干1小时。"
+    },
+    {
+      "block_idx": 403,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "content": "D. 5 超声波检查判据"
+    },
+    {
+      "block_idx": 404,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "content": "a) 扫描图像选用对称的黑白颜色图显示，见图D.1、D.2所示。图D.1、D.2均为合格品。"
+    },
+    {
+      "block_idx": 405,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "content": "b) 空洞为扫描图像中, 不规则的灰白亮点。空洞的任一直径长度不得大于 $50 \\mu \\mathrm{m}$ 。内部空洞缺陷, 见图D.3所示。"
+    },
+    {
+      "block_idx": 406,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "content": "c) 分层指扫描图像中, 不规则的灰白区域。分层缺陷, 见图D.4所示。"
+    },
+    {
+      "block_idx": 407,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "content": "19"
+    },
+    {
+      "block_idx": 408,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 409,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "content": "d) 裂纹为扫描图像中，细长且有方向性的黑色或灰色或白色线条。裂纹缺陷，见图D.5所示。"
+    },
+    {
+      "block_idx": 410,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "content": "e）缺损为扫描图像中，样品边缘出现的异常凹坑。缺损缺陷，见图D.6所示。"
+    },
+    {
+      "block_idx": 411,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "content": "f) 异常杂质为扫描图像中，样品内部灰色或白色的无方向性线条或呈现特殊图案的区域。内部异常杂质，见图D.7所示。"
+    },
+    {
+      "block_idx": 412,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_015__p00/images/1338f8298204f59d8f06efbe55c807c8eaf1448cf9142b028ad8f850858410be.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 413,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "caption": "图 D.1 底面回声消失扫描（Loss of Back Echo）",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_015__p00/images/7e7e90a087807122be0e66991daf7f6fb9f2eacb7e59ab386a34a2efc884d9e0.jpg",
+      "content": "图 D.1 底面回声消失扫描（Loss of Back Echo）",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 414,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "caption": "图 D.2 实体扫描（Bluk Scan） 图D.3空洞",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_015__p00/images/926eaf95b7625f858816492e4f5be8a3a9fa572ee654ad19f1e30ee878502452.jpg",
+      "content": "图 D.2 实体扫描（Bluk Scan） 图D.3空洞",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 415,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 416,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "content": "20"
+    },
+    {
+      "block_idx": 417,
+      "type": "figure",
+      "page": 26,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_015__p00/images/341287980d66e750dde7d348d769433e9e027cbc08a86a29e0081668ce03e8f8.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 418,
+      "type": "figure",
+      "page": 26,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "caption": "图 D. 4 分层",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_015__p00/images/62c804bc477346d96e05a7d2ddec0f6e23416f25661eda20ec4302d68eaaf597.jpg",
+      "content": "图 D. 4 分层",
+      "vlm_transcription": "1) 图表类型与物理含义：超声波检查图像，显示电容器内部存在分层缺陷的典型特征。  \n2) 坐标轴名称与单位：无坐标轴，为二维灰度成像。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：图像中可见两个明亮的垂直条状区域，中间有暗区分隔，呈对称分布，表明内部存在分层或空洞；亮区边缘模糊，灰度梯度变化明显，反映声波反射异常。  \n4) 体现的参数耦合或应力限制关系：分层导致声波传播路径改变，反射信号增强，表现为图像中高亮区域；该缺陷会降低器件的机械强度和电气可靠性，可能在热循环或机械应力下扩展，引发失效。"
+    },
+    {
+      "block_idx": 419,
+      "type": "figure",
+      "page": 26,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "caption": "图 D. 5 裂纹",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_015__p00/images/0a36e113a932b0cca3d2e57d55b1a693395320cae0c79a59222564a4c1177c3f.jpg",
+      "content": "图 D. 5 裂纹",
+      "vlm_transcription": "图 D. 5 裂纹  \n1) 图表类型与物理含义：超声波检查中识别电容器内部裂纹的示意图，展示裂纹在超声波图像中的典型特征。  \n2) 坐标轴名称与单位：无坐标轴。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：无具体数值或参数。  \n4) 体现的参数耦合或应力限制关系：无。"
+    },
+    {
+      "block_idx": 420,
+      "type": "figure",
+      "page": 26,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "caption": "图 D. 6 缺损 图 D. 7 内部异常杂质",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_015__p00/images/71a9a9dc59ec6b125e4664122b98c553774a5539e90720799a4ae7ce65746ecc.jpg",
+      "content": "图 D. 6 缺损 图 D. 7 内部异常杂质",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 421,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 422,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "超声波检查 > D. 5 超声波检查判据",
+      "content": "21"
+    },
+    {
+      "block_idx": 423,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "超声波检查 > 附录E",
+      "content": "附录E"
+    },
+    {
+      "block_idx": 424,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > 附录E",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 425,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "超声波检查 > 电容器抗辐照鉴定试验",
+      "content": "电容器抗辐照鉴定试验"
+    },
+    {
+      "block_idx": 426,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.1 范围",
+      "content": "E.1 范围"
+    },
+    {
+      "block_idx": 427,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.1 范围",
+      "content": "本附录规定了电容器抗辐照鉴定试验的依据、项目、流程、方法、步骤等。"
+    },
+    {
+      "block_idx": 428,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.1 范围",
+      "content": "采用相同材料制造的电容器，如果已经按本附录进行过抗辐照试验，且试验合格，则本试验可不再进行。"
+    },
+    {
+      "block_idx": 429,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.2 试验样品、辐照模拟源",
+      "content": "E.2 试验样品、辐照模拟源"
+    },
+    {
+      "block_idx": 430,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.2.1 试验样品",
+      "content": "E.2.1 试验样品"
+    },
+    {
+      "block_idx": 431,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.2.1 试验样品",
+      "content": "a）试验样品共6只。"
+    },
+    {
+      "block_idx": 432,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.2.1 试验样品",
+      "content": "b) 样品要求：经1组鉴定检验合格的同一批次的电容器。"
+    },
+    {
+      "block_idx": 433,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.2.2 电离总剂量辐照源",
+      "content": "E.2.2 电离总剂量辐照源"
+    },
+    {
+      "block_idx": 434,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.2.2 电离总剂量辐照源",
+      "content": "采用钴60 y 射线源，在器件被辐射的范围内辐射场均匀性优于10%。"
+    },
+    {
+      "block_idx": 435,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.3 试验项目和试验流程",
+      "content": "E.3 试验项目和试验流程"
+    },
+    {
+      "block_idx": 436,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.3 试验项目和试验流程",
+      "content": "图E.1为抗辐照鉴定试验项目流程图。样品先进行初始测量，然后在施加额定电压状态下进行钴源总剂量辐照试验，试验完成后对样品断电、测试。"
+    },
+    {
+      "block_idx": 437,
+      "type": "figure",
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.3 试验项目和试验流程",
+      "caption": "图E.1 试验项目流程图",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_015__p00/images/94dca272fc01b825aaf0ac0cf05052e79f4d383ede68cd089adc23c9343f9610.jpg",
+      "content": "图E.1 试验项目流程图",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 438,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.4 试验内容和要求",
+      "content": "E.4 试验内容和要求"
+    },
+    {
+      "block_idx": 439,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.4.1 试验环境条件要求与辐照剂量指标",
+      "content": "E.4.1 试验环境条件要求与辐照剂量指标"
+    },
+    {
+      "block_idx": 440,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.4.1 试验环境条件要求与辐照剂量指标",
+      "content": "a) 试验环境温度: $20^{\\circ} \\mathrm{C} \\pm 10^{\\circ} \\mathrm{C}$ , 相对湿度 $\\leqslant 80 \\%$"
+    },
+    {
+      "block_idx": 441,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.4.1 试验环境条件要求与辐照剂量指标",
+      "content": "b) 钴源辐照电离总剂量：1000 Gy(Si)，不确定度≤10%;"
+    },
+    {
+      "block_idx": 442,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.4.1 试验环境条件要求与辐照剂量指标",
+      "content": "c) 钴源辐照电离剂量率：0.1 Gy(Si)/s\\~0.2 Gy(Si)/s。"
+    },
+    {
+      "block_idx": 443,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.4.2 辐照鉴定试验方法",
+      "content": "E.4.2 辐照鉴定试验方法"
+    },
+    {
+      "block_idx": 444,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E.4.2 辐照鉴定试验方法",
+      "content": "鉴定试验采用原位在线测试方法。"
+    },
+    {
+      "block_idx": 445,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E. 4.3 试验步骤",
+      "content": "E. 4.3 试验步骤"
+    },
+    {
+      "block_idx": 446,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E. 4.3 试验步骤",
+      "content": "a）测试样品初始电容值、损耗角正切、绝缘电阻并记录；"
+    },
+    {
+      "block_idx": 447,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E. 4.3 试验步骤",
+      "content": "b) 将样品按设定的剂量率选定辐照位置，并固定好；"
+    },
+    {
+      "block_idx": 448,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E. 4.3 试验步骤",
+      "content": "c) 对样品加额定电压；"
+    },
+    {
+      "block_idx": 449,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E. 4.3 试验步骤",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 450,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "超声波检查 > E. 4.3 试验步骤",
+      "content": "22"
+    },
+    {
+      "block_idx": 451,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "超声波检查 > E. 4.3 试验步骤",
+      "content": "d) 升源进行电离总剂量辐照，在辐照剂量达到1000 Gy(Si)后降源，取出样品进行移位测试，分别测试电容值、损耗角正切和绝缘电阻，并记录测试数据。"
+    },
+    {
+      "block_idx": 452,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 28,
+      "breadcrumb": "超声波检查 > E. 5 合格判据",
+      "content": "E. 5 合格判据"
+    },
+    {
+      "block_idx": 453,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "超声波检查 > E. 5 合格判据",
+      "content": "当被测6只样品经规定辐照剂量（电离总剂量1000 Gy(Si)）照射后，每只电容器的监测参数测量值均未超过电容器的极限值，即符合抽样数（失效数）为6（0），则认为该型号样品合格，辐照试验的测试参数具体合格判据规定见5.2。"
+    },
+    {
+      "block_idx": 454,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "超声波检查 > E. 5 合格判据",
+      "content": "Q/HJ 20053—2014"
+    },
+    {
+      "block_idx": 455,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "超声波检查 > E. 5 合格判据",
+      "content": "23"
+    }
+  ]
+}

@@ -1,0 +1,1653 @@
+{
+  "doc_id": "zh_spec_014",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "CDK11A-50V-100μF-M+中国振华(集团)新云电子元器件有限责任公司(国营第四三二六厂)+详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/CDK11A-50V-100μF-M+中国振华(集团)新云电子元器件有限责任公司(国营第四三二六厂)+详细规范.pdf",
+  "total_pages": 15,
+  "num_parts": 1,
+  "size_bytes": 183367,
+  "sha256": "0aeb069586e81c4522a81f15a5d2494d9a7c4a7a8b5a12c0acaa80d5502ad04e",
+  "num_blocks": 202,
+  "num_vlm_transcribed": 0,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "国营第四三二六厂企业军用标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "FL5910"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器",
+      "content": "CDK11A 型有可靠性指标的小体积铝电解电容器"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器",
+      "content": "详细规范"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器",
+      "content": "2005-07 -06 发布"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器",
+      "content": "2005 - - 实施"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器",
+      "content": "国营第四三二六厂 批准"
+    },
+    {
+      "block_idx": 8,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "国营第四三二六厂企业军用标准"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "拟制：\\_\\_\\_\\_"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "审核：\\_\\_\\_\\_"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "会签："
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "标准化检查：\\_\\_\\_\\_"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "批准：\\_\\_\\_\\_"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 16,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 > 前言",
+      "content": "本规范是 GJB603-88《有可靠性指标的铝电解电容器 总规范》的相关详细规定。"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 > 前言",
+      "content": "本规范起草单位：国营第四三二六厂。"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 > 前言",
+      "content": "本规范主要起草人：朱强"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 > 前言",
+      "content": "I"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 > 前言",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企业军用标准 > 前言",
+      "content": "国营第四三二六厂企业军用标准"
+    },
+    {
+      "block_idx": 23,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器",
+      "content": "CDK11A 型有可靠性指标的小体积铝电解电容器"
+    },
+    {
+      "block_idx": 24,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 详细规范",
+      "content": "详细规范"
+    },
+    {
+      "block_idx": 25,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 1 范围",
+      "content": "本规范规定了 CDK11A 型有可靠性指标的小体积铝电解电容器的结构、外型尺寸、技术要求、试验方法的详细要求。"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 1 范围",
+      "content": "本规范适用于 CDK11A 型有可靠性指标的小体积非固体电解质、有极性、箔式固定铝电解电容器。"
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 2 引用文件",
+      "content": "下列文件中的有关条款通过引用而成为本标准的条款。凡注日期或版次的引用文件，其后的任何修改单（不包括勘误的内容）或修订版本都不适用于本标准，但提倡使用本标准的各方探讨使用最新版本的可能性。凡未注日期或版本的引用文件，最新版本适用于本标准。"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 2 引用文件",
+      "content": "GJB603-88《有可靠性指标的铝电解电容器 总规范》"
+    },
+    {
+      "block_idx": 31,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 32,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.1总则",
+      "content": "3.1总则"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.1总则",
+      "content": "CDK11A 型有可靠性指标的小体积铝电解电容器应符合本规范和 GJB603-88 总规范规定的所有要求。本规范的要求与通用规范不一致时，应以本规范为准。"
+    },
+    {
+      "block_idx": 34,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.2 安装方法",
+      "content": "3.2 安装方法"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.2 安装方法",
+      "content": "电容器安装时使用插入式焊接安装。"
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "3.3 电容器的结构与外形尺寸"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "电容器采用圆柱形金属外壳、带有绝缘外套、 $\\Phi 8$ 以上电容器外壳底部带有防爆装置、引出端为单向引线引出式结构，有极性。外形结构与尺寸见图1、表1和表2"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "单位：mm"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "1"
+    },
+    {
+      "block_idx": 41,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "caption": "图 1 外形图 表 1 外形尺寸",
+      "content": "<table><tr><td> $\\phi D$ </td><td>5</td><td>6</td><td>8</td><td>10</td><td>12</td><td>13</td><td>16</td><td>18</td></tr><tr><td>F</td><td>2.0</td><td>2.5</td><td>3.5</td><td colspan=\"3\">5.0</td><td colspan=\"2\">7.5</td></tr><tr><td> $\\phi d$ </td><td colspan=\"3\">0.5</td><td colspan=\"3\">0.6</td><td colspan=\"2\">0.8</td></tr><tr><td> $\\alpha$ </td><td colspan=\"3\">1.0</td><td colspan=\"3\">1.5</td><td colspan=\"2\">2.0</td></tr><tr><td colspan=\"9\">注:L值见表2。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "3.4 产品额定电压（ $U_{R}$ ）、浪涌电压（ $U_{S}$ ）、标称电容量( $C_{R}$ )、产品外形尺寸见表2。"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "3.5 电容量允许偏差"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "电容器的实际电容量与标称电容量之间的允许偏差为：±10%、±20%。"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "3.6 工作温度范围"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "$-40^{\\circ}\\mathrm{C} \\sim +105^{\\circ}\\mathrm{C}$ 。"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "3.7 直流漏电流"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "$25^{\\circ} \\mathrm{C}$ ： $\\mathrm{I} \\leqslant 0.008 \\mathrm{C}_{\\mathrm{R}} \\mathrm{U}_{\\mathrm{R}}$ 或 $2.4 \\mu \\mathrm{A}$ （取大值）；"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "$85^{\\circ}C$ : $I \\leqslant 0.0032C_{R}U_{R}$ 或 $9.6 \\mu A$ （取大值）;"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "$105^{\\circ} \\mathrm{C}: \\mathrm{I} \\leqslant 0.048 \\mathrm{C}_{\\mathrm{R}} \\mathrm{U}_{\\mathrm{R}}$ 或 $14.4 \\mu \\mathrm{A}$ （取大值）"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "式中：I-直流漏电流，单位- $\\mu$ A;"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "$C_{R}$ -标称电容量，单位- $\\mu F$ ;"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "$U_{R}$ -额定电压，单位-V。"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "3.8 损耗角正切、阻抗值、额定纹波电流见表 3。"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "$(U_{R})$"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "(Us)"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "表 2 额定电压（ $U_{R}$ ）、浪涌电压（ $U_{S}$ ）、标称电容量（ $C_{R}$ ）与外形尺寸"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "$(C_{R})$"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "2"
+    },
+    {
+      "block_idx": 61,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "caption": "[Continued Table] 图 1 外形图 表 1 外形尺寸",
+      "content": "<table><tr><td> $\\phi D$ </td><td>5</td><td>6</td><td>8</td><td>10</td><td>12</td><td>13</td><td>16</td><td>18</td></tr><tr><td> $U_{R}(V)$ </td><td>6.3</td><td>10</td><td>16</td><td>25</td><td>35</td><td>50</td><td>63</td><td>100</td><td>160</td><td>250</td></tr><tr><td> $U_{S}(V)$ </td><td>8</td><td>11.5</td><td>18.4</td><td>29</td><td>40</td><td>57.5</td><td>72.5</td><td>115</td><td>184</td><td>275</td></tr><tr><td> $C_{R}(\\mu F)$ </td><td colspan=\"10\"> $\\Phi D \\times L(mm)$ </td></tr><tr><td>0.1</td><td></td><td></td><td></td><td></td><td></td><td>5×12</td><td></td><td></td><td></td><td></td></tr><tr><td>0.22</td><td></td><td></td><td></td><td></td><td></td><td>5×12</td><td></td><td></td><td></td><td></td></tr><tr><td>0.33</td><td></td><td></td><td></td><td></td><td></td><td>5×12</td><td></td><td></td><td></td><td></td></tr><tr><td>0.47</td><td></td><td></td><td></td><td></td><td></td><td>5×12</td><td>5×12</td><td></td><td></td><td></td></tr><tr><td>1.0</td><td></td><td></td><td></td><td></td><td></td><td>5×12</td><td>5×12</td><td>5×12</td><td>6×12</td><td>8×12</td></tr><tr><td>2.2</td><td></td><td></td><td></td><td></td><td></td><td>5×12</td><td>5×12</td><td>5×12</td><td>6×12</td><td>8×12</td></tr><tr><td>3.3</td><td></td><td></td><td></td><td></td><td></td><td>5×12</td><td>5×12</td><td>6×12</td><td>8×12</td><td>10×16</td></tr><tr><td>4.7</td><td></td><td></td><td></td><td>5×12</td><td>5×12</td><td>6×12</td><td>6×12</td><td>8×12</td><td>10×16</td><td>10×16</td></tr><tr><td>10</td><td></td><td></td><td>5×12</td><td>5×12</td><td>5×12</td><td>6×12</td><td>6×12</td><td>8×12</td><td>10×16</td><td>12×20</td></tr><tr><td>22</td><td></td><td>5×11</td><td>5×12</td><td>5×12</td><td>5×12</td><td>6×12</td><td>8×12</td><td>10×16</td><td>10×20</td><td>12×25</td></tr><tr><td>33</td><td>5×11</td><td>5×11</td><td>5×12</td><td>6×12</td><td>6×12</td><td>8×12</td><td>8×12</td><td>10×20</td><td>12×20</td><td>16×25</td></tr><tr><td>47</td><td>5×11</td><td>5×11</td><td>5×12</td><td>6×12</td><td>6×12</td><td>8×12</td><td>10×16</td><td>12×20</td><td>13×25</td><td>16×35</td></tr><tr><td>100</td><td>6×12</td><td>6×12</td><td>6×12</td><td>8×12</td><td>8×12</td><td>10×16</td><td>10×20</td><td>16×25</td><td>16×30</td><td>18×40</td></tr><tr><td>220</td><td>8×12</td><td>8×12</td><td>8×12</td><td>10×16</td><td>10×16</td><td>12×20</td><td>13×25</td><td>16×35</td><td>18×40</td><td></td></tr><tr><td>330</td><td>8×12</td><td>8×12</td><td>10×16</td><td>10×16</td><td>10×20</td><td>13×20</td><td>16×25</td><td>18×40</td><td></td><td></td></tr><tr><td>470</td><td>8×12</td><td>10×16</td><td>10×16</td><td>10×20</td><td>12×20</td><td>16×25</td><td>16×35</td><td></td><td></td><td></td></tr><tr><td>1000</td><td>10×16</td><td>10×20</td><td>10×20</td><td>13×20</td><td>13×25</td><td>18×35</td><td>18×40</td><td></td><td></td><td></td></tr><tr><td>2200</td><td>13×20</td><td>13×20</td><td>13×25</td><td>16×25</td><td>16×35</td><td>18×40</td><td></td><td></td><td></td><td></td></tr><tr><td>3300</td><td>13×25</td><td>13×25</td><td>16×25</td><td>16×35</td><td>18×40</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>4700</td><td>16×25</td><td>16×35</td><td>16×35</td><td>18×40</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>6800</td><td>18×40</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "表 3 额定纹波电流. 阻抗和损耗角正切"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "3"
+    },
+    {
+      "block_idx": 65,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "caption": "[Continued Table] [Continued Table] 图 1 外形图 表 1 外形尺寸",
+      "content": "<table><tr><td> $\\phi D$ </td><td>5</td><td>6</td><td>8</td><td>10</td><td>12</td><td>13</td><td>16</td><td>18</td></tr><tr><td>额定电压(V)</td><td>标称电容量(μF)</td><td>额定纹波电流100Hz(mA)</td><td>阻抗100Hz、-40°C(Ω)</td><td>损耗角正切100Hz、25°C</td></tr><tr><td>6.3</td><td>33</td><td>36</td><td>350</td><td>0.24</td></tr><tr><td>6.3</td><td>47</td><td>43</td><td>240</td><td>0.24</td></tr><tr><td>6.3</td><td>100</td><td>59</td><td>130</td><td>0.24</td></tr><tr><td>6.3</td><td>220</td><td>102</td><td>55</td><td>0.24</td></tr><tr><td>6.3</td><td>330</td><td>139</td><td>35</td><td>0.24</td></tr><tr><td>6.3</td><td>470</td><td>192</td><td>24</td><td>0.24</td></tr><tr><td>6.3</td><td>1000</td><td>388</td><td>11</td><td>0.24</td></tr><tr><td>6.3</td><td>2200</td><td>599</td><td>5.6</td><td>0.26</td></tr><tr><td>6.3</td><td>3300</td><td>720</td><td>3.2</td><td>0.28</td></tr><tr><td>6.3</td><td>4700</td><td>940</td><td>2.7</td><td>0.30</td></tr><tr><td>6.3</td><td>6800</td><td>950</td><td>2.5</td><td>0.32</td></tr><tr><td>10</td><td>22</td><td>29</td><td>460</td><td>0.20</td></tr><tr><td>10</td><td>33</td><td>36</td><td>350</td><td>0.20</td></tr><tr><td>10</td><td>47</td><td>47</td><td>240</td><td>0.20</td></tr><tr><td>10</td><td>100</td><td>69</td><td>130</td><td>0.20</td></tr><tr><td>10</td><td>220</td><td>96</td><td>55</td><td>0.20</td></tr><tr><td>10</td><td>330</td><td>196</td><td>35</td><td>0.20</td></tr><tr><td>10</td><td>470</td><td>215</td><td>24</td><td>0.20</td></tr><tr><td>10</td><td>1000</td><td>319</td><td>11</td><td>0.20</td></tr><tr><td>10</td><td>2200</td><td>588</td><td>5.6</td><td>0.22</td></tr><tr><td>10</td><td>3300</td><td>793</td><td>3.2</td><td>0.24</td></tr><tr><td>10</td><td>4700</td><td>980</td><td>2.7</td><td>0.26</td></tr><tr><td>16</td><td>10</td><td>22</td><td>760</td><td>0.16</td></tr><tr><td>16</td><td>22</td><td>32</td><td>380</td><td>0.16</td></tr><tr><td>16</td><td>33</td><td>43</td><td>300</td><td>0.16</td></tr><tr><td>16</td><td>47</td><td>52</td><td>240</td><td>0.16</td></tr><tr><td>16</td><td>100</td><td>79</td><td>110</td><td>0.16</td></tr><tr><td>16</td><td>220</td><td>152</td><td>55</td><td>0.16</td></tr><tr><td>16</td><td>330</td><td>186</td><td>35</td><td>0.16</td></tr><tr><td>16</td><td>470</td><td>235</td><td>24</td><td>0.16</td></tr><tr><td>16</td><td>1000</td><td>350</td><td>11</td><td>0.16</td></tr><tr><td>16</td><td>2200</td><td>771</td><td>5.6</td><td>0.18</td></tr><tr><td>16</td><td>3300</td><td>1000</td><td>3.2</td><td>0.20</td></tr><tr><td>16</td><td>4700</td><td>1100</td><td>2.7</td><td>0.22</td></tr><tr><td>25</td><td>4.7</td><td>17</td><td>1800</td><td>0.14</td></tr><tr><td>25</td><td>10</td><td>24</td><td>760</td><td>0.14</td></tr><tr><td>25</td><td>22</td><td>36</td><td>360</td><td>0.14</td></tr><tr><td>25</td><td>33</td><td>48</td><td>280</td><td>0.14</td></tr><tr><td>25</td><td>47</td><td>53</td><td>220</td><td>0.14</td></tr><tr><td>25</td><td>100</td><td>97</td><td>95</td><td>0.14</td></tr><tr><td>25</td><td>220</td><td>166</td><td>50</td><td>0.14</td></tr><tr><td>25</td><td>330</td><td>208</td><td>30</td><td>0.14</td></tr><tr><td>25</td><td>470</td><td>280</td><td>22</td><td>0.14</td></tr><tr><td>25</td><td>1000</td><td>510</td><td>10</td><td>0.14</td></tr><tr><td>25</td><td>2200</td><td>930</td><td>5.6</td><td>0.16</td></tr><tr><td>25</td><td>3300</td><td>1180</td><td>3.2</td><td>0.18</td></tr><tr><td>25</td><td>4700</td><td>1190</td><td>2.7</td><td>0.20</td></tr><tr><td>35</td><td>4.7</td><td>19</td><td>1800</td><td>0.12</td></tr><tr><td>35</td><td>10</td><td>28</td><td>750</td><td>0.12</td></tr><tr><td>35</td><td>22</td><td>46</td><td>360</td><td>0.12</td></tr><tr><td>35</td><td>33</td><td>65</td><td>280</td><td>0.12</td></tr><tr><td>35</td><td>47</td><td>77</td><td>210</td><td>0.12</td></tr><tr><td>35</td><td>100</td><td>109</td><td>90</td><td>0.12</td></tr><tr><td>35</td><td>220</td><td>186</td><td>50</td><td>0.12</td></tr><tr><td>35</td><td>330</td><td>260</td><td>30</td><td>0.12</td></tr><tr><td>35</td><td>470</td><td>350</td><td>22</td><td>0.12</td></tr><tr><td>35</td><td>1000</td><td>700</td><td>10</td><td>0.12</td></tr><tr><td>35</td><td>2200</td><td>1100</td><td>5.2</td><td>0.14</td></tr><tr><td>35</td><td>3300</td><td>1200</td><td>3.0</td><td>0.16</td></tr><tr><td>50</td><td>0.1</td><td>1.1</td><td>50000</td><td>0.10</td></tr><tr><td>50</td><td>0.22</td><td>2.3</td><td>18900</td><td>0.10</td></tr><tr><td>50</td><td>0.33</td><td>3.5</td><td>8800</td><td>0.10</td></tr><tr><td>50</td><td>0.47</td><td>5</td><td>6400</td><td>0.10</td></tr><tr><td>50</td><td>1</td><td>8</td><td>4800</td><td>0.10</td></tr><tr><td>50</td><td>2.2</td><td>13</td><td>2200</td><td>0.10</td></tr><tr><td>50</td><td>3.3</td><td>16</td><td>1500</td><td>0.10</td></tr><tr><td>50</td><td>4.7</td><td>19</td><td>1100</td><td>0.10</td></tr><tr><td>50</td><td>10</td><td>28</td><td>550</td><td>0.10</td></tr><tr><td>50</td><td>22</td><td>50</td><td>320</td><td>0.10</td></tr><tr><td>50</td><td>33</td><td>64</td><td>260</td><td>0.10</td></tr><tr><td>50</td><td>47</td><td>77</td><td>190</td><td>0.10</td></tr><tr><td>50</td><td>100</td><td>125</td><td>90</td><td>0.10</td></tr><tr><td>50</td><td>220</td><td>237</td><td>50</td><td>0.10</td></tr><tr><td>50</td><td>330</td><td>279</td><td>30</td><td>0.10</td></tr><tr><td>50</td><td>470</td><td>384</td><td>20</td><td>0.10</td></tr><tr><td>50</td><td>1000</td><td>650</td><td>10</td><td>0.10</td></tr><tr><td>50</td><td>2200</td><td>1020</td><td>5.0</td><td>0.12</td></tr><tr><td>63</td><td>0.47</td><td>7</td><td>6400</td><td>0.12</td></tr><tr><td>63</td><td>1</td><td>11</td><td>4800</td><td>0.12</td></tr><tr><td>63</td><td>2.2</td><td>16</td><td>3000</td><td>0.12</td></tr><tr><td>63</td><td>3.3</td><td>20</td><td>1500</td><td>0.12</td></tr><tr><td>63</td><td>4.7</td><td>23</td><td>1100</td><td>0.12</td></tr><tr><td>63</td><td>10</td><td>28</td><td>550</td><td>0.12</td></tr><tr><td>63</td><td>22</td><td>50</td><td>320</td><td>0.12</td></tr><tr><td>额定电压(V)</td><td>标称电容量(μF)</td><td>额定纹波电流100Hz(mA)</td><td>阻抗100Hz100Hz、-40°C(Ω)</td><td>损耗角正切100Hz 25°C</td></tr><tr><td>63</td><td>33</td><td>72</td><td>260</td><td>0.12</td></tr><tr><td>63</td><td>47</td><td>80</td><td>190</td><td>0.12</td></tr><tr><td>63</td><td>100</td><td>140</td><td>90</td><td>0.12</td></tr><tr><td>63</td><td>220</td><td>255</td><td>50</td><td>0.12</td></tr><tr><td>63</td><td>330</td><td>320</td><td>30</td><td>0.12</td></tr><tr><td>63</td><td>470</td><td>530</td><td>20</td><td>0.12</td></tr><tr><td>63</td><td>1000</td><td>730</td><td>10</td><td>0.12</td></tr><tr><td>100</td><td>1</td><td>11</td><td>4800</td><td>0.08</td></tr><tr><td>100</td><td>2.2</td><td>16</td><td>3200</td><td>0.08</td></tr><tr><td>100</td><td>3.3</td><td>20</td><td>2200</td><td>0.08</td></tr><tr><td>100</td><td>4.7</td><td>26</td><td>1100</td><td>0.08</td></tr><tr><td>100</td><td>10</td><td>30</td><td>550</td><td>0.08</td></tr><tr><td>100</td><td>22</td><td>55</td><td>410</td><td>0.08</td></tr><tr><td>100</td><td>33</td><td>80</td><td>300</td><td>0.08</td></tr><tr><td>100</td><td>47</td><td>90</td><td>210</td><td>0.08</td></tr><tr><td>100</td><td>100</td><td>160</td><td>100</td><td>0.08</td></tr><tr><td>100</td><td>220</td><td>300</td><td>50</td><td>0.08</td></tr><tr><td>100</td><td>330</td><td>400</td><td>30</td><td>0.08</td></tr><tr><td>160</td><td>1</td><td>9</td><td>4800</td><td>0.15</td></tr><tr><td>160</td><td>2.2</td><td>17</td><td>3200</td><td>0.15</td></tr><tr><td>160</td><td>3.3</td><td>21</td><td>2000</td><td>0.15</td></tr><tr><td>160</td><td>4.7</td><td>24</td><td>1100</td><td>0.15</td></tr><tr><td>160</td><td>10</td><td>30</td><td>550</td><td>0.15</td></tr><tr><td>160</td><td>22</td><td>58</td><td>410</td><td>0.15</td></tr><tr><td>160</td><td>33</td><td>86</td><td>300</td><td>0.15</td></tr><tr><td>160</td><td>47</td><td>92</td><td>210</td><td>0.15</td></tr><tr><td>160</td><td>100</td><td>170</td><td>100</td><td>0.15</td></tr><tr><td>160</td><td>220</td><td>320</td><td>50</td><td>0.15</td></tr><tr><td>250</td><td>1</td><td>11</td><td>4800</td><td>0.15</td></tr><tr><td>250</td><td>2.2</td><td>17</td><td>3200</td><td>0.15</td></tr><tr><td>250</td><td>3.3</td><td>23</td><td>2000</td><td>0.15</td></tr><tr><td>250</td><td>4.7</td><td>27</td><td>1100</td><td>0.15</td></tr><tr><td>250</td><td>10</td><td>48</td><td>550</td><td>0.15</td></tr><tr><td>250</td><td>22</td><td>68</td><td>410</td><td>0.15</td></tr><tr><td>250</td><td>33</td><td>94</td><td>300</td><td>0.15</td></tr><tr><td>250</td><td>47</td><td>99</td><td>210</td><td>0.15</td></tr><tr><td>250</td><td>100</td><td>190</td><td>100</td><td>0.15</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "表 3 (续)额定纹波电流. 阻抗和损耗角正切"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "4"
+    },
+    {
+      "block_idx": 69,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] 图 1 外形图 表 1 外形尺寸",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "5"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "content": "表 3(续)额定纹波电流. 阻抗和损耗角正切"
+    },
+    {
+      "block_idx": 73,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.3 电容器的结构与外形尺寸",
+      "caption": "",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 74,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "3.9 低温贮存"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "按本规范 4.2.4 条进行试验后, 电容器应满足下列要求:"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "直流漏电流：不超过 3.7 条 $25^{\\circ}$ C 的规定值；"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "6"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "电容量：应在规定的允许偏差范围内；"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "损耗角正切：不超过表 3 规定值。"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "3.10 低温和高温稳定性"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "按本规范 4.2.5 条进行试验，电容器应满足下列要求："
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "步骤 1（25℃）"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "直流漏电流：不超过 3.7 条中 $25^{\\circ}$ C 规定值；"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "电容量：应在规定的允许偏差范围内；"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "损耗角正切：不超过表 3 规定值。"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "步骤 2（-40℃）"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "阻抗：不超过表 3 规定值；"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "电容量：变化量不超过初始测量值的-40%。"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "步骤 3（25℃）"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "直流漏电流：不超过 3.7 条中 $25^{\\circ}$ C 规定值；"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "电容量：变化量不超过初始测量值的±10%;"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "损耗角正切：不超过表 3 规定值。"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "步骤 4（105℃）"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "直流漏电流：不超过 3.7 条 $105^{\\circ}$ C 规定值；"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "电容量：变化量不超过初始测量值的+20%;"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "损耗角正切：不超过表 3 规定值。"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "步骤 5（25℃）"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "直流漏电流：不超过 3.7 条 $25^{\\circ}$ C 规定值；"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "电容量：变化量不超过初始测量值的±10%;"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "损耗角正切：不超过表 3 规定值"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "3.11 寿命（85℃）"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "3.11.1 对于鉴定检验（2000h;85℃）"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "按本规范 4.2.6 条进行试验后，电容器应满足下列要求："
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "直流漏电流：不超过 3.7 条中 $25^{\\circ}$ C 规定值；"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "电容量：变化量不超过初始测量值的±20%;"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "损耗角正切：不超过表 3 规定值的 130%。"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "3.11.2 对于质量一致性检验（10000h、85℃）"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "7"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "直流漏电流：25℃：不超过3.7条中25℃规定值的120%；"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "$85^{\\circ}$ C：不超过3.7条中 $85^{\\circ}$ C规定值的120%;"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "电容量：变化量不超过初始测量值的±25%;"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.9 低温贮存",
+      "content": "损耗角正切：不超过表 3 规定值的 200%。"
+    },
+    {
+      "block_idx": 114,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.12 纹波电流",
+      "content": "3.12 纹波电流"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.12 纹波电流",
+      "content": "电容器按本规范 4.2.7 条规定施加额定纹波电流(见表 3)进行试验,应满足下列要求:"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.12 纹波电流",
+      "content": "直流漏电流：不超过 3.7 条中 25℃ 规定值的 110%;"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.12 纹波电流",
+      "content": "电容量：变化量不超过初始测量值的±20%;"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.12 纹波电流",
+      "content": "损耗角正切：不超过表 3 规定值的 150%;"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.12 纹波电流",
+      "content": "外观检查:应无机械损伤和电解液泄漏现象。"
+    },
+    {
+      "block_idx": 120,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.13 温度冲击和浸渍",
+      "content": "3.13 温度冲击和浸渍"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.13 温度冲击和浸渍",
+      "content": "直流漏电流：不超过 3.7 条 $25^{\\circ}$ C 规定值；"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.13 温度冲击和浸渍",
+      "content": "电容量：变化量不超过初始测量值的±10%;"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.13 温度冲击和浸渍",
+      "content": "损耗角正切：不超过表 3 规定值；"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.13 温度冲击和浸渍",
+      "content": "外观检查：应无有害的或大面积的腐蚀。"
+    },
+    {
+      "block_idx": 125,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.14 浪涌电压",
+      "content": "3.14 浪涌电压"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.14 浪涌电压",
+      "content": "直流漏电流：不超过 3.7 条 $25^{\\circ}$ C 规定值；"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.14 浪涌电压",
+      "content": "电容量：变化量不超过初始测量值的±10%;"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.14 浪涌电压",
+      "content": "损耗角正切：不超过表 3 规定。"
+    },
+    {
+      "block_idx": 129,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.15 耐湿试验",
+      "content": "3.15 耐湿试验"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.15 耐湿试验",
+      "content": "直流漏电流：不超过 3.7 条 $25^{\\circ}$ C 规定值；"
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.15 耐湿试验",
+      "content": "电容量：变化量不超过初始测量值的±10%;"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.15 耐湿试验",
+      "content": "损耗角正切：不超过表 3 规定值。"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.15 耐湿试验",
+      "content": "外观检查：应无有害的或大面积的腐蚀。"
+    },
+    {
+      "block_idx": 134,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.16 高温贮存",
+      "content": "3.16 高温贮存"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.16 高温贮存",
+      "content": "电容器按本规范 4.2.8 条规定进行试验, 应满足下列要求:"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.16 高温贮存",
+      "content": "直流漏电流：不超过 3.7 条 25℃ 规定值 200%;"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.16 高温贮存",
+      "content": "电容量：变化量不超过初始测量值的±10%;"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.16 高温贮存",
+      "content": "损耗角正切：不超过表 3 规定值的 110%。"
+    },
+    {
+      "block_idx": 139,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.17 反向电压老化",
+      "content": "3.17 反向电压老化"
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.17 反向电压老化",
+      "content": "直流漏电流：不超过 3.7 条的规定值；"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.17 反向电压老化",
+      "content": "Q/MM 20166-2005"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.17 反向电压老化",
+      "content": "8"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.17 反向电压老化",
+      "content": "电容量：变化量不超过初始测量值的±10%。"
+    },
+    {
+      "block_idx": 144,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.18 霉菌",
+      "content": "3.18 霉菌"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.18 霉菌",
+      "content": "霉菌等级：2级。"
+    },
+    {
+      "block_idx": 146,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.19 标志",
+      "content": "3.19 标志"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.19 标志",
+      "content": "包括厂标、型号、标称电容量、额定电压、引出端的极性符号、失效率等级符号及生产批号组成。"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 3.19 标志",
+      "content": "3.20 不适用项目：高频振动、反向电压、高温检验、交流检验、溶剂渗透。"
+    },
+    {
+      "block_idx": 149,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 150,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.1 鉴定检验",
+      "content": "4.1 鉴定检验"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.1 鉴定检验",
+      "content": "鉴定检验符合 GJB603-88 总规范第 4.4 条及下列补充规定。"
+    },
+    {
+      "block_idx": 152,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.1.1 抽样数",
+      "content": "4.1.1 抽样数"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.1.1 抽样数",
+      "content": "样品数量 100 支，应经受表 4 规定的试验。"
+    },
+    {
+      "block_idx": 154,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.1.1 抽样数",
+      "caption": "表 4 鉴定检验",
+      "content": "<table><tr><td>检验项目</td><td>要求</td><td>试验方法</td><td>抽样数</td><td>允许失效数</td></tr><tr><td>I组</td><td></td><td></td><td></td><td></td></tr><tr><td>外观和机械检验(内部检查)</td><td>3.3*、3.4.2、3.32</td><td>4.6.2.1</td><td>2</td><td>0</td></tr><tr><td>外观和机械检验(外部检查)</td><td>3.3*、3.19*</td><td>4.6.2</td><td></td><td></td></tr><tr><td>老练</td><td>3.6</td><td>4.6.3</td><td>98</td><td>0</td></tr><tr><td>直流漏电流</td><td>3.7*</td><td>4.6.4</td><td></td><td></td></tr><tr><td>电容量</td><td>3.5*</td><td>4.2.1*</td><td></td><td></td></tr><tr><td>损耗角正切</td><td>3.8*</td><td>4.2.2*</td><td></td><td></td></tr><tr><td>II组</td><td></td><td></td><td></td><td></td></tr><tr><td>低温贮存</td><td>3.9*</td><td>4.2.4*</td><td></td><td></td></tr><tr><td>可焊性</td><td>3.11</td><td>4.2.3*</td><td>6</td><td>1</td></tr><tr><td>引出端强度</td><td>3.12</td><td>4.6.9</td><td></td><td></td></tr><tr><td>低温和高温稳定性</td><td>3.10*</td><td>4.2.5*</td><td></td><td></td></tr><tr><td>III组</td><td></td><td></td><td></td><td></td></tr><tr><td>寿命</td><td>3.11*</td><td>4.2.6*</td><td>46</td><td></td></tr><tr><td>外壳绝缘套</td><td>3.15</td><td>4.6.12</td><td></td><td></td></tr><tr><td>IV组</td><td></td><td></td><td></td><td></td></tr><tr><td>冲击</td><td>3.16</td><td>4.6.13</td><td></td><td></td></tr><tr><td>低频振动</td><td>3.17</td><td>4.6.14.1</td><td>6</td><td>1</td></tr><tr><td>盐雾</td><td>3.18</td><td>4.6.15</td><td></td><td></td></tr><tr><td>温度冲击和浸渍</td><td>3.13*</td><td>4.6.16</td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.1.1 抽样数",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.1.1 抽样数",
+      "content": "9"
+    },
+    {
+      "block_idx": 157,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.1.1 抽样数",
+      "caption": "表 4（续） 鉴定检验",
+      "content": "<table><tr><td>检验项目</td><td>要求</td><td>试验方法</td><td>抽样数</td><td>允许失效数</td></tr><tr><td>V组浪涌电压压力释放</td><td>3.14*3.21</td><td>4.6.174.6.18</td><td>6</td><td rowspan=\"3\">1</td></tr><tr><td>VI组耐湿试验霉菌试验</td><td>3.15*3.18*</td><td>4.6.194.6.20</td><td>12</td></tr><tr><td>VII组低气压高温贮存</td><td>3.243.16*</td><td>4.6.214.2.8*</td><td>8</td></tr><tr><td>VIII组反向电压老化</td><td>3.17*</td><td>4.6.27</td><td>10</td><td>0</td></tr><tr><td>IX组纹波电流</td><td>3.12*</td><td>4.2.7*</td><td>4</td><td>0</td></tr><tr><td colspan=\"5\">注:标“*”号的条款号为本规范规定,其余为GJB603-88总规范条款号。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 158,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2 试验方法",
+      "content": "4.2 试验方法"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2 试验方法",
+      "content": "4.2.1 电容量"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2 试验方法",
+      "content": "按 GJB603 中 4.6.5 条及下列补充规定进行试验：测试频率： $100H_{z}$ 。"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2 试验方法",
+      "content": "4.2.2 损耗角正切\n按 GJB603 中 4.6.6 条及下列补充规定进行试验：\n测试频率： $100H_{z}$ 。"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2 试验方法",
+      "content": "4.2.3 可焊性电容器按 GJB603 中 4.6.8 条及下列补充规定进行试验：焊槽法，试验温度 $(235 \\pm 2^{\\circ}\\mathrm{C})$ 。"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2 试验方法",
+      "content": "4.2.4 低温贮存\n按 GJB603 中 4.6.7 条及下列补充规定进行试验：\n试验温度： $-40^{0}_{-5}$ ℃。"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2 试验方法",
+      "content": "4.2.5 低温和高温稳定性\n按 GJB603 中 4.6.10 条及下列补充规定进行试验：\n步骤 2 试验温度为： $-40^{0}_{-3}$ ℃；步骤 4 试验温度为： $105^{+3}_{0}$ ℃。"
+    },
+    {
+      "block_idx": 165,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.6 寿命",
+      "content": "4.2.6 寿命"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.6 寿命",
+      "content": "电容器按 GJB603 中 4.6.11.1 条及下列补充规定进行试验:"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.6 寿命",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.6 寿命",
+      "content": "10"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.6 寿命",
+      "content": "1）试验条件为 $2000_{0}^{+72}\\mathrm{h}$"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.6 寿命",
+      "content": "2）试验温度: $85^{+5}_{0}$ ℃;"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.6 寿命",
+      "content": "3) 最后测量: 试验后电容器至少恢复 16h 后按 GJB603 中 4.6.4 条、本规范 4.2.1、4.2.2 规定分别测试直流漏电流、电容量、损耗角正切。"
+    },
+    {
+      "block_idx": 172,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.7 纹波电流",
+      "content": "4.2.7 纹波电流"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.7 纹波电流",
+      "content": "电容器按下列规定进行试验:"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.7 纹波电流",
+      "content": "1）试验样品数量:4支;"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.7 纹波电流",
+      "content": "2）试验温度: $85^{+5}_{0}$ ℃;"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.7 纹波电流",
+      "content": "3）试验时间： $240\\mathrm{h}_{0}^{+4}\\mathrm{h}$"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.7 纹波电流",
+      "content": "4）试验条件:试验频率为 100Hz, 先在电容器上施加 60% 的直流额定电压, 再施加规定的额定纹波电流（见表 3），最后再施加直流电压，使电容器正极性方向上电压总和达到额定直流电压。"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.7 纹波电流",
+      "content": "5）最后测量：试验后电容器恢复 16h 后按 GJB603 中 4.6.4 条、本规范 4.2.1、4.2.2 规定分别测试直流漏电流、电容量、损耗角正切。"
+    },
+    {
+      "block_idx": 179,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.8 高温贮存",
+      "content": "4.2.8 高温贮存"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.8 高温贮存",
+      "content": "电容器按 GJB603 中 4.6.22 条及下列补充规定试验:"
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.8 高温贮存",
+      "content": "1）试验温度: $105^{+5}_{0}$ ℃;"
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.2.8 高温贮存",
+      "content": "2）最后测量:试验后电容器至少恢复16h后按GJB603中4.6.4条、本规范4.2.1、4.2.2规定分别测试直流漏电流、电容量、损耗角正切。"
+    },
+    {
+      "block_idx": 183,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.3 鉴定代表组",
+      "content": "4.3 鉴定代表组"
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.3 鉴定代表组",
+      "content": "鉴定代表组电压范围 6.3V～250V。"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.3 鉴定代表组",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电解电容器 > 4.3 鉴定代表组",
+      "content": "11"
+    },
+    {
+      "block_idx": 187,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 15,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "国营第四三二六厂企业军用标准"
+    },
+    {
+      "block_idx": 188,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范",
+      "content": "CDK11A 型有可靠性指标的小体积铝电容器详细规范"
+    },
+    {
+      "block_idx": 189,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范 > 编制说明",
+      "content": "编制说明"
+    },
+    {
+      "block_idx": 190,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范 > 1 任务来源",
+      "content": "1 任务来源"
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范 > 1 任务来源",
+      "content": "该详细规范是我厂与中国军用电子元器件质量认证委员会秘书处鉴定的“铝电解电容器生产线贯标”项目协议的基础上制定的（协议编号为：0411BYZ003）。"
+    },
+    {
+      "block_idx": 192,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范 > 2 采用标准和编制格式",
+      "content": "2 采用标准和编制格式"
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范 > 2 采用标准和编制格式",
+      "content": "2.1 该详细规范引用 GJB603-88《有可靠性指标的铝电解电容器总规范》。"
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范 > 2 采用标准和编制格式",
+      "content": "2.2 该详细规范的编制格式按照《国家军用标准编写指南》制定。"
+    },
+    {
+      "block_idx": 195,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范 > 3 产品性能指标的确定依据",
+      "content": "3 产品性能指标的确定依据"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范 > 3 产品性能指标的确定依据",
+      "content": "3.1 本详细规范规定的 CDK11A 型有可靠性指标的小体积铝电容器为单向引线引出，其结构参照原 CDK11A 型小体积铝电解电容器而定，主要电性能按照签订的科研项目协议书制定。"
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范 > 3 产品性能指标的确定依据",
+      "content": "3.2 试验方法和其它要求按 GJB603-88 总规范确定。"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范 > 3 产品性能指标的确定依据",
+      "content": "4 标准水平、经济效益及社会效益"
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范 > 3 产品性能指标的确定依据",
+      "content": "本标准引用执行 GJB603-88《有可靠性指标的铝电解电容器总规范》，本规范与总规范配套使用，该电容器体积小性能优越、可靠性高、安装方便，技术水平处于国内先进水平，该标准的制定满足了重点国防工程的需求，将产生较好的经济效益和社会效益。"
+    },
+    {
+      "block_idx": 200,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范 > 3 产品性能指标的确定依据",
+      "content": "Q/MM20166-2005"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CDK11A 型有可靠性指标的小体积铝电容器详细规范 > 3 产品性能指标的确定依据",
+      "content": "1"
+    }
+  ]
+}

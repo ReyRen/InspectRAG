@@ -1,0 +1,1102 @@
+{
+  "doc_id": "en_mech_012",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_Insulation_Resistance_and_Leakage_Currents_in_Ceramic_Capacitors_with_Cracks.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_Insulation_Resistance_and_Leakage_Currents_in_Ceramic_Capacitors_with_Cracks.pdf",
+  "total_pages": 8,
+  "num_parts": 1,
+  "size_bytes": 396193,
+  "sha256": "288520a1e290543bbe80eafc7d8ca3362ef8fd15c2e743652b00d910dca8002a",
+  "num_blocks": 135,
+  "num_vlm_transcribed": 4,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks",
+      "content": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks",
+      "content": "Alexander Teverovsky, AS&D, Inc."
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks",
+      "content": "Work performed for NASA/GSFC"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks",
+      "content": "Abstract - Measurement of insulation resistance (IR) in multilayer ceramic capacitors (MLCCs) is considered a screening technique that ensures the dielectric is defect-free. This work analyzes the effectiveness of this technique for revealing cracks in ceramic capacitors. It is shown that absorption currents prevail over the intrinsic leakage currents during standard IR measurements at room temperature. Absorption currents, and consequently IR, have a weak temperature dependence, increase linearly with voltage (before saturation), and are not sensitive to the presence of mechanical defects. In contrary, intrinsic leakage currents increase super-linearly with voltage and exponentially with temperature (activation energy is in the range from 0.6 eV to 1.1 eV). Leakage currents associated with the presence of cracks have a weaker dependence on temperature and voltage compared to the intrinsic leakage currents. For this reason, intrinsic leakage currents prevail at high temperatures and voltages, thus masking the presence of defects."
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks",
+      "content": "Index Terms: ceramic capacitors, testing, leakage current, insulation testing, dielectric polarization, crack detection."
+    },
+    {
+      "block_idx": 5,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > I. INTRODUCTION",
+      "content": "I. INTRODUCTION"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > I. INTRODUCTION",
+      "content": "Low-voltage MLCCs constitute the majority of electronic components used in most applications. Failures of these parts are often related to cracks that are caused either by insufficient process control during manufacturing, thermal shock associated with soldering, or flex cracking during handling and/or mechanical testing of the circuit boards. Analysis of the effectiveness of test methods allegedly ensuring MLCC quality is important for the part selection process in high-reliability applications."
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > I. INTRODUCTION",
+      "content": "It is generally assumed that IR depends on the capacitance value and is the same for different case sizes and rated voltages (VR). At $+25^{\\circ}\\mathrm{C}$ , military specifications require IR to be greater than 100,000 MΩ or 1,000 MΩ-μF, whichever is less, and at $+125^{\\circ}\\mathrm{C}$ , 10,000 MΩ or 100 MΩ-μF, whichever is less. High volumetric efficiency commercial MLCCs have somewhat relaxed requirements. For example, Murata requires a minimum IR of 500 MΩ-μF for capacitors greater than 0.047 μF."
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > I. INTRODUCTION",
+      "content": "The value of IR is determined as the ratio of VR to the current measured within 1 or 2 minutes of electrification. However, mass production of MLCCs requires high-speed testing techniques. Hence, manufacturers are looking for test systems that will allow IR measurements in much shorter periods of time, within seconds of electrification [1]."
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > I. INTRODUCTION",
+      "content": "Currents in MLCCs decrease with time relatively slowly after application of a voltage step. This behavior is due to the dielectric relaxation processes that might include dipole orientation, redistribution of ionic charges, charge injection from electrodes, or electron tunneling into the traps in the dielectric [2]. Disregarding the specific physical mechanism of relaxation, a process of decreasing currents with time can be described as charge absorption. Absorption currents can be defined as polarization (under applied voltage) and depolarization (under short circuit condition) currents."
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > I. INTRODUCTION",
+      "content": "Absorption processes occur in all dielectric materials employed in different types of capacitors, including MLCCs $[3-5]$ . Absorption currents typically follow the empirical Curie - von Schweidler law, referred to as a Kohlrausch behavior in some publications $[6]$ . According to this law, polarization currents decrease with time as a power function,"
+    },
+    {
+      "block_idx": 11,
+      "type": "equation",
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > I. INTRODUCTION",
+      "content": "$$\nI (t) = I _ {0} \\times t ^ {- n}.\\tag{1}\n$$"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > I. INTRODUCTION",
+      "content": "where $I_0$ and $n$ are constants, and $n$ is close to 1."
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > I. INTRODUCTION",
+      "content": "Intrinsic leakage currents, $I_{il}$ , in MLCCs are attributed to electron injection from metal electrodes [5]. However, there is no agreement in literature on the mechanism of electron transport. The mechanism of conduction through ferroelectric materials was attributed to the electrode-limited Schottky emission [7-9], bulk-limited Poole-Frenkel transport [10-11], or space charge limited conduction, SCLC [12-13]."
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > I. INTRODUCTION",
+      "content": "In the assessment of the effectiveness of IR measurements, it is important to understand (i) which currents are measured during the standard testing, (ii) the relationship between the leakage currents caused by cracking and the absorption and intrinsic leakage currents at normal conditions (room temperature and rated voltage), and (iii) the dependence of currents on temperature and voltage. The purpose of this work is to gain insight into absorption and leakage currents in low-voltage MLCCs, investigate voltage and temperature dependencies of these currents, and assess the sensitivity of IR measurements to the presence of cracks."
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > I. INTRODUCTION",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally published in IEEE Transactions on Components, Packaging and Manufacturing Technology, July 2014."
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > I. INTRODUCTION",
+      "content": "1"
+    },
+    {
+      "block_idx": 17,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > II. EXPERIMENT",
+      "content": "II. EXPERIMENT"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > II. EXPERIMENT",
+      "content": "A variety of low-voltage (rated to 100 V or less) MLCCs produced by seven different vendors was used in this study to reveal common characteristics in absorption and leakage currents. Most of the parts were commercial, high volumetric efficiency, X7R capacitors with EIA case sizes from 0402 to 2225, voltage ratings from 6.3 V to 100 V, and capacitances from 1500 pF to 100 $\\mu$ F."
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > II. EXPERIMENT",
+      "content": "Mechanical defects in MLCCs were introduced using three techniques:"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > II. EXPERIMENT",
+      "content": "\\- Mechanical fracture. A corner portion of the part was chipped-off using fine cutters."
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > II. EXPERIMENT",
+      "content": "\\- Surface cracking. A capacitor was damaged by impact on the surface with a Vickers indenter."
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > II. EXPERIMENT",
+      "content": "\\- Thermal shock. Capacitors were stressed either by a cold thermal shock using the ice water testing (IWT) technique or hot thermal shock using a solder dip test [14]."
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > II. EXPERIMENT",
+      "content": "Examples of MLCCs with introduced cracks are shown in Fig.1."
+    },
+    {
+      "block_idx": 24,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > II. EXPERIMENT",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_012__p00/images/4ad1d8eeac7b0c8b8f9fc537ae970074fa43dbbf9a7d9a5dec89c490b7594f08.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing a cracked ceramic capacitor cross-section, illustrating internal damage relevant to insulation resistance and leakage current analysis.\n\n2) Axes & units: Not applicable (no plotted axes; this is a grayscale scanning electron microscope (SEM) image).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data plotted; the image is qualitative).\n\n4) Parameter coupling or stress constraints shown: The image shows a crack propagating through the ceramic dielectric and along the electrode interface, which directly relates to reduced insulation resistance and increased leakage current. The crack path indicates mechanical stress-induced failure, a key reliability concern in low-voltage ceramic capacitors. The scale bar (not legible in text) would provide dimensional context for crack size and location."
+    },
+    {
+      "block_idx": 25,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > II. EXPERIMENT",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_012__p00/images/636d3650ccdba8c9d4ef9177c0b5943b7bf0fa997af563d7b21d93a48de78896.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing surface cracks on a ceramic capacitor dielectric.  \n2) Axes & units: Not applicable (image is a 2D micrograph, no axes).  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable.  \n4) Parameter coupling or stress constraints shown: Cracks are visible on the surface of the capacitor, indicating mechanical stress or manufacturing defects that can lead to reduced insulation resistance and increased leakage current. The presence of cracks is a failure mechanism relevant to reliability."
+    },
+    {
+      "block_idx": 26,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > II. EXPERIMENT",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_012__p00/images/c66d82b68456655278b81c3f3fd6507992002fb70cfe3d3a0add265130dd5858.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 27,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > II. EXPERIMENT",
+      "caption": "Fig. 1. Examples of MLCCs with cracks: (a) fractured by cutting a corner, b) damaged by Vickers indenter, and (c) after thermal shock. Fig. 1.d is a cross-sectional view of a sample with Vickers indenter damage.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_012__p00/images/f43aa918ce6b486344ffd05e2076752c3fc8f8c6c38d61ee6d7b63b3164dd7f8.jpg",
+      "content": "Fig. 1. Examples of MLCCs with cracks: (a) fractured by cutting a corner, b) damaged by Vickers indenter, and (c) after thermal shock. Fig. 1.d is a cross-sectional view of a sample with Vickers indenter damage.",
+      "vlm_transcription": "1) Figure type & purpose: Cross-sectional micrograph showing Vickers indenter damage in a multilayer ceramic capacitor (MLCC), illustrating crack formation and internal structure for reliability analysis.\n\n2) Axes & units: Not applicable (micrograph, no plotted axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative plot).\n\n4) Parameter coupling or stress constraints shown: The image shows a crack initiated by a Vickers indenter, indicating mechanical stress-induced damage. The crack propagates through the dielectric layers, compromising insulation resistance and potentially leading to leakage currents. This demonstrates a failure mechanism under localized mechanical stress, relevant to reliability under mechanical shock or handling."
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > II. EXPERIMENT",
+      "content": "These techniques were used to simulate manufacturing or assembly/handling related cracking in ceramic capacitors and have different advantages and drawbacks in approaching this goal. Mechanical fracturing guarantees that the internal electrodes are exposed to the environmental conditions, but the charge transport processes on the cleaved surface might be somewhat different in comparison to the processes in cracks. IWT produces cracks that are initially filled with water, which proves difficult to remove completely, even after baking at high temperatures. Cracks caused by solder dip testing might be tiny and difficult to detect. The indenter causes localized damage most closely simulating real-life cracking, however, there is no guarantee that the cracks penetrate deep enough to cross the internal electrodes. In all cases described in this work, optical examination and/or additional testing in humid environments verified the presence of cracks that extended through the active area of the capacitors."
+    },
+    {
+      "block_idx": 29,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > III. ABSORPTION AND LEAKAGE CURRENTS IN MLCCs",
+      "content": "III. ABSORPTION AND LEAKAGE CURRENTS IN MLCCs"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > III. ABSORPTION AND LEAKAGE CURRENTS IN MLCCs",
+      "content": "Typical absorption currents in ceramic capacitors after the application of rated voltages are shown in Fig. 2. In double logarithmic coordinates, I-t characteristics can be approximated with straight lines over a long period of time, typically from seconds to several hours. This confirms the applicability of the power law, Eq. (1). The absorption currents were reproducible, thus measurements on group sizes of up to 20 samples showed that all parts had close amplitudes and rates of decay. The currents increased with capacitance and depending on the part type, the exponent n varied in the range from 0.6 to 1.1. For Mfr. C, 1 $\\mu$ F, 6.3 V capacitors (Fig. 1.a), the currents started to level off after $\\sim$ 1 hour due to the absorption currents decreasing below the intrinsic leakage currents. Comparing the polarization and depolarization absorption currents (Fig. 1.b), showed that in all cases, the currents were similar. Analysis of the current relaxation in ceramic capacitors with different types of dielectric materials (X7R, X5R, and NPO/COG) confirmed Curie - von Schweidler behavior in all cases."
+    },
+    {
+      "block_idx": 31,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Capacitance",
+      "content": "Effect of Capacitance"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Capacitance",
+      "content": "Correlation between the values of IR measured by a standard technique and capacitance for 40 different part types is shown in Fig. 3. The best fit approximation indicates that IR is inversely proportional to the capacitance: $\\mathrm{IR} = 5\\times 10^{9} / \\mathrm{C}$ , where C is in $\\mu \\mathrm{F}$ and IR is in $\\Omega$ . This relationship is similar to the one used by manufacturers of low-voltage, high-value MLCCs to set the limiting value of the resistance: $\\mathrm{IR} = 5\\times 10^{8} / \\mathrm{C}$ . Experimental data are approximately 10 times greater than the specified value, which gives a reasonable value for the manufacturing margin."
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Capacitance",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally published in IEEE Transactions on Components, Packaging and Manufacturing Technology, July 2014."
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Capacitance",
+      "content": "2"
+    },
+    {
+      "block_idx": 35,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Voltage",
+      "content": "Effect of Voltage"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Voltage",
+      "content": "Typical I-t characteristics for 10 $\\mu$ F, 16 V capacitors, measured at different voltages, are shown in Fig. 4. An increase in the applied voltage leads to an increase in the absorption currents, whereas the rate of current decay, characterized by the exponent n, remains practically the same. At voltages approximately twice the rated voltage, the current decay levels-off after $\\sim$ 1000 seconds, due to increased $I_{il}$ ."
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Voltage",
+      "content": "Absorption currents that were measured after 120 seconds of polarization for four types of MLCCs are plotted against voltage in Fig. 5 and indicate a linear dependence of $I_{120}$ on voltage. The slopes of the lines represent the variation in IR values from $2.4 \\times 10^{8} \\Omega$ to $1.5 \\times 10^{10} \\Omega$ , for different part types. These IR values display no voltage dependence up to at least twice the rated voltage."
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Voltage",
+      "content": "Variations of polarization and depolarization currents with voltage for 3.3 $\\mu$ F, 6.3 V capacitors are shown in Fig. 6. The absorption (depolarization) currents increase linearly to $\\sim$ 20 V, and then saturate with voltage. At voltages exceeding $\\sim$ 3VR, intrinsic leakage currents became greater than absorption currents and do not change significantly with time."
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Voltage",
+      "content": "Examples of I-V characteristics for different types of MLCCs that were measured based on the intrinsic leakage currents are shown in Fig. 7. At room temperature, experimental data can be approximated with straight lines in Schottky, $\\ln(I)$ vs. $V^{0.5}$ , coordinates. However, at high temperatures, a better fit is obtained in double logarithmic coordinates, which suggests that the current is a power function of voltage, $I \\sim V^{m}$ , where m is constant. The slope of the room temperature I-V curves in Schottky coordinates varied from $0.9 (\\mathrm{m/V})^{0.5}$ to $1.1 (\\mathrm{m/V})^{0.5}$ . At high temperatures, the exponent m varied within a relatively narrow range, from 1.42 to 1.52. Similar results were obtained for different part types manufactured by different vendors. This indicates that at high temperatures, I-V characteristics of most X7R capacitors follow the 3/2 power law."
+    },
+    {
+      "block_idx": 40,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Temperature",
+      "content": "Effect of Temperature"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Temperature",
+      "content": "The relaxation of currents measured at rated voltages and temperatures varying from room (300 K) to cryogenic (200 K and 36 K) showed that I-t characteristics did not change substantially (see example in Fig. 8.a). Depolarization currents in capacitors at room temperature were close to those measured at temperatures up to 165°C (see an example in Fig. 8.b). Similar results were obtained for different types of X7R capacitors from different vendors, which suggest that absorption currents have weak temperature dependence."
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Temperature",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally published in IEEE Transactions on Components, Packaging and Manufacturing Technology, July 2014."
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Temperature",
+      "content": "3"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Temperature",
+      "content": "Contrary to that, intrinsic leakage currents increased with temperature exponentially. An example of the temperature dependency of $I_{il}$ at different voltages is shown in Fig. 9.a. In Arrhenius coordinates, straight lines accurately approximate the experimental data with slopes that indicate the activation energy, $E_{a}$ . In all cases, the slope decreased with the voltage, indicating a decrease in the activation energy. Typically, $E_{a}$ decreases by 10% to 30% as the voltage increases from $0.5\\times VR$ to $5\\times VR$ . At rated voltages, the activation energy for different part types varies from 0.6 eV to 1.3 eV."
+    },
+    {
+      "block_idx": 45,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Dielectric Cracking",
+      "content": "Effect of Dielectric Cracking"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Dielectric Cracking",
+      "content": "Current relaxation was measured at different voltages and temperatures for a variety of normal quality (virgin) ceramic capacitors and for a variety of cracked capacitors. In all cases, except for a few involving severely damaged capacitors, absorption currents (both, polarization and depolarization) were similar for virgin and damaged parts. Examples of these measurements at room temperature are shown in Fig. 10."
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Dielectric Cracking",
+      "content": "For case size EIA1812, 1 $\\mu$ F, 50 V capacitors, no difference was observed between the normal quality parts and cracked parts within a one-hour period of polarization (Fig.10.a). Fig. 10.b presents an example of a situation when leakage currents in a capacitor with cracks exceeded currents in a normal part. However, this difference was observed only after $\\sim$ 100 seconds of polarization, making it undetectable by regular IR measurements."
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Dielectric Cracking",
+      "content": "Correlation between IR values measured after 120 seconds of electrification for 15 different types of virgin and fractured capacitors at room temperature is shown in Fig. 11.a. The data are closely correlated, indicating that IR screening at room temperature would not detect fractured capacitors."
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Dielectric Cracking",
+      "content": "It is often assumed that IR measurements at high temperatures (typically 125 °C) are more sensitive to the presence of defects, and thus are more effective in evaluating the quality of capacitors. To assess the effectiveness of high-temperature measurements, nine types of virgin and fractured capacitors were measured at 85°C, 125°C, and 165°C. Results of these measurements are shown in Fig. 11.b. High temperature IR measurements were also closely correlated, indicating that the temperature increase does not assist in revealing mechanical defects in MLCCs. Obviously, this is due to a high level of intrinsic leakage currents that substantially exceed the currents associated with the presence of cracks."
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Dielectric Cracking",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally published in IEEE Transactions on Components, Packaging and Manufacturing Technology, July 2014."
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > Effect of Dielectric Cracking",
+      "content": "4"
+    },
+    {
+      "block_idx": 52,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IV. ABSORPTION CAPACITANCE",
+      "content": "IV. ABSORPTION CAPACITANCE"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IV. ABSORPTION CAPACITANCE",
+      "content": "If a charge, $Q_{t}$ , that is transferred into the dielectric during polarization, or is released during depolarization, increases with voltage linearly, the absorption process can be described by a capacitance, $C_{t}$ , that is determined as $C_{t} = Q_{t}/V$ . The value of $Q_{t}$ was calculated by approximating the absorption currents with a power law, Eq.(1) and integrating with time over a period from 1 sec. to $10^{4}$ sec."
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IV. ABSORPTION CAPACITANCE",
+      "content": "Variations of $Q_{t}$ with voltage for 4 types of capacitors are shown in Fig. 12. Below 2VR the charge increases with voltage linearly, and the slopes of the lines allow for estimations of $C_{t}$ . For the capacitors shown in Fig. 12, the values of $C_{t}$ were comparable to the nominal values of capacitance and varied from 0.6 $\\mu$ F, for 2.2 $\\mu$ F capacitors, to 39 $\\mu$ F, for 100 $\\mu$ F capacitors. Additional experiments showed that $Q_{t}$ varies linearly at relatively low voltages, and typically, saturates at voltages exceeding 3VR."
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IV. ABSORPTION CAPACITANCE",
+      "content": "Absorption capacitance was found to be greater for larger valued capacitors, and a correlation between the standard capacitance value measured at 1 kHz, $C_{0}$ , and absorption capacitance, $C_{t}$ was determined (see Fig. 13). For most capacitors, $C_{t}$ was in the range from 10% to 50% of the nominal value. On average, $C_{t} = 0.25 \\times C_{0}$ ."
+    },
+    {
+      "block_idx": 56,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > V. MODELING OF ABSORPTION CURRENTS",
+      "content": "V. MODELING OF ABSORPTION CURRENTS"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > V. MODELING OF ABSORPTION CURRENTS",
+      "content": "An equivalent circuit of a capacitor that accounts for the effects related to dielectric absorption was suggested first for polystyrene capacitors by Dow in 1958 [15] and is presented in Fig. 14. The capacitor has a nominal value, $C_0$ . Resistor"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > V. MODELING OF ABSORPTION CURRENTS",
+      "content": "$R_{il}$ is due to the intrinsic leakage currents, and $R_{d}$ is related to mechanical defects."
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > V. MODELING OF ABSORPTION CURRENTS",
+      "content": "Dow have showed that most absorption polarization processes in capacitors can be described by a circuit with five $r-C_{t}$ relaxators connected in parallel to $C_{0}$ by a proper selection of the relaxation times, $\\tau_{i}=r_{i}\\times C_{ti}$ , and absorption capacitances, $C_{ti}$ . If a step voltage, $V_{0}$ , is applied at t=0, variations of the current with time can be given by a simple equation:"
+    },
+    {
+      "block_idx": 60,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > V. MODELING OF ABSORPTION CURRENTS",
+      "content": "$$\nI (t) = \\frac {V _ {0}}{R _ {d}} + \\frac {V _ {0}}{R _ {i l}} + \\sum_ {i} \\frac {V _ {0}}{r _ {i}} \\exp \\left(- t / \\tau_ {i}\\right)\\tag{2}\n$$"
+    },
+    {
+      "block_idx": 61,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > V. MODELING OF ABSORPTION CURRENTS",
+      "caption": "Fig. 14. Dow model of a capacitor with absorption.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_012__p00/images/9552fcfa0030c42559ea7fdcdf6ffe9b04d8236ee638fec082445b8bfc5e47a4.jpg",
+      "content": "Fig. 14. Dow model of a capacitor with absorption.",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram of the Dow model, a lumped-element electrical circuit used to model the absorption currents in low-voltage ceramic capacitors, particularly those with cracks. Its purpose is to represent the complex dielectric behavior, including leakage and polarization effects, as a network of resistors and capacitors.\n\n2) Axes & units: Not applicable. This is a circuit schematic, not a plot.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. The diagram shows a conceptual model, not a quantitative plot.\n\n4) Parameter coupling or stress constraints shown: The model represents the capacitor's dielectric as a parallel network of multiple RC (resistor-capacitor) branches, each with a resistance `r_i` and capacitance `C_0`. This network is in parallel with a leakage resistance `R_Il` and a series resistance `R_d`. The model implies that the total current through the capacitor is the sum of the currents through each parallel branch, and the absorption current is the transient current that flows as the dielectric polarizes. The presence of `R_d` and `R_Il` represents the series and leakage resistances, respectively, which are critical for modeling leakage current and the initial voltage drop. The model is used to analyze how cracks in the ceramic dielectric create additional leakage paths and polarization sites, which are represented by the parallel RC branches."
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > V. MODELING OF ABSORPTION CURRENTS",
+      "content": "Analysis shows that the exponent n in the Curie - von Schweidler law, Eq. (1), is equal to 1 if $C_{ti}$ is constant and $r_{i}$ increases exponentially for each consecutive relaxator. Experimental data for capacitors with a relatively slow decay, n < 1, can be simulated by increasing $C_{ti}$ for larger $r_{i}$ , and for parts with n > 1, by decreasing $C_{ti}$ for larger $r_{i}$ ."
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > V. MODELING OF ABSORPTION CURRENTS",
+      "content": "An example of calculations of absorption currents for a 4.7 $\\mu$ F capacitor using four relaxators is shown in Fig. 15. When the absorption capacitance increases in relaxators with larger resistances, as it is shown in Fig. 15.a, the slope of I-t curve decreases. For instance, if $C_{ti} = i \\times 1 \\mu F$ , and the values of $r_{i}$ increase from $10^{8} \\Omega$ for $C_{t1} = 1 \\mu F$ to $10^{11} \\Omega$ for $C_{t4} = 4 \\mu F$ , the exponent n = 0.83. If for the same resistances $C_{ti} = 0.33 \\times C_{ti-1}$ , the rate of current decay can be increased to n = 2 (see Fig. 15.b)."
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > V. MODELING OF ABSORPTION CURRENTS",
+      "content": "Obviously, by adding more R-C relaxators with characteristic times below $10^{2}$ sec. or above $10^{5}$ sec. the applicability of the Curie - von Schweidler law can be extended to a more considerable range of times."
+    },
+    {
+      "block_idx": 65,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VI. DISCUSSION",
+      "content": "VI. DISCUSSION"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VI. DISCUSSION",
+      "content": "In a general case, the current in a capacitor under step voltage can be presented as:"
+    },
+    {
+      "block_idx": 67,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VI. DISCUSSION",
+      "content": "$$\nI (t, T, V) = I _ {a b s} (t, V) + I _ {i l} (T, V) + I _ {d l} (T, V, R H)\\tag{3}\n$$"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VI. DISCUSSION",
+      "content": "This presentation reflects time $(t)$ , temperature $(T)$ , voltage $(V)$ , and relative humidity (RH) dependence of different components of the current. As it has been shown above, absorption currents, $I_{abs}(t,V)$ , decrease with time according to a power law (Eq. 1), increase linearly with voltage below 2VR to 3VR, and have a weak dependence on temperature. Intrinsic leakage currents, $I_{il}(T,V)$ , do not vary with time, increase exponentially with temperature and super-linearly with voltage. For relatively short testing periods (below 1-hour) and voltages close to VR, possible degradation processes that might affect $I_{il}$ , e.g. migration of oxygen vacancies, are considered negligible. Crack-related leakage currents, $I_{d}(T,V,RH)$ , depend also on the relative humidity of the environment."
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VI. DISCUSSION",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally published in IEEE Transactions on Components, Packaging and Manufacturing Technology, July 2014."
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VI. DISCUSSION",
+      "content": "5"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VI. DISCUSSION",
+      "content": "For quality assurance purposes, it is important to assess the defect-related component of the current. To optimize test conditions (voltage, temperature and duration), we need to better understand the effect that external factors (T, V, RH) have on the different components in Eq. (3)."
+    },
+    {
+      "block_idx": 72,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > A. Absorption Currents",
+      "content": "A. Absorption Currents"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > A. Absorption Currents",
+      "content": "Our data show that absorption currents dominate during standard IR measurements, and the leakage currents at room temperature might be revealed only after hours of polarization. At relatively low voltages, typically below 2-3 times VR, $I_{abs}$ linearly increases with voltage and does not depend on temperature. Depolarization (short circuit) currents flow in the opposite direction, but have the same isochronic values as polarization currents. These findings are consistent with literature data [2, 13] and can be explained assuming that the absorption process is due to the tunneling of electrons from electrodes into states (traps) located in the forbidden energy gap of the dielectric at the interface with the metal electrodes. Different states have different probabilities of trapping, which results in substantial (exponential) variations of the characteristic times of the process. For the traps uniformly distributed over the energy gap, the characteristic times would change by orders of magnitude, which is consistent with the Dow model. Different distributions of the trap density with energy explain variations of the exponent in the Curie - von Schweidler law."
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > A. Absorption Currents",
+      "content": "A close location of the traps to electrodes (likely within dozens of angstroms) results in most of the trapped charges flowing back to the electrodes under shorting conditions, and hence in the reversibility of the absorption process. Charges that are trapped within the bulk of the dielectric would be emptied towards both electrodes, resulting in a negligible current in the external circuit. A saturation of absorption currents at high voltages, which was observed in several cases, is due to the traps filling-up and can be used to assess their concentration, $N_{t}$ , based on values of the absorption capacitance $C_{t}$ . It has been shown that $C_{t}$ is proportional to the value of the nominal capacitance, $C_{t} = \\alpha \\times C_{0}$ , where $\\alpha$ is close to 0.25 at voltages up to $\\sim 3VR$ . In this case:"
+    },
+    {
+      "block_idx": 75,
+      "type": "equation",
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > A. Absorption Currents",
+      "content": "$$\nC _ {t} = \\frac {q \\times N _ {t} \\times S}{3 \\times V R} = \\alpha \\frac {\\varepsilon \\times \\varepsilon_ {0} \\times S}{d}\\tag{4}\n$$"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > A. Absorption Currents",
+      "content": "where, $d$ is the thickness of the dielectric, $S$ is the surface area of electrodes, $\\varepsilon$ is the dielectric constant of ceramic at 1 kHz, $q = 1.6 \\times 10^{-19}$ C is the electron's charge, and $\\varepsilon_0 = 8.89 \\times 10^{-14}$ F/cm is the dielectric constant in vacuum. From Eq. (4), the value of $N_t$ can be calculated as:"
+    },
+    {
+      "block_idx": 77,
+      "type": "equation",
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > A. Absorption Currents",
+      "content": "$$\nN _ {t} = 3 \\alpha \\frac {\\varepsilon \\times \\varepsilon_ {0} \\times V R}{d \\times q}\\tag{5}\n$$"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > A. Absorption Currents",
+      "content": "Assuming that for a typical X7R capacitor, VR is in the range from 6 V to 50 V, d from 5 $\\mu$ m to 15 $\\mu$ m, and $\\varepsilon\\approx3000$ , $N_{t}$ is in the range from $1.8\\times10^{13}$ cm $^{-2}$ to $6\\times10^{13}$ cm $^{-2}$ ."
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > A. Absorption Currents",
+      "content": "Relatively large values of $C_{t}$ ( $\\sim 25\\%$ of $C_{0}$ ) result in large characteristic times, $\\tau_{i} = r_{i} \\times C_{t}$ , even for relatively small resistances $r_{i}$ . This allows for absorption currents to remain large for a sufficiently long period of time ( $\\sim 120$ sec), affecting IR measurements. Assuming for simplicity that only one relaxator, $r - C_{t}$ , prevails during the period of IR measurements, $\\Delta t \\sim 100$ sec, and that $\\tau = r \\times C_{t} > \\Delta t$ , the insulation resistance can be presented as:"
+    },
+    {
+      "block_idx": 80,
+      "type": "equation",
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > A. Absorption Currents",
+      "content": "$$\nI R = \\left(\\frac {1}{R _ {d}} + \\frac {1}{R _ {i l}} + \\frac {1}{r}\\right) ^ {- 1}\\tag{6}\n$$"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > A. Absorption Currents",
+      "content": "If the resistance, r, associated with the electron trapping process is less than the resistance associated with the mechanical defects and intrinsic conduction, then $IR \\approx r$ ."
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > A. Absorption Currents",
+      "content": "In this case the requirement $\\tau > \\Delta t$ can be written in the form:"
+    },
+    {
+      "block_idx": 83,
+      "type": "equation",
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > A. Absorption Currents",
+      "content": "$$\nI R = r > \\frac {1 0 0 \\times 1 0 ^ {6}}{0 . 2 5 \\times C _ {0}} = \\frac {4 \\times 1 0 ^ {8}}{C _ {0}},\\tag{7}\n$$"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > A. Absorption Currents",
+      "content": "where, $C_{0}$ is in $\\mu F$ and r is in $\\Omega$ . This corresponds to the manufacturers' requirements for $IR = 5 \\times 10^{8}/C_{0}$ , and explains the results presented in Fig. 3."
+    },
+    {
+      "block_idx": 85,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "B. Intrinsic Leakage Currents"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "Contrary to the absorption currents, intrinsic leakage currents increase with voltage super-linearly. At sufficiently high voltages (typically exceeding 2VR), these currents dominate the total current through a capacitor after a few seconds of polarization."
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "The Schottky equation is applicable to systems that have a mean free path of electrons with a thickness greater than that of the dielectric, which is not valid for MLCCs. It has been shown $[16]$ that for ferroelectric thin films, the corrected form suggested by Simmons $[17]$ provides a better agreement with experimental data. According to Simmons, for insulators having small electronic mean free paths, a modified equation can be written as:"
+    },
+    {
+      "block_idx": 88,
+      "type": "equation",
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "$$\nJ _ {s} = A T ^ {3 / 2} \\mu E \\exp \\left(- \\frac {\\Phi_ {B}}{k T}\\right) \\exp \\left(\\frac {\\beta_ {s} E ^ {0 . 5}}{k T}\\right).\\tag{8}\n$$"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "where, $A = 3.08 \\times 10^{-4}$ A/cm $^{2}$ \\_K $^{1.5}$ , $\\mu$ is the electron mobility in the insulator, and $\\beta_{s}$ is the Schottky constant:"
+    },
+    {
+      "block_idx": 90,
+      "type": "equation",
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "$$\n\\beta_ {s} = \\left(\\frac {q ^ {3}}{4 \\pi \\varepsilon \\varepsilon_ {0}}\\right).\n$$"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally published in IEEE Transactions on Components, Packaging and Manufacturing Technology, July 2014."
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "6"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "where, k is the Boltzmann constant, T is the absolute temperature, and $\\varepsilon \\sim 5.5$ is the high-frequency dielectric constant for ferroelectric ceramics."
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "Analysis of I-V characteristics at room temperature showed that experimental values of the slopes are in a reasonable agreement with the Simmons model: the ratio of the experimental and calculated slopes was found being in the range from 0.7 to 1.5."
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "Approximation of I-V characteristics with a power law at high temperatures (from $125^{\\circ}$ C to $165^{\\circ}$ C) for different capacitors resulted in close values of the exponent m ( $\\approx 1.5$ ). This type of I-V characteristic can be attributed to SCLC in the case of injection from pointed electrodes. Lee et al. [5] and Burton [13] observed the near 3/2 power dependence of currents on voltage for Z5U and X7R capacitors. The results were explained by electron emission from electrode protuberances and asperities, which were considered a dominant cause of leakage currents in MLCCs. The presence of electrode protuberances in their work was confirmed through cross section and scanning electron microscopy (SEM), which indicated the irregular nature of the electrodes."
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "Our cross-sectional examinations did not reveal substantial irregularities in the electrodes, and considering that the same I-V characteristics were observed for parts from different manufacturers, it appears more likely that the 3/2 law is due to some intrinsic irregularities in the distribution of the electric field near electrodes caused by the micro-grain structure of ceramic materials. However, more analysis is necessary to understand this behavior."
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "All models predict Arrhenius-like temperature dependence of the intrinsic leakage currents. Experimental values of $E_{a}$ , calculated at relatively low voltages for different part types, vary from 0.6 eV to 1.3 eV. These values are close to the values reported for X7R capacitors by Lee, Burton, et al. [5, 13], from 1.2 eV to 1.3 eV. A decrease of $E_{a}$ with applied voltage is in qualitative agreement with the Simmons model, Eq. (8)."
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "Manufacturers' data on temperature dependence of IR, in the range from room temperature to $125^{\\circ}\\mathrm{C}$ and the requirements in military specifications, indicate much lower values of the activation energy, from $0.27\\mathrm{eV}$ to $0.32\\mathrm{eV}$ . This is due to different nature of the currents measured at room temperature and at $125^{\\circ}\\mathrm{C}$ . Absorption currents that have weak temperature dependence prevail in the first case, and intrinsic leakage currents with activation energy $\\sim 1\\mathrm{eV}$ prevail during the high temperature measurements."
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > B. Intrinsic Leakage Currents",
+      "content": "Considering that the values of IR measured at high temperatures correspond to the intrinsic leakage currents, extrapolation of IR measured at $125^{\\circ}$ C to room temperature using experimental data of $E_{a}$ would result in resistance values exceeding $10^{14}$ $\\Omega$ , which is far above the values corresponding to the absorption currents."
+    },
+    {
+      "block_idx": 100,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > C. Leakage Currents Caused by Cracks",
+      "content": "C. Leakage Currents Caused by Cracks"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > C. Leakage Currents Caused by Cracks",
+      "content": "Although the voltage and temperature dependence of the damage-related leakage currents is not known, the presented data indicate that this dependence is most likely less significant compared to the intrinsic leakage currents. For this reason, attempts to screen-out damaged capacitors by IR measurements at high voltages and/or temperatures might be not effective."
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > C. Leakage Currents Caused by Cracks",
+      "content": "Based on the results of this study, crack-related leakage currents, in most cases, are below the absorption currents. Some improvement of the sensitivity of IR measurements to the presence of cracks might be achieved by increasing the duration of the electrification period. For example, at 0.6 < n < 1.1, an increase of $\\Delta t$ from 1 min to 1 hour would reduce $I_{abs}$ by 12 to 90 times and thus increase the possibility of detecting excessive currents in the part. However, in many cases, crack-related leakage currents are small, and development of new techniques for their detection is necessary. One such technique is based on measurements of absorption voltages (to be published). Using this technique it was shown that capacitors with cracks might have very high levels of resistance, from $10^{9} \\Omega$ to $10^{13} \\Omega$ . Note that based on the existing IR requirements, these parts would be considered acceptable. This means that both, the testing technique and the requirements should be revised."
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > C. Leakage Currents Caused by Cracks",
+      "content": "Preliminary results show that humidity, even at relatively low levels ( $\\sim 50\\%$ RH), might strongly affect the behavior of parts with dielectric cracks. Fig. 16 shows degradation of leakage currents at room temperature and 50% RH for two groups of capacitors damaged by the Vickers indentation. The first group had 15 samples of 4.7 $\\mu$ F 25 V capacitors, and the second had 9 samples of 10 $\\mu$ F 25 V capacitors from a different manufacturer. One sample in each group was not damaged and used as a reference. Both groups manifested a substantial, more than two orders of magnitude degradation of leakage currents that started after $\\sim 1$ hour of testing."
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > C. Leakage Currents Caused by Cracks",
+      "content": "Note, that per IR requirements, the currents after 120 sec for $4.7 \\mu F$ 25 V capacitors should be below $1.2 \\times 10^{-7}$ A, so all 15 parts with cracks would be considered acceptable. Based on results for $10 \\mu F$ 25 V (Fig.16b), the majority of the fractured parts would be accepted if tested at the rated voltage."
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > C. Leakage Currents Caused by Cracks",
+      "content": "Monitoring of leakage currents with time at room temperature and voltages from VR to $2 \\times VR$ during or after exposure to humid environments might be a useful technique to reveal capacitors with cracks in base metal electrode (BME) capacitors."
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > C. Leakage Currents Caused by Cracks",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally published in IEEE Transactions on Components, Packaging and Manufacturing Technology, July 2014."
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > C. Leakage Currents Caused by Cracks",
+      "content": "7"
+    },
+    {
+      "block_idx": 108,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VII. CONCLUSION",
+      "content": "VII. CONCLUSION"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VII. CONCLUSION",
+      "content": "1. Absorption currents prevail during standard measurements of insulation resistance in MLCCs at room temperature. These currents follow the Curie - von Schweidler power law, with the exponent varying from 0.6 to 1.1. Polarization and depolarization currents are reproducible, have opposite polarity, and their isochronic values are similar. Absorption currents have a weak dependence on temperature, change linearly with voltage up to 2 - 3 times VR, and stabilize at larger voltages."
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VII. CONCLUSION",
+      "content": "2. Absorption processes in MLCCs can be explained by electron trapping in states at the metal/ceramic interface, as a result of tunneling. Absorption capacitance increases with the nominal value of capacitance, and is on average $\\sim 25\\%$ of $C_0$ . The effective concentration of the interface traps is in the range from $1.8 \\times 10^{13} \\mathrm{~cm}^{-2}$ to $6 \\times 10^{13} \\mathrm{~cm}^{-2}$ ."
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VII. CONCLUSION",
+      "content": "3. At low temperatures, intrinsic leakage currents in MLCCs can be described using the Simmons model. At temperatures above $85^{\\circ}$ C, I-V characteristics follow a power law with the exponent close to 1.5. Activation energy of leakage currents for different types of X7R capacitors is in the range from 0.6 eV to 1.3 eV."
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VII. CONCLUSION",
+      "content": "4. Neither room temperature nor high temperature IR measurements are sensitive enough to the presence of cracks, so only capacitors with severe mechanical damage can be detected using the standard technique. Development of new, more effective testing methods to reveal capacitors with cracks is necessary."
+    },
+    {
+      "block_idx": 113,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VIII. ACKNOWLEDGMENT",
+      "content": "VIII. ACKNOWLEDGMENT"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > VIII. ACKNOWLEDGMENT",
+      "content": "This work was sponsored by the NASA Electronic Parts and Packaging (NEPP) program. The author is thankful to Michael Sampson, NEPP Program Manager, for support of this investigation, and to Jaemi Herzberger (UMCP) for assistance with preparing the manuscript."
+    },
+    {
+      "block_idx": 115,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "IX. REFERENCES"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[1] R. Anklekar, J. Fish, J. Christofferson, and V. Cooke, \"Insulation Resistance Testing of High-Capacitance BME Multilayer Ceramic Capacitors,\" in CARTS'03, the 23th Symposium for Passive Components, Scottsdale AZ, 2003, pp. 86-95."
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[2] G. G. Raju, \"Dielectrics in electric fields\": CRC Press, Marcel Dekker, p.^pp. 592, 2003."
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[3] X. Xu, M. Niskala, A. Gurav, M. Laps, and K. Saarinen, \"Advances in Class-I C0G MLCC and SMD Film Capacitors,\" in The 28th symposium for passive components, CARTS'07, Newport Beach, CA, 2008."
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[4] H. Bachhofer, H. Reisinger, H. Schroeder, T. Haneder, C. Dehm, H. Von Philipsborn, and R. Waser, \"Relaxation effects and steady-state conduction in non-stoichiometric SBT films,\" Integrated Ferroelectrics, vol. 33, pp. 245-252, 2001."
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[5] H. Y. Lee, K. C. Lee, J. N. Schunke, and L. C. Burton, \"Leakage currents in multilayer ceramic capacitors,\" IEEE Transactions on Components Hybrids and Manufacturing Technology, vol. 7, pp. 443-453, 1984."
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[6] H. Kliem, \"Kohlrausch relaxations: new aspects about the everlasting story,\" Dielectrics and Electrical Insulation, IEEE Transactions on, vol. 12, pp. 709-718, 2005."
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[7] J. H. Koh, B. M. Moon, and A. Grishin, \"Dielectric properties and Schottky barriers in silver tantalate-niobate thin film capacitors,\" Integrated Ferroelectrics, vol. 39, pp. 1361-1368, 2001."
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[8] L. Pintilie, I. Vrejoiu, D. Hesse, G. LeRhun, and M. Alexe, \"Ferroelectric polarization-leakage current relation in high quality epitaxial Pb(Zr, Ti)O-3 films,\" Physical Review B, vol. 75, Mar 2007."
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[9] J. C. Shin, J. Park, C. S. Hwang, and H. J. Kim, \"Dielectric and electrical properties of sputter grown (Ba,Sr)TiO3 thin films,\" JOURNAL OF APPLIED PHYSICS, vol. 86, pp. 506-513, Jul 1999."
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[10] E. Loh, \"A model of dc leakage in ceramic capacitors,\" Journal of Applied Physics, vol. 53, pp. 6229-6235, 1982."
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[11] P. Zubko, D. J. Jung, and J. F. Scott, \"Electrical characterization of PbZr0.4Ti0.6O3 capacitors,\" Journal of applied physics, vol. 100, Dec 2006."
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[12] F. D. Morrison, P. Zubko, D. J. Jung, J. F. Scott, P. Baxter, M. M. Saad, R. M. Bowman, and J. M. Gregg, \"High-field conduction in barium titanate,\" Applied Physics Letters, vol. 86, Apr 2005."
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[13] L. C. Burton, \"Intrinsic mechanisms of multilayer ceramic capacitor failure,\" Virginia Polytechnic Inst. and State Univ., Blacksburg, VA, ADA199113, 1998, pp. 1-57. Available:"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[14] A. Teverovsky, \"Thermal Shock Testing and Fracturing of MLCCs under Manual Soldering Conditions,\" IEEE Transactions on Device and Materials Reliability vol. 12, pp. 413-419, 2012."
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[15] P. C. Dow, \"An Analysis of Certain Errors in Electronic Differential Analyzers II-Capacitor Dielectric Absorption,\" Electronic Computers, IRE Transactions on, vol. EC-7, pp. 17-22, 1958."
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[16] M. Dawber, K. M. Rabe, and J. F. Scott, \"Physics of thin-film ferroelectric oxides,\" Reviews of Modern Physics, vol. 77, pp. 1083-1130, Oct 2005."
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "[17] J. G. Simmons, \"Richardson-Schottky effect in solids,\" Physical Review Letters, vol. 15, pp. 967-968, 1965."
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "Deliverable to NASA Electronic Parts and Packaging (NEPP) Program to be published on nepp.nasa.gov originally published in IEEE Transactions on Components, Packaging and Manufacturing Technology, July 2014."
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Insulation Resistance and Leakage Currents in Low-Voltage Ceramic Capacitors with Cracks > IX. REFERENCES",
+      "content": "8"
+    }
+  ]
+}

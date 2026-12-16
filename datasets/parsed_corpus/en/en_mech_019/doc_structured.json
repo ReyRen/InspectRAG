@@ -1,0 +1,1206 @@
+{
+  "doc_id": "en_mech_019",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_Teverovsky_Reliability_Assessments_of_Tantalum_Capacitors_for_Space.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_Teverovsky_Reliability_Assessments_of_Tantalum_Capacitors_for_Space.pdf",
+  "total_pages": 16,
+  "num_parts": 1,
+  "size_bytes": 2796947,
+  "sha256": "ac9a2d7d99a66d74164a025a217cda5264728f235f5b48eb5de80e85ed3c5b30",
+  "num_blocks": 148,
+  "num_vlm_transcribed": 0,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications",
+      "content": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications",
+      "content": "Alexander Teverovsky, Jay Brusse"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications",
+      "content": "Columbus Technologies & Services, Inc."
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications",
+      "content": "NASA/GSFC, code 526, Greenbelt, MD 20771"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications",
+      "content": "alexander.a.teverovsky@nasa.gov, jay.a.brusse@nasa.gov"
+    },
+    {
+      "block_idx": 5,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > ABSTRACT",
+      "content": "ABSTRACT"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > ABSTRACT",
+      "content": "Automotive-grade electronic components are increasingly attractive for space applications due to their lower cost and higher availability compared to military-grade alternatives. While the quality of these mass-produced components is maintained through tight manufacturing controls and Automotive Electronics Council qualification (AEC-Q) testing, some space applications demand long-term mission reliability and useful-life assessments not covered by AEC-Q specifications."
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > ABSTRACT",
+      "content": "This study evaluates the reliability characteristics of various 10 V tantalum capacitors, manufactured to AEC-Q200 standards by four vendors. The evaluation compared four types of $MnO_{2}$ tantalum capacitors (MTCs) and seven types of conductive polymer tantalum capacitors (PTCs). Reliability was characterized by highly accelerated life testing (HALT) at $85^{\\circ}C$ across multiple stress voltages, allowing for the assessment of voltage acceleration factors and the prediction of time-to-failure (TTF) distributions under operating conditions. To determine the effect of a space environment, HALT for PTCs was conducted in both ambient air and a 1 $\\mu$ Torr vacuum. Leakage currents were continuously monitored throughout testing, and breakdown voltages were measured both before and after HALT."
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > ABSTRACT",
+      "content": "Preliminary results indicate no significant difference in the reliability of PTCs between dry terrestrial and vacuum applications. HALT revealed that while a substantial proportion of MTCs suffered from infant mortality, wear-out (WO) mechanisms were the prevailing cause of failure for PTCs. However, the time to the inception of WO failures that represents useful life of the parts varied substantially among different part types. Overall, PTCs demonstrated higher reliability than MTCs. Finally, the applicability of the Time-Dependent Dielectric Breakdown (TDDB) model was successfully demonstrated by extrapolating characteristic TTF values to breakdown conditions."
+    },
+    {
+      "block_idx": 9,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "INTRODUCTION"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "Traditionally, the failure rate (FR) of tantalum capacitors used in high-reliability applications is assessed at stress voltages exceeding their voltage ratings ( $V_{R}$ ) and extrapolated to rated conditions using acceleration factors. For space projects, the FR at rated conditions (T-level parts per MIL-PRF-55365 and MIL-PRF-32700) should be below 0.01%/1000 hours, though some projects may relax these requirements by up to a factor of ten. In contrast, the FR for commercial parts is typically assessed at 1%/1000 hours."
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "Assuming a constant FR (representing the \"useful life\" or random failure period), the FR can be calculated based on the results of accelerated testing: number of failures $(n)$ occurring during time t when testing N samples at stress voltage and temperature $V_{s}$ , $T_{s}$ :"
+    },
+    {
+      "block_idx": 12,
+      "type": "equation",
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "$$\nF R = \\frac {\\chi^ {2} (\\alpha , 2 n + 2)}{2} \\times \\frac {1}{A F (V _ {s} , T _ {s})} \\times \\frac {1}{N \\times t}\\tag{1}\n$$"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "where $\\chi^{2}$ is the chi-square function, $\\alpha$ is the confidence level, n is the number of failures occurring during time t, N is the number of samples at stress voltage ( $V_{s}$ ) and temperature ( $T_{s}$ ), $AF(V_{s}, T_{s})$ is the acceleration factor that is dependent on test voltage and temperature."
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "Experimental FR assessments for tantalum capacitors are typically conducted at $85\\ °C$ . For manganese dioxide tantalum capacitors (MTCs), stress voltages can exceed $V_{R}$ by up to 1.52 times per MIL-PRF-55365. For polymer tantalum capacitors (PTCs), stress voltages can reach up to 2 times $V_{R}$ per MIL-PRF-32700. The voltage acceleration factor, $AF_{V}$ , is presented as an exponential function in MIL-PRF-55365 for MTCs:"
+    },
+    {
+      "block_idx": 15,
+      "type": "equation",
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "$$\nA F _ {V} = e x p [ B \\times (u - 1) ],\\tag{2a}\n$$"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "and as a power law in MIL-PRF-32700 for PTCs:"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "1"
+    },
+    {
+      "block_idx": 18,
+      "type": "equation",
+      "page": 2,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "$$\nA F _ {V} = u ^ {n},\\tag{2b}\n$$"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "where u is the normalized stress voltage, $u = V_{s}/V_{R}$ ; B and n are voltage acceleration constants."
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "At typical stress voltages, both equations describe the experimental data with sufficient accuracy. However, the exponential model provides a more conservative prediction of reliability at the operating conditions compared to the power model $[1]$ . Because the power function (Eq. 2b) yields much more optimistic reliability characteristics, the exponential function (Eq. 2a) is preferred for analyzing high-reliability systems."
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "The assumption of constant FR is a useful simplification when the level of FR is below the requirement. In reality, FR changes over the lifecycle of the capacitors, forming a \"bathtub\" curve: it decreases initially during the infant mortality (IM) phase and increases at the end of life during the wear-out (WO) phase."
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "MTCs typically fail during the IM period. Per MIL-PRF-55365, their FR is calculated using Weibull Grading Testing (WGT), which assumes the voltage acceleration constant is uniform across all capacitor types, specifically B = 18.77. However, calculations based on accelerated testing of MTCs reported in the literature $[2-4]$ reveal a wide range of B values, varying from 6.5 to over 20. J. Paulsen $[4]$ demonstrated that acceleration factors can differ significantly from batch to batch, even among similar capacitor types, meaning that using a fixed B value can introduce substantial errors. Additional error sources associated with the WGT method are analyzed in $[5]$ ."
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "The rate of degradation of leakage currents in tantalum capacitors can be also described by Eq.(2a) [6]. Analysis shows that B values calculated from the rate of current degradation vary within a similar range, 6 < B < 21. Temperature acceleration for leakage current degradation and MTC failures is typically described using Arrhenius equation and is characterized by activation energy, $E_{a}$ , that might change for MTCs also in a wide range, from 0.6 eV to 2.1 eV."
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "For PTCs, the probability of IM failures is not large enough for using WGT. Instead, $AF_{V}$ is determined by analyzing the distributions of time-to-failure (TTF) during wear-out in highly accelerated life testing (HALT). Under MIL-PRF-32700, the voltage acceleration constant n is calculated using Eq.(2b) and the ratio of median TTFs at different stress voltages. It is assumed that capacitors made from the same tantalum powder type and using the same conductive polymer polymerization process have identical values of n."
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "Voltage acceleration constants for PTCs reported in literature also vary substantially. According to E. Reed, et al. [7], the constant n for low voltage capacitors rated to 6.3 V ranges from 10 to 19 (corresponding to 7 < B < 14), with $E_{a}$ decreasing from 1.75 eV at $V_{R}$ to 1.1 eV at u = 1.8. Later studies [8] on higher voltage ratings, from 25 V to 50 V, found n values from 18 to 24 (corresponding to 13 < B < 18) and $E_{a}$ decreasing from 1.37 eV at u = 1.8 to 0.87 eV at u = 2.1. Testing of 220 $\\mu$ F, 25 V PTCs at 105 °C with stress voltages from 1.2 to 1.32 reported in [9] resulted in B = 10. For T598 automotive series PTCs, KEMET suggested n = 16 (corresponds to B \\~ 14) and $E_{a} = 1.4$ eV [10]. An analysis of voltage derating based on PTC acceleration factors [11] showed that 15 $\\mu$ F 35 V capacitors can be characterized by n = 8.2 (B \\~ 9), whereas similar capacitors manufactured using KEMET F-Tech/SBDS technology showed n = 32.5 (B exceeding 20). The latter allows for a much steeper reduction in the failure rate with voltage derating."
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "HALT on various lots of four types of Vishay PTCs rated to voltages from 16 V to 35 V [1] at 85 °C and 105 °C with stress voltages from 1.6 to 2.4 times the rated voltage showed that lot-to-lot variations of the voltage acceleration constants were below 16 %. Different part types in this study demonstrated similar constants of $B = 10.9 \\pm 0.8$ ( $n = 21 \\pm 1.2$ )."
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "Automotive-grade capacitors manufactured to the AEC-Q200 standard do not require formal FR assessments. To qualify for the automotive industry, capacitors must pass tests such as High Temperature Exposure (storage for 1000 hours at $T_{max}$ ); Temperature Cycling (1000 cycles between -55 °C and 125 °C), Humidity Bias (1000 hours at $V_{R}$ , 85 °C, 85% RH), and Operating Life (1000 hours at 2/3 $V_{R}$ and $T_{max}$ ). Unlike military specifications where failure criteria are standardized and codified, AEC-Q200 parametric failure criteria are specified by individual manufacturers and can vary substantially."
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "All test conditions described in AEC-Q200, except for Operating Life, for tantalum capacitors are more severe compared to military specifications. Per AEC-Q200 specification, conditions for life testing are the same for MTCs and PTCs. However, for military capacitors these conditions differ depending on the cathode materials."
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "Reliability assessment under MIL-PRF-32700 requires testing at least 100 PTC samples for a minimum of 100 hours at manufacturer-selected accelerated conditions to demonstrate an acceptable FR. A maximum of one failure is permitted (100/1). Additionally, parts must pass a 2000-hour life test at $85\\ °C$ and minimum $V_{R}$ for qualification (45/1), and each lot undergoes a 1000-hour test under the same conditions as a part of Group B testing (24/0)."
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "2"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "In contrast, AEC-Q200 Operating Life testing requires three lots of 77 samples each, with zero failures allowed. Although no formal reliability estimations are required, applying Eq.(1) for N=231, n=0, and t=1000 hour yields FR≈1%/1000hr at 90% confidence level. This value is typical for commercial products and is about two orders of magnitude greater than the one acceptable for T-level (space) components. Space mission capacitors often operate continuously without interruption, whereas cars may operate for an average of one hour a day. Under automotive conditions, 1000 hours of testing may equate to 2.74 years of operation. Factoring in voltage and temperature derating, the actual equivalent use life can exceed 15 years."
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "Historically, most tantalum capacitor failures stemmed from dielectric defects, and the risk of IM failures was effectively mitigated by burn-in (BI) during screening. The probability of WO failures limiting the useful life was considered negligible. Today, advanced manufacturing processes and materials have drastically reduced defects and IM failures $[12]$ . However, the push for smaller sizes, higher capacitances, and higher operating voltages makes WO degradation an increasingly prevalent failure mechanism in modern capacitors, necessitating useful life assessments."
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "Vacuum environments are often considered benign for most electronic components, especially since moisture is a known hazard for chip tantalum capacitors. However, the absence of moisture in conductive polymers can degrade PTC characteristics, leading to anomalous charging currents (ACC) $[13]$ . While ACC assessments in a vacuum will be reported in a separate paper, this study compares the results of reliability testing in vacuum and air using four types of polymer tantalum capacitors."
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > INTRODUCTION",
+      "content": "As automotive-grade capacitors are increasingly utilized in space systems, it is essential to assess their reliability and the risks of WO failures during long-term missions. In this study, the voltage acceleration constants and useful life of various AEC-Q200 MTCs and PTCs were evaluated using HALT. Leakage currents were continuously monitored throughout testing, and breakdown voltages were measured before and after HALT to better elucidate failure mechanisms."
+    },
+    {
+      "block_idx": 35,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > TECHNIQUE",
+      "content": "TECHNIQUE"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > TECHNIQUE",
+      "content": "Automotive grade ten-volt tantalum capacitors selected for this study had the same footprint 7343. All parts were qualified to AEC-Q200 standards. Table 1 below shows characteristics of the parts from four manufacturers. In the capacitor code, the first letter designates the manufacturer, the second letter indicates the cathode type ('M' for $MnO_{2}$ and 'P' for polymer), and the subsequent digit corresponds to the part number. The number following the dash represents the capacitance value in $\\mu F$ ."
+    },
+    {
+      "block_idx": 37,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > TECHNIQUE",
+      "caption": "Table 1. Characteristics of capacitors",
+      "content": "<table><tr><td>Code</td><td>C, μF</td><td>DF, %</td><td>ESR, mΩ</td><td>DCL, μA</td><td> $T_{max}$ , C</td><td>Rated Voltage, V</td><td>Caze Size, metric</td><td>Cathode Type</td></tr><tr><td>AP1-220</td><td>220</td><td>6</td><td>25</td><td>220</td><td>125</td><td>10</td><td>7343</td><td>Polymer</td></tr><tr><td>AP1-100</td><td>100</td><td>6</td><td>25</td><td>100</td><td>125</td><td>10</td><td>7343</td><td>Polymer</td></tr><tr><td>AP2-470</td><td>470</td><td>10</td><td>15</td><td>470</td><td>125</td><td>10</td><td>7343</td><td>Polymer</td></tr><tr><td>AM1-220</td><td>220</td><td>8</td><td>100</td><td>22</td><td>125</td><td>10</td><td>7343</td><td>MnO2</td></tr><tr><td>BP1-100</td><td>100</td><td>10</td><td>40</td><td>100</td><td>125</td><td>10</td><td>7343</td><td>Polymer</td></tr><tr><td>BM3-100</td><td>100</td><td>8</td><td>100</td><td>10</td><td>125</td><td>10</td><td>7343</td><td>MnO2</td></tr><tr><td>BM4-220</td><td>220</td><td>8</td><td>500</td><td>22</td><td>150</td><td>10</td><td>7343</td><td>MnO2</td></tr><tr><td>CP1-220</td><td>220</td><td>10</td><td>25</td><td>220</td><td>125</td><td>10</td><td>7343</td><td>Polymer</td></tr><tr><td>CP8-220</td><td>220</td><td>10</td><td>40</td><td>220</td><td>125</td><td>10</td><td>7343</td><td>Polymer</td></tr><tr><td>CM5-220</td><td>220</td><td>8</td><td>100</td><td>22</td><td>125</td><td>10</td><td>7343</td><td>MnO2</td></tr><tr><td>DP1-220</td><td>220</td><td>10</td><td>25</td><td>220</td><td>105</td><td>10</td><td>7343</td><td>Polymer</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > TECHNIQUE",
+      "content": "HALT was conducted at 85 °C with the voltage stress level ( $u = V_{S}/V_{R}$ ) ranging from 1.8 to 2.4. From 20 to 40 units of capacitors reflow soldered onto a test printed wiring board (PWB) were used for each stress level. Breakdown voltages ( $V_{BR}$ ) were measured at room conditions using Constant Current Stress (CCS) testing [14]. During HALT, currents were monitored by measuring the voltage across 62 mA fast-acting fuses connected in series with each capacitor, utilizing a PC-based setup equipped with a scanner. The fuses featured a 7-ohm resistance, enabling recording of leakage currents as low as 0.01 mA. Time-to-failure (TTF) was recorded when a fuse opened, which produced a sharp voltage increase across the fuse. Additional experiments demonstrated that the 62 mA fuses open after several seconds at a 100 mA current. At higher currents, the time to blow decreases proportionally to $\\sim I^{-2}$ ."
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > TECHNIQUE",
+      "content": "3"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > TECHNIQUE",
+      "content": "Analyzing the TTF distributions in Weibull coordinates provides a straightforward method for discriminating between IM and WO failures. TTF distributions with a slope of $\\beta < 1$ correspond to the IM region, whereas distributions with $\\beta > 1$ indicate the WO region. The experimental TTF data were fitted to a Log-Linear Weibull (LL-Weibull) model using ReliaSoft ALTA software with the voltage acceleration presented as function of the stress voltage per Eq.(2a). This model facilitated the assessment of acceleration factors and the useful life of the capacitors. It also allows evaluations of the efficiency of burn-in (BI) conditions and predictions of reliability under rated $(u = 1)$ and application conditions."
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > RESULTS OF HALT",
+      "content": "RESULTS OF HALT"
+    },
+    {
+      "block_idx": 42,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > MnO $_{2}$ Tantalum Capacitors",
+      "content": "MnO $_{2}$ Tantalum Capacitors"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > MnO $_{2}$ Tantalum Capacitors",
+      "content": "HALT for MTCs was carried out at different voltage stress levels starting u = 1.8. Unlike PTCs, failures in MTCs resulted in burning and charring of capacitors even at relatively low stress voltages."
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > MnO $_{2}$ Tantalum Capacitors",
+      "content": "TTF distributions for capacitors manufactured by three vendors are shown in Weibull coordinates in Fig. 1 to 3. The markers in all charts correspond to experimental data, and the lines to results of approximations for IM or WO types of failures. For all failures shown in charts (a) these approximations were made using engineering judgment. After separation of IM and WO failures, LL-Weibull modeling was utilized. This allowed predictions of TTF distributions at the assumed use conditions, $u = 0.6$ and $85^{\\circ}\\mathrm{C}$ (solid blue lines), and assessments of the confidence levels. The dashed lines on the charts below correspond to the $90\\%$ confidence levels."
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > MnO $_{2}$ Tantalum Capacitors",
+      "content": "Bimodal TTF distributions for AM1 and CM5 capacitors suggest the presence of both IM and WO failures, whereas all BM3 and BM4 capacitors failed solely due to infant mortality. The proportion of IM failures, which can be determined at the intersection point of the IM and WO lines, increases with the level of voltage stress and reaches $\\sim 50\\%$ for high stress levels for AM1 and CM5 capacitors. Due to a relatively small number of failures and the spread of the data, the accuracy of the voltage acceleration constants for IM failures in these groups is low. In most cases, the accuracy of WO modeling is acceptable; however, a larger sample size is required to reduce uncertainty in IM modeling."
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > MnO $_{2}$ Tantalum Capacitors",
+      "content": "Infant mortality failures in MTCs cannot be described using a single acceleration factor, as is done in MIL-PRF-55365 (B = 18.77). According to our results, the value of $B\\_IM$ can vary from 11.9 to 25. Assuming a constant value can result in substantial (orders of magnitude) errors in FR."
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > MnO $_{2}$ Tantalum Capacitors",
+      "content": "The presence of WO failures in contemporary MTCs requires assessments of the useful life of the parts. Additionally, aggressive burn-in conditions might reduce UL, and this possibility can be evaluated by modeling TTF distributions and calculating the conditional probability of failure for parts after burn-in. For example, BI for 40 hours at $85^{\\circ}\\mathrm{C}$ and $u = 1.3$ for AM1 capacitors would lead to $0.45\\%$ of IM failures. Based on WO modeling, the reliable life ( $99\\%$ reliability) at $u = 1.3$ and $85^{\\circ}\\mathrm{C}$ is 2100 hours. This means that 40-hour BI would reduce the useful life by only $1.9\\%$ . Considering that the useful life at the use conditions is $\\sim 46$ years, a $1.9\\%$ reduction is acceptable."
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > MnO $_{2}$ Tantalum Capacitors",
+      "content": "In contrast to AM1 that had a significant proportion of WO failures, all BM3 and BM4 capacitors failed as infant mortalities. Predictions for the use conditions yield a relatively large proportion of failures over 10 years of operation (2% to 5% at 90% confidence level), suggesting a need for burn-in. Analysis of the efficiency of different BI conditions is discussed in the section below."
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > MnO $_{2}$ Tantalum Capacitors",
+      "content": "4"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > MnO $_{2}$ Tantalum Capacitors",
+      "content": "Similar to AM1, approximately half of CM5 capacitors failed HALT due to WO degradation. Modeling of IM failures show that 5.6% (14.8 years at c.l.=90%) would fail during BI at u = 1.3. The conditional probability of IM failures during 10-year operations at 85 °C and u = 0.6 after BI would be 0.79%. Modeling of WO failures shows that the useful life at u = 1.3 is 1960 hours, meaning BI would consume about 2% of the part's life. At operating conditions, the useful life remaining after BI would be 30.8 years (11.2 years at c.l.=90%), which might be not acceptable for some space projects."
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > MnO $_{2}$ Tantalum Capacitors",
+      "content": "One of the methods to estimate the voltage acceleration constant is by plotting variations of the characteristic $TTF_{c}$ values (TTF at 63% failure probability) against the stress level. These variations are shown in Fig. 4. The chart also includes results of breakdown voltage measurements that correspond to a few seconds of high voltage exposure. The data can be approximated with straight lines corresponding to exponential dependence $TTF_{c} \\sim exp(-Bu)$ , thus supporting the TDDB model. However, the values of B calculated from the slope of these lines differ from the results of the LL-Weibull modeling by an average of 33%. This deviation might be related to errors in assessments of $TTF_{c}$ and breakdown voltages, as well as variations of $V_{BR}$ in the process of HALT. Ultimately, LL-Weibull modeling that utilizes all experimental data provides a more accurate assessment of the acceleration factors."
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > MnO $_{2}$ Tantalum Capacitors",
+      "content": "5"
+    },
+    {
+      "block_idx": 53,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Assessments of Burn-In Conditions for MTCs",
+      "content": "Assessments of Burn-In Conditions for MTCs"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Assessments of Burn-In Conditions for MTCs",
+      "content": "Modeling of IM failures for BM3 and BM4 capacitors (see Fig. 2) allows for predictions of TTF distributions at 85 °C under any voltage stress conditions, as well as assessments of BI effectiveness in improving part reliability. The results of these predictions are shown in Table 2. Assuming that BI is carried out for 40 hours at 85 °C and stress voltages up to $u_{s} = 1.52$ , as suggested in MIL-PRF-55365, reliability characteristics were calculated for two conditions: $u_{s} = 1.3$ and 1.5."
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Assessments of Burn-In Conditions for MTCs",
+      "content": "The proportions of failures during BI at a voltage stress of $u_{s} = 1.3$ for BM3 and BM4 capacitors was 3.3% and 1.2%, respectively, and increased to 6.4% and 5.6% at $u_{s} = 1.5$ . Failure rates at rated conditions calculated after BI at $u_{s} = 1.3$ were 0.33%/1000hr and 0.07%/1000hr for BM3 and BM4 capacitors, respectively. These values exceed the requirement for T-level capacitors (0.01%/1000hr). Increasing the stress voltage to 1.5 would reduce FR to 0.04%/1000hr and 0.01%/1000hr, which is still not sufficient for BM3 capacitors. However, the FR requirements in MIL-PRF-55365 were established using a larger voltage acceleration constant, B = 18.77. Using this value of B would increase acceleration factor and reduce FR by a factor of 12."
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Assessments of Burn-In Conditions for MTCs",
+      "content": "The probability of failure during 10 years of operation at $85^{\\circ}\\mathrm{C}$ and $u = 0.6$ without BI would be $2\\%$ for BM3 and $0.16\\%$ for BM4 capacitors. Consequently, BM3 capacitors without burn-in may present a high risk of failures during long-term missions. The efficiency of BI can be estimated as a conditional probability of failure at operating conditions over 10 years for parts that passed BI, $\\mathrm{P}(u = 0.6, 10\\mathrm{y})|\\mathrm{BI}$ . For BM3 capacitors, screening at $u_{s} = 1.3$ would reduce the probability of failure to $0.11\\%$ and to nearly an order of magnitude less after BI at $u_{s} = 1.5$ . The probability of failure for BM4 capacitors would be negligibly small (below $0.001\\%$ ) even after BI at $u_{s} = 1.3$ ."
+    },
+    {
+      "block_idx": 57,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Assessments of Burn-In Conditions for MTCs",
+      "caption": "Table 2. Reliability prediction for IM failures Note: Data in parentheses correspond to the values calculated at a confidence level of 90%.",
+      "content": "<table><tr><td>Characteristic</td><td>BM3</td><td>BM4</td></tr><tr><td>B_IM</td><td>13.8</td><td>17.5</td></tr><tr><td>slope (β)</td><td>0.25</td><td>0.45</td></tr><tr><td>P(BI_1.3), %</td><td>3.3 (5.6)</td><td>1.2 (3.9)</td></tr><tr><td>P(BI_1.5), %</td><td>6.4 (9.7)</td><td>5.6 (11.9)</td></tr><tr><td>FR at u=1 after BI_1.3, %/1000hr</td><td>0.33 (0.56)</td><td>0.07 (0.23)</td></tr><tr><td>FR at u=1 after BI_1.5, %/1000hr</td><td>0.04 (0.06)</td><td>0.01 (0.02)</td></tr><tr><td>P(u=0.6,10y), %</td><td>2 (5)</td><td>0.16 (1.9)</td></tr><tr><td>P(u=0.6,10y)|BI_1.3, %</td><td>0.11 (0.23)</td><td>0.0057 (0.064)</td></tr><tr><td>P(u=0.6,10y)|BI_1.5, %</td><td>0.014 (0.035)</td><td>0.0008 (0.009)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 58,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Polymer Tantalum Capacitors",
+      "content": "Polymer Tantalum Capacitors"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Polymer Tantalum Capacitors",
+      "content": "PTCs from Manufacturer A exhibited either zero or fewer than 5% IM failures depending on HALT stress voltage. For this reason, only wear-out (WO) failures and the results of LL-Weibull modeling are presented in Fig. 5. Voltage acceleration constants, $B_{WO}$ , varied within a relatively narrow range across different part types (from 6.3 to 7.8), and the useful life at operating conditions exceeded 11 years."
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Polymer Tantalum Capacitors",
+      "content": "6"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Polymer Tantalum Capacitors",
+      "content": "No failures were observed during testing of 40 PTC samples from manufacturer B for 3500 hours at u = 1.8. However, increasing stress voltage resulted in a rapid rise of IM failures from 2% at u = 2 and to 50% at u = 2.7. To reduce IM failures, a burn-in for 40 hours at 85 °C and u = 1.3 can be used causing up to 0.27% failures at c.l.=90%. The useful life calculated based on WO failure model at this voltage would be $\\sim$ 56 years, so the life consumption during BI would be negligible."
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Polymer Tantalum Capacitors",
+      "content": "A substantial proportion of IM failures was also observed during HALT of PTCs from Manufacturer C (see Figures 7 and 8). For CP8-2 capacitors, this proportion increased with the stress voltage, rising from less than $2\\%$ of IM failures at $\\mathrm{u} = 1.8$ for 1000 hours to more than $50\\%$ at $\\mathrm{u} = 2.3$ ."
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Polymer Tantalum Capacitors",
+      "content": "To assess the reproducibility of the test results, two groups of CP1 capacitors (one with 40 samples and another with 20 samples) were tested at u = 2.1 using different set-ups (Fig. 7). Results show that TTF distributions for WO failures were practically identical. However, the difference in IM failures was significant, up to $\\sim 25\\%$ . A large proportion of IM failures at high stress voltages happen very rapidly (so-called initial failures), making it impossible to determine the exact time of failure. This complicates modeling of IM failures, results in a wide spread of possible IM acceleration factors and increases uncertainty in reliability forecasting. Improvements in the accuracy of IM modeling can be achieved by increasing sample size during HALT."
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Polymer Tantalum Capacitors",
+      "content": "Results of HALT for lot 2 of CP8 capacitors (Fig. 8) show that despite a relatively large spread of TTF data in the IM region, LL-Weibull modeling (Figure 8b) indicated a low probability of IM failures over 10 years (8800 hours) at application conditions (0.42% at c.l.=90%) and negligible risk of WO failures (below 0.1%) for more than 100 years (Fig. 8c)."
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Polymer Tantalum Capacitors",
+      "content": "7"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Polymer Tantalum Capacitors",
+      "content": "Polymer tantalum capacitors from manufacturer D had a large proportion of IM failures, 54% across all test conditions (see Fig. 9). This value is comparable to capacitors with $MnO_{2}$ cathodes, which had an average proportion of IM failures during HALT of 60.2% with a standard deviation of 23%. By comparison, the overall proportion of IM failures for the other PTCs tested was lower, \\~21%. Despite the large proportion of IM failures for DP1 capacitors, the high value of $B\\_IM = 31.9$ ensures that the probability of these failures during more than 100 years of operation will remain below 0.1%. Consequently, there is no need for BI for these parts."
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Polymer Tantalum Capacitors",
+      "content": "The characteristic times to failure $(TTF_{c})$ determined from the experimental data presented in Fig. 5 through 9 are plotted against stress voltages in Fig. 10. In all cases, results can be reasonably approximated with exponential functions. The B\\_WO values calculated using LL-Weibull modeling agree within 3% accuracy with the data shown in Fig. 10."
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Polymer Tantalum Capacitors",
+      "content": "Variations of the $TTF_{c}$ with stress voltage confirm an exponential dependence that is consistent with the TDDB model. Data for all types of capacitors from manufacturer A can be characterized by the same constant B = 7.07 (Fig. 10a). This data can also be accurately approximated with the power function, yielding n = 15.1. However, extrapolation to the rated voltage using power function would result in TTF and FR values more than 30 times larger than those predicted by the exponential model. Extrapolating further to operating conditions, u = 0.6, increases this difference by more than three orders of magnitude (4500 times). For this reason, the exponential function should be used to ensure conservative reliability estimates."
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Polymer Tantalum Capacitors",
+      "content": "As the two lots of AP1-100 capacitors exhibited similar reliability characteristics, two lots of BP1 capacitors also shared similar traits (Fig. 10b). However, different part types, and even different lots of capacitors from Manufacturer C yielded varying B\\_WO values (Fig. 10c)."
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Polymer Tantalum Capacitors",
+      "content": "8"
+    },
+    {
+      "block_idx": 71,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "Reliability Assessments"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "Using AEC-Q200 capacitors without additional burn-in assumes that majority of defective parts have been screened out, the parts are ready for use, and that any possible failures can be considered random. Assuming random failures, the characteristics necessary to calculate failure rates at rated $u = 1 \\text{ and } T = 85^{\\circ}\\text{C}$ and use $u = 0.6 \\text{ and } T = 85^{\\circ}\\text{C}$ conditions are shown in Table 3. HALT data at the lowest voltage stress levels, $u_{s}$ , and testing duration, t, that in the presence of WO failures was limited by the time of WO inception, were used for these calculations."
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "Table 3 presents voltage acceleration constants for IM and WO regions for cases when enough failures were accumulated to get acceptable estimates. As expected from the modified thermochemical model, which treats failures as a time-dependent dielectric breakdown (TDDB) with the constant B that can be expressed as an inverse function of $u_{BR}$ [15]:"
+    },
+    {
+      "block_idx": 74,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "$$\nB = \\left. \\Delta H \\right/ _ {k T u _ {B R}},\\tag{3}\n$$"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "where $\\Delta H$ is the activation energy required for displacement of ions in Ta2O5 dielectric from their normal bonding environment, k is the Boltzmann constant, and T is the absolute temperature. According to Eq.(3), $B\\_IM$ is expected to be greater than $B\\_WO$ because capacitors with defects have lower breakdown voltages. Based on the data presented in Table 3, on average, the ratio $B\\_IM/B\\_WO = 2.7 \\pm 0.7$ ."
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "The value of B for random failures cannot be determined experimentally, but it is reasonable to assume that $B\\_WO < B\\_rand < B\\_IM$ . Considering the defect-related origin of IM failures, it is difficult to expect accurate assessments for acceleration factors for the IM range. This is especially true for PTCs that have a much smaller proportion of IM failures compared to capacitors with $MnO_{2}$ cathodes. Consequently, the accuracy of B\\_IM estimations is below that of $B\\_WO$ . For conservative assessments of FR, $B\\_WO$ values will be employed, similar to the method used in MIL-STD-32700."
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "Assuming random failures, the probability of failure during a 10-year mission for capacitors operating at $0.6 \\, V_{R}$ can be calculated based on FR assessments:"
+    },
+    {
+      "block_idx": 78,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "$$\nP _ {0. 6} (1 0 y) = 1 - \\exp (- F R _ {0. 6} \\times 8 7 6 0 0),\\tag{4}\n$$"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "where $FR_{0.6} = FR/AF_{0.6}, AF_{0.6} = \\exp(B \\times 0.4)$ , and 87600 is the duration of 10 years in hours."
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "For capacitors with WO failures, FR does not fully characterize reliability of the parts. A more important characteristic for long-term missions is the useful life that can be determined as the time to the inception of WO failures, or the time when the probability of WO failures reaches a certain level, $P_{life}$ :"
+    },
+    {
+      "block_idx": 81,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "$$\nU L = T T F _ {c} (V, T) \\times A F _ {V} \\times \\left[ - \\ln (1 - P _ {l i f e}) \\right] ^ {1 / \\beta}\\tag{5}\n$$"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "The value of $P_{life}$ depends on the criticality of applications. In this work, it is set at 1%."
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "Voltage acceleration constants for different types of capacitors from manufacturer A have similar values, $B_{WO} = 7.3 \\pm 0.7$ . This may be caused by similar dielectric formation conditions for capacitors rated to the same voltage. However, $B_{WO}$ varied significantly, from 4.2 to 18, for manufacturer C."
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "The results confirm that FR calculations are primarily determined by the value and accuracy of the acceleration factor. Additionally, different methods of FR calculations can yield substantially different results. For example, the probability of failure during 10 year operations for BM3 and BM4 capacitors based on LL-Weibull modeling were 2% and 0.16% (Fig.2) whereas P(10y) calculated based on random failures is lower by more than 3 orders of magnitude (Table 3). Consequently, estimates of failure probability may contain significant uncertainties when applied to long-term missions, and similar assessments should be interpreted with caution. The accuracy of reliability predictions can be improved by using larger sample sizes for HALT (60 samples or more) and by verifying reliability through field return data."
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "9"
+    },
+    {
+      "block_idx": 86,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "caption": "Table 3. Reliability characteristics of capacitors at 85 °C \\*due to the absence of WO failures, reliability characteristics for BM3 and BM4 capacitors were calculated based on B\\_IM values.",
+      "content": "<table><tr><td rowspan=\"2\">Group</td><td rowspan=\"2\">B_IM</td><td rowspan=\"2\">B_WO</td><td colspan=\"4\">Data for FR calculation (random)</td><td rowspan=\"2\">FR, %/1000hr c.l.=60%, u=1 (random)</td><td rowspan=\"2\">FR, FIT c.l.=60%, u=0.6 (random)</td><td rowspan=\"2\">P(10y), u = 0.6 (random)</td><td rowspan=\"2\">UL, year at P=1%, c.l.=60%, u=0.6 (LL-Weibull)</td></tr><tr><td> $u_s$ </td><td>n</td><td>N</td><td>t, hr</td></tr><tr><td>AM1</td><td>25</td><td>7.5</td><td>1.8</td><td>7</td><td>46</td><td>200</td><td>0.23</td><td>113</td><td>9.85E-3</td><td>36</td></tr><tr><td>BM3*</td><td>13.8</td><td></td><td>1.8</td><td>14</td><td>40</td><td>2200</td><td>2.8E-4</td><td>2.9</td><td>2.5E-4</td><td>-</td></tr><tr><td>BM4*</td><td>17.5</td><td></td><td>1.8</td><td>30</td><td>40</td><td>400</td><td>1.7E-4</td><td>1.7</td><td>1.5E-4</td><td>-</td></tr><tr><td>CM5</td><td>11.9</td><td>7.1</td><td>1.8</td><td>7</td><td>20</td><td>100</td><td>1.4</td><td>837</td><td>7.1E-2</td><td>25.9</td></tr><tr><td>AP1-100</td><td></td><td>7.8</td><td>2</td><td>6</td><td>30</td><td>800</td><td>0.012</td><td>5.5</td><td>4.86E-4</td><td>1792</td></tr><tr><td>AP1-220</td><td></td><td>7.7</td><td>1.8</td><td>0</td><td>20</td><td>1500</td><td>6.4E-3</td><td>3.0</td><td>2.61E-4</td><td>593</td></tr><tr><td>AP2-470</td><td></td><td>6.3</td><td>1.8</td><td>0</td><td>20</td><td>1500</td><td>0.02</td><td>15.9</td><td>1.39E-3</td><td>11</td></tr><tr><td>BP1-2</td><td>24.7</td><td>8.2</td><td>2.2</td><td>0</td><td>20</td><td>550</td><td>4.4E-4</td><td>0.2</td><td>1.47E-5</td><td>6300</td></tr><tr><td>CP1</td><td></td><td>4.2</td><td>1.8</td><td>1</td><td>20</td><td>1000</td><td>0.35</td><td>655</td><td>5.6E-2</td><td>10.4</td></tr><tr><td>CP8-1</td><td></td><td>18</td><td>1.8</td><td>3</td><td>39</td><td>1000</td><td>5.9E-6</td><td>4.5E-5</td><td>3.92E-9</td><td>3.70E+7</td></tr><tr><td>CP8-2</td><td>32.2</td><td>13.5</td><td>2</td><td>6</td><td>20</td><td>800</td><td>6.2E-5</td><td>2.8E-3</td><td>2.50E-7</td><td>1.10E+4</td></tr><tr><td>DP1</td><td>31.9</td><td>9.9</td><td>1.8</td><td>4</td><td>20</td><td>700</td><td>0.14</td><td>2.6</td><td>2.28E-4</td><td>2300</td></tr><tr><td rowspan=\"2\" colspan=\"4\">Median value:</td><td colspan=\"3\">MTC</td><td>0.12</td><td>58</td><td>0.005</td><td>31</td></tr><tr><td colspan=\"3\">PTC</td><td>0.009</td><td>2.8</td><td>0.0002</td><td>2046</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "Failure rates requirements for T-level tantalum capacitors in MIL-PRF-55365 (for MTCs) and MIL-PRF-32700 (for PTCs) can be used as references for the acceptable failure rate at $V_{R}$ and 85 °C. Both specifications require that regardless of the cathode type, space level capacitors have a maximal $FR_{T} = 0.01\\%/1000$ hours. According to Table 3, these requirements are satisfied for 2 out of 4 types of MTCs and 4 out of 8 PTCs. However, calculations per MIL-PRF-32700 are based on the power voltage acceleration model that provides orders-of-magnitude larger acceleration factors; therefore, majority of PTCs in Table 3 would be acceptable for space-level systems. Note that a draft of NASA parts selection standard NASA-STD-8739.11 employs a more conservative exponential model. Calculations per MIL-PRF-55365 would also result in lower FR values for MTCs because of using a higher value of B (18.77)"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "FR can be estimated by field returns and typically does not exceed a dozen FITs at the use conditions. Estimations based on HALT in this work show that 8 out of 12 types of capacitors fall within this category. However, FR calculations based on the field returns might be too optimistic due to the possibility that not all failures were considered or reported, whereas estimations based on HALT are more conservative."
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "Reliability predictions for a ten-year mission at $85\\ ^{\\circ}C$ and u = 0.6 using the random failures approach show that the probability of failures varies from 7.1E-2 for CM5 to below 2.5E-7 for CP8 capacitors. Furthermore, the expected life (time to the inception of WO failures) at $85\\ ^{\\circ}C$ and u = 6 varies from 10.4 years for CP1 to more than 10,000 years for CP8 capacitors. Note, that all reliability characteristics will be further improved at operating temperatures lower than $85\\ ^{\\circ}C$ ."
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "Despite a large spread in the data, overall, PTCs exhibit better reliability characteristics compared to MTCs. The median values for FRs and the probability of failure during a 10-year operation shown in Table 3 are more than 10 times lower for PTCs, and their useful life is correspondingly greater. The useful life for all evaluated capacitor types, as determined by the inception of WO failures, exceeds 10 years. However, for long-term missions only 7 out of 10 types of capacitors can satisfy the more conservative requirements of a useful life exceeding three times the mission duration."
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Reliability Assessments",
+      "content": "10"
+    },
+    {
+      "block_idx": 92,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Degradation of Leakage Currents",
+      "content": "Degradation of Leakage Currents"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Degradation of Leakage Currents",
+      "content": "Examples of leakage current degradation during HALT are shown in Fig. 11 for MTCs, and in Fig. 12 and 13 for PTCs. In all cases, after a certain incubation period, currents begin to increase gradually and eventually rise by orders of magnitude. As the stress voltage increases, the incubation period decreases while the rate of degradation increases. This behavior may be attributed to the redistribution of positively charged oxygen vacancies in the Ta2O5 dielectric and the subsequent modification of the cathode barrier [16]."
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Degradation of Leakage Currents",
+      "content": "Failures in some units were caused by scintillation events, whereas in others, they resulted from a gradual degradation of leakage currents that could reach tens of milliamperes. The former type of failure is typical for MTCs and is most likely related to the presence of defects in the dielectric. The latter is typical for PTCs from all manufacturers evaluated, except for Manufacturer D."
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Degradation of Leakage Currents",
+      "content": "The behavior of DP1 capacitors was similar to MTCs in many respects. This similarity was further demonstrated by a low level of anomalous charging current (ACC) and comparable behavior during scintillation breakdowns. Additionally, a substantial proportion of HALT failures for these parts was attributed to infant mortality, which often resulted in short circuits. It is possible that ACC suppression in DP1 capacitors was achieved through treatments with $MnO_{2}$ containing materials prior to the application of conductive polymers. However, energy-dispersive X-ray spectroscopy (EDS) analysis of the fractures in these parts was inconclusive regarding the presence of $MnO_{2}$ in the cathode composition."
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Degradation of Leakage Currents",
+      "content": "11"
+    },
+    {
+      "block_idx": 97,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Effect of HALT on Breakdown Voltages",
+      "content": "Effect of HALT on Breakdown Voltages"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Effect of HALT on Breakdown Voltages",
+      "content": "Analysis of scintillation breakdowns indicates that the energy and power of scintillations in PTCs are lower compared to $MnO_{2}$ capacitors [14]. This difference explains why MTCs have a higher probability of catastrophic failure, whereas PTCs tend to remain functional despite degraded characteristics (primarily increased leakage current and dissipation factor). Furthermore, MTCs typically exhibit a broader spread in breakdown voltage ( $V_{BR}$ ) than PTCs. This wider distribution is likely due to an increased concentration of dielectric defects caused by the manganese cathode formation process. This process requires higher temperatures than conductive polymer deposition and generates greater mechanical stress on the dielectric."
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Effect of HALT on Breakdown Voltages",
+      "content": "Breakdown voltages were measured for all components under dry (after a 100-hour bake at $125\\ ^{\\circ}C$ ) and wet (after one week of storage at $85\\ ^{\\circ}C$ and 85% RH) conditions. Results, presented in Fig. 14a, demonstrate that $V_{BR}$ varies substantially among different types of tantalum capacitors sharing the same voltage rating. Because of their higher breakdown voltages, AP1 capacitors (averaging 31 V for $100\\ \\mu F$ and $220\\ \\mu F$ capacitors) exhibit reliability characteristics more than an order of magnitude better than AP2-470 capacitors (averaging $V_{BR}$ at $\\sim26\\ V$ )."
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Effect of HALT on Breakdown Voltages",
+      "content": "For PTCs, the presence of moisture increases $V_{BR}$ . On average, breakdown voltages for dry polymer tantalum capacitors (25.8 ±3.8 V) were 16% lower than for wet capacitors (30.7 ±3.6 V). The presence of moisture did not significantly affect MTCs, where $V_{BR}$ only marginally increased from 25.1 ± 1.4 V for dry capacitors to 27.0 ± 3.9 V after humidification. This humidification effect in PTCs is likely caused by solid-state anodic oxidation occurring in defective areas of the oxide under high electric fields in the presence of moisture. Note, that for MTCs, oxygen for this process can be provided by $MnO_{2}$ cathode. Because moisture desorbs relatively slowly from chip tantalum capacitors at low temperatures (taking thousands of hours at room temperature) [17], reliability testing conducted in a vacuum may yield different results depending on whether the capacitors undergo initial drying."
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Effect of HALT on Breakdown Voltages",
+      "content": "Fig. 14b illustrates that $V_{BR}$ tends to increase after HALT, with higher stress voltages leading to greater $V_{BR}$ increases. Figure 14c compares average post-HALT breakdown voltages with the initial $V_{BR}$ for dry capacitors. Overall, HALT increased the breakdown voltages in PTCs by $\\sim14\\%$ (from $25.8 \\pm 3.8$ V to $29.4 \\pm 3.6$ V). Similar results were observed for Low Inductance Bulk Capacitor (LIBC) 33uF 35V PTCs where $V_{BR}$ increased by 16% after HALT at $85^{\\circ}C$ and $u_{s}=1.7$ [18]."
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Effect of HALT on Breakdown Voltages",
+      "content": "For MTCs, this increase was more pronounced at $\\sim 18\\%$ (from $25.1 \\pm 1.4\\mathrm{V}$ to $29.8 \\pm 1.1\\mathrm{V}$ ). An even more significant increase of $\\sim 29\\%$ was observed in DP1 capacitors (from $22.0 \\pm 1.8\\mathrm{V}$ to $28.5 \\pm 2.0\\mathrm{V}$ ). This post-HALT $\\mathrm{V_{BR}}$ enhancement cannot be solely attributed to the elimination (weeding out) of capacitors with lower initial $\\mathrm{V_{BR}}$ during testing. It is highly likely that solid-state anodic oxidization processes within the dielectric also play a significant role."
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > Effect of HALT on Breakdown Voltages",
+      "content": "Based on the oxidation mechanism, the most substantial increase in $V_{BR}$ should occur after HALT under room conditions for parts that bypass the initial baking phase. Experiments with AM1 capacitors supported this, showing that a one-week test at room conditions and 14 V increased the $V_{BR}$ by 53% (from $23.5 \\pm 1.3$ V for dry capacitors to $36.0 \\pm 6.0$ V post-test). However, a similar group of components subjected to a one-week HALT at 14 V and 105 °C saw only a 25% increase (reaching $29.5 \\pm 3.0$ V)."
+    },
+    {
+      "block_idx": 104,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > EFFECT OF VACUUM ON RELIABILITY OF PTCS",
+      "content": "EFFECT OF VACUUM ON RELIABILITY OF PTCS"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > EFFECT OF VACUUM ON RELIABILITY OF PTCS",
+      "content": "Moisture is typically considered a hazard for electronic components; however, certain processes in PTCs associated with ACC phenomena are activated in the absence of moisture [19]. These processes might also affect the reliability of the components. The purpose of this vacuum testing was to utilize HALT to assess potential reliability differences between operating the parts in a vacuum versus in air."
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > EFFECT OF VACUUM ON RELIABILITY OF PTCS",
+      "content": "12"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > EFFECT OF VACUUM ON RELIABILITY OF PTCS",
+      "content": "Leakage currents in AP1-100, BP1, CP8, and DP1 capacitors (20 pcs each), which were reflow soldered onto a test PCB (see Fig.15a), were monitored using 100-ohm current sense resistors. The monitoring occurred during HALT at 18 V in a vacuum (1 $\\mu$ torr at 85 °C). A control group of these parts was tested under identical conditions in air. Prior to vacuum testing, the components were baked at 125 °C in a vacuum of 1 $\\mu$ torr for 24 hours."
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > EFFECT OF VACUUM ON RELIABILITY OF PTCS",
+      "content": "The test results for the AP1-100 capacitors (Fig. 15b) showed no significant difference in time-to-failure (TTF) distributions between the vacuum and air environments. The behavior of the leakage currents for these two groups was also similar (Fig. 16). The currents gradually increased over time until a scintillation breakdown occurred, after which the currents dropped and then began to increase again. A significant increase in currents observed in the vacuum after 250 hours was the result of failures on a neighboring test board containing different component types. Because of the challenges associated with thermal management in a vacuum, the excessive heat generated by these neighboring failures increased the temperature of the AP1-100 board, leading to a substantial current increase and subsequent failures (see Fig. 16c)."
+    },
+    {
+      "block_idx": 109,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > EFFECT OF VACUUM ON RELIABILITY OF PTCS",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_019__p00/images/19a06f64ee03d0d40818f43419ff9781e9804a9495e15d83b90d45c938dbb358.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > EFFECT OF VACUUM ON RELIABILITY OF PTCS",
+      "content": "No failures were observed for the BP1 capacitors over 1600 hours of testing in either air or vacuum, nor for the CP8 capacitors over 800 hours (see Fig. 17 and 18). However, leakage currents in some BP1 capacitors degraded more in the vacuum than in air. This discrepancy was likely due to the vacuum chamber operating at temperatures a few degrees Celsius higher than the air chamber (Fig. 17c). Poor temperature stability also explains the differences observed in the current behavior between vacuum and air conditions for the CP8 capacitors (Fig. 18)."
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > EFFECT OF VACUUM ON RELIABILITY OF PTCS",
+      "content": "13"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > EFFECT OF VACUUM ON RELIABILITY OF PTCS",
+      "content": "The DP1 capacitors exhibited the most significant board temperature instability and the highest proportion of failures (Fig. 19). Although the slopes of the infant mortality (IM) TTF distributions and the inception times for WO failures appear similar between the two environments, a higher temperature during the initial 80 hours of vacuum testing likely explains the approximately 20% higher proportion of IM failures observed in the vacuum (Figure 19a). Similarly, a temperature increase after 400 hours of testing may be responsible for the steeper rise in WO failures compared to the air conditions."
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > EFFECT OF VACUUM ON RELIABILITY OF PTCS",
+      "content": "Although additional test data comparing vacuum and air environments—along with improved temperature controls—are necessary, these preliminary results indicate that the TTF distributions and leakage current behaviors of PTCs during HALT are similar in both vacuum and air chambers. If these findings are confirmed, reliability data obtained from air testing could be confidently used to predict performance for vacuum operations."
+    },
+    {
+      "block_idx": 114,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > CONCLUSION",
+      "content": "CONCLUSION"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > CONCLUSION",
+      "content": "The results of HALT conducted at 85 °C on seven types of polymer cathode and four types of manganese cathode tantalum automotive-grade capacitors from four manufacturers can be summarized as follows:"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > CONCLUSION",
+      "content": "14"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > CONCLUSION",
+      "content": "1. Failure Modes: Weibull analysis of time-to-failure (TTF) distributions confirms that majority of MTC failures are attributed to infant mortality (IM), whereas wear-out (WO) mechanisms dominate PTC failures. Under accelerated conditions, however, up to 50% of PTC failures can be attributed to defect-related mechanisms. The proportion of IM failures also tends to increase with stress voltage. Also, more than 50% of MTCs in some types of capacitors can fail HALT due to WO."
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > CONCLUSION",
+      "content": "2. Voltage Acceleration: Variations in the characteristic times to failure with stress voltage can be described by an exponential function. This aligns with the Time-Dependent Dielectric Breakdown (TDDB) model and provides conservative reliability estimations for operating conditions compared to the power model. Experimental data showing greater acceleration factors for IM than for WO failures is also consistent with the TDDB model. Voltage acceleration factors are assessed with greater accuracy for WO than for the IM region even at a relatively small sample size (20 to 40 pcs). The accuracy of $AF_V$ assessments for the IM region can be improved by increasing sample size during HALT."
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > CONCLUSION",
+      "content": "3. Reliability: While failure probabilities for similar AEC-Q200 qualified capacitors differ substantially, PTCs generally exhibit higher reliability than MTCs. For the evaluated parts, the median failure rate and the 10-year failure probabilities were more than an order of magnitude lower for PTCs. Despite failures, PTCs might remain functional and often retain acceptable characteristics that continue improving over time under normal operating conditions. Conservative useful life estimations indicate that 7 out of the 10 capacitor types tested can satisfy long-term mission requirements."
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > CONCLUSION",
+      "content": "4. Failure Rate: FR calculations are highly sensitive to both the calculation method and the acceleration factors used. Consequently, FR estimates for long-term missions may carry significant uncertainties and should be interpreted cautiously. Using log-linear (LL) Weibull modeling, rather than calculations based on the assumption of random failures, provides more adequate and conservative reliability predictions."
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > CONCLUSION",
+      "content": "5. Modeling and Burn-in: Approximating the experimental TTF data with a LL-Weibull model enabled the assessment of voltage acceleration factors, reliability predictions for application conditions, and simulations of the burn-in efficiency. Simulations for the IM region indicated that a 40-hour burn-in at 85 °C and u = 1.3 would substantially reduce IM failures for both types of $MnO_{2}$ capacitors from Manufacturer B without consuming useful life. Simulations for the WO region allow for assessments of risks of reducing useful life of the parts."
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > CONCLUSION",
+      "content": "6. Breakdown Voltage: Breakdown voltages in PTCs tend to increase in the presence of moisture and following HALT. Both effects are likely driven by solid-state anodic oxidation in the defective areas of the dielectric under high electric fields. The effect of HALT on $V_{BR}$ may explain the cause of anti-WO failures."
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > CONCLUSION",
+      "content": "7. Vacuum vs. Air Testing: Preliminary data indicated no significant differences in the behavior of the four types of PTCs during HALT18 in vacuum versus air chambers. If confirmed, reliability characteristics derived from air testing can be applied to operations in a vacuum, though thermal management will require special attention in vacuum environments."
+    },
+    {
+      "block_idx": 124,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > ACKNOWLEDGMENT",
+      "content": "ACKNOWLEDGMENT"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > ACKNOWLEDGMENT",
+      "content": "The authors are thankful to Susana Douglas, NASA Electronic Parts Manager Deputy and to Peter Majewicz, NASA NEPP Program Manager, for support of this study. This work could not have been done without help of the GSFC Parts Analysis Lab specialists."
+    },
+    {
+      "block_idx": 126,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "REFERENCES"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[1] A. Eidelman, S. Zlatopolsky and A. Teverovsky, \"Acceleration Factors for Reliability Assessment of Polymer Tantalum Capacitors,\" in 3rd PCNS Passive Components Networking Symposium, Milan, Italy, 2021, September 7-10, pp. 119-129."
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[2] C. Reynolds, \"Reliability management of tantalum capacitors,\" AVX Technical information, 2001 http://www.avx.com/docs/techinfo/rmtant.pdf"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[3] E. K. Reed and P. L. Spence, \"Long-Term Reliability of Hand-Soldering M55365 Ta Capacitors,\" JPL, Pasadena CA, NASA WBS: 724297.40.43, 2009, http://nepp.nasa.gov"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[4] J. L. Paulsen, \"Reliability Characterization of Tantalum Capacitors with $\\mathrm{MnO}_2$ Counter-Electrode,\" in CARTS Europe: 24th Annual Capacitor and Resistor Technology Symposium, Bad Homburg, Germany, 2006, 25-28 September 2006."
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[5] A. Teverovsky, \"Analysis of Weibull Grading Test for Solid Tantalum Capacitors,\" presented at the CARTS Europe, Munich, Germany, 2010. https://ntrs.nasa.gov/api/citations/20180000031/downloads/20180000031.pdf"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[6] A. Teverovsky, \"Degradation of leakage currents and reliability prediction for tantalum capacitors,\" in 2016 Annual Reliability and Maintainability Symposium (RAMS), Tucson, AZ, 2016, 25-28 Jan., pp. 1-7."
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[7] E. K. Reed, J. N. Kelly and J. L. Paulsen, \"Reliability of Low-Voltage Tantalum Polymer Capacitors,\" in CARTS USA 2005, Palm Springs, CA, 2005, March 21-24, 2005, pp. 189-198."
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "15"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[8] E. Reed and G. Haddox, \"Reliability of High-Voltage Tantalum Polymer Capacitors,\" in CARTS International, Jacksonville, FL, 2011, March 28-31, p. 3.3."
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[9] P. L. Y. Freeman, I. Luzinovz, \"Reliability and Failure Mode in Solid Tantalum Capacitors,\" ESC J. Solid State Sci. Technol., vol. 10, 2021"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[10] C. MotaCaetano, \"Polymer Tantalum Capacitors Continue to Toughen Up to Meet Automotive Demands,\" KEMET Engineering Center, 2019, https://ec.kemet.com/polymer-tantalum-capacitors-continue-to-toughen-up-to-meet-automotive-demands."
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[11] P. L. Y. Freeman, \"Derating and Technology in Solid Electrolytic and Polymer Tantalum Capacitors,\" in the 4th Passive Components Networking Symposium (4th PCNS), Sonderberg, Denmark, 2023, 11-14 Sept., pp. 123-128."
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[12] A. Gaonkar, R. B. Patil, S. Kyeong, et al., \"An Assessment of Validity of the Bathtub Model Hazard Rate Trends in Electronics,\" IEEE Access, vol. 9, pp. 10282-10290, 2021"
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[13] A. Teverovsky, \"Anomalous Transients in Chip Polymer Tantalum Capacitors,\" presented at the ESA 3rd International Symposium - Space Passive Component Days, Noordwijk, The Netherlands, 2018."
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[14] A. Teverovsky, \"Breakdown and Self-healing in Tantalum Capacitors,\" IEEE Transactions on Dielectrics and Electrical Insulation, vol. 28, pp. 663-671, 2021"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[15] A. Teverovsky, \"Scintillation Breakdowns and Reliability of Solid Tantalum Capacitors,\" IEEE Transactions on device and materials reliability, vol. 9, pp. 318-324, 2009"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[16] A. Teverovsky, \"Degradation of leakage currents in solid tantalum capacitors under steady-state bias conditions,\" in Electronic Components and Technology Conference (ECTC), 2010 Proceedings 60th, 2010, 1-4 June 2010, pp. 752-757."
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[17] A. Teverovsky, \"Effect of Moisture on AC Characteristics of Chip Polymer Tantalum Capacitors,\" IEEE Transactions on Components, Packaging and Manufacturing Technology, vol. 9, pp. 2282-2289, 2019"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[18] A. Teverovsky, \"Evaluation of Feed-Through Polymer Tantalum Capacitors for Space Applications,\" NASA STI Program, Greenbelt, MD, NEPP report 2024,"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "[19] Y. Freeman, G. F. Alapatt, W. R. Harrell, et al., \"Anomalous Currents in Low Voltage Polymer Tantalum Capacitors,\" Ecs Journal of Solid State Science and Technology, vol. 2, pp. N197-N204, 2013"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Reliability Assessments of Automotive-Grade Tantalum Capacitors for Space Applications > REFERENCES",
+      "content": "16"
+    }
+  ]
+}

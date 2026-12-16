@@ -1,0 +1,1797 @@
+{
+  "doc_id": "en_mech_007",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_Electrical_Connectors_Contact_Reliability_and_Qualification_in_Space_Flight.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_Electrical_Connectors_Contact_Reliability_and_Qualification_in_Space_Flight.pdf",
+  "total_pages": 27,
+  "num_parts": 1,
+  "size_bytes": 1336722,
+  "sha256": "33e351fc55465326ee6ca508a3bc56bfe80230650e412a7c9e8464e14003e9db",
+  "num_blocks": 220,
+  "num_vlm_transcribed": 4,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications",
+      "content": "CompactPCI® Connectors In Space Flight Applications"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications",
+      "content": "Prepared By:"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications",
+      "content": "Richard Williams (Code 562)\nKusum Sahu (Code 562)"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications",
+      "content": "Reviewed By:"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications",
+      "content": "Dr. Henning Leidecker, (Code 562)"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications",
+      "content": "Terry King (Code 562)"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications",
+      "content": "Dr. John Day (Code 560)"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications",
+      "content": "AETD cPCI Review Committee"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications",
+      "content": "August 3, 2007"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications",
+      "content": "Page 1 of 22"
+    },
+    {
+      "block_idx": 11,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications > Table of Contents",
+      "content": "Table of Contents"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications > Table of Contents",
+      "content": "I. Introduction 3  \nII. Specifications for CompactPCI® Connectors 4  \nIII. Comparison and Interchangeability of CompactPCI® with Hypertronics Connector 5  \nIV. Industry and NASA Experience 13  \nV. Reliability Issues and Mitigation Strategies employed by NASA Space flight hardware builders 18  \nVI. Recommendations 20  \nVII. References 21  \nAppendix A Quantitative Reliability of CompactPCI® Connectors in Spacecraft by Henning Leidecker 22"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications > Table of Contents",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "CompactPCI® Connectors In Space Flight Applications > Table of Contents",
+      "content": "Page 2 of 22"
+    },
+    {
+      "block_idx": 15,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 3,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$",
+      "content": "CompactPCI® Connectors in Space Flight Applications $^{1}$"
+    },
+    {
+      "block_idx": 16,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > I. Introduction",
+      "content": "I. Introduction"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > I. Introduction",
+      "content": "This report documents the current status of CompactPCI® connectors in GSFC spaceflight applications. To the extent the information is known, this report summarizes to what component quality level each NASA contractor (referred to as OEM in this report) procured the parts, and what board level and system level testing was performed. The report also provides the current status of the reliability assessment for each GSFC project based on the results of testing and FMEA (Failure Mode Effects Analysis)."
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > I. Introduction",
+      "content": "This report addresses how the CompactPCI® connectors came into existence, and how these became the connector style chosen by many designers of space flight hardware. It identifies the design philosophy and the lack of robustness which has led to several known failure modes. These failure modes include fretting of connector pins during vibration, shock and thermal cycling, exposure of underplating, and increased resistance, including brief excursions to very high resistance. Each of these are signs of aging, which becomes an increasing concern for long duration orbiting space flight applications."
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > I. Introduction",
+      "content": "This report addresses the mitigation strategy to replace CompactPCI® connectors with space qualified Hypertronics 2mm cPCI connectors. The Hypertronics 2mm cPCI connectors are pin-to-pin compatible with the CompactPCI® connectors and meet all of the same technical requirements, except the ability to hot mate, and to mate directly with a CompactPCI of the opposite gender. A detailed comparison of the CompactPCI® connector and the Hypertronics 2mm cPCI connector is provided to describe the ruggedness of Hypertronics connector for space flight applications."
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > I. Introduction",
+      "content": "Finally, this report makes recommendations for flight hardware for the future missions where the hardware is yet to be built, as well as for the hardware which has already been built with CompactPCI® connectors."
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > I. Introduction",
+      "content": "$^{1}$ CompactPCI $^{\\circledR}$ is the name given to connectors that meet the requirements of the PICMG2.0 specification. This specification has no reliability requirements for space flight applications. The name CompactPCI $^{\\circledR}$ is registered to the PCI Industrial Computer Manufacturing Group (PICMG). For the purpose of this paper, CompactPCI $^{\\circledR}$ is the name given to all commercial/industrial connectors that meet these specifications. CompactPCI $^{\\circledR}$ connector is a special case of a general set of connectors called “2.0mm Hard Metric” connectors. Their mechanical and electrical performances are identical and so the same reliability issues apply to both CompactPCI $^{\\circledR}$ and Hard Metric connectors."
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > I. Introduction",
+      "content": "The term cPCI is often used synonymously with CompactPCI®, but cPCI is not a registered name. That being the case, in this paper, the Hypertronics connector is referred to as the 2mm cPCI connector. Hypertronics calls it the \"2mm connector\" and also the \"Ruggedized 2mm connector\"."
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > I. Introduction",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > I. Introduction",
+      "content": "Page 3 of 22"
+    },
+    {
+      "block_idx": 25,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > II. Specifications for CompactPCI® Connectors",
+      "content": "II. Specifications for CompactPCI® Connectors"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > II. Specifications for CompactPCI® Connectors",
+      "content": "The following two governing documents apply to CompactPCI® connectors:"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > II. Specifications for CompactPCI® Connectors",
+      "content": "1. IEC61076-4-101 Connectors for Electronic Equipment – Printed Circuit Board Connectors with Assessed Quality."
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > II. Specifications for CompactPCI® Connectors",
+      "content": "This specification is an international standard defining requirements for 2mm hard metric printed circuit board connectors. CompactPCI® is a subset of 2mm “Hard Metric” connectors. Another example of a 2mm hard metric connector is Euro-metric. This specification addresses the construction of the connectors as well as mechanical and electrical testing requirements."
+    },
+    {
+      "block_idx": 29,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > 2. PICMG 2.0 $^{TM}$ CompactPCI® Specification",
+      "content": "2. PICMG 2.0 $^{TM}$ CompactPCI® Specification"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > 2. PICMG 2.0 $^{TM}$ CompactPCI® Specification",
+      "content": "This specification establishes two “Standard” processor board configurations with “standard” contact assignments. The 3U configuration utilizes two 2mm connectors. The 6U configuration utilizes five 2mm connectors. This specification defines the electrical (pin assignments) and mechanical configuration requirements of the CompactPCI® connector."
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > 2. PICMG 2.0 $^{TM}$ CompactPCI® Specification",
+      "content": "It is important to note that the main focus of these specifications is to define the requirements for inexpensive high pin density (2mm pin-to-pin spacing) connectors for use in commercial/industrial applications. The emphasis is on interchangeability between different manufacturers and the ability to hot mate the connectors. The main user of these connectors is the telecommunications and data communications industries. These specifications do not mention reliability. These specifications do not address either the short term stresses associated with Spacecraft launch or the long term reliability concerns of using these connectors in the demanding environment of space."
+    },
+    {
+      "block_idx": 32,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Space Qualified cPCI Connector",
+      "content": "Space Qualified cPCI Connector"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Space Qualified cPCI Connector",
+      "content": "The need for a reliable connector to replace the CompactPCI® connectors currently used by various space flight hardware builders led to a partnership between GSFC and Hypertronics to develop an alternative that would be more reliable in space flight applications. Hypertronics designed the 2mm cPCI connector utilizing a smaller Hypertac® wire basket military socket contact with known good reliability. A test plan was designed in collaboration with GSFC to determine if this connector meets the needs of space flight applications. The testing has been successfully completed by Hypertronics and the connector has been approved for space flight usage by GSFC. A NASA/GSFC procurement specification for these connectors, S-311-P-822, is expected to be released in August 2007."
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Space Qualified cPCI Connector",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Space Qualified cPCI Connector",
+      "content": "Page 4 of 22"
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > III. Comparison and Interchangeability of CompactPCI® with Hypertronics Connector",
+      "content": "III. Comparison and Interchangeability of CompactPCI® with Hypertronics Connector"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > III. Comparison and Interchangeability of CompactPCI® with Hypertronics Connector",
+      "content": "Commercial CompactPCI® connectors utilize stamped fork contacts having two (2) points of contact engagement, and compliant pin terminations into PC Boards. In contrast, the Hypertronics 2mm cPCI connector employs five (5) spiral connection zones in all axes, and board terminations are soldered connections. The platings do not use pure tin, and so there is no tin whisker related risk of shorting. Also, the shell is made from a higher temperature molding material capable of withstanding soldering operations. The shell material is selected to meet NASA outgassing requirements. As a result, the Hypertronics 2mm cPCI connector is a much more reliable connector when used in harsh environments."
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > III. Comparison and Interchangeability of CompactPCI® with Hypertronics Connector",
+      "content": "The purpose and design of the CompactPCI® and Hypertronics 2mm cPCI connectors are very different. The CompactPCI® connector was designed for use in the telecommunication and data communication industries where temperatures are fairly stable, and shock and vibration are far less than in spacecraft launches. Furthermore, in these industrial applications, it is common practice to swap out and upgrade cards on a periodic basis. When failures happen, there is typically no interest in determining the cause of the failure; thus, there are no data on reliability generated by these users. In spite of the lack of reliability data, these connectors have found their way into high reliability applications in demanding environments for which they were not designed. Their usage has resulted as a by-product of the designers' effort to utilize the CompactPCI® architecture in space applications, and the previous lack of a space qualified 2mm high density connector."
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > III. Comparison and Interchangeability of CompactPCI® with Hypertronics Connector",
+      "content": "As a result of the need for a high reliability CompactPCI® connector, the Hypertronics 2mm cPCI connector was developed. The Hypertronics connector was designed for the harsh environments of space flight and the demands for long term reliability. It was also designed to be pin-to-pin compatible with CompactPCI® and to have the same PC board footprint. See Figures 1 and 2 below for a pictorial comparison of each connector. The Hypertronics 2mm cPCI and the CompactPCI® connectors are not directly mateable. However, Hypertronics offers an adapter that allows the two to mate. This is important for utilizing the support equipment that is typically used for termination of commercial CompactPCI® connectors."
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > III. Comparison and Interchangeability of CompactPCI® with Hypertronics Connector",
+      "content": "One feature that the CompactPCI® connector has that is not available in the Hypertronics 2mm cPCI is the ability to hot mate – remove and install cards without removing backplane power. The CompactPCI® connector accomplishes this by staggering the lengths of the pins. The ground pins are the longest, followed by the power pins, with the signal pins being shortest. This is an important feature in the telecommunication and data communication industries, but is not necessary for normal spaceflight applications. The only possible exception may be use on the International Space Station where manned repair, while in use, may be required."
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > III. Comparison and Interchangeability of CompactPCI® with Hypertronics Connector",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > III. Comparison and Interchangeability of CompactPCI® with Hypertronics Connector",
+      "content": "Page 5 of 22"
+    },
+    {
+      "block_idx": 43,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > III. Comparison and Interchangeability of CompactPCI® with Hypertronics Connector",
+      "caption": "Figure 1 – Picture of commercial CompactPCI® connector",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_007__p00/images/49849df985835f4617d656b1fe2986153f863dad4df82c2329de731fcc273e2f.jpg",
+      "content": "Figure 1 – Picture of commercial CompactPCI® connector",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 44,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > III. Comparison and Interchangeability of CompactPCI® with Hypertronics Connector",
+      "caption": "Figure 2 – Picture of Hypertronics 2mm cPCI connector",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_007__p00/images/e9e3c1636cbf0d1c19f9c2be6e37d843fb8a40ae35738576f6d6eda678614303.jpg",
+      "content": "Figure 2 – Picture of Hypertronics 2mm cPCI connector",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > III. Comparison and Interchangeability of CompactPCI® with Hypertronics Connector",
+      "content": "The two connectors look quite similar; however, they differ in contact construction, contact plating, shell material and PC board terminations. The following sections provide a side-by-side comparison of the two connectors in these areas."
+    },
+    {
+      "block_idx": 46,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "Contact Construction"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "The CompactPCI® connector is designed with blade-shaped pins on the (female) “backplane connector”, and bifurcated socket tines on the right angle (male) “daughter card connector”. The contacts are typically stamped out of phosphor bronze, or in at least one case, beryllium copper. See Figure 3 below for examples of the CompactPCI® contacts. Included in Figure 3 is a cross-sectional view of the bifurcated socket tines compliments of Diane Kolos, NASA/GSFC Materials Engineering Branch."
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "Page 6 of 22"
+    },
+    {
+      "block_idx": 50,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_007__p00/images/ee04d390153a87fba35acf616aa6d19d646e7e4409b509a58340d601ec6434b2.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a CompactPCI® connector's contact construction, illustrating the internal layout, shielding, and contact arrangement for reliability analysis in space flight applications.\n\n2) Axes & units: Not applicable (no graph or coordinate system).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- Insulator thickness: 3 mm.\n- Male contacts in 3 different lengths: 8.2 mm, 9.7 mm, and 11.2 mm.\n- Two outer rows for shielding purposes.\n- Two-sided contact springs.\n- Press-fit zones on both the backplane and the printed circuit board (PCB).\n- Centerline and Row B indicated for alignment.\n\n4) Parameter coupling or stress constraints shown:\n- Shielding is provided by two outer rows and upper/lower shields to reduce electromagnetic interference.\n- Contact length variation (8.2 mm, 9.7 mm, 11.2 mm) suggests different insertion depths or electrical paths, potentially affecting contact resistance and reliability.\n- Press-fit zones on the backplane and PCB indicate mechanical and electrical connection points, with the 3 mm insulator thickness likely influencing the mechanical stability and electrical isolation.\n- The use of two-sided contact springs implies a design for reliable electrical contact under mechanical stress, such as vibration or thermal cycling."
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "Page 7 of 22"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "Figure 3a – Example of typical CompactPCI® blade"
+    },
+    {
+      "block_idx": 54,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "caption": "Figure 3b – Cross-Section of CompactPCI® Bifurcated Socket Tines (Diane Kolos, NASA/GFSC). Magnification is 8x.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_007__p00/images/0f215207967a2988e90e91ba22e3871190e3ae422939d812702c20d247c7e5aa.jpg",
+      "content": "Figure 3b – Cross-Section of CompactPCI® Bifurcated Socket Tines (Diane Kolos, NASA/GFSC). Magnification is 8x.",
+      "vlm_transcription": "1) Figure type & purpose: Cross-sectional micrograph of CompactPCI® bifurcated socket tines, illustrating contact construction for reliability analysis in space flight applications.\n\n2) Axes & units: Not applicable (micrograph, no plotted axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data plotted).\n\n4) Parameter coupling or stress constraints shown: The image shows the bifurcated (split) tine design of the socket contacts, which is a mechanical feature intended to provide consistent contact force and improve reliability under vibration and thermal cycling. The magnification is 8x. The tines are designed to maintain electrical contact with mating pins, and their geometry influences contact resistance and durability. The image does not show specific stress constraints or coupling parameters."
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "This connection system only allows for two points of contact where the pin mates to the socket. This type of connection may cause intermittent loss of connectivity due to “Contact Spreading” during vibration. The analogy of a “clothes pin” describes this loss of connectivity – if one of the two sides makes a weak contact, or the side spreads apart, the connection is lost. Over an extended period, this connection design can also cause increased contact resistance as the result of “Fretting” and build up of fretting debris."
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "Fretting is the wearing down of the plating due to the relative movement of the contacts during vibration or thermal cycling. This relative motion scrubs the gold finish off of the contact mating surfaces revealing the underlying base material which is susceptible to corrosion. Figure 4 shows an example of fretting as revealed in a Ball Aerospace DPA report."
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "It is also worth noting that the “Stamped” manner in which the pin and socket tines are made often results in a “file-like” surface on the pin and socket interfaces. Through vibration or mating, this action “files” away the gold plating. This surface appearance can be seen in Figure 4 as diagonal striations in the plating."
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "Page 8 of 22"
+    },
+    {
+      "block_idx": 60,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "caption": "Figure 4 – Example of Fretting as reported in Ball Aerospace DPA following vibration testing. Darkened region is exposed base metal.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_007__p00/images/ca99bacefcec253c0c6b8e8fbc5c9650c708160bb1ec115f37ce8359d6de790a.jpg",
+      "content": "Figure 4 – Example of Fretting as reported in Ball Aerospace DPA following vibration testing. Darkened region is exposed base metal.",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing fretting corrosion on electrical connector contacts after vibration testing. Purpose is to illustrate contact degradation in space flight applications.\n\n2) Axes & units: No axes are present. Scale bar indicates 100.0 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data points, curves, or formulas are present. The scale bar provides a length reference of 100.0 µm. The image is labeled \"25.0kV\" which likely refers to the electron beam voltage used in the imaging (e.g., SEM), not a measured parameter.\n\n4) Parameter coupling or stress constraints shown: The image shows darkened regions (exposed base metal) resulting from fretting wear, which is a failure mechanism caused by small-amplitude vibrations. This indicates mechanical stress (vibration) leading to material degradation (fretting corrosion) at the contact interface. The context implies that this is a reliability concern for connectors in space flight environments."
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "Corrosion (oxidation, hydration, or other reactions depending on ambient fluids) will happen as the base metal is exposed to (moist) air. Fretting can be detected electrically as an increase in contact resistance after exposure to vibration, shock, or thermal cycling; it can also be seen under inspection with a microscope, or using Energy Dispersion X-Ray Spectroscopy (EDS). ASTM B868 (Specification for Contact Performance of Electrical Connection System) states that it is a “well-established principal that contact resistance, its change with time under an appropriate life test sequence, and sample-to-sample variability are the most reliable indicators of connection quality.” In other words, as the average resistance of a connection goes up, the resistance can become chaotic, making the connection intermittent."
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "Fretting is a significant problem observed during the vibration testing and thermal cycling of boxes using CompactPCI® connectors from various manufacturers including ERNI, VALCONN, and Tyco/AMP. Fretting is the usual cause of “wear out” of CompactPCI® contacts. In summary, two points of contact in a mated contact pair results in a weak point in the connector design due to contact spreading, fretting and the subsequent corrosion of the base metal."
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "A8 J4 300X Backscatter"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "Page 9 of 22"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "The Hypertronics 2mm cPCI connector is designed using their patented Hypertac® contact. The Hypertac® contact offers many spiral connection zones between the pin and the wire basket socket sleeve; five (5) zones are used for the 2mm cPCI case. This type of contact construction virtually eliminates the potential for fretting to occur and for intermittent loss of connectivity due to vibration. See Figure 5 below for an example of the Hypertac® contact; ten zones of contact are shown in this example."
+    },
+    {
+      "block_idx": 67,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "caption": "Figure 5 - Example of the Hypertac® contact system",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_007__p00/images/534317461a97dcdd6cdb1741ae5b33bb4629c4cd1675bcdce887fbdc1271fdf5.jpg",
+      "content": "Figure 5 - Example of the Hypertac® contact system",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram illustrating the mechanical insertion process of a pin into a contact sleeve in the Hypertac® contact system, used to demonstrate the contact engagement sequence.\n\n2) Axes & units: Not applicable; this is a sequential diagram, not a plot.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable; no numerical data, scales, or formulas are present.\n\n4) Parameter coupling or stress constraints shown: The diagram shows three stages of pin insertion: (a) wire sleeve before insertion at pin, (b) pin partially inserted into sleeve, (c) pin completely inserted into sleeve. This sequence implies a mechanical engagement process where the pin is inserted into a sleeve, likely to ensure a secure electrical connection. The visual suggests that the sleeve is designed to grip the pin upon insertion, which may relate to contact force and mechanical stability, but no specific values or constraints are provided."
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "Related to the importance of contact construction, is the importance of retaining the connectors, and therefore their respective contacts, fully seated during operation. This is one of the main causes of the fretting of the contacts during vibration. Both the CompactPCI® and the Hypertronics 2mm cPCI connectors lack a clamping mechanism to keep the connector pairs fully mated, and free of any relative motions between pin and socket larger than a few micrometers. Regardless of which connector system is used, a locking mechanism must be in place to keep the daughter card from moving relative to the backplane. This is typically accomplished in space flight applications by incorporating an edge card wedge lock to hold the board tight in the chassis. This keeps the daughter card from demating within the chassis, but it does not address the potential for the backplane to move relative to the daughter card. For instance, during vibration or thermal cycling the backplane will flex, causing the mated connector pair to move relative to each other. It becomes necessary to perform vibration and shock analysis to determine if additional reinforcement of the backplane is necessary to prevent excess flexing. And this testing must be carried out using items that are a faithful replica of the flight items to attain accurate duplication of the flight-like displacements."
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "The CompactPCI® approach for the telecommunication and data communication industries is to have card locks at the ends of the PC board that push the daughter card connector into its mate on the backplane. With card locks on, PC boards and daughter cards are likely to return to their nominal installation position after the “mild” vibration exposures experienced in telecommunication applications."
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Contact Construction",
+      "content": "Page 10 of 22"
+    },
+    {
+      "block_idx": 72,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Material Selection",
+      "content": "Material Selection"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Material Selection",
+      "content": "Neither of the two governing CompactPCI® documents, IEC61076-4-101 nor PICMG 2.0, defines what material should be used for the shell. That being the case, the shell material selection is completely up to the discretion of the manufacturer. This material was not selected for its robustness to harsh environments, and in particular, stability under soldering temperatures (since soldering is not part of the design for this connector). It was selected based on cost and commercial experience (ease of manufacture, yield etc.). A contractor reported an experience to NASA which states that during operation, two examples of the plastic shell of a CompactPCI® connector (which was solder installed) split from end-to-end."
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Material Selection",
+      "content": "The Hypertronics 2mm cPCI connector was designed for high reliability applications including space flight use. It was designed to be soldered onto a PC board, and the shell material was selected appropriately. Since NASA was involved in the development process of this connector, Hypertronics selected an insulator material that not only meets NASA temperature requirements, but also meets NASA outgassing requirements."
+    },
+    {
+      "block_idx": 75,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Termination",
+      "content": "Termination"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Termination",
+      "content": "The manner in which the connectors terminate to the PC board is another key difference between these two connectors. The CompactPCI® connectors are designed with compliant pin terminations. The terminations are designed bulged out, similar to the eye of a needle, so that as the connector termination lead is pressed into the PC board the termination leads are scored into the plated through-hole barrels on the PC board. A problem that can occur, and contractors have confirmed, is that the termination leads can bend over as the connector is forced onto the board. If this occurs, then both the board and connector most likely will need to be scrapped. Bent contacts can be detected by visually inspecting the connector location from the bottom-side of the PC board. If you cannot see a pin in each hole you probably have a bent over termination. Another way to check for bent over terminations is through pin-to-pin continuity checks."
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Termination",
+      "content": "NASA discourages the use of press-fit or compliant pin terminations in flight hardware. NASA prefers that all components should be soldered in place; plated-through barrels are to be 100% filled with solder. However, soldering press-fit or compliant pin terminations in place has raised a number of problems. The terminations do not have a solderability requirement, and some terminations are not wet by the solder. The large thermal mass of this high density connector, and the large thermal mass of the accompanying PC boards, impose a long time for heating to soldering temperatures, and opens the risk of thermal degradation of the heat-treatment of the work hardened pins and of the plastic shell; it also can exacerbate damage to the PC board that may have been initiated by insertion of the compliant pin. The close fit of the compliant pin into the plated-through barrel and any non-wetting character to the pin interferes with solder filling the plated-through barrel: fills to as little as 30% have"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Termination",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Termination",
+      "content": "Page 11 of 22"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Termination",
+      "content": "been seen, and fills of 50% to 60% are the norm. X-rays can be used to determine the fill-fraction, but cannot determine whether the solder is wetting the pin."
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Termination",
+      "content": "Knowing the preference of the space community for soldered terminations, Hypertronics designed the 2mm cPCI connector with solderable terminations and high temperature molding material. The additional heat of soldering process is not an issue, as is the case with commercial CompactPCI® connectors. Proper attention to removal of solder flux remains necessary."
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Termination",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Termination",
+      "content": "Page 12 of 22"
+    },
+    {
+      "block_idx": 84,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > IV. Industry and NASA Experience",
+      "content": "IV. Industry and NASA Experience"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > IV. Industry and NASA Experience",
+      "content": "NASA has flown a few spacecraft, with CompactPCI® connector quantities ranging from a few to as many as 30. These missions have lasted a few months to a few years, with rather benign environments with regard to thermal cycling. So far, these missions have experienced no operational problems that have been assigned to the used of the CompactPCI® connectors."
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > IV. Industry and NASA Experience",
+      "content": "In addition, their performance in the telecommunication and data communication industries has been generally successful, although we must keep in mind that these connectors are used in \"hot swap\" situations that allow replacement of entire boards when any fault is noted, and the failing boards are rarely subjected to a failure analysis to assign the cause of the failure: these industries do not generate rigorous failure rate data for any of the parts they use. Still, there have been several situations, well-known to community, of selected parts-types that have demonstrated unacceptably poor performance in the field (e.g., aluminum electrolytic capacitors, counterfeit circuits, quartz crystal wristwatches made using 99.5% tin and 0.5% copper solder): generally poor performance becomes known, and that is not yet the case for CompactPCI® connectors, over their typically several years of use."
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > IV. Industry and NASA Experience",
+      "content": "Based on this experience, and on estimates of the rates of degradations caused by the mechanism discussed above, the extent of degradation is estimated low during preparations for space flight applications."
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > IV. Industry and NASA Experience",
+      "content": "The extent of degradation is expected to increase sharply as the mission duration increases since there are several degradation mechanisms that each accelerate with time. The degradation mechanisms that cause contact resistance to increase in CompactPCI® connectors, and that lead to bursts of brief excursions to high resistance, accelerate with time. If contact fretting of the gold plated contact surface occurs during the spacecraft thermal cycling, shock and vibration testing, then oxides/corrosion will develop, and increase contact resistance, as well as increase the frequency of bursts of brief excursions to very high resistances. And relaxation of the compliant pins in the plated-through barrels also results in an increasing connection resistance: this causes increased joule heating in low-power lines (carrying up to a nominal ampere of current) and this heating can increase the rate of relaxation throughout the neighborhood of this pin. As contact resistance increases with extended time, the likelihood of failure increases as well. Since CompactPCI® connectors have only been used in space flight applications for short durations (few months to 2 years, and in missions like STEREO and Deep Impact for which the amplitude of thermal cycling is very low, relative to many Earth-orbiting missions) there is no significant data showing potential reliability past this point. There are, however, significant indicators (i.e., fretting corrosion, intermittance, contact resistance increase) during very limited testing performed on flight and flight-like hardware that imply potential problems for longer missions. The growth of dendrites in delaminated PC boards, and of tin whiskers on pins whose tin coating contains less than $0.5\\%$ of lead, are also delayed failures, for which successful operation during ground testing offers sharply limited evidence of continued successful operations into the future."
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > IV. Industry and NASA Experience",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > IV. Industry and NASA Experience",
+      "content": "Page 13 of 22"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > IV. Industry and NASA Experience",
+      "content": "It should also be noted that the approach of extending data obtained on flight-like hardware using CompactPCI® connectors to flight hardware using CompactPCI® connectors has a very significant flaw: these connectors have no manufacturing lot specific inspections or traceability requirements, and even connectors from the same Lot Date Code (LDC) can have entirely different materials and fabrication processes. On the other hand, if testing is performed on the flight hardware, we can be certain that we are consuming the life of these connectors before launch. Hence, this is a connector system for which we cannot “screen in” reliability, or even estimate it, in the usual ways."
+    },
+    {
+      "block_idx": 92,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > GSFC Flight Project Usage",
+      "content": "GSFC Flight Project Usage"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > GSFC Flight Project Usage",
+      "content": "CompactPCI® connectors were designed for commercial/industrial applications. Since 1999, designers have adopted the compact PCI standard processor board lay-out, and these connectors became their choice for backplane connectors by default since no space qualified CompactPCI® connectors were available. Their usage has occurred in several NASA/GSFC projects including STEREO, AIM, GLAST and NPP. Below is a summary of the CompactPCI® connectors used and the experiences each project had with them. Although several of GSFC projects have been allowed to launch with flight hardware using CompactPCI®, this should not be considered precedence for future missions. Future missions should use the space qualified Hypertronics 2mm cPCI connector."
+    },
+    {
+      "block_idx": 94,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > STEREO",
+      "content": "STEREO"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > STEREO",
+      "content": "The SECCHI instrument on the STEREO spacecraft uses a VALCONN CompactPCI® connector on its RAD750 Single Board Computer. The on-board computer for the STEREO spacecraft uses an AMP CompactPCI® connector. Also, the Observatory uses AMP CompactPCI® on IEM and Valconn CompactPCI® on SEB. Twenty-seven CompactPCI® connectors in all are used on the STEREO spacecraft. Since there are two STEREO spacecrafts flying, 54 CompactPCI® connectors are in space flight."
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > STEREO",
+      "content": "STEREO testing revealed bursts of brief excursions to high resistance during thermal cycling. This is documented in a STEREO cPCI Qualification Summary / Anomaly Investigation presented by A. Jacques and M. Jones (2003). A decision to launch STEREO without replacing these connectors was based on detailed FMEA analysis that verified there were no signals passing through these connectors during launch that would cause serious problems for the mission. And the Sun-orbits of the two STEREO spacecraft sharply limit thermal cycling to several degrees at most."
+    },
+    {
+      "block_idx": 97,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > AIM, SORCE, and GALEX",
+      "content": "AIM, SORCE, and GALEX"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > AIM, SORCE, and GALEX",
+      "content": "The AIM spacecraft used one CompactPCI® connector pair on the RAD6000 Single Board Computer. The project approval to launch with the RAD6000 was based on the heritage of this board on SORCE, GALEX, and Orbview-4, and 1,000 hours of operation in box and spacecraft test by the OEM. Note that 1,000 hours does not speak to “wear out” --- this data has no place in evaluating against such a threat; instead, it only gives us hope that there is no “infant mortality”."
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > AIM, SORCE, and GALEX",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > AIM, SORCE, and GALEX",
+      "content": "Page 14 of 22"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > AIM, SORCE, and GALEX",
+      "content": "NASA launched the SORCE satellite on 25 January 2003. The satellite flies at an altitude of 640 km in a 40-degree-inclination orbit around the Earth. On board SORCE are four instruments. Thus, there is the potential for “age” --- it has been around for four years now, and is still sending back data at a great pace --- however, the on-board computer experienced an anomaly on 14 May 2007, placing the spacecraft in safe hold. The spacecraft was fully recovered on 20 May, and is now operating normally. The root cause is still under investigation by LASP and OSC, but there is no announcement of any finding, and there is a suggestion that none may be forthcoming. The question is whether a CompactPCI® connector burst of brief duration high resistances could have driven this safe hold."
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > AIM, SORCE, and GALEX",
+      "content": "GALEX was launched 28 April 2003 from Cape Canaveral Air Force station by a Pegasus XL rocket into an orbit of 690 kilometers (428 miles) above Earth. The planned mission duration is 29 months. It is still working --- there has been down time caused by a high voltage problem, but it is not likely that the down time was related to a CompactPCI® connector."
+    },
+    {
+      "block_idx": 103,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > GLAST",
+      "content": "GLAST"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > GLAST",
+      "content": "The GLAST project has ERNI CompactPCI® connectors on the backplanes and RAD750 boards on the spacecraft and instruments. A total of approximately 50 CompactPCI® connectors in all are used on the spacecraft. These connectors were soldered onto the boards to minimize the negative effects of vibration. Radiographic inspection revealed that the solder fill of the terminations ranged from 40% to 60%. However, x-rays cannot tell whether the solder has wetted the pin. To further investigate the extent of the CompactPCI® problem, the GLAST project performed a powered vibration test on the assembled connectors. The FMEA analysis revealed that any signals which passed through these connectors during launch would not cause a loss of mission."
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > GLAST",
+      "content": "The GLAST project is using two RAD750 boards on the spacecraft, and only one is needed for successful mission operation. The LAT instrument is using five RAD750 boards. Three of these boards are in the EPU (Event Processing Unit) and two are in the Spacecraft Interface Unit (SIU). The EPU needs two of the three units, and SIU needs one of two units for the science to meet mission requirements. The GLAST project has decided to launch with the existing flight hardware using the RAD750 boards with CompactPCI® connectors. This decision was based upon several factors, including the cost and schedule impact of replacing these connectors with the recently available space qualified Hypertronics 2mm cPCI connectors. The removal of existing connectors from a flight board introduces potential damage to the board, therefore downgrading the boards to non-flight. The project's decision to launch with the existing flight hardware took this concern into consideration as well."
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > GLAST",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > GLAST",
+      "content": "Page 15 of 22"
+    },
+    {
+      "block_idx": 108,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > NPOES Preparatory Project (NPP)",
+      "content": "NPOES Preparatory Project (NPP)"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > NPOES Preparatory Project (NPP)",
+      "content": "The NPOES Preparatory Project (NPP) is using CompactPCI® connectors throughout the project. The spacecraft is using CompactPCI connectors manufactured by ERNI and Tyco/AMP. The VIRS, CRIS, and OMPS instruments are all using Tyco/AMP connectors."
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > NPOES Preparatory Project (NPP)",
+      "content": "The NPP spacecraft procured both ERNI and Tyco/AMP CompactPCI® connectors. The ERNI connectors were procured by a Ball Aerospace SCD that called out screening and qualification testing per 311-INST-001A for printed circuit connectors. However, at the time of procurement, no testing guidelines were available for CompactPCI® connectors to guard against the known failure modes. The AMP connectors were used on the single board computers supplied by BAE system. Additional testing requirements for the AMP connectors are unknown. Ball also installed these connectors in oversized holes on the PC board to allow for better solder fill as the connectors were mounted to the PC board. Coupon analysis was performed by NASA/GSFC on samples sent by Ball Aerospace. The analysis revealed solder fill less than 70%; this does not meet the NASA PWB assembly specification. At the date of this report, Ball Aerospace has not yet performed 100% radiographic inspection as requested by NASA/GSFC Code 300. Intermittancy in the contact connections was identified at functional testing. There was no data lost by any of the operating flight units during thermal cycling and vibration testing."
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > NPOES Preparatory Project (NPP)",
+      "content": "The NPP/VIRS instrument, which is being built by Raytheon, is using Tyco/AMP CompactPCI® connectors with compliant pin terminations that were subjected to supplemental solder on the Honeywell Single Board Computer, and Tyco/AMP compliant pin connectors for all other assemblies. The connectors were procured with limited screening and qualification testing. NASA/GSFC has reviewed both environmental and vibration testing data packages on the single board computer boards and the results are acceptable. There are still a few open issues to close out. For the compliant pin connectors, Raytheon contracted Amphenol to install these connectors. Amphenol has a history of installing these connectors for the US Navy. No additional testing was performed to verify the acceptability of these parts."
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > NPOES Preparatory Project (NPP)",
+      "content": "The NPP/CrIS instrument, which is being built by ITT Fort Wayne, is using Tyco/AMP CompactPCI® connectors with supplemental soldered terminations. Examination of the connectors used on the engineering model revealed fretting wear through the gold plating exposing the under-plate material. The fretting and exposed under-plating were observed after limited environmental testing. As a result of these observations, the OEM ordered the flight CompactPCI® connectors with a thicker gold plate, but holds the actual thickness as proprietary information. No testing has been performed on the flight model connectors to confirm if the thicker gold plating was successful in preventing the exposure of under plating. Evidence from articles researched revealed that thicker gold plating can sometimes lead to flaking of the gold."
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > NPOES Preparatory Project (NPP)",
+      "content": "The OMPS instrument, which is manufactured by Northrop Grumman Space Technology (NGST), uses Tyco/AMP and Samtec CompactPCI® connectors on the backplanes. Following supplemental wave soldering of press fit terminations, cracks were identified in the sides of some of the connectors. This was likely caused by the temperature induced by the wave solder machine, and the choice of a plastic without a design-need to tolerate this temperature. NGST, along with Ball Aerospace, has agreed to replace all cracked connectors and closely monitor the wave solder process."
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > NPOES Preparatory Project (NPP)",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > NPOES Preparatory Project (NPP)",
+      "content": "Page 16 of 22"
+    },
+    {
+      "block_idx": 116,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > SDO, LRO and JWST",
+      "content": "SDO, LRO and JWST"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > SDO, LRO and JWST",
+      "content": "For the SDO, LRO, and JWST projects, the Hypertronics 2mm cPCI connector has been selected as the only cPCI connector to be used for flight applications. Since the soon-to-be-released NASA/GSFC S-311-P-822 procurement specification was not available at the time of procurement, the SDO, LRO and JWST projects procured the cPCI connectors to the Hypertronics part numbers. The Hypertronics part numbers are equivalent to the S-311-P-822 specification."
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > SDO, LRO and JWST",
+      "content": "The vendor supplying the Single Board Computer RAD 750 has been required to use Hypertronics 2mm cPCI connectors in place of the CompactPCI® connectors for SDO, LRO and JWST. It has been confirmed that SDO and LRO single board computers both use Hypertronics connectors, as will JWST when the procurement is placed. The RAD 750 built for NPP, GLAST and some earlier projects employed the CompactPCI® connector."
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > SDO, LRO and JWST",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > SDO, LRO and JWST",
+      "content": "Page 17 of 22"
+    },
+    {
+      "block_idx": 121,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "The two point contact construction strategy employed in CompactPCI® connectors, coupled with the lack of a clamping mechanism to hold the mated pair together, leads to the intermittent loss of connectivity during vibration. Furthermore, fretting of the plating materials due to the relative movement of the blade shaped pins and bifurcated socket tines leads to an increase in contact resistance. Increased contact resistance directly correlates to a decrease in the quality of the electrical connection. The amount of increase in contact resistance which will significantly impact the reliability of a circuit can only be established by analysis of that circuit's requirements, and not inspection of the connector. It is circuit-application dependent. It should be noted however that any increase in contact resistance is a warning sign that the quality of the connection has begun to degrade. A number of space flight hardware builders have observed the onset of increased contact resistance during the vibration testing of flight or flight-like hardware employing these connectors, and also during thermal cycling."
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "It should also be noted that it is only the average contact resistance that is typically measured. It is now reported in many places that an increase in the average contact resistance correlates with the onset of an increasing frequency of brief excursions to very high resistance. The frequency of these excursions, and how they impact each signal in the application, needs to be evaluated before a decision to use these connectors or to launch the existing hardware with these CompactPCI® connectors is made. These are observed to happen under thermal cycling, as well as under vibration and shock."
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "Compliant pin terminations have been seen to rupture barrels and to induce delaminations between layers in PC boards. Delaminated PC boards have grown dendrites between traces, causing leakage paths and even short circuits, carrying tens of milliamperes of current without clearing. Attempts to augment the joint by introducing solder does not heal the delamination, rather, it tends to extend it. On the other hand, ruptured barrels relax the compression between pin and barrel, and sharply increase the electrical resistance, as well as permitting ambient gases to enter the contacting zone, allowing corrosion which further increases contact resistance. In this case, introducing solder can preserve the joint somewhat."
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "One of the strategies employed by NASA space flight hardware builders to reduce the potential for connectivity loss through these compliant pin connectors is to solder the terminations after pressing them in. Although soldering the terminations to the PC board is preferred for high reliability applications, including space applications, there are concerns regarding the impact of soldering on the engagement socket tines employed in CompactPCI® connectors. Soldering heat can potentially relax the “work hardening” manufactured into the phosphor bronze spring that enables press fit. When stress relieved, the spring can plastically deform. This reduces the contact pressure exerted on the pin, increasing the contact resistance."
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "In addition, the shell material used in CompactPCI® connectors has been found to be deformed by the temperatures reached during the soldering process. The evidence of cracking which resulted from thermal exposure to the soldering process is alarming. And, the use of components that crack under soldering temperature is a serious concern for the existing flight hardware using CompactPCI® connectors. Also, soldering heat has caused the plastic shell to retract from the part of the pins next to the pc-board, allowing pin-to-pin visibility: this can allow tin whiskers to bridge between pins, should they grow. (Some pins have been measured to have less than 0.5% of lead by weight, and this opens to possibility of whisker growth.)"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "Page 18 of 22"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "Another problem that was identified with the soldering of CompactPCI® connectors is the removal of solder flux. Because the connector sits flush to the PC board, there is no visibility to remove flux. There have also been instances where solder flux has wicked up into the connector shell itself. Thirdly, if board delamination occurs, flux can enter this area. All of these examples can result in pin-to-pin shorting with resistances ranging from 3 ohms to being short."
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "Another option employed by space flight hardware builders to make the soldered connections has been to oversize the plated through holes, in the expectation of improving solder flow, and then to solder the terminations in place. This has only been marginally successful, and has its own reliability concerns. Inspections at GSFC has shown absence of adequate wetting of the terminations, and failure to get solder to wick up into the plated barrels to the desired 100%. Consequently, NASA has permitted a relaxed supplemental solder barrel-fill target of 70%. The solder barrel-fill in the x-rayed boards has been in the range of 30% to 70%. In addition, increasing the hole size reduces the press fit contribution to termination."
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "It should also be mentioned that the contacts of the CompactPCI® connector are prone to damage when probed for contact resistance measurements or connectivity checks. When probing is required it should be performed on a mated pair. If probing is required on one side of the mate, special equipment is needed, and care should be taken to avoid pin bending."
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "Hypertronics space qualified 2mm cPCI connector shall be used for meeting the requirements of a highly reliable connection for a long period of time in demanding applications. The connection system used by Hypertronics is far superior; the Hypertac® technology has a proven history and appropriate materials are used. Taking all of this into consideration, currently, Hypertronics is the only manufacturer qualified to build a 2mm high density connector for space flight hardware."
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > V. Reliability Issues and Mitigation Strategies Employed by NASA Space Flight Hardware Builders",
+      "content": "Page 19 of 22"
+    },
+    {
+      "block_idx": 135,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VI. Recommendations",
+      "content": "VI. Recommendations"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VI. Recommendations",
+      "content": "The following summarizes the recommendations for the future missions as well as the existing flight hardware that require or employ high density (2mm) Hard Metric connectors (including CompactPCI® connectors, VME, Hypertronics, etc.)."
+    },
+    {
+      "block_idx": 137,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Future Missions",
+      "content": "Future Missions"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Future Missions",
+      "content": "\\- Do not use compliant pin or press-fit technologies for space flight applications."
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Future Missions",
+      "content": "\\- Use connectors with three or more points of contact per socket."
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Future Missions",
+      "content": "\\- Use only space qualified connectors such as Hypertronics 2mm cPCI connectors when a CompactPCI®-like connector is needed."
+    },
+    {
+      "block_idx": 141,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "Existing Flight Hardware"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "\\- Replace CompactPCI® connector with Hypertronics 2mm cPCI connector."
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "\\- If a CompactPCI® connector is already installed, and the application is such that a Hypertronics 2mm cPCI connector cannot be substituted, the following strategies must be employed."
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "\\- Vibration and thermal cycling tests on Engineering and Qualification samples should be performed in such a way to ensure that sufficient gold contact is present at the end of the mission in flight hardware."
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "\\- If terminations are soldered, verify that the soldering process is reliable and non-destructive of other properties. For example, ensure that the soldering heat does not stress or crack the plastic shell. Soldering verification should be performed on a sample basis with the sample being representative of flight board configuration and thermal mass."
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "\\- Inspection"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "\\- At every mate/demate, inspect the socket tines with a magnifier and the pins with a flashlight to verify that the contacts have not been bent."
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "\\- Train handlers in the importance of CompactPCI® inspection. Also train the handlers in how to perform this inspection."
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "\\- Probing has caused damage to the sockets. Use a mated pair when probing."
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "\\- Any anomalies in performance that occur during flight verification testing, that could be attributed to a connector showing high resistance or intermittent opens, should be documented and dispositioned."
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "\\- All critical connections should be routed through two (or more) lines for redundancy."
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "\\- Perform a detailed FMEA to evaluate the risk associated with the failure modes outlined in the report. If FMEA was performed earlier, but did not take into account the condition outlined below, it must be performed again. Specifically, the FMEA should address failures caused by:"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "\\- Increased contact resistance (10 to 100 ohms) and brief excursions to open circuit (0.2nS to 10's of mS) due to fretting."
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "\\- Pin-to-pin shorting (resistance short to 3 Ohms) that could be caused by solder flux, board delamination, or tin whiskering."
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "Evaluate each application to identify critical connections. FMEA, as a minimum, should be performed on all critical connections."
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > Existing Flight Hardware",
+      "content": "Page 20 of 22"
+    },
+    {
+      "block_idx": 158,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VII. References",
+      "content": "VII. References"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VII. References",
+      "content": "\"RAD750 on Deep Impact\", D. Clark; (2005)"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VII. References",
+      "content": "\"A Field Study of Connector Reliability\"; Yager/Nixon; (1984)"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VII. References",
+      "content": "\"STEREO cPCI Qualification Summary / Anomaly Investigation\"; A. Jacques/M. Jones; (2003)"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VII. References",
+      "content": "“Rework of CompactPCI® Backplane and Slice Connectors”; JPL Document D-20518; S. Barr/G. Boreham; (2001)"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VII. References",
+      "content": "\"A Field Study of the Electrical Performance of Separable Connectors\"; T.G. Grau; (1978)"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VII. References",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VII. References",
+      "content": "Page 21 of 22"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VII. References",
+      "content": "Appendix A"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VII. References",
+      "content": "Quantitative Reliability of CompactPCI® Connectors in Spacecraft"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VII. References",
+      "content": "By Henning Leidecker"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VII. References",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "CompactPCI® Connectors in Space Flight Applications $^{1}$ > VII. References",
+      "content": "Page 22 of 22"
+    },
+    {
+      "block_idx": 171,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 23,
+      "breadcrumb": "Executive Summary",
+      "content": "Executive Summary"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Executive Summary",
+      "content": "CompactPCI® connectors are inexpensive high pin density connectors, designed and built for use in applications where temperatures are fairly stable, and vibration and shock are virtually nonexistent compared with spacecraft launches. Their use in space applications has happened as a by-product of efforts to utilize the CompactPCI® architecture in space applications, and the previous lack of a space qualified 2mm high density connector."
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Executive Summary",
+      "content": "CompactPCI® connectors use stamped fork contacts having two (2) points of contact engagement, and compliant pin terminations into PC Boards. The absence of a rigid plug-to-socket clamping system makes this “two points of contact” system vulnerable to fretting corrosion, resulting in increased contact resistance, and in bursts of brief excursions to high resistance: this is a decrease in the quality of the electrical connection. This has been seen in most tests of these connectors, including NPP tests. The amount of increase in contact resistance, and the effects of brief “opens” (or near opens), on the reliability of a circuit can only be established by analysis of that circuit’s requirements, and not by inspection of the connector: the reliability is circuit-application dependent. It should be noted however that any increase in contact resistance is a warning sign that the quality of the connection has begun to degrade. A number of space flight hardware builders have observed the onset of substantial increase in contact resistance during the vibration testing of flight or flight-like hardware employing these connectors, and also during thermal cycling."
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Executive Summary",
+      "content": "The manner in which these connectors terminate to the PC board poses another reliability concern. These connectors are designed with compliant pin/press-fit terminations. A problem that can occur is that the termination leads can bend over as the connector is forced onto the board. And these terminations have been seen to rupture barrels, and to induce delaminations between layers in PC boards. Delaminated PC boards have grown dendrites between traces, causing leakage paths and even short circuits carrying tens of milliamperes of current without clearing."
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Executive Summary",
+      "content": "NASA discourages the use of press-fit or compliant pin terminations in flight hardware, and prefers that all components should be soldered in place, with 100% filling of the plated-through barrel. However, soldering a termination designed as “press-fit” or as “compliant pin” has caused a number of problems, seen on STEREO and on NPP. The high density of termination pins requires a long time to reach soldering temperature: this increases the chance of thermal damage to the PC board (and exacerbates any PC board damage caused by the insertion of the termination) and to the plastic shell of the connector, which has no design-need to support soldering: thermally-induced shell distortion has been observed, leading to cracked shells. Many terminations are not “wet” by the solder: there is no design-need for this finish to be solderable, and many are not. The tight fit of the termination in the plated-through barrel typically blocks solder from filling the barrel; fill-factors are often less than 70% and some range down to 30%. There is little contribution to either mechanical strength or electrical contact by non-wetting solder at a 30% fill-factor, but there can be thermally-induced damage. Over-sizing the plated-through barrel promotes better fill-factors, as much as 70%; however, the connection is now entirely dependent on the (non-wetting and incompletely filling) solder since there is no longer any contribution to the electrical connection by the now loose fit between of the termination and the plated-through barrel. Also, soldering heat can potentially relax the “work hardening” manufactured into the phosphor bronze spring that enables press-fit. When stress relieved, the spring can plastically deform, reducing the contact pressure exerted on the pin, and increasing the contact resistance."
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Executive Summary",
+      "content": "The need for a reliable connector to replace the use of CompactPCI® connectors led to a partnership between GSFC and Hypertronics to develop a more reliable alternative to be used for space flight applications. The"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Executive Summary",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "Executive Summary",
+      "content": "Page 1 of 5"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Executive Summary",
+      "content": "Hypertronics connector was designed for the harsh environments of space flight and the demands for long term reliability. It was also designed to be pin-to-pin compatible with CompactPCI® and to have the same PC board footprint. The two connectors look quite similar; however, they differ in contact construction, contact plating, shell material and PC board terminations. The Hypertac® contact offers five connection zones between the pin and the wire basket socket sleeve. This type of contact construction virtually eliminates the potential for fretting to occur and for intermittent loss of connectivity caused by vibration and thermal cycling."
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Executive Summary",
+      "content": "Knowing the preference of the space community for soldered terminations, Hypertronics designed the 2mm cPCI connector with solderable terminations and high temperature molding material. The additional heat of the soldering process is not an issue, as is the case with CompactPCI® connectors. Furthermore, the platings do not use pure tin, and so there is no tin whiskering with related risk of shorting in Hypertronics connectors."
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Executive Summary",
+      "content": "Hypertronics has completed qualification testing for this part in close collaboration with GSFC. Parts can be currently procured from Hypertronics to their in-house high reliability specification for space applications. A GSFC procurement specification, S-311-P-822, has been prepared and is being coordinated with Hypertronics for release in August 2007. Ongoing projects and future projects are required to use space qualified high reliability Hypertronics connectors."
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Executive Summary",
+      "content": "A number of GSFC projects including AIM, STEREO, GLAST and NPP have flight hardware that uses the CompactPCI® connectors. The number of these connectors ranges from 1 for AIM, 27 for Stereo (54 total for both spacecrafts), approximately 50 for GLAST and 106 for NPP. Table 1 provides a summary of their usage, and the mitigation strategies employed by the space flight hardware builders to reduce the risk associated with the use of these connectors. These mitigation strategies included x-ray examinations and rework of soldered press fit terminations and limited environmental testing of ETU and flight units. This testing has revealed wear out of gold plating with consequent increase by a factor of 10 to more than 100 in connector resistance. The results of FMEA analysis including attention to redundancy in the use of these connectors were evaluated for STEREO, AIM and GLAST. Although STEREO and AIM have been launched with flight hardware using CompactPCI®, this should not be considered precedence for future missions."
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Executive Summary",
+      "content": "The AETD cPCI committee is currently evaluating the risk for launching with the existing flight hardware using CompactPCI® connectors for space flight applications, particularly for NPP. The risk factors for NPP are similar in some ways with the previously launched projects, STEREO and AIM, and they are different in other aspects - particularly in the large number of connectors used on NPP. Space flight hardware builders for NPP have performed vibration and thermal cycling at the box and instrument level, and have seen results similar to those seen by STEREO, AIM and GLAST. These results include intermittent connectivity due to fretting and limited solder fill. The NPP Project reports that redundancy is used for critical lines, and that FMEA analysis indicates that there are no critical signals, whose intermittency during the launch would cause mission failure."
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Executive Summary",
+      "content": "While space flight data on the usage of CompactPCI® connectors is limited to only a few missions, and none of these has yet operated for more than four years, there are no flight failures so far that can be assigned to misbehavior of these connectors. This echoes the generally acceptable performance of these connectors in the telecom and datacom industries. Based on this experience, and on estimates of the rates of degradations caused by the mechanism discussed above, the extent of degradation is estimated low during preparations for space flight applications."
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Executive Summary",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "Executive Summary",
+      "content": "Page 2 of 5"
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Executive Summary",
+      "content": "The extent of degradation is expected to increase sharply as the mission duration increases since there are several degradation mechanisms that each accelerate with time. The degradation mechanisms that cause contact resistance to increase in CompactPCI® connectors, and that lead to bursts of brief excursions to high resistance, accelerate with time. If there is contact fretting of the gold plated contact surface during the spacecraft shock and vibration testing, then corrosion will develop, and increase contact resistance, as well as increase the frequency of bursts of brief excursions to very high resistances. Relaxation of the compliant pins in the plated-through barrels will also cause increasing connection resistance. As contact resistance increases with extended time, the risk of failure increases as well. Since only a few CompactPCI® connectors have been used in space flight applications, and for durations of a few months to several years (SORCE has operated in space for four years, but not incident-free), there is no significant data showing reliability past this point. There are, however, significant indicators (i.e., fretting corrosion, intermittence, contact resistance increase) during very limited testing performed on flight and flight-like hardware that imply potential problems for longer missions. The growth of dendrites in delaminated PC boards, and of tin whiskers on pins whose tin coating contains less than 0.5% of lead, are also delayed failures, for which successful operation during ground testing offers sharply limited evidence of continued successful operations into the future."
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Executive Summary",
+      "content": "The complexity of each degradation, and the lack of engineering data on rate-controlling parameters (such as the amplitude of fretting motion under thermally-induced motions of the connector's pins) make it extremely difficult to determine the acceleration of risk with time. But it is clear that this risk is accelerating with increased mission duration, and it is also clear that successful operation of these connectors up to the present is not an indicator of future success."
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Executive Summary",
+      "content": "The approach of extending data obtained on flight-like hardware using CompactPCI® connectors to flight hardware using CompactPCI® connectors is flawed at a fundamental level: these connectors have no manufacturing lot specific inspections or traceability requirements, and connectors from the same Lot Date Code (LDC) can have entirely different materials and fabrication processes. The best that can be done using this approach is to test all possible materials and fabrication processes, and then use the “worst case” behaviors as an estimate of the behavior of the flight units."
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Executive Summary",
+      "content": "The behavior of the flight units may be better than the “worst case” and so it would be attractive to test the actual flight units. However, the degradation modes have a “wear out” character, and are not addressed by any of the screening methods that apply high stresses to drive “weak parts” into early failure, so they can be removed before launch. Rather, testing only consumes part of the life of these connectors before launch. Thus, CompactPCI® connectors present a part-type for which reliability cannot be “screened in”, or precisely estimated."
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Executive Summary",
+      "content": "Because of the significant reliability concerns with CompactPCI® connectors, all space flight hardware builders for current and future GSFC flight hardware are required to use the space qualified Hypertronics 2mm cPCI connectors. This is presently the case for SDO, LRO and JWST, as well as any other new project. The use of CompactPCI® connectors shall be prohibited from all future space flight hardware, and only space qualified connectors shall be allowed to use for new builds."
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Executive Summary",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "Executive Summary",
+      "content": "Page 3 of 5"
+    },
+    {
+      "block_idx": 194,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 26,
+      "breadcrumb": "Recommendations",
+      "content": "Recommendations"
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations",
+      "content": "The following summarizes the recommendations for the future missions as well as the existing flight hardware that require or employ high density (2mm) Hard Metric connectors (including CompactPCI® connectors, VME, Hypertronics, etc.)."
+    },
+    {
+      "block_idx": 196,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 26,
+      "breadcrumb": "Recommendations > Future Missions",
+      "content": "Future Missions"
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Future Missions",
+      "content": "\\- Do not use compliant pin or press-fit technologies for space flight applications."
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Future Missions",
+      "content": "\\- Use connectors with three or more points of contact per socket."
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Future Missions",
+      "content": "\\- Use only space qualified connectors such as Hypertronics 2mm cPCI connectors when a CompactPCI®-like connector is needed."
+    },
+    {
+      "block_idx": 200,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "Existing Flight Hardware"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "\\- Replace CompactPCI® connector with Hypertronics 2mm cPCI connector."
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "\\- If a CompactPCI® connector is already installed, and the application is such that a Hypertronics 2mm cPCI connector cannot be substituted, the following strategies must be employed."
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "\\- Vibration and thermal cycling tests on Engineering and Qualification samples should be performed in such a way to ensure that sufficient gold contact is present at the end of the mission in flight hardware."
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "\\- If terminations are soldered, verify that the soldering process is reliable and non-destructive of other properties. For example, ensure that the soldering heat does not stress or crack the plastic shell. Soldering verification should be performed on a sample basis with the sample being representative of flight board configuration and thermal mass."
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "■ Inspection"
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "\\- At every mate/demate, inspect the socket tines with a magnifier and the pins with a flashlight to verify that the contacts have not been bent."
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "\\- Train handlers in the importance of CompactPCI® inspection. Also train the handlers in how to perform this inspection."
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "\\- Probing has caused damage to the sockets. Use a mated pair when probing."
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "\\- Any anomalies in performance that occur during flight verification testing, that could be attributed to a connector showing high resistance or intermittent opens, should be documented and dispositioned."
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "■ All critical connections should be routed through two (or more) lines for redundancy."
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "\\- Perform a detailed FMEA to evaluate the risk associated with the failure modes outlined in the report. If FMEA was performed earlier, but did not take into account the condition outlined below, it must be performed again. Specifically, the FMEA should address failures caused by:"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "\\- Increased contact resistance (10 to 100 ohms) and brief excursions to open circuit (0.2nS to 10's of mS) due to fretting."
+    },
+    {
+      "block_idx": 213,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "\\- Pin-to-pin shorting (resistance short to 3 Ohms) that could be caused by solder flux, board delamination, or tin whiskering."
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "Evaluate each application to identify critical connections. FMEA, as a minimum, should be performed on all critical connections."
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "Page 4 of 5"
+    },
+    {
+      "block_idx": 217,
+      "type": "table",
+      "page": 27,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "caption": "Table 1: Summary of GSFC Projects using cPCI connectors",
+      "content": "<table><tr><td>Project</td><td>cPCI Usage</td><td>Mitigation Status</td><td>Recommendations</td></tr><tr><td>GLAST</td><td>ERNl cPCI connectors on the backplanes of RAD750 Boards on the spacecraft and instruments.There are a total of about 50 cPCI connectors used on GLAST.</td><td>These connectors were soldered on to the boards to minimize vibration wear on the pin terminations.Radiographic exam of all solder pins was completed by Spectrum Astro and solder fill rate of boards was 40% - 60%. Project performed powered vibration test on assembled connectors. Limited FMEA results performed to date showed no signals that interconnect through the connectors during launch that would cause loss of mission.</td><td rowspan=\"7\">- Substitute CompactPCI® with Hypertronics. If substitution can not be made- Ensure that contacts in flight hardware will have sufficient gold present at the end of the mission, based on vibration and thermal testing on TRUE flight-like hardware.- If terminations are soldered, verify that the soldering process is reliable.- Perform inspections to verify that the contacts have not been bent.- Use a mated pair when probing.- Document and disposition any anomalies (high resistance or intermittent opens) that occur during flight verification testing.- Ensure all critical connections are routed through two (or more) lines for redundancy.- Perform detailed FMEA to evaluate the risk due to the conditions outlined below.If FMEA was performed earlier, but did not address these conditions, it should be performed again.i) Increased contact resistance (10 to 100 ohms) and brief excursions to open circuit (0.2nS to 10&#x27;s of mS);ii) Pin-to-pin shorting (resistance short to 3 Ohms) that could be caused by solder flux, board delamination, or tin whiskering.</td></tr><tr><td>NPP</td><td>Commercial cPCI connectors from various vendors (AMP, ERNI and Samtec) are being used throughout the backplanes of the spacecraft and instruments. Some connectors are used with supplemental solder fill while the others are used as press fit only.The total number of cPCI connectors on NPP is 106.</td><td>NPP is evaluating the approaches used by each OEM (Ball, Raytheon, ITT and NGST) to determine the risk associated with cPCI usage on NPP spacecraft and instruments as described below. An AETD team has been formed to review NPP and other projects usage of cPCI connectors on spacecraft and instruments.</td></tr><tr><td>NPP/ Spacecraft</td><td>Ball is using ERNI and Amp connectors that were procured with limited screening and qualification testing. Ball assembly process utilizes larger holes and solder fill for better contacts and to avoid cracks.</td><td>GSFC has performed limited coupon analysis on samples from Ball, and found solder to be less than 70%, a relaxed NASA requirement for cPCI in PWB assembly. Ball has not performed 100% radiographic inspection requested by Code 300/GSFC.</td></tr><tr><td>NPP/ ATMS</td><td>No impact to the ATMS Instrument.</td><td>Northrop Grumman with GSFC control/oversight took a proactive approach to ensure that cPCI connectors were not used in a mission critical manner.</td></tr><tr><td>NPP/ VIRS</td><td>Raytheon used AMP connectors with solder refill on Honeywell SBC, and AMP press fit connectors with no solder fill for all other assemblies. The connectors were procured with limited screening and qualification testing.</td><td>GSFC has reviewed the test data on the vibration and environmental testing of SBC boards. Fairly good results but not all issues resolved. For no solder fill assemblies, Raytheon used Amphenol with 20 years for US navy, but did not perform any environmental tests on these assemblies.</td></tr><tr><td>CrIS</td><td>ITT Fort Wayne used AMP press fit with solder fill, and performed some environmental tests on EM. Underplate was visible in some places, so the flight parts ordered with thicker Gold plating.</td><td>No environmental tests performed on the FM configuration. Questions remain whether EM characterization will hold with the better (Thicker Gold Plating) connector.</td></tr><tr><td>OMPS</td><td>NGST uses AMP and Samtec cPCI connectors on the motherboards. After wave soldering, cracks were seen along the center of the connector body. NASA has no contractual authority over this issue.</td><td>Northrop Grumman (NGST) and Ball Aerospace made the decision that they will replace the motherboards and cracked AMP cPCI. Wave soldering process is continuing to be monitored. NPP will work with Integrated Program Office (IPO) to request data from NGST.</td></tr><tr><td>SDO and LRO</td><td>Earlier the project planned to use the VALCONN cPCI connectors to connect daughter boards to motherboards. That decision has now been revoked.</td><td>Using space qualified Hypertronics connectors as the back plane connectors, as well as on the RAD750 boards. LRO is also using Hypertronics connectors on the Data Storage Boards.</td><td>Using Space qualified Hypertronics connectors only</td></tr><tr><td>JWST</td><td>Earlier the project planned to use the cPCI connectors throughout the backplanes of the observatory and instruments</td><td>Current decision is to use space qualified Hypertronics connectors This includes the cPCI connector on RAD 750, which was previously available only with commercial cPCI connector.</td><td>Using Space qualified Hypertronics connectors only</td></tr><tr><td>STEREO</td><td>SECCHI instrument using VALCONN cPCI connectors for its RAD750 SBC. An additional 26 AMP cPCIs used on each spacecraft. Two STEREO spacecrafts, including SECCHI, are flying equaling 54 cPCIs in flight.</td><td>FMEA analysis complete in 2004. Concluded that there were no signals that interconnect through the connectors during launch that would cause loss of mission nor serious damage to the observatory.</td><td>Already Launched: No cPCI-related problems to date.</td></tr><tr><td>AIM</td><td>cPCI connectors were used on the backplane of Rad6000 computer on spacecraft.There is only 1 cPCI connector used on AIM.</td><td>Project approval to launch with existing Rad6000 was based on the successful heritage of this board on SORCE and GALEX, and 1000 hours of operation at box and spacecraft level.</td><td>Already Launched: No cPCI-related problems to date.</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "3/14/2008"
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "Recommendations > Existing Flight Hardware",
+      "content": "Page 5 of 5"
+    }
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "doc_id": "en_manual_013",
+  "lang": "en",
+  "space": "normative_datasheet",
+  "subdir": "datasheets",
+  "filename": "Vishay_M39003-03_CSR23_Hermetic_Solid_Tantalum_Datasheet.pdf",
+  "rel_path": "datasets/english_open/datasheets/Vishay_M39003-03_CSR23_Hermetic_Solid_Tantalum_Datasheet.pdf",
+  "total_pages": 6,
+  "num_parts": 1,
+  "size_bytes": 88524,
+  "sha256": "3b607ca5b7a33eef4fa1579a1a0035b2c1cc29e5284d0413460ac4f205f61043",
+  "num_blocks": 91,
+  "num_vlm_transcribed": 3,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23",
+      "content": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23"
+    },
+    {
+      "block_idx": 1,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_013__p00/images/ee127619512e35ac7c74f0c2258584116ca423daaeb1cf79a37b0ba957b03e8c.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of Vishay M39003-03 CSR23 hermetic solid tantalum capacitors, showing physical size and lead configuration for different capacitance values.\n\n2) Axes & units: Not applicable (no axes; this is a 2D schematic of physical components).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Capacitance values: 22 µF, 33 µF, 47 µF, 68 µF (indicated on the body).\n- Voltage ratings: 10 V, 16 V, 20 V, 25 V (implied by standard M39003-03 series, not explicitly printed on the shown units).\n- Case size: Cylindrical, with lead length and diameter consistent with CSR23 style.\n- Lead spacing: 0.150 in (3.81 mm) center-to-center (standard for CSR23).\n- Body length: Increases with capacitance (e.g., 68 µF is longest).\n- Tolerance: ±10% (standard for M39003-03 series).\n- Temperature range: -55°C to +125°C (standard for MIL-PRF-39003/03).\n- Hermetic seal: Confirmed by \"M39003\" and \"UE\" marking (hermetic encapsulation).\n\n4) Parameter coupling or stress constraints shown:\n- Capacitance and physical size are directly coupled: higher capacitance = longer body.\n- Voltage rating is not explicitly shown but is constrained by case size and construction (higher voltage requires larger case).\n- Lead spacing and body diameter are fixed for the CSR23 style, constraining mounting and PCB layout.\n- No derating curves or electrical stress limits are shown; only mechanical dimensions."
+    },
+    {
+      "block_idx": 2,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > PERFORMANCE CHARACTERISTICS",
+      "content": "PERFORMANCE CHARACTERISTICS"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > PERFORMANCE CHARACTERISTICS",
+      "content": "Operating Temperature: -55 °C to +125 °C (above 85 °C, voltage derating is required)"
+    },
+    {
+      "block_idx": 4,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > FEATURES",
+      "content": "FEATURES"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > FEATURES",
+      "content": "Capacitance Range: 1.2 μF to 820 μF"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > FEATURES",
+      "content": "Capacitance Tolerance: ± 5 %, ± 10 %, ± 20 %"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > FEATURES",
+      "content": "Voltage Rating: 6 V $_{DC}$ to 50 V $_{DC}$"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > FEATURES",
+      "content": "Solid-electrolyte TANTALEX capacitors to military specification MIL-PRF-39003 - Exponential and Weibull Distribution: hermetically sealed, metal cased, axial leaded tubular capacitors manufactured as military style CSR23. These capacitors are furnished to the requirements of the military specification, including marking, testing and inspection."
+    },
+    {
+      "block_idx": 9,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > DESCRIPTION",
+      "content": "DESCRIPTION"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > DESCRIPTION",
+      "content": "\\- Hermetically sealed"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > DESCRIPTION",
+      "content": "In accordance with the specification, all capacitors are marked with the military part number (M39003/xx-xxxx) rather than the older style designation (CSRxxxxxxxxx) and should be ordered as such. All capacitors covered by MIL-PRF-39003 are now ordered with the military part number as illustrated in the Part Numbering System chart. Capacitors must not be ordered using the style number identification."
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > DESCRIPTION",
+      "content": "\\- Metal cased"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > DESCRIPTION",
+      "content": "\\- Axial lead"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > DESCRIPTION",
+      "content": "• Weibull failure rates G, B, C, D"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > DESCRIPTION",
+      "content": "\\- Exponential failure rates M, P, R, S"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > DESCRIPTION",
+      "content": "\\- Tape and reel available per EIA-296 standard"
+    },
+    {
+      "block_idx": 17,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > STYLE, MILITARY SPECIFICATION SHEET",
+      "content": "STYLE, MILITARY SPECIFICATION SHEET"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > STYLE, MILITARY SPECIFICATION SHEET",
+      "content": "Style CSR23, M39003/03 MIL-PRF-39003/3"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > STYLE, MILITARY SPECIFICATION SHEET",
+      "content": "MIL-PRF-39003 establishes failure rates (expressed in percent per 1000 h) based on exponential and Weibull distribution. Care must be exercised in ordering to insure the part number correctly identifies the desired failure rate level."
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > STYLE, MILITARY SPECIFICATION SHEET",
+      "content": "In addition, each order for military style CSR13, CSR21, CSR23 capacitors requiring government inspection must state whether inspection is to be at the destination or at the Vishay plant. Orders requiring source inspection cannot be shipped until this has been accomplished."
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > STYLE, MILITARY SPECIFICATION SHEET",
+      "content": "Style CS13 capacitors previously shown in MIL-C-26655 are directly replaced by style CSR13 and style CSR23 capacitors are extended capacitance range versions of military style CSR13."
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > STYLE, MILITARY SPECIFICATION SHEET",
+      "content": "For information on the performance characteristics of these capacitors, please refer to the latest issue of the military specification."
+    },
+    {
+      "block_idx": 23,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > STYLE, MILITARY SPECIFICATION SHEET",
+      "caption": "ORDERING INFORMATION",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_013__p00/images/84cdf879656c4d046a7d39a96661f069103c12cb9e743ce9b2997cd22f4dfc25.jpg",
+      "content": "ORDERING INFORMATION",
+      "vlm_transcription": "1) Figure type & purpose: Ordering code diagram for Vishay M39003-03 CSR23 hermetic solid tantalum capacitors, defining the structure of the part number to specify the product's military specification, ratings, and packaging.\n\n2) Axes & units: Not applicable (not a graph or chart).\n\n3) Exact inflection points, numerical limits, or formulas:\n- M39003: Basic Document Number, indicates MIL-PRF-39003.\n- /03: Slash Sheet, indicates the Specification Sheet of the Basic Military Specification.\n- -2046: Dash Number, taken from the Ratings table of the Specification Sheet.\n- A: Surge Current Option Letter:\n  - Blank = standard (no surge current).\n  - A = +25°C, after Weibull.\n  - B = -55°C and +85°C, after Weibull.\n  - C = -55°C and +85°C, before Weibull.\n  - D = +25°C, after Weibull, high temperature solder.\n  - E = -55°C and +85°C, after Weibull, high temperature solder.\n  - F = -55°C and +85°C, before Weibull, high temperature solder.\n  - H = high temperature solder only (no surge).\n- /TR: Packaging Option:\n  - Blank = bulk.\n  - /TR = tape and reel, full reel.\n  - /HR = tape and reel, half reel.\n  - /PR = tape and reel, partial reel.\n  - /RR = tape and reel, option R, full reel.\n  - /WR = tape and reel, option W, full reel.\n\n4) Parameter coupling or stress constraints shown:\n- The dash number (-2046) is derived from the Ratings table of the specification sheet, linking the part's electrical ratings to the ordering code.\n- The surge current option letter (A, B, C, D, E, F, H) is coupled with temperature range and Weibull life test conditions, indicating the capacitor's surge current capability and reliability under specific thermal and aging conditions.\n- The packaging option (/TR, /HR, /PR, /RR, /WR) is coupled with the tape and reel format and reel size, indicating the physical packaging and handling method."
+    },
+    {
+      "block_idx": 24,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Note"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "(1) See detailed packaging information following the Standard Ratings table"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "M39003/03"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Revision: 30-Oct-2025"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "1"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Document Number: 40157"
+    },
+    {
+      "block_idx": 34,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "caption": "DIMENSIONS in inches [millimeters]",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_013__p00/images/9ef5c18d2d09f335ba01aa98338f86566b9536828678bf114beb00461495bc3d.jpg",
+      "content": "DIMENSIONS in inches [millimeters]",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a hermetic solid tantalum capacitor (Vishay M39003-03 CSR23). It specifies the physical dimensions and tolerances of the component.\n\n2) Axes & units: The drawing uses linear dimensions in inches [millimeters]. The primary axis is the longitudinal axis of the component, with a cross-sectional view provided.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall length (J): 1.500 ± 0.250 inches [38.10 ± 6.35 mm]\n   - Maximum diameter (D): Not explicitly specified, but the drawing shows a cross-section with concentric circles indicating the outer diameter and internal features.\n   - Maximum lead diameter (M): 0.094 inches [2.4 mm] Max.\n   - Length (L): Not explicitly dimensioned, but is the length of the main cylindrical body between the two leads.\n\n4) Parameter coupling or stress constraints shown:\n   - The component has a maximum lead diameter of 0.094 inches, which may affect mechanical stress and soldering constraints.\n   - The overall length tolerance of ±0.250 inches [±6.35 mm] allows for variation in the component's length, which could impact fit in a circuit board or housing.\n   - The cross-sectional view indicates a concentric design, which may relate to internal construction and electrical performance, but no direct stress constraints are shown."
+    },
+    {
+      "block_idx": 35,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "caption": "",
+      "content": "<table><tr><td>CASE CODE</td><td>L± 0.031 [0.79]</td><td>D+ 0.016 [0.41]- 0.015 [0.38]</td><td>M± 0.002 [0.05]</td><td>J(MAX.)</td></tr><tr><td>A</td><td>0.286 [7.26]</td><td>0.135 [3.43]</td><td>0.020 [0.51]</td><td>0.422 [10.72]</td></tr><tr><td>B</td><td>0.474 [12.04]</td><td>0.185 [4.70]</td><td>0.020 [0.51]</td><td>0.610 [15.49]</td></tr><tr><td>C</td><td>0.686 [17.42]</td><td>0.289 [7.34]</td><td>0.025 [0.64]</td><td>0.822 [20.88]</td></tr><tr><td>D</td><td>0.786 [19.96]</td><td>0.351 [8.92]</td><td>0.025 [0.64]</td><td>0.922 [23.42]</td></tr></table>",
+      "footnote": "Notes - Capacitors of this series are supplied with shrink-fitted insulation sleeve. The insulation sleeve laps over the ends of the capacitor body, extending by 0.015\" [0.38 mm] minimum beyond each end. Dimensions L and D include insulation sleeve additives. Dimension J is always larger than L and is not affected by insulation sleeve - A minimum lead length of 1.0\" [25.4 mm] for use with tape and reel automatic insertion equipment is available upon request",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 36,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"7\">RATINGS AND CASE CODES</td></tr><tr><td>μF</td><td>6 V</td><td>10 V</td><td>15 V</td><td>20 V</td><td>35 V</td><td>50 V</td></tr><tr><td>1.2</td><td></td><td></td><td></td><td></td><td></td><td>A</td></tr><tr><td>1.5</td><td></td><td></td><td></td><td></td><td></td><td>A</td></tr><tr><td>1.8</td><td></td><td></td><td></td><td></td><td>A</td><td></td></tr><tr><td>2.7</td><td></td><td></td><td></td><td>A</td><td></td><td></td></tr><tr><td>3.3</td><td></td><td></td><td></td><td>A</td><td></td><td></td></tr><tr><td>3.9</td><td></td><td></td><td></td><td>A</td><td></td><td></td></tr><tr><td>4.7</td><td></td><td></td><td>A</td><td></td><td></td><td></td></tr><tr><td>5.6</td><td></td><td></td><td>A</td><td></td><td></td><td>B</td></tr><tr><td>6.8</td><td></td><td>A</td><td></td><td></td><td></td><td>B</td></tr><tr><td>8.2</td><td></td><td>A</td><td></td><td></td><td>B</td><td></td></tr><tr><td>10</td><td>A</td><td></td><td></td><td></td><td>B</td><td></td></tr><tr><td>12</td><td>A</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>18</td><td></td><td></td><td></td><td>B</td><td></td><td></td></tr><tr><td>22</td><td></td><td></td><td></td><td>B</td><td></td><td>C</td></tr><tr><td>27</td><td></td><td></td><td></td><td>B</td><td></td><td>C</td></tr><tr><td>33</td><td></td><td></td><td>B</td><td></td><td>C</td><td>D</td></tr><tr><td>39</td><td></td><td></td><td>B</td><td></td><td>C</td><td>D</td></tr><tr><td>47</td><td></td><td>B</td><td></td><td></td><td>C</td><td></td></tr><tr><td>56</td><td></td><td>B</td><td></td><td>C</td><td>D</td><td></td></tr><tr><td>68</td><td></td><td>B</td><td></td><td>C</td><td>D</td><td></td></tr><tr><td>82</td><td></td><td>B</td><td></td><td>C</td><td></td><td></td></tr><tr><td>100</td><td>B</td><td></td><td></td><td>C</td><td></td><td></td></tr><tr><td>120</td><td></td><td></td><td></td><td>C</td><td></td><td></td></tr><tr><td>150</td><td></td><td></td><td>C</td><td>D</td><td></td><td></td></tr><tr><td>180</td><td></td><td></td><td>C</td><td>D</td><td></td><td></td></tr><tr><td>220</td><td></td><td>C</td><td>D</td><td></td><td></td><td></td></tr><tr><td>270</td><td></td><td>C</td><td>D</td><td></td><td></td><td></td></tr><tr><td>330</td><td>C</td><td></td><td>D</td><td></td><td></td><td></td></tr><tr><td>390</td><td>C</td><td>D</td><td></td><td></td><td></td><td></td></tr><tr><td>470</td><td>C</td><td>D</td><td></td><td></td><td></td><td></td></tr><tr><td>560</td><td></td><td>D</td><td></td><td></td><td></td><td></td></tr><tr><td>680</td><td>D</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>820</td><td>D</td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "M39003/03"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Revision: 30-Oct-2025"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "2"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Document Number: 40157"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "For technical questions, contact: tantalum@vishay.com"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 46,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "caption": "[Continued Table] Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "<table><tr><td colspan=\"7\">RATINGS AND CASE CODES</td></tr><tr><td colspan=\"15\">STANDARD RATINGS</td></tr><tr><td rowspan=\"2\">CAPACITANCE (μF)</td><td rowspan=\"2\">CASE CODE</td><td rowspan=\"2\">CAP. TOL. (± %)</td><td colspan=\"7\">PART NO. M39003/03- FAILURE RATE LEVEL (%/1000 h)</td><td colspan=\"3\">MAX. DCL (μA) AT</td><td colspan=\"2\">MAX. DF (%) AT</td></tr><tr><td>M 1.0</td><td>P 0.1</td><td>R 0.01</td><td>S 0.001</td><td>G 1.0</td><td>B 0.1</td><td>C 0.01</td><td>D 0.001</td><td>+25 °C</td><td>+85 °C</td><td>+125 °C</td><td>-55 °C TO +125 °C</td></tr><tr><td colspan=\"15\">6 VDC AT +85 °C, SURGE = 8 V; 4 VDC AT +125 °C</td></tr><tr><td>10</td><td>A</td><td>10</td><td>0101</td><td>0201</td><td>0301</td><td>0401</td><td>5001</td><td>2001</td><td>3001</td><td>4001</td><td>0.90</td><td>9.0</td><td>11.0</td><td>6</td></tr><tr><td>10</td><td>A</td><td>20</td><td>0102</td><td>0202</td><td>0302</td><td>0402</td><td>5002</td><td>2002</td><td>3002</td><td>4002</td><td>0.90</td><td>9.0</td><td>11.0</td><td>6</td></tr><tr><td>12</td><td>A</td><td>10</td><td>0103</td><td>0203</td><td>0303</td><td>0403</td><td>5003</td><td>2003</td><td>3003</td><td>4003</td><td>1.0</td><td>10.0</td><td>12.5</td><td>6</td></tr><tr><td>100</td><td>B</td><td>10</td><td>0104</td><td>0204</td><td>0304</td><td>0404</td><td>5004</td><td>2004</td><td>3004</td><td>4004</td><td>6.0</td><td>60.0</td><td>75.0</td><td>8</td></tr><tr><td>100</td><td>B</td><td>20</td><td>0105</td><td>0205</td><td>0305</td><td>0405</td><td>5005</td><td>2005</td><td>3005</td><td>4005</td><td>6.0</td><td>60.0</td><td>75.0</td><td>8</td></tr><tr><td>330</td><td>C</td><td>10</td><td>0106</td><td>0206</td><td>0306</td><td>0406</td><td>5006</td><td>2006</td><td>3006</td><td>4006</td><td>15.0</td><td>150</td><td>188</td><td>8</td></tr><tr><td>330</td><td>C</td><td>20</td><td>0107</td><td>0207</td><td>0307</td><td>0407</td><td>5007</td><td>2007</td><td>3007</td><td>4007</td><td>15.0</td><td>150</td><td>188</td><td>8</td></tr><tr><td>390</td><td>C</td><td>10</td><td>0108</td><td>0208</td><td>0308</td><td>0408</td><td>5008</td><td>2008</td><td>3008</td><td>4008</td><td>15.0</td><td>150</td><td>188</td><td>10</td></tr><tr><td>470</td><td>C</td><td>10</td><td>0109</td><td>0209</td><td>0309</td><td>0409</td><td>5009</td><td>2009</td><td>3009</td><td>4009</td><td>15.0</td><td>150</td><td>188</td><td>10</td></tr><tr><td>470</td><td>C</td><td>20</td><td>0110</td><td>0210</td><td>0310</td><td>0410</td><td>5010</td><td>2010</td><td>3010</td><td>4010</td><td>15.0</td><td>150</td><td>188</td><td>10</td></tr><tr><td>680</td><td>D</td><td>10</td><td>0111</td><td>0211</td><td>0311</td><td>0411</td><td>5011</td><td>2011</td><td>3011</td><td>4011</td><td>20.0</td><td>200</td><td>250</td><td>10</td></tr><tr><td>680</td><td>D</td><td>20</td><td>0112</td><td>0212</td><td>0312</td><td>0412</td><td>5012</td><td>2012</td><td>3012</td><td>4012</td><td>20.0</td><td>200</td><td>250</td><td>10</td></tr><tr><td>820</td><td>D</td><td>10</td><td>0113</td><td>0213</td><td>0313</td><td>0413</td><td>5013</td><td>2013</td><td>3013</td><td>4013</td><td>20.0</td><td>200</td><td>250</td><td>10</td></tr><tr><td colspan=\"15\">10 VDC AT +85 °C, SURGE = 13 V; 7 VDC AT +125 °C</td></tr><tr><td>6.8</td><td>A</td><td>10</td><td>0116</td><td>0216</td><td>0316</td><td>0416</td><td>5016</td><td>2016</td><td>3016</td><td>4016</td><td>1.0</td><td>10.0</td><td>12.5</td><td>6</td></tr><tr><td>6.8</td><td>A</td><td>20</td><td>0117</td><td>0217</td><td>0317</td><td>0417</td><td>5017</td><td>2017</td><td>3017</td><td>4017</td><td>1.0</td><td>10.0</td><td>12.5</td><td>6</td></tr><tr><td>8.2</td><td>A</td><td>10</td><td>0118</td><td>0218</td><td>0318</td><td>0418</td><td>5018</td><td>2018</td><td>3018</td><td>4018</td><td>1.2</td><td>12.0</td><td>15.0</td><td>6</td></tr><tr><td>47</td><td>B</td><td>10</td><td>0119</td><td>0219</td><td>0319</td><td>0419</td><td>5019</td><td>2019</td><td>3019</td><td>4019</td><td>5.0</td><td>50.0</td><td>63.0</td><td>6</td></tr><tr><td>47</td><td>B</td><td>20</td><td>0120</td><td>0220</td><td>0320</td><td>0420</td><td>5020</td><td>2020</td><td>3020</td><td>4020</td><td>5.0</td><td>50.0</td><td>63.0</td><td>6</td></tr><tr><td>56</td><td>B</td><td>10</td><td>0121</td><td>0221</td><td>0321</td><td>0421</td><td>5021</td><td>2021</td><td>3021</td><td>4021</td><td>6.0</td><td>60.0</td><td>75.0</td><td>6</td></tr><tr><td>68</td><td>B</td><td>10</td><td>0122</td><td>0222</td><td>0322</td><td>0422</td><td>5022</td><td>2022</td><td>3022</td><td>4022</td><td>7.0</td><td>70.0</td><td>88.0</td><td>6</td></tr><tr><td>68</td><td>B</td><td>20</td><td>0123</td><td>0223</td><td>0323</td><td>0423</td><td>5023</td><td>2023</td><td>3023</td><td>4023</td><td>7.0</td><td>70.0</td><td>88.0</td><td>6</td></tr><tr><td>82</td><td>B</td><td>10</td><td>0124</td><td>0224</td><td>0324</td><td>0424</td><td>5024</td><td>2024</td><td>3024</td><td>4024</td><td>8.0</td><td>80.0</td><td>100</td><td>6</td></tr><tr><td>220</td><td>C</td><td>10</td><td>0125</td><td>0225</td><td>0325</td><td>0425</td><td>5025</td><td>2025</td><td>3025</td><td>4025</td><td>15.0</td><td>150</td><td>188</td><td>8</td></tr><tr><td>220</td><td>C</td><td>20</td><td>0126</td><td>0226</td><td>0326</td><td>0426</td><td>5026</td><td>2026</td><td>3026</td><td>4026</td><td>15.0</td><td>150</td><td>188</td><td>8</td></tr><tr><td>270</td><td>C</td><td>10</td><td>0127</td><td>0227</td><td>0327</td><td>0427</td><td>5027</td><td>2027</td><td>3027</td><td>4027</td><td>15.0</td><td>150</td><td>188</td><td>8</td></tr><tr><td>390</td><td>D</td><td>10</td><td>0128</td><td>0228</td><td>0328</td><td>0428</td><td>5028</td><td>2028</td><td>3028</td><td>4028</td><td>20.0</td><td>200</td><td>250</td><td>10</td></tr><tr><td>470</td><td>D</td><td>10</td><td>0129</td><td>0229</td><td>0329</td><td>0429</td><td>5029</td><td>2029</td><td>3029</td><td>4029</td><td>20.0</td><td>200</td><td>250</td><td>10</td></tr><tr><td>470</td><td>D</td><td>20</td><td>0130</td><td>0230</td><td>0330</td><td>0430</td><td>5030</td><td>2030</td><td>3030</td><td>4030</td><td>20.0</td><td>200</td><td>250</td><td>10</td></tr><tr><td>560</td><td>D</td><td>10</td><td>0131</td><td>0231</td><td>0331</td><td>0431</td><td>5031</td><td>2031</td><td>3031</td><td>4031</td><td>30.0</td><td>300</td><td>375</td><td>10</td></tr><tr><td colspan=\"15\">15 VDC AT +85 °C, SURGE = 20 V; 10 VDC AT +125 °C</td></tr><tr><td>4.7</td><td>A</td><td>10</td><td>0132</td><td>0232</td><td>0332</td><td>0432</td><td>5032</td><td>2032</td><td>3032</td><td>4032</td><td>1.0</td><td>10.0</td><td>12.5</td><td>4</td></tr><tr><td>4.7</td><td>A</td><td>20</td><td>0133</td><td>0233</td><td>0333</td><td>0433</td><td>5033</td><td>2033</td><td>3033</td><td>4033</td><td>1.0</td><td>10.0</td><td>12.5</td><td>4</td></tr><tr><td>5.6</td><td>A</td><td>10</td><td>0134</td><td>0234</td><td>0334</td><td>0434</td><td>5034</td><td>2034</td><td>3034</td><td>4034</td><td>1.3</td><td>13.0</td><td>16.5</td><td>4</td></tr><tr><td>33</td><td>B</td><td>10</td><td>0135</td><td>0235</td><td>0335</td><td>0435</td><td>5035</td><td>2035</td><td>3035</td><td>4035</td><td>6.0</td><td>60.0</td><td>75.0</td><td>6</td></tr><tr><td>33</td><td>B</td><td>20</td><td>0136</td><td>0236</td><td>0336</td><td>0436</td><td>5036</td><td>2036</td><td>3036</td><td>4036</td><td>6.0</td><td>60.0</td><td>75.0</td><td>6</td></tr><tr><td>39</td><td>B</td><td>10</td><td>0137</td><td>0237</td><td>0337</td><td>0437</td><td>5037</td><td>2037</td><td>3037</td><td>4037</td><td>6.0</td><td>60.0</td><td>75.0</td><td>6</td></tr><tr><td>150</td><td>C</td><td>10</td><td>0138</td><td>0238</td><td>0338</td><td>0438</td><td>5038</td><td>2038</td><td>3038</td><td>4038</td><td>15.0</td><td>150</td><td>188</td><td>8</td></tr><tr><td>150</td><td>C</td><td>20</td><td>0139</td><td>0239</td><td>0339</td><td>0439</td><td>5039</td><td>2039</td><td>3039</td><td>4039</td><td>15.0</td><td>150</td><td>188</td><td>8</td></tr><tr><td>180</td><td>C</td><td>10</td><td>0140</td><td>0240</td><td>0340</td><td>0440</td><td>5040</td><td>2040</td><td>3040</td><td>4040</td><td>15.0</td><td>150</td><td>188</td><td>8</td></tr><tr><td>220</td><td>D</td><td>10</td><td>0141</td><td>0241</td><td>0341</td><td>0441</td><td>5041</td><td>2041</td><td>3041</td><td>4041</td><td>20.0</td><td>200</td><td>250</td><td>8</td></tr><tr><td>220</td><td>D</td><td>20</td><td>0142</td><td>0242</td><td>0342</td><td>0442</td><td>5042</td><td>2042</td><td>3042</td><td>4042</td><td>20.0</td><td>200</td><td>250</td><td>8</td></tr><tr><td>270</td><td>D</td><td>10</td><td>0143</td><td>0243</td><td>0343</td><td>0443</td><td>5043</td><td>2043</td><td>3043</td><td>4043</td><td>20.0</td><td>200</td><td>250</td><td>8</td></tr><tr><td>330</td><td>D</td><td>10</td><td>0144</td><td>0244</td><td>0344</td><td>0444</td><td>5044</td><td>2044</td><td>3044</td><td>4044</td><td>20.0</td><td>200</td><td>250</td><td>8</td></tr><tr><td>330</td><td>D</td><td>20</td><td>0145</td><td>0245</td><td>0345</td><td>0445</td><td>5045</td><td>2045</td><td>3045</td><td>4045</td><td>20.0</td><td>200</td><td>250</td><td>8</td></tr></table>",
+      "footnote": "Document Number: 40157",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "M39003/03"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Revision: 30-Oct-2025"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "3"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 54,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "caption": "[Continued Table] [Continued Table] Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "<table><tr><td colspan=\"7\">RATINGS AND CASE CODES</td></tr><tr><td rowspan=\"2\">CAPACITANCE(μF)</td><td rowspan=\"2\">CASECODE</td><td rowspan=\"2\">CAP.TOL.(±%)</td><td colspan=\"8\">PART NO. M39003/03- FAILURE RATE LEVEL (%/1000 h)</td><td colspan=\"3\">MAX. DCL (μA) AT</td><td>MAX. DF (%) AT</td></tr><tr><td>M1.0</td><td>P0.1</td><td>R0.01</td><td>S0.001</td><td>G1.0</td><td>B0.1</td><td>C0.01</td><td>D0.001</td><td>+25 °C</td><td>+85 °C</td><td>+125 °C</td><td>-55 °C TO +125 °C</td></tr><tr><td colspan=\"15\">20 VDC AT +85 °C, SURGE = 26 V; 13 VDC AT +125 °C</td></tr><tr><td>2.7</td><td>A</td><td>10</td><td>0146</td><td>0246</td><td>0346</td><td>0446</td><td>5046</td><td>2046</td><td>3046</td><td>4046</td><td>0.80</td><td>8.0</td><td>10.0</td><td>4</td></tr><tr><td>3.3</td><td>A</td><td>10</td><td>0147</td><td>0247</td><td>0347</td><td>0447</td><td>5047</td><td>2047</td><td>3047</td><td>4047</td><td>1.0</td><td>10.0</td><td>12.5</td><td>4</td></tr><tr><td>3.3</td><td>A</td><td>20</td><td>0148</td><td>0248</td><td>0348</td><td>0448</td><td>5048</td><td>2048</td><td>3048</td><td>4048</td><td>1.0</td><td>10.0</td><td>12.5</td><td>4</td></tr><tr><td>3.9</td><td>A</td><td>10</td><td>0149</td><td>0249</td><td>0349</td><td>0449</td><td>5049</td><td>2049</td><td>3049</td><td>4049</td><td>1.2</td><td>12.0</td><td>15.0</td><td>4</td></tr><tr><td>18</td><td>B</td><td>10</td><td>0150</td><td>0250</td><td>0350</td><td>0450</td><td>5050</td><td>2050</td><td>3050</td><td>4050</td><td>4.0</td><td>40.0</td><td>50.0</td><td>6</td></tr><tr><td>22</td><td>B</td><td>10</td><td>0151</td><td>0251</td><td>0351</td><td>0451</td><td>5051</td><td>2051</td><td>3051</td><td>4051</td><td>4.0</td><td>40.0</td><td>50.0</td><td>6</td></tr><tr><td>22</td><td>B</td><td>20</td><td>0152</td><td>0252</td><td>0352</td><td>0452</td><td>5052</td><td>2052</td><td>3052</td><td>4052</td><td>4.0</td><td>40.0</td><td>50.0</td><td>6</td></tr><tr><td>27</td><td>B</td><td>10</td><td>0153</td><td>0253</td><td>0353</td><td>0453</td><td>5053</td><td>2053</td><td>3053</td><td>4053</td><td>5.0</td><td>50.0</td><td>63.0</td><td>6</td></tr><tr><td>56</td><td>C</td><td>10</td><td>0154</td><td>0254</td><td>0354</td><td>0454</td><td>5054</td><td>2054</td><td>3054</td><td>4054</td><td>9.0</td><td>90.0</td><td>110</td><td>6</td></tr><tr><td>68</td><td>C</td><td>10</td><td>0155</td><td>0255</td><td>0355</td><td>0455</td><td>5055</td><td>2055</td><td>3055</td><td>4055</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr><tr><td>68</td><td>C</td><td>20</td><td>0156</td><td>0256</td><td>0356</td><td>0456</td><td>5056</td><td>2056</td><td>3056</td><td>4056</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr><tr><td>82</td><td>C</td><td>10</td><td>0157</td><td>0257</td><td>0357</td><td>0457</td><td>5057</td><td>2057</td><td>3057</td><td>4057</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr><tr><td>100</td><td>C</td><td>10</td><td>0158</td><td>0258</td><td>0358</td><td>0458</td><td>5058</td><td>2058</td><td>3058</td><td>4058</td><td>15.0</td><td>150</td><td>188</td><td>6</td></tr><tr><td>100</td><td>C</td><td>20</td><td>0159</td><td>0259</td><td>0359</td><td>0459</td><td>5059</td><td>2059</td><td>3059</td><td>4059</td><td>15.0</td><td>150</td><td>188</td><td>6</td></tr><tr><td>120</td><td>C</td><td>10</td><td>0160</td><td>0260</td><td>0360</td><td>0460</td><td>5060</td><td>2060</td><td>3060</td><td>4060</td><td>15.0</td><td>150</td><td>188</td><td>6</td></tr><tr><td>150</td><td>D</td><td>10</td><td>0161</td><td>0261</td><td>0361</td><td>0461</td><td>5061</td><td>2061</td><td>3061</td><td>4061</td><td>20.0</td><td>200</td><td>250</td><td>8</td></tr><tr><td>150</td><td>D</td><td>20</td><td>0162</td><td>0262</td><td>0362</td><td>0462</td><td>5062</td><td>2062</td><td>3062</td><td>4062</td><td>20.0</td><td>200</td><td>250</td><td>8</td></tr><tr><td>180</td><td>D</td><td>10</td><td>0163</td><td>0263</td><td>0363</td><td>0463</td><td>5063</td><td>2063</td><td>3063</td><td>4063</td><td>20.0</td><td>200</td><td>250</td><td>8</td></tr><tr><td colspan=\"15\">35 VDC AT +85 °C, SURGE = 46 V; 23 VDC AT +125 °C</td></tr><tr><td>1.8</td><td>A</td><td>10</td><td>0164</td><td>0264</td><td>0364</td><td>0464</td><td>5064</td><td>2064</td><td>3064</td><td>4064</td><td>1.0</td><td>10.0</td><td>12.5</td><td>4</td></tr><tr><td>8.2</td><td>B</td><td>10</td><td>0165</td><td>0265</td><td>0365</td><td>0465</td><td>5065</td><td>2065</td><td>3065</td><td>4065</td><td>3.5</td><td>35.0</td><td>44.0</td><td>6</td></tr><tr><td>10</td><td>B</td><td>10</td><td>0166</td><td>0266</td><td>0366</td><td>0466</td><td>5066</td><td>2066</td><td>3066</td><td>4066</td><td>4.0</td><td>40.0</td><td>50.0</td><td>6</td></tr><tr><td>10</td><td>B</td><td>20</td><td>0167</td><td>0267</td><td>0367</td><td>0467</td><td>5067</td><td>2067</td><td>3067</td><td>4067</td><td>4.0</td><td>40.0</td><td>50.0</td><td>6</td></tr><tr><td>33</td><td>C</td><td>10</td><td>0168</td><td>0268</td><td>0368</td><td>0468</td><td>5068</td><td>2068</td><td>3068</td><td>4068</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr><tr><td>33</td><td>C</td><td>20</td><td>0169</td><td>0269</td><td>0369</td><td>0469</td><td>5069</td><td>2069</td><td>3069</td><td>4069</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr><tr><td>39</td><td>C</td><td>10</td><td>0170</td><td>0270</td><td>0370</td><td>0470</td><td>5070</td><td>2070</td><td>3070</td><td>4070</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr><tr><td>47</td><td>C</td><td>10</td><td>0171</td><td>0271</td><td>0371</td><td>0471</td><td>5071</td><td>2071</td><td>3071</td><td>4071</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr><tr><td>47</td><td>C</td><td>20</td><td>0172</td><td>0272</td><td>0372</td><td>0472</td><td>5072</td><td>2072</td><td>3072</td><td>4072</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr><tr><td>56</td><td>D</td><td>10</td><td>0173</td><td>0273</td><td>0373</td><td>0473</td><td>5073</td><td>2073</td><td>3073</td><td>4073</td><td>15.0</td><td>150</td><td>188</td><td>6</td></tr><tr><td>68</td><td>D</td><td>10</td><td>0174</td><td>0274</td><td>0374</td><td>0474</td><td>5074</td><td>2074</td><td>3074</td><td>4074</td><td>15.0</td><td>150</td><td>188</td><td>6</td></tr><tr><td>68</td><td>D</td><td>20</td><td>0175</td><td>0275</td><td>0375</td><td>0475</td><td>5075</td><td>2075</td><td>3075</td><td>4075</td><td>15.0</td><td>150</td><td>188</td><td>6</td></tr><tr><td colspan=\"15\">50 VDC AT +85 °C, SURGE = 65 V; 33 VDC AT +125 °C</td></tr><tr><td>1.2</td><td>A</td><td>10</td><td>0176</td><td>0276</td><td>0376</td><td>0476</td><td>5076</td><td>2076</td><td>3076</td><td>4076</td><td>0.9</td><td>9.0</td><td>11.0</td><td>4</td></tr><tr><td>1.5</td><td>A</td><td>10</td><td>0177</td><td>0277</td><td>0377</td><td>0477</td><td>5077</td><td>2077</td><td>3077</td><td>4077</td><td>1.2</td><td>12.0</td><td>15.0</td><td>4</td></tr><tr><td>1.5</td><td>A</td><td>20</td><td>0178</td><td>0278</td><td>0378</td><td>0478</td><td>5078</td><td>2078</td><td>3078</td><td>4078</td><td>1.2</td><td>12.0</td><td>15.0</td><td>4</td></tr><tr><td>5.6</td><td>B</td><td>10</td><td>0179</td><td>0279</td><td>0379</td><td>0479</td><td>5079</td><td>2079</td><td>3079</td><td>4079</td><td>4.5</td><td>45.0</td><td>56.0</td><td>4</td></tr><tr><td>6.8</td><td>B</td><td>10</td><td>0180</td><td>0280</td><td>0380</td><td>0480</td><td>5080</td><td>2080</td><td>3080</td><td>4080</td><td>4.5</td><td>45.0</td><td>56.0</td><td>6</td></tr><tr><td>6.8</td><td>B</td><td>20</td><td>0181</td><td>0281</td><td>0381</td><td>0481</td><td>5081</td><td>2081</td><td>3081</td><td>4081</td><td>4.5</td><td>45.0</td><td>56.0</td><td>6</td></tr><tr><td>22</td><td>C</td><td>10</td><td>0182</td><td>0282</td><td>0382</td><td>0482</td><td>5082</td><td>2082</td><td>3082</td><td>4082</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr><tr><td>22</td><td>C</td><td>20</td><td>0183</td><td>0283</td><td>0383</td><td>0483</td><td>5083</td><td>2083</td><td>3083</td><td>4083</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr><tr><td>27</td><td>C</td><td>10</td><td>0184</td><td>0284</td><td>0384</td><td>0484</td><td>5084</td><td>2084</td><td>3084</td><td>4084</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr><tr><td>33</td><td>D</td><td>10</td><td>0185</td><td>0285</td><td>0385</td><td>0485</td><td>5085</td><td>2085</td><td>3085</td><td>4085</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr><tr><td>33</td><td>D</td><td>20</td><td>0186</td><td>0286</td><td>0386</td><td>0486</td><td>5086</td><td>2086</td><td>3086</td><td>4086</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr><tr><td>39</td><td>D</td><td>10</td><td>0187</td><td>0287</td><td>0387</td><td>0487</td><td>5087</td><td>2087</td><td>3087</td><td>4087</td><td>10.0</td><td>100</td><td>125</td><td>6</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "M39003/03"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Revision: 30-Oct-2025"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "4"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Document Number: 40157"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 63,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "<table><tr><td colspan=\"7\">RATINGS AND CASE CODES</td></tr><tr><td colspan=\"6\">STANDARD PACKAGING QUANTITY</td></tr><tr><td rowspan=\"2\">CASE CODE</td><td colspan=\"3\">QUANTITY (pcs/reel)</td><td colspan=\"2\">BULK QUANTITY</td></tr><tr><td>FULL REEL /TR; /RR; /WR</td><td>HALF REEL /HR</td><td>PARTIAL REEL /PR</td><td>PER TRAY</td><td>PER BOX</td></tr><tr><td>A</td><td>1000</td><td>500</td><td>100</td><td>n/a</td><td>100</td></tr><tr><td>B</td><td>1000</td><td>500</td><td>100</td><td>20</td><td>100</td></tr><tr><td>C</td><td>500</td><td>250</td><td>100</td><td>20</td><td>100</td></tr><tr><td>D</td><td>500</td><td>250</td><td>100</td><td>20</td><td>80</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 64,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"3\">INSIDE TAPE SPACING</td></tr><tr><td>PACKAGING OPTION</td><td>CASE CODE</td><td>TAPE SPACING</td></tr><tr><td rowspan=\"2\">/TR; /HR; /PR</td><td>A, B</td><td>2.47 ± 0.02[62.7 ± 0.51]</td></tr><tr><td>C, D</td><td>2.88 ± 0.02[73.0 ± 0.51]</td></tr><tr><td rowspan=\"2\">/RR</td><td>A, B</td><td>2.05 ± 0.02[52.1 ± 0.51]</td></tr><tr><td>C, D</td><td>2.47 ± 0.02[62.7 ± 0.51]</td></tr><tr><td rowspan=\"2\">/WR</td><td>A, B</td><td>-</td></tr><tr><td>C, D</td><td>2.05 ± 0.02[52.1 ± 0.51]</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 65,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"2\">PRODUCT INFORMATION</td></tr><tr><td>Mounting of Through-Hole Components</td><td>www.vishay.com/doc?40108</td></tr><tr><td>Solid Tantalum Capacitors (With  $MnO_{2}$  Electrolyte) Voltage Derating</td><td>www.vishay.com/doc?40246</td></tr><tr><td colspan=\"2\">SELECTOR GUIDES</td></tr><tr><td>Selector Guide</td><td>www.vishay.com/doc?49054</td></tr><tr><td colspan=\"2\">FAQ</td></tr><tr><td>Frequently Asked Questions</td><td>www.vishay.com/doc?40110</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "M39003/03"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Revision: 30-Oct-2025"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "5"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "Document Number: 40157"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Solid-Electrolyte TANTALEX™ Capacitors, Military MIL-PRF-39003/03 Qualified, Style CSR23 > Note",
+      "content": "For technical questions, contact: tantalum@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 74,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "Disclaimer"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "ALL PRODUCT, PRODUCT SPECIFICATIONS AND DATA ARE SUBJECT TO CHANGE WITHOUT NOTICE TO IMPROVE RELIABILITY, FUNCTION OR DESIGN OR OTHERWISE."
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay Intertechnology, Inc., its affiliates, agents, and employees, and all persons acting on its or their behalf (collectively, \"Vishay\"), disclaim any and all liability for any errors, inaccuracies or incompleteness contained in any datasheet or in any other disclosure relating to any product."
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay makes no warranty, representation or guarantee regarding the suitability of the products for any particular purpose or the continuing production of any product. To the maximum extent permitted by applicable law, Vishay disclaims (i) any and all liability arising out of the application or use of any product, (ii) any and all liability, including without limitation special, consequential or incidental damages, and (iii) any and all implied warranties, including warranties of fitness for particular purpose, non-infringement and merchantability."
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "Statements regarding the suitability of products for certain types of applications are based on Vishay's knowledge of typical requirements that are often placed on Vishay products in generic applications. Such statements are not binding statements about the suitability of products for a particular application. It is the customer's responsibility to validate that a particular product with the properties described in the product specification is suitable for use in a particular application. Parameters provided in datasheets and / or specifications may vary in different applications and performance may vary over time. All operating parameters, including typical parameters, must be validated for each customer application by the customer's technical experts. Product specifications do not expand or otherwise modify Vishay's terms and conditions of purchase, including but not limited to the warranty expressed therein."
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "Hyperlinks included in this datasheet may direct users to third-party websites. These links are provided as a convenience and for informational purposes only. Inclusion of these hyperlinks does not constitute an endorsement or an approval by Vishay of any of the products, services or opinions of the corporation, organization or individual associated with the third-party website. Vishay disclaims any and all liability and bears no responsibility for the accuracy, legality or content of the third-party website or for that of subsequent links."
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay products are not designed for use in life-saving or life-sustaining applications or any application in which the failure of the Vishay product could result in personal injury or death unless specifically qualified in writing by Vishay. Customers using or selling Vishay products not expressly indicated for use in such applications do so at their own risk. Please contact authorized Vishay personnel to obtain written terms and conditions regarding products designed for such applications."
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "No license, express or implied, by estoppel or otherwise, to any intellectual property rights is granted by this document or by any conduct of Vishay. Product names and markings noted herein may be trademarks of their respective owners."
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "Legal Disclaimer Notice"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "© 2026 VISHAY INTERTECHNOLOGY, INC. ALL RIGHTS RESERVED"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "Revision: 01-Jan-2026"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "1"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "Document Number: 91000"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Disclaimer",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    }
+  ]
+}

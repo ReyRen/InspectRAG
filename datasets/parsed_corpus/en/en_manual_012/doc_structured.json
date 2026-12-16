@@ -1,0 +1,1414 @@
+{
+  "doc_id": "en_manual_012",
+  "lang": "en",
+  "space": "normative_datasheet",
+  "subdir": "datasheets",
+  "filename": "Vishay_HighSpeed_Optocoupler_Design_and_Parameters_AN71.pdf",
+  "rel_path": "datasets/english_open/datasheets/Vishay_HighSpeed_Optocoupler_Design_and_Parameters_AN71.pdf",
+  "total_pages": 8,
+  "num_parts": 1,
+  "size_bytes": 265488,
+  "sha256": "5d3f3641656dcff5fdf9ac415208b4c80bf6ecebb0a150212bb093037c8dc7e3",
+  "num_blocks": 168,
+  "num_vlm_transcribed": 17,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "10 MBd High-Speed Optocoupler Design Guide"
+    },
+    {
+      "block_idx": 1,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > INTRODUCTION",
+      "content": "INTRODUCTION"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > INTRODUCTION",
+      "content": "Optocouplers are popularly perceived as being “slow” and are thus excluded from many designs in which they could potentially serve as excellent solutions to difficult design challenges. These solutions include enhancing noise immunity, protection against EMI emissions, ground-loop control, and safety isolation. At one time, when the only optocoupler options were discrete BJT phototransistors, this reputation for low speed was well earned; however, today’s optocouplers can attain switching speeds in the single digit nanosecond range."
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > INTRODUCTION",
+      "content": "The speed of “standard couplers” has been limited traditionally by the limitations of phototransistors and their associated large Miller capacitances. The simplest way to reduce the switching speed of standard BJT couplers is to optimize the drive and load values. There are other techniques that can be employed in reducing the switching time of standard coupler. The most extreme of these is to use the phototransistor as a photodiode, as shown in figure 1."
+    },
+    {
+      "block_idx": 4,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > INTRODUCTION",
+      "caption": "Fig. 1 - Photodiode Detector Configuration",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/c1a345ba21cbeb9783ac96dcfa6cf1a1130fd3aa99d99d0b2d758b4711d46123.jpg",
+      "content": "Fig. 1 - Photodiode Detector Configuration",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram of a photodiode detector configuration used in a high-speed optocoupler circuit, illustrating the internal connection of a photodiode and a transistor for signal detection and amplification.\n\n2) Axes & units: Not applicable; this is a circuit schematic, not a plot.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable; no numerical data, curves, or formulas are present in the schematic.\n\n4) Parameter coupling or stress constraints shown: The circuit shows a photodiode connected in the base-emitter path of a transistor, with the photodiode's current generating a base current that controls the transistor's collector current. The load resistor (RL) is connected in the collector circuit, determining the output voltage swing. The circuit is designed for high-speed operation, with the photodiode's response time and the transistor's gain-bandwidth product being critical parameters. The configuration allows for fast signal detection and amplification, with the photodiode's current being proportional to the incident light intensity."
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > INTRODUCTION",
+      "content": "An obvious improvement upon the simple photodiode detector configuration of the standard BJT phototransistor illustrated in figure 1 is the circuit in figure 2. Here, a transimpedance amplifier is added to the simple photodiode detector configuration."
+    },
+    {
+      "block_idx": 6,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > INTRODUCTION",
+      "caption": "Fig. 2 - Transimpedance Amplifier Coupled Photodiode",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/e4fec1c25086a27b69ed13f623db598898f047d8ccd77261d6d6b235414316bf.jpg",
+      "content": "Fig. 2 - Transimpedance Amplifier Coupled Photodiode",
+      "vlm_transcription": "1) Figure type & purpose: Test circuit for a high-speed optocoupler, showing a transimpedance amplifier coupled to a photodiode to convert optical input to an electrical output voltage.\n\n2) Axes & units: Not applicable (no graph; this is a schematic diagram).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves; schematic shows component connections only).\n\n4) Parameter coupling or stress constraints shown: The circuit shows a photodiode (with light input symbol) connected to the inverting input (pin 2) of an operational amplifier (op-amp), with a feedback resistor and capacitor across the op-amp. The non-inverting input (pin 3) is grounded through a resistor. The output (V_out) is taken from the op-amp output (pin 6). The circuit is designed to convert photocurrent into a voltage, with the gain determined by the feedback resistor. The op-amp is powered by a dual supply (not shown explicitly, but implied by the circuit). The photodiode is reverse-biased by the op-amp's virtual ground. The feedback capacitor provides stability and bandwidth control. The circuit is intended for high-speed applications, as indicated by the \"10 MBd\" reference in the source document."
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > INTRODUCTION",
+      "content": "With this addition, the point is reached at which the switching performance of a “standard” coupler can be improved no further. Beyond this point, it becomes more economical to go to a device that is inherently capable of much higher switching performance. Even so, the basis for higher-speed optocouplers remains the circuit illustrated in figure 2. In fact, all “high-speed” optocouplers are more sophisticated versions of this simple photodiode detector circuit, in conjunction with a transimpedance amplifier and an accompanying complementary output stage."
+    },
+    {
+      "block_idx": 8,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER CIRCUIT DESCRIPTION",
+      "content": "HIGH-SPEED COUPLER CIRCUIT DESCRIPTION"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER CIRCUIT DESCRIPTION",
+      "content": "The basic internal architecture of the 10-MBd coupler is illustrated in figure 3."
+    },
+    {
+      "block_idx": 10,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER CIRCUIT DESCRIPTION",
+      "caption": "Fig. 3 - 10-MBd Coupler Functional Diagram",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/2819d7bf11622e2a217fc65fdc306e8efe5198ddeb7f325ea4ec91911a422c19.jpg",
+      "content": "Fig. 3 - 10-MBd Coupler Functional Diagram",
+      "vlm_transcription": "1) Figure type & purpose: Functional block diagram of a high-speed optocoupler circuit, illustrating the internal signal path from the input LED to the output driver.\n\n2) Axes & units: Not applicable (no axes or units; it is a schematic diagram).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data, curves, or formulas are present).\n\n4) Parameter coupling or stress constraints shown: The diagram shows the signal flow from the input LED (via TIA and comparator) to the output driver. The BIAS block provides biasing for the internal circuitry. The output voltage is labeled as V_O, and the supply voltage is V_E. The circuit includes a transimpedance amplifier (TIA) and a comparator, indicating a high-speed signal processing path. The dashed box represents the optocoupler's internal circuitry. No specific numerical values, tolerances, or stress constraints are provided in the diagram."
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER CIRCUIT DESCRIPTION",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER CIRCUIT DESCRIPTION",
+      "content": "VISHAY SEMICONDUCTORS\nwww.vishay.com"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER CIRCUIT DESCRIPTION",
+      "content": "Optocouplers"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER CIRCUIT DESCRIPTION",
+      "content": "Application Note 71"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER CIRCUIT DESCRIPTION",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER CIRCUIT DESCRIPTION",
+      "content": "Rev. 1.4, 04-Jun-14"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER CIRCUIT DESCRIPTION",
+      "content": "1"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER CIRCUIT DESCRIPTION",
+      "content": "Document Number: 83747"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER CIRCUIT DESCRIPTION",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER CIRCUIT DESCRIPTION",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 21,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "10 MBd High-Speed Optocoupler Design Guide"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "Functionally, the circuit illustrated above represents an incremental improvement over a standard photodiode transimpedance amplifier coupled device. It is possible to build a discrete solution with similar performance; however, \"the devil is in the details\" and the actual design is far more involved than what is described above. A high-speed coupler is a very compact and simplified solution in comparison to the discrete approach. Vishay's 10-Mbd couplers are built using an over/under double-molded construction technique, which gives results in superior optical transfer efficiency. A Gallium Aluminum Arsenide process ensures a fast input LED, but the designer still must take proper steps to insure that the LED is driven at an appropriate current level and speed. Other than its improved speed performance, this LED is similar to the one used in most of the other Vishay optocoupler products."
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "An important feature has been added between the input and output of the 10-MBd device: an ITO transparent and conductive shield. This vastly improves the common-mode noise immunity of the device, as measured by the performance parameter CMTR. This parameter is given in terms of slew rate in voltage between the primary and secondary side of the device. Currently, Vishay parts easily meet the industry standard for similar devices and boast a CMR rate of 10 kV/ $\\mu$ s and >25 kV/ $\\mu$ s with VOW2611."
+    },
+    {
+      "block_idx": 24,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "caption": "Fig. 4 - ITO Shield Implementation",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/4cd790b54e3ab27d256a3fae89239226b7ff3dbc60ed4fd775b88661758d4450.jpg",
+      "content": "Fig. 4 - ITO Shield Implementation",
+      "vlm_transcription": "1) Figure type & purpose: Functional schematic diagram illustrating the implementation of an Indium Tin Oxide (ITO) shield in a high-speed optocoupler to reduce capacitive coupling and improve signal integrity.\n\n2) Axes & units: Not applicable (no axes or units; this is a schematic, not a plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data, curves, or formulas presented).\n\n4) Parameter coupling or stress constraints shown: The diagram shows the ITO shield positioned between the emitter and receiver dies within the optocoupler package. The shield is connected to ground (indicated by the ground symbol) to provide a low-impedance path for parasitic capacitance, thereby reducing crosstalk. The \"OUTSIDE CREEPAGE\" and \"INSIDE CREEPAGE\" labels indicate the electrical isolation paths, with the ITO shield enhancing isolation by minimizing capacitive coupling between the input (emitter) and output (receiver) sides. The dashed lines represent the electrical path of the shield, which is not a physical packaging feature but a functional design element."
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "Common-mode noise immunity is especially important to those designs that are operating at high edge rates, where even small coupling capacitances from primary to secondary can constitute significant coupling impedances. Consequently, choosing a high-speed part, like VOW2611, with the highest possible CMR is crucial to such applications."
+    },
+    {
+      "block_idx": 26,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > PACKAGE TYPES",
+      "content": "PACKAGE TYPES"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > PACKAGE TYPES",
+      "content": "The Vishay family of 10-MBd optocouplers is available in surface-mount and DIP packaging options, as well as dual-or single-channel options. The devices are also available with several lead bend options and widebody package to meet specific creepage spacing requirements. Please refer to the 6N137, SHF67XX, VOW137, and VOW2611 datasheets for more detailed option ordering information."
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "BITS AND BAUDS"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "The most obvious performance parameter to consider is the “bit rate,” which is more accurately evaluated in terms of “baud rate.” Therefore this is an opportune time to quickly review the concept of “baud rate.” This term was inherited from the days of early telephone systems and is still with us today. Yet, for meaningful comparisons, baud rate it is still the best way to proceed."
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "Many suppliers use bits/second to quantify data rate, but this approach can be misleading. A bit is an arbitrary term that can differ from one communication protocol to another. For example, a bit can be defined as two high-to-low transitions, followed by one low-to-high transition, followed by another two high-to-low transitions. The definition of what is a bit is totally arbitrary. Frequency is a better measure of data rate, but its use assumes a 50 % duty cycle condition, and this may not always be the case. Baud rate, on the other hand, is far more precise."
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "One baud refers to a signal transition from one state to another, whether it be high to low or low to high, without any recovery. Consequently baud rate is totally independent of communication protocol and duty cycle assumptions."
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "Figure 5 illustrates the concept of baud rate versus bit rate frequency."
+    },
+    {
+      "block_idx": 33,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "caption": "Fig. 5",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/61b4e149b431b3bc75eda4d6fc0dc3de91ce0d91d9b4b6c962c958b5ba39acd7.jpg",
+      "content": "Fig. 5",
+      "vlm_transcription": "1) Figure type & purpose: This is a timing diagram illustrating the relationship between bits, cycles, and bauds in digital communication, specifically for high-speed optocouplers.\n\n2) Axes & units: The horizontal axis represents time, with a total duration of 1 second (1 s). The vertical axis represents the digital signal level (high/low), with no explicit units.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The diagram shows a square wave signal with a period of 1 second, indicating a frequency of 1 Hz. The signal transitions between high and low states at regular intervals, with each transition occurring at the midpoint of the period. The signal completes one full cycle (one high and one low state) in 1 second.\n\n4) Parameter coupling or stress constraints shown: The diagram demonstrates that one baud (or bit) corresponds to one cycle of the signal. Therefore, a 1 Hz signal represents a baud rate of 1 Baud, meaning one bit is transmitted per second. This illustrates the direct relationship between baud rate and the frequency of the signal."
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "Application Note 71"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "Rev. 1.4, 04-Jun-14"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "2"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "Document Number: 83747"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BITS AND BAUDS",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 44,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "10 MBd High-Speed Optocoupler Design Guide"
+    },
+    {
+      "block_idx": 45,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "DELAY TIME PERFORMANCE"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "The best way to get a qualitative feeling for the switching time performance of a high speed 10-MBd coupler is to compare it with a standard coupler under similar conditions. Figures 6 and 7 provide just such a comparison. Figure 6 is a standard BJT optocoupler with a nominal input drive current of 10 mA and a nominal output load of 1 kΩ. Figure 7 represents the output of a 10-MBd high speed device under similar conditions."
+    },
+    {
+      "block_idx": 47,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "caption": "Fig. 6 - BJT Switching Performance at $I_{F} = 10$ mA and R1 = 1 kΩ",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/6ec8cbf0ecaab8719b2206320152790b97c5df1698f00c19d4c740c4a362c4c3.jpg",
+      "content": "Fig. 6 - BJT Switching Performance at $I_{F} = 10$ mA and R1 = 1 kΩ",
+      "vlm_transcription": "1) Figure type & purpose: This is a transient response plot from a high-speed optocoupler datasheet, showing the switching performance (rise and delay times) of a BJT output stage under specified conditions.\n\n2) Axes & units: The horizontal axis is time in microseconds (µs). The vertical axis is voltage in volts (V). Channel 1 (top trace) is at 2.00 V/div, and Channel 2 (bottom trace) is at 2.00 V/div.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- The plot shows the input signal (Channel 1) transitioning from low to high at t = 0 µs.\n- The output signal (Channel 2) begins to rise at approximately t = 6.7082 µs (delay time).\n- The output signal reaches 10% of its final value at approximately t = 6.7082 µs.\n- The output signal reaches 90% of its final value at approximately t = 11.4187 µs.\n- The rise time (rise(2)) is measured as 4.7105 µs, which is the time for the output to transition from 10% to 90% of its final value.\n- The delay time (delay(2)) is measured as 6.7082 µs, which is the time from the input transition to the output reaching 50% of its final value.\n\n4) Parameter coupling or stress constraints shown: The test conditions are explicitly stated as $I_{F} = 10$ mA (forward current) and R1 = 1 kΩ (pull-up resistor). These parameters define the operating point for the measured delay and rise times. The plot demonstrates the performance of the optocoupler's BJT output stage under these specific electrical conditions."
+    },
+    {
+      "block_idx": 48,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "caption": "Fig. 7 - 10-MBd Switching Performance with R1 of 1 kΩ",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/f3fe571cef501553b791b6fb9f88da1151f1bfb2260044814417c6024e542940.jpg",
+      "content": "Fig. 7 - 10-MBd Switching Performance with R1 of 1 kΩ",
+      "vlm_transcription": "1) Figure type & purpose: This is a switching performance test plot for a high-speed optocoupler, showing propagation delay times for different input currents. Its purpose is to characterize the device's speed performance at 10 MBd (10 megabaud) with a 1 kΩ input resistor.\n\n2) Axes & units: The horizontal axis (time) is in nanoseconds (ns), with a scale of 50 ns/div. The vertical axis (voltage) is in volts (V), with a scale of 1.00 V/div. The plot shows five traces (1–5) of voltage vs. time.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- Trace 1: I_F = 3 mA, delay = 39.5 ns\n- Trace 2: I_F = 5 mA, delay = 58.0 ns\n- Trace 3: I_F = 10 mA, delay = 71.3 ns\n- Trace 4: I_F = 18 mA, delay = 84.6 ns\n- Trace 5: LED current (assumed to be the input current waveform, I_F), with a maximum of 3.360 V.\n- The delay values are explicitly listed as \"delay(A)\", \"delay(B)\", \"delay(C)\", \"delay(2)\" in the measurement box, corresponding to the specified delays for each trace.\n\n4) Parameter coupling or stress constraints shown:\n- The input forward current (I_F) is the primary parameter varied, directly affecting the propagation delay.\n- The delay increases with increasing I_F: 39.5 ns at 3 mA, 58.0 ns at 5 mA, 71.3 ns at 10 mA, and 84.6 ns at 18 mA.\n- The test condition is specified as R1 = 1 kΩ, indicating the input resistor value used in the circuit.\n- The maximum voltage on the LED current trace (trace 5) is 3.360 V, which is likely the supply voltage or peak voltage of the input signal."
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "The performance factors associated with propagation delay are similar to what one would expect in a “standard” bipolar coupler: temperature, LED drive current, and load resistance. The only real difference is one of magnitude. For the purpose of this discussion and the rest of this document the circuit that shall be discussed is the one described below in figure 8."
+    },
+    {
+      "block_idx": 50,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "caption": "Fig. 8 - Propagation Delay Test Circuit",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/487909388e39de0d2c28a87e902ebb85e8c2f7c649a373c966a1421a402722e3.jpg",
+      "content": "Fig. 8 - Propagation Delay Test Circuit",
+      "vlm_transcription": "1) Figure type & purpose: Test circuit diagram for measuring propagation delay in a high-speed optocoupler.\n\n2) Axes & units: Not applicable (no plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:  \n- Pulse Generator: Z₀ = 50 Ω, tᵣ = t_f = 5 ns  \n- Input current: I_F = 7.5 mA  \n- Bypass capacitor: C_bypass = 0.1 μF  \n- Load resistor: R_L = 5 V (implied to be a resistor value, likely 50 Ω or 100 Ω based on context, but not explicitly stated)  \n- Load capacitor: C_L (value not specified)  \n- Supply voltage: V_CC = 5 V  \n- Monitoring nodes: Input V_E and Output V_O\n\n4) Parameter coupling or stress constraints shown:  \n- The circuit is designed to test propagation delay under specific conditions: a 50 Ω source impedance, 5 ns rise/fall time, and 7.5 mA input current.  \n- The 0.1 μF bypass capacitor is used to stabilize the power supply during high-speed switching.  \n- The load capacitor C_L and load resistor R_L define the output load conditions, which affect the output rise/fall times and propagation delay.  \n- The input and output monitoring nodes are used to measure the propagation delay between the input and output signals.  \n- The optocoupler is powered by a 5 V supply, and the ground is common to all components."
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "The relationship between temperature propagation delay and temperature is the same for 10-MBd couplers as for standard devices. The propagation delay has a positive temperature coefficient as seen from the scope data illustrated in figure 9; but the absolute delays involved are in tens of nanoseconds rather than the tens of microseconds which are typical in standard couplers."
+    },
+    {
+      "block_idx": 52,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "caption": "Fig. 9 -- 20 °C, 25 °C, and 100 °C left to right",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/6354f4c6f6cf9b26efd9799c777d1a3999c4ef27def6642881df40e06e4f17a3.jpg",
+      "content": "Fig. 9 -- 20 °C, 25 °C, and 100 °C left to right",
+      "vlm_transcription": "1) Figure type & purpose: This is a transient response plot showing the delay time performance of a high-speed optocoupler under different temperature conditions. Its purpose is to characterize the propagation delay as a function of temperature.\n\n2) Axes & units: The horizontal axis (time) is in nanoseconds (ns), with a scale of 50 ns per division. The vertical axis (voltage) is in volts (V), with a scale of 1.00 V per division. The input signal is shown on the lower channel (B) with a 200 mV/div scale, and the output signal is on the upper channel (A).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The plot shows the output voltage response to a step input. The delay times are explicitly measured and labeled:\n- At -20 °C: delay(A) = 62.2 ns\n- At +25 °C: delay(A) = 70.0 ns\n- At +100 °C: delay(A) = 83.4 ns\nThe maximum voltage reached is 2.009 V. The rise time is not explicitly labeled but can be estimated from the transition between 10% and 90% of the output voltage.\n\n4) Parameter coupling or stress constraints shown: The figure demonstrates the coupling between temperature and propagation delay. As temperature increases from -20 °C to +100 °C, the delay time increases from 62.2 ns to 83.4 ns. This indicates a positive temperature coefficient for the delay time, which is a critical parameter for high-speed digital applications where timing margins are tight."
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "Propagation delay is also affected by load resistance, and in the same way as in standard couplers. As the load resistance increases, so does the turn-off time. This relationship is illustrated in figure 10."
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "Application Note 71"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "Rev. 1.4, 04-Jun-14"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "3"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "Document Number: 83747"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > DELAY TIME PERFORMANCE",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 64,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "10 MBd High-Speed Optocoupler Design Guide"
+    },
+    {
+      "block_idx": 65,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "caption": "Fig. 10 - Turn-off Time vs. $R_{L}$",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/f6f0f7b20bad5e7f8f00655a48285b004358e571a382844df9fe1e556e087cbc.jpg",
+      "content": "Fig. 10 - Turn-off Time vs. $R_{L}$",
+      "vlm_transcription": "1) Figure type & purpose: This is a transient response plot showing the turn-off time of a high-speed optocoupler as a function of the load resistor value ($R_L$). It illustrates the output voltage response (trace 3 and 4) to a step input current (trace 1) for two different load resistors.\n\n2) Axes & units:\n- Horizontal axis (time): 0.2 µs per division.\n- Vertical axis (voltage): 1.00 V per division for traces 1, 3, and 4; 200 mV per division for trace 2.\n- Trace 1: Input current (A), scale 1.00 V/div.\n- Trace 2: 300 Ω (resistor voltage, not directly a parameter).\n- Trace 3: 1 kΩ (output voltage).\n- Trace 4: 10 kΩ (output voltage).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- The plot shows the output voltage (traces 3 and 4) rising from 0 V to a steady-state value (approximately 1.0 V) after a step input current (trace 1) is applied.\n- The turn-off time is the time for the output voltage to fall from its high state to a low state after the input current is removed. The plot shows the turn-on transient, not the turn-off.\n- The turn-off time is not directly measurable from this plot as it shows the turn-on response.\n- The time constant for the 1 kΩ load (trace 3) is approximately 0.5 µs (rise time from 10% to 90%).\n- The time constant for the 10 kΩ load (trace 4) is approximately 2.0 µs (rise time from 10% to 90%).\n- The rise time for trace 3 is approximately 0.5 µs.\n- The rise time for trace 4 is approximately 2.0 µs.\n\n4) Parameter coupling or stress constraints shown:\n- The output voltage response is dependent on the load resistor value ($R_L$).\n- A smaller load resistor (1 kΩ) results in a faster rise time (shorter time constant).\n- A larger load resistor (10 kΩ) results in a slower rise time (longer time constant).\n- The input current ("
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "The rules that govern the standard coupler with respect to turn-on time also apply to the 10-MBd couplers. As the drive current for the LED increases, so will the turn-on time, since the turn-on time is proportional to how much photocurrent is generated by the LED. One additional consideration that needs to be taken into account when discussing propagation delay is the input capacitance of the load. Load capacitance affects high-speed coupler switching speeds in much the same way that it affects a MOSFET driver, driving a capacitive load. The key question here is how long it takes to charge a capacitor with a constant current source. Consequently, the governing equations are the basic capacitance equation:"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "Q = CV"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "and the basic definition for current,"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "$\\mathrm{I} = \\mathrm{Q} / \\Delta \\mathrm{t}$"
+    },
+    {
+      "block_idx": 70,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > PULSEWIDTH DISTORTION",
+      "content": "PULSEWIDTH DISTORTION"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > PULSEWIDTH DISTORTION",
+      "content": "In addition to propagation delay, an equally important parameter in some applications is pulsewidth distortion (PWD). This is mainly a measure of how asymmetric a pulse can be. Again, compared to a simple bipolar coupler, the pulse asymmetry associated with the turn-on and turn-off for a 10-MBd coupler is negligible. However, it must be taken into account in a worst-case analysis."
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > PULSEWIDTH DISTORTION",
+      "content": "The first thing to consider is how we measure PWD. This is defined as the difference between the rise time $T_{phl}$ and $T_{plh}$ . The practical significance of this parameter is that it determines the maximum data rate which the part is capable of achieving. In other words the results of PWD are very similar to the effects of clock jitter on the data line. PWD is a small fraction of the measured rise time, but there will be slight changes in PWD performance with variations in LED drive current and ambient temperature."
+    },
+    {
+      "block_idx": 73,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "content": "HIGH-SPEED RISE TIME MEASUREMENT"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "content": "Designers used to the measurement of “high-speed” digital circuits may not imagine that measuring the speed of a 10-MBd device could be a challenging task. After all, even the cheapest oscilloscope probes offer bandwidths well into the hundreds of megahertz. When dealing with transient waveforms, however, the bandwidth of the required measurement probe is not the fundamental frequency of the signal in question but rather the rise time of the pulse. A novice engineer with a “faster is better” approach might design a system with a 1-MHz clock and a 2 ps rise time. If one were to measure this with a 500-MHz scope probe, it would seem more than adequate for a 1-MHz signal; however, the reality is that with a 2-ps rise time our 500-MHz probe would not have a chance to capture the actual signal waveform."
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "content": "At 3 ns, a 300-MHz passive probe could start to approach bandwidth limitation-driven aliasing. More important than bandwidth limitations could be signal interface at the probe tip. The tip of the scope probe is not a simple RC circuit but more accurately an RLC, and the ringing of a transient excitation such as a square wave will be determined by the Q of the circuit, which increases with the size of L and decreases with R. By far the greatest contributor to probe inductance is the familiar ground LED on the typical oscilloscope probe. Aside from being an excellent source of noise pick-up, the loop area that it forms can contribute a significance lead inductance. Consequently, the measurement setup in figure 11 offers the best approach short of using expensive and highly destructible active probes."
+    },
+    {
+      "block_idx": 76,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "caption": "Fig. 11",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/3fd6233e4f9ff3008a1c0ac66e4bade6e607255866abc5f6b55f56d8481dcad6.jpg",
+      "content": "Fig. 11",
+      "vlm_transcription": "1) Figure type & purpose: Test circuit for measuring high-speed optocoupler rise time.  \n2) Axes & units: Not applicable (no plotted graph).  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no plotted graph).  \n4) Parameter coupling or stress constraints shown: The circuit includes a 100 Ω termination resistor, a 100 pF capacitor, and a 100 Ω resistor in series with the optocoupler's output, forming a transmission line test setup. The input is driven by a signal generator via a BNC connector, and the output is measured with a high-speed oscilloscope via another BNC connector. The circuit is designed to measure the rise time of the optocoupler under high-speed conditions. The power supply is a 5 V DC source. The optocoupler is connected with a 100 Ω resistor in series with the input LED and a 100 Ω resistor in parallel with the output phototransistor. The circuit is designed to ensure proper signal integrity and accurate rise time measurement."
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "content": "Application Note 71"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "content": "Rev. 1.4, 04-Jun-14"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "content": "4"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "content": "Document Number: 83747"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED RISE TIME MEASUREMENT",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 87,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "10 MBd High-Speed Optocoupler Design Guide"
+    },
+    {
+      "block_idx": 88,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BOARD LAYOUT CONSIDERATIONS",
+      "content": "BOARD LAYOUT CONSIDERATIONS"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BOARD LAYOUT CONSIDERATIONS",
+      "content": "The same rules that govern high-speed board layouts govern the design of boards using 10-MBd couplers, with the added caveat that in the latter case one has isolation and safety concerns to deal with."
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BOARD LAYOUT CONSIDERATIONS",
+      "content": "As in the case of all digital ICs, good decoupling is a must. It is recommended that a designer use an appropriately characterized capacitor, with excellent high-frequency response and low ESR."
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BOARD LAYOUT CONSIDERATIONS",
+      "content": "An SMD ceramic bypass capacitor of approximately 0.1 $\\mu$ F in value is recommended. Should it be required to use leaded components, leads should be kept as short as possible to minimize lead inductance. A continuous ground plane is ideal for providing a low-impedance signal return path, as well as generating the lowest EMI signature by reducing phenomena such as unintended current loops. Should a continuous ground plane not be possible, it is important to minimize the length of the trace connecting $V_{CC}$ and ground. Furthermore, $V_{CC}$ and the return trace should mirror each other on opposite sides of the board, thus creating the least effective impedance path for signal current. The preferred and less-preferred alternatives to PCB layout are described in figure 12 and figure 13."
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BOARD LAYOUT CONSIDERATIONS",
+      "content": "In addition to signal integrity issues, safety isolation is often a primary consideration in PCB layouts. Without going into details beyond the scope of this document, a brief summary of practical PCB layout practices involves the following issues:"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BOARD LAYOUT CONSIDERATIONS",
+      "content": "Vishay 10-MBd couplers meet reinforced insulation standards as specified by the testing approach described in IEC60950. This makes it possible to use the couplers for safety insulation wherever reinforced or double insulation devices would be called for, assuming that proper steps are taken to current limit the optocoupler in such a way that its inherent dielectric integrity is not compromised. For further information on reinforced insulation criteria please refer to the Vishay application note on Designing for Safety Agency Compliance."
+    },
+    {
+      "block_idx": 94,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BOARD LAYOUT CONSIDERATIONS",
+      "caption": "Fig. 12",
+      "footnote": "Rev. 1.4, 04-Jun-14",
+      "img_rel_path": "parts/en_manual_012__p00/images/491d90d5b3f2c2e5013eb2607d6464c5ce0d2ce3108690d388402e5f3062b363.jpg",
+      "content": "Fig. 12",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram of a high-speed optocoupler (SFH6742) showing the internal circuit layout and recommended board layout for minimizing parasitic capacitance and inductance, particularly for high-frequency signal transmission.\n\n2) Axes & units: Not applicable (schematic diagram, not a plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no curves or numerical data presented).\n\n4) Parameter coupling or stress constraints shown: The diagram illustrates the importance of minimizing parasitic capacitance (C1) and inductance (Lf) between the input (Vin, GNDpri) and output (Vcc, Vout, GNDsec) sides. The layout shows the input side (LED) and output side (photodetector) separated by a physical gap to reduce capacitive coupling. The ENABLE pin is shown connected to the output side, indicating it controls the output stage. The layout emphasizes keeping the input and output traces short and separated to maintain high-speed performance and signal integrity."
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BOARD LAYOUT CONSIDERATIONS",
+      "content": "In addition to meeting reinforced insulation criteria, a proper design may often have to meet specified “creepage” and “clearance” criteria. Creepage and clearance requirements are determined by the end-use device specifications, and these can range from IEC60950 for information technology equipment to the rigorous IEC601-1 standard for patient connected medical equipment."
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BOARD LAYOUT CONSIDERATIONS",
+      "content": "Clearance is fairly straightforward and is defined as the length of a gap across air between two conductors. The only factor affecting clearance distance is altitude above sea level, and unless one is involved in non-pressurized aircraft applications, this is not usually a major concern. Creepage, on the other hand, is a bit more involved. It includes several factors described below:"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BOARD LAYOUT CONSIDERATIONS",
+      "content": "1. Material CTI numbers"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BOARD LAYOUT CONSIDERATIONS",
+      "content": "2. Pollution degree"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > BOARD LAYOUT CONSIDERATIONS",
+      "content": "3. Working voltage"
+    },
+    {
+      "block_idx": 100,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > 4. Particular safety standard",
+      "content": "4. Particular safety standard"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > 4. Particular safety standard",
+      "content": "Pollution degree is often one of the most difficult issues to deal with, because designers must often assume a worst-case condition for this factor. One way to deal with this factor is to conformally coat the board in question, an expensive and troublesome process. A better approach is to cut a slot in the board. This has the effect of removing the creepage requirement along the board and replacing it with a clearance requirement along the air gap of the slot."
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > 4. Particular safety standard",
+      "content": "It must be kept in mind when taking this approach that the creepage distance along the body of the IC package itself must still be taken into account."
+    },
+    {
+      "block_idx": 103,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > 4. Particular safety standard",
+      "caption": "Fig. 13",
+      "footnote": "Through-hole layout with slot cut into board",
+      "img_rel_path": "parts/en_manual_012__p00/images/11960739f03d58b595f0eb38df2558b53691204e3ce4b86b15af0d1392908b1b.jpg",
+      "content": "Fig. 13",
+      "vlm_transcription": "1) Figure type & purpose: Test circuit diagram for the SFH6741 high-speed optocoupler, illustrating the recommended external component configuration for operation, particularly in the context of safety standards.\n\n2) Axes & units: Not applicable (not a plot or graph).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:  \n- Input side: Vin connected to anode of internal LED through resistor Rf.  \n- Output side: Vout connected to collector of internal phototransistor.  \n- Resistor R1 connected between Vcc and collector of phototransistor.  \n- GNDpri connected to cathode of internal LED.  \n- GNDsec connected to emitter of phototransistor.  \n- ENABLE pin connected to base of internal phototransistor (via R1 and Vcc).  \n- No specific numerical values for Rf or R1 are provided in the diagram, but their roles are defined.\n\n4) Parameter coupling or stress constraints shown:  \n- Rf limits the input current to the LED, affecting forward current (IF) and thus output performance.  \n- R1 sets the output load and influences the output voltage swing and switching speed.  \n- ENABLE pin allows external control of the phototransistor's base, enabling or disabling the output.  \n- The circuit shows a common configuration for achieving high-speed operation (up to 10 MBd) with proper biasing and isolation.  \n- The diagram implies that the optocoupler's performance is dependent on the external resistor values and the supply voltages (Vcc, Vin)."
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > 4. Particular safety standard",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > 4. Particular safety standard",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > 4. Particular safety standard",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > 4. Particular safety standard",
+      "content": "Application Note 71"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > 4. Particular safety standard",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > 4. Particular safety standard",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > 4. Particular safety standard",
+      "content": "5"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > 4. Particular safety standard",
+      "content": "Document Number: 83747"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > 4. Particular safety standard",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 113,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "10 MBd High-Speed Optocoupler Design Guide"
+    },
+    {
+      "block_idx": 114,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "caption": "Fig. 14 - Creepage and Clearance",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/76f9dd56f19c5daa9218a89ff9e656e720af925c589db95485e2dd49a52c9b63.jpg",
+      "content": "Fig. 14 - Creepage and Clearance",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing illustrating the definitions and measurement criteria for creepage distance and clearance in an optocoupler, specifically for a parallel-sided groove.\n\n2) Axes & units: Not applicable (no axes). Dimensions are in millimeters (mm).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- The groove width must be equal to or more than X mm.\n- Clearance is defined as the \"line of sight\" distance, measured as a straight line across the groove.\n- Creepage distance is defined as the path that follows the contour of the groove.\n- The minimum required clearance is specified as ≥ X mm.\n\n4) Parameter coupling or stress constraints shown:\n- The figure defines the relationship between clearance (straight-line distance) and creepage distance (contour-following path) in the presence of a groove.\n- The condition for the measurement is a parallel-sided groove of any depth and width ≥ X mm.\n- The creepage distance is always greater than or equal to the clearance distance for a given groove.\n- The parameter X mm represents a critical dimension that defines the minimum width for the specified measurement conditions."
+    },
+    {
+      "block_idx": 115,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "caption": "Fig. 15 - Typical Analog PSM Design",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/c46c24dee2cdfa8672f5cd6f6040590d35e9ba803b3a7dd54e7a5b1bc9e3f944.jpg",
+      "content": "Fig. 15 - Typical Analog PSM Design",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram of a typical analog power supply monitoring (PSM) design using a high-speed optocoupler. Its purpose is to illustrate how an optocoupler is used to provide galvanic isolation between the high-voltage AC input side and the low-voltage DC control/feedback side of a power supply, enabling safe and accurate monitoring of the output voltage.\n\n2) Axes & units: Not applicable. This is a circuit schematic, not a graph.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. The diagram shows component types and connections but does not provide specific component values, performance limits, or mathematical formulas.\n\n4) Parameter coupling or stress constraints shown: The diagram shows the coupling of the output voltage (via a voltage divider) to the input of the optocoupler, which is then isolated from the control circuit. The optocoupler's output drives a V-rel LED drive, which is part of the feedback loop. The circuit includes an EMI filter, PFC control, and a DC/DC PWM control, indicating that the optocoupler is used in a high-frequency, high-performance power supply. The use of an analog delay N.O. relay and reset control suggests that the system has timing and safety features. The optocoupler is used to transfer the analog signal from the high-voltage side to the low-voltage side without direct electrical connection, which is a key stress constraint in power supply design."
+    },
+    {
+      "block_idx": 116,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER SOLUTIONS",
+      "content": "HIGH-SPEED COUPLER SOLUTIONS"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > HIGH-SPEED COUPLER SOLUTIONS",
+      "content": "Safety is by far the best understood application of optical isolation, and in the case of 10-MBd optocouplers this application remains an important but not exclusive target for this product. In most systems, safety is handled at the power supply end of the business, and from there on everything else falls under the low-voltage category."
+    },
+    {
+      "block_idx": 118,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "POWER SUPPLY SAFETY ISOLATION"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "High-speed optocouplers are gaining wider acceptance as power supplies migrate from the strictly analog world to a more digital approach. Increasingly, as microprocessors become less expensive, they are finding their way into a greater number of power supplies. At first their uses were limited to simple house-keeping and monitoring operations, requiring little data transmission bandwidth; however, the uses of on-board microcontrollers have now become more sophisticated, to the point where designers are seriously considering the use of “digital power control” in more power control applications. At first this trend was limited exclusively to the university lab, then to the high-end commercial market. Recently with the ever increasing affordability of high-performance embedded computational platforms such as DSPs, the lower end of the power supply market is beginning to stand up and take notice."
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "The digital approach requires the transfer of serial data across an electrical isolation barrier at a relatively high rate of speed. Figure 15 is the standard analog approach to power supply control, while figure 16 adopts a more innovative secondary side control approach."
+    },
+    {
+      "block_idx": 121,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "caption": "Fig. 16 - Typical Digital PSM Design",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/29dea6e0f48a7ac8594412c564ca493fdd4a5ddfe2cbad9f03729d80ffaef775.jpg",
+      "content": "Fig. 16 - Typical Digital PSM Design",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram of a typical digital power supply module (PSM) design, illustrating the power flow and control architecture with galvanic isolation. Its purpose is to show how a high-speed optocoupler is used for isolation between the primary and secondary sides of a power supply.\n\n2) Axes & units: Not applicable (schematic diagram, not a plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no curves or numerical data presented).\n\n4) Parameter coupling or stress constraints shown: The diagram shows a primary-side DSP controlling the PFC switch and DC/DC switch, with a digital opto-isolator providing isolated communication to the secondary-side DSP. The secondary-side DSP communicates via serial com (CAN/IC). The optocoupler is used for signal isolation between the primary and secondary sides, ensuring safety and noise immunity. The EMI filter, inrush limit, and PFC switch are part of the primary side, while the DC/DC switch and secondary-side DSP are on the secondary side. The reset control is connected to the primary-side DSP. The diagram implies that the optocoupler must handle the required data rate (10 MBd as per the document title) and provide sufficient isolation voltage to meet safety standards."
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "Figure 16 in fact represents the reality of many commercial power supplies today. A primary side controller for housekeeping functions such as high line voltage monitoring and inrush current limiting is a common feature in many power supplies. This usually requires some kind of communication link to the low-voltage side of the system, and a relatively high-speed coupler is often required for this application. The purpose of the communication could be as simple as forwarding alarm information to the outside world. As the prices of embedded processors continue to decrease, many designers have found it easier to include a dedicated microcontroller on both the input and output, with the connection between the two consisting of a bidirectional serial interface. Thus a two-microcontroller solution is often the most effective and economical approach to digital control."
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "Application Note 71"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "Rev. 1.4, 04-Jun-14"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "6"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "Document Number: 83747"
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide > POWER SUPPLY SAFETY ISOLATION",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 133,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "10 MBd High-Speed Optocoupler Design Guide"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "ROBUST HIGH-SPEED SERIAL COMMUNICATIONS"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "As IT becomes a more dominant aspect of manufacturing and process control, so does the requirement for high-speed serial communications. Industrial/process control environments are especially challenging from a system design perspective in that they combine the worst of both worlds, demanding high-accuracy measurements in a worst-case safety and electrical noise environment. This necessitates the extensive adoption of electrical isolation throughout industrial control systems. Ethernet is quickly encroaching into the realm of industrial control, but the bulk of the first tier communications is still dominated by the various field bus technologies widely available in the market today. These are all implemented using some form of RS485 differential serial communications as illustrated in figure17."
+    },
+    {
+      "block_idx": 136,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "caption": "Fig. 17 - Isolated Industrial RS-485",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_012__p00/images/354c9d47bbac31c2a50572ff431d643735285725e9914d7ce670f7702abaddb3.jpg",
+      "content": "Fig. 17 - Isolated Industrial RS-485",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram of an isolated industrial RS-485 communication system using high-speed optocouplers. Its purpose is to illustrate the circuit design for achieving galvanic isolation in a multi-node RS-485 network, ensuring signal integrity and noise immunity.\n\n2) Axes & units: Not applicable (schematic diagram, not a plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:  \n- The circuit uses optocouplers with \"Tx isolated\" and \"Rx isolated\" labels, indicating isolated transmit and receive paths.  \n- Two 120 ohm resistors are used as termination resistors for the RS-485 bus. One is placed at the end of the main bus line, and another is used in a configuration that appears to be a termination or biasing network.  \n- The optocouplers are shown with internal LED and phototransistor symbols, indicating the opto-isolation mechanism.  \n- The schematic shows a differential signaling configuration with a twisted pair (indicated by the inductor symbol, likely representing a transformer or balanced line) connecting the transmitters and receivers.  \n- The \"120 ohm\" resistors are explicitly labeled, indicating the standard termination resistance for RS-485 bus lines.\n\n4) Parameter coupling or stress constraints shown:  \n- The use of optocouplers provides galvanic isolation between the transmitter and receiver circuits, which is critical for noise immunity and safety in industrial environments.  \n- The 120 ohm termination resistors are essential for impedance matching to prevent signal reflections on the RS-485 bus, ensuring reliable high-speed data transmission.  \n- The circuit design implies that the optocouplers must be capable of handling the required data rate (up to 10 MBd, as per the document title), which influences the choice of optocoupler type (e.g., high-speed phototransistor or photodiode-based).  \n- The isolation voltage rating of the optocouplers is a critical parameter, though not explicitly stated in the diagram, it is implied by the \"isolated\" labels.  \n- The circuit shows multiple transmitters and receivers, indicating a multi-drop configuration, which requires proper termination and biasing to maintain signal integrity."
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "Field buses vary from manufacturer to manufacturer, but most are based on RS485 differential serial communications. Thus, regardless of the field bus topology they use, the requirement for isolation remains constant."
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "This requirement is driven by these objectives:"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "1. Ground loop elimination"
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "2. Common-mode noise isolation"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "3. DC reference level recovery"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "4. EMI reduction"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "5. Safety isolation"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "Industrial process control inevitably involves sending data across long distances, often under the worst possible conditions of RF interference. Moreover, these long distances often need to be covered with industrial RS485 serial communications. Without galvanic isolation, unpredictable current loops can be created. Common-mode noise is also a major concern in many industrial environments, especially as more switchmode solutions are replacing linear power handling approaches. Thus, the 10-MBd coupler's high CMR of greater than 25 kV/ $\\mu$ s provides a very effective method of preventing common-mode sources from coupling onto sensitive instrumentation."
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "Since it is often difficult to “tie down” the ground reference rails of widely dispersed industrial automation systems with a low-impedance connection, significant voltage differences can develop between the ground reference of one system and another system several hundred feet away. These voltage differences can make it impossible for effective serial communication to be implemented without some type of isolation. Here again, optoisolation provides a very effective way to deal with this issue."
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "The advent of field bus topologies such as PROFIBUS and CANBUS has made the need for isolation even more critical. At first the communications from process to controller was a point-to-point connection. This centralized control structure added a certain level of simplicity to control systems, and limited the possibility of adverse component interactions. Now the advent of IT incursion into the industrial environment, coupled with field bus topologies, has removed whatever limits there might have been to the size of decentralized industrial control systems. Without isolation, therefore, the consequences of undesired component interaction would be impossible to predict or control."
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "Application Note 71"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "Rev. 1.4, 04-Jun-14"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "7"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "Document Number: 83747"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 157,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 8,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "10 MBd High-Speed Optocoupler Design Guide"
+    },
+    {
+      "block_idx": 158,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "caption": "Fig. 18",
+      "footnote": "Rev. 1.4, 04-Jun-14",
+      "img_rel_path": "parts/en_manual_012__p00/images/e9479fe11520e8b998693106600038495bb499d431c5245e33430f26ec782e5d.jpg",
+      "content": "Fig. 18",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "Document Number: 83747"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "Application Note 71"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "8"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "10 MBd High-Speed Optocoupler Design Guide",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    }
+  ]
+}

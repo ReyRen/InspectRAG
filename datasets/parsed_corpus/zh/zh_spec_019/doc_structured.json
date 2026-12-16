@@ -1,0 +1,3296 @@
+{
+  "doc_id": "zh_spec_019",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "G CT41L-0805-2C2-25V-106M_成都宏科电子科技有限公司_详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/G CT41L-0805-2C2-25V-106M_成都宏科电子科技有限公司_详细规范.pdf",
+  "total_pages": 28,
+  "num_parts": 1,
+  "size_bytes": 1310943,
+  "sha256": "224f9985d6145dc1d59f33ce44a71216e372d60d043074392f27fa4d994a6b07",
+  "num_blocks": 400,
+  "num_vlm_transcribed": 14,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "G CT41L-0805-2C2-25V-106M_成都宏科电子科技有限公司_详细规范.pdf",
+      "content": "成都宏明电子科大新材料有限公司\n企业军用标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "G CT41L-0805-2C2-25V-106M_成都宏科电子科技有限公司_详细规范.pdf",
+      "content": "FL5910"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "G CT41L-0805-2C2-25V-106M_成都宏科电子科技有限公司_详细规范.pdf",
+      "content": "Q/HK 26008-2012"
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "content": "CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "content": "2012年9月19日实施"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "content": "2012年9月18日 发布"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "content": "成都宏明电子科大新材料有限公司 批准"
+    },
+    {
+      "block_idx": 7,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 2,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准",
+      "content": "成都宏明电子科大新材料有限公司 企业军用标准"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准",
+      "content": "Q/HK 26008-2012"
+    },
+    {
+      "block_idx": 9,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 2,
+      "breadcrumb": "CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "content": "CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "content": "2012年9月18日 发布"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "content": "2012年9月19日实施"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "content": "Q/HK"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "content": "成都宏明电子科大新材料有限公司 批准"
+    },
+    {
+      "block_idx": 14,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准",
+      "content": "成都宏明电子科大新材料有限公司 企业军用标准"
+    },
+    {
+      "block_idx": 15,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "content": "CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范"
+    },
+    {
+      "block_idx": 16,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/e3ac500e9b1764038e53afec82172f9b8c150a6180de38555d03b164ebacd9df.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "content": "2012年9月18日 发布"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "content": "2012年9月19日实施"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > CT41L（CT41）型小体积大容量多层片式瓷介电容器详细规范",
+      "content": "成都宏明电子科大新材料有限公司 批准"
+    },
+    {
+      "block_idx": 20,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > 前言",
+      "content": "本规范是 GJB192B-2011《有失效率等级的无包封多层片式瓷介固定电容器通用规范》的相关详细规范。"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > 前言",
+      "content": "本规范的附录 A、附录 B 是规范性附录。"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > 前言",
+      "content": "本规范起草单位：成都宏明电子科大新材料有限公司。"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > 前言",
+      "content": "本规范主要起草人：牟宇。"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > 前言",
+      "content": "本规范标准化审查人：黄振娟"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > 前言",
+      "content": "本规范批准人：冉洪汀。"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > 前言",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "成都宏明电子科大新材料有限公司 企业军用标准 > 前言",
+      "content": "II"
+    },
+    {
+      "block_idx": 29,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 5,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "成都宏明电子科大新材料有限公司"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "企业军用标准"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "拟制：杨大学 14/9-2012"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "校 对：张玲 14/9-2012"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "会签：2019年9月-2012"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "审核：赵华飞 14P2012"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "标准化：黄振娟 15/9-2012"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "质量会签: 郑 16/9-2010"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "技术会签: 吴晓东 2012916"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "批准：周进门2012.9.18"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "Q/HK"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "成都宏明电子科大新材料有限公司",
+      "content": "I"
+    },
+    {
+      "block_idx": 42,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 6,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器",
+      "content": "CT41L(CT41)型小体积大容量多层片式瓷介电容器"
+    },
+    {
+      "block_idx": 43,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 6,
+      "breadcrumb": "详细规范",
+      "content": "详细规范"
+    },
+    {
+      "block_idx": 44,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "详细规范 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 1 范围",
+      "content": "本规范规定了 CT41L（CT41）型小体积大容量多层片式瓷介电容器（以下简称电容器）的详细要求。"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 1 范围",
+      "content": "本规范包括三种质量等级水平的产品：“G”级产品（七专）、“J”级产品（普军）和“M”级产品（工业级）。"
+    },
+    {
+      "block_idx": 47,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "详细规范 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 2 引用文件",
+      "content": "下列文件中的有关条款通过引用而成为本规范的条款。凡注明日期或版次的引用文件，其后的任何修改单（不包括勘误的内容）或修订版本都不适用于本规范，但提倡使用本规范的各方探讨使用其最新版本的可能性。凡不注明日期或版次的引用文件，其最新版本适用于本规范。"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 2 引用文件",
+      "content": "GB/T2471-95 电阻器和电容器的优先数系"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 2 引用文件",
+      "content": "GB/T2691-94 电阻器和电容器标志代码"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 2 引用文件",
+      "content": "GB2693-90 电子设备用固定电容器总规范"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 2 引用文件",
+      "content": "GB/T9324-96 电子设备用固定电容器 第十部分：分规范：多层片状瓷介电容器"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 2 引用文件",
+      "content": "GJB192B-2011 有失效率等级的无包封多层片式瓷介固定电容器通用规范"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 2 引用文件",
+      "content": "GJB360B-2009 电子及电气元件试验方法"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 2 引用文件",
+      "content": "GJB548B-2005 微电子器件试验方法和程序"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 2 引用文件",
+      "content": "QZJ840624 军用电子元器件“七专”技术条件"
+    },
+    {
+      "block_idx": 57,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "详细规范 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 58,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "详细规范 > 3.1 总则",
+      "content": "3.1 总则"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 3.1 总则",
+      "content": "CT41L(CT41)型小体积大容量多层片式瓷介电容器应符合本规范和GJB192B-2011《有失效率等级的无包封多层片式瓷介固定电容器通用规范》规定的所有要求。当本规范的要求与总规范不一致时，应以本规范为准。"
+    },
+    {
+      "block_idx": 60,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "详细规范 > 3.2 结构",
+      "content": "3.2 结构"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 3.2 结构",
+      "content": "无包封、无引线、片式结构、外形尺寸见图1、表1"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 3.2 结构",
+      "content": "g.Ⅱ. Ⅰs-2016-06-63 黄振娟. 2016. 11. 21"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 3.2 结构",
+      "content": "( )"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "详细规范 > 3.2 结构",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 65,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "详细规范 > 3.2 结构",
+      "caption": "图 1 CT41L(CT41) 外形示意图",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/ca5aee0db4999d2c10cfe49ecc176a7909a9f40e3164ca1f5eb4e138566f94e3.jpg",
+      "content": "图 1 CT41L(CT41) 外形示意图",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 66,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "详细规范 > 3.3 外形尺寸",
+      "content": "3.3 外形尺寸"
+    },
+    {
+      "block_idx": 67,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "详细规范 > 3.3 外形尺寸",
+      "caption": "采用游标卡尺进行测量（精度 0.02mm），外形尺寸应满足表 1 要求。 表 1 外形尺寸",
+      "content": "<table><tr><td rowspan=\"2\">产品型号</td><td colspan=\"4\">尺寸mm</td></tr><tr><td>代号</td><td>L</td><td>B</td><td>Hmax</td></tr><tr><td rowspan=\"9\">CT41L(CT41)</td><td>0201</td><td>0.6±0.1</td><td>0.3±0.1</td><td>0.5</td></tr><tr><td>0402</td><td>1.0±0.2</td><td>0.5±0.2</td><td>0.7</td></tr><tr><td>0603</td><td>1.6±0.2</td><td>0.8±0.2</td><td>1.0</td></tr><tr><td>0805</td><td>2.0±0.3</td><td>1.25±0.2</td><td>1.45</td></tr><tr><td>1206</td><td>3.2±0.4</td><td>1.8±0.3</td><td>1.9</td></tr><tr><td>1210</td><td>3.2±0.4</td><td>2.5±0.3</td><td>2.8</td></tr><tr><td>1812</td><td>4.5±0.5</td><td>3.2±0.4</td><td>3.5</td></tr><tr><td>2220</td><td>5.7±0.5</td><td>5.0±0.5</td><td>4.0</td></tr><tr><td>3025</td><td>7.6±0.5</td><td>6.5±0.4</td><td>4.0</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 68,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "详细规范 > 3.4 标称电容量范围",
+      "content": "3.4 标称电容量范围"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "详细规范 > 3.4 标称电容量范围",
+      "content": "标称电容量范围分别见表 $2^{\\sim}4$ ，标称电容量值应符合GB/T2471-1995中E12或E6系列的值。"
+    },
+    {
+      "block_idx": 70,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "详细规范 > 3.4 标称电容量范围",
+      "caption": "表 2 标称电容量范围 (X7R/2C1 特性)",
+      "content": "<table><tr><td rowspan=\"2\" colspan=\"2\">尺寸代码</td><td colspan=\"6\">标称电容量范围(X7R/2C1)</td></tr><tr><td>6.3V</td><td>10V</td><td>16V</td><td>25V</td><td>50V</td><td>100V</td></tr><tr><td rowspan=\"9\">CT41L(CT41)</td><td>0201</td><td>101~123</td><td>101~103</td><td>101~472</td><td>101~332</td><td>101~152</td><td>/</td></tr><tr><td>0402</td><td>101~224、(274~106)*</td><td>101~224、(274~475)*</td><td>101~224、(274~105)*</td><td>101~104</td><td>101~104</td><td>101~392、(472~103)*</td></tr><tr><td>0603</td><td>101~275、(335~106)*</td><td>101~275、(335~475)*</td><td>101~275、(335~475)*</td><td>101~105</td><td>101~474</td><td>101~104</td></tr><tr><td>0805</td><td>471~106、(126-476)*</td><td>471~106、(126-226)*</td><td>471~225、(335-106)*</td><td>471~225、(335-475)*</td><td>471~105、225*</td><td>471~474、(564~105)*</td></tr><tr><td>1206</td><td>222~226、(276~107)*</td><td>222~226、(276~476)*</td><td>222~226、(276~476)*</td><td>222~106</td><td>222~225、(275~475)*</td><td>222~105、(125~225)*</td></tr><tr><td>1210</td><td>822~226、(276~107)*</td><td>822~226、(276~107)*</td><td>822~226、(276~107)*</td><td>822~106、(126~476)*</td><td>822~106、(226)*#</td><td>822~335、(395~475)*</td></tr><tr><td>1812</td><td>563~336、(396~107)*</td><td>563~336、(396~107)*</td><td>563~336、(396~476)*</td><td>563~276、(336~476)*</td><td>563~106、(126~226)*</td><td>563~335、(395~475)*</td></tr><tr><td>2220</td><td>104~476、(566~107)*</td><td>104~476、(566~107)*</td><td>104~476、(566~107)*</td><td>104~226、(276~107)*</td><td>104~226</td><td>104~475、(565~106)*</td></tr><tr><td>3025*</td><td>(226~107)*</td><td>(226~107)*</td><td>(226~107)*</td><td>(226~476)*</td><td>(475~226)*</td><td>(365~565)*</td></tr><tr><td colspan=\"8\">注:*标注容量范围对应温度特性仅为2C1,#标注容量范围对应电压处理施加1.5UR。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "详细规范 > 3.4 标称电容量范围",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "详细规范 > 3.4 标称电容量范围",
+      "content": "IS-2021-05-06"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "详细规范 > 3.4 标称电容量范围",
+      "content": "2"
+    },
+    {
+      "block_idx": 74,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "详细规范 > 3.4 标称电容量范围",
+      "caption": "表 3 标称电容量范围 (X5R/2C2 特性)",
+      "content": "<table><tr><td colspan=\"2\">尺寸</td><td colspan=\"6\">标称电容量范围(X5R/2C2)</td></tr><tr><td colspan=\"2\">代号</td><td>6.3V</td><td>10V</td><td>16V</td><td>25V</td><td>50V</td><td>100V</td></tr><tr><td rowspan=\"9\">CT41L(CT41)</td><td>0201</td><td>101~224、(274~474)*</td><td>101~224</td><td>101~104、(124~224)*</td><td>101~104</td><td>101~152</td><td>/</td></tr><tr><td>0402</td><td>101~106</td><td>101~475</td><td>101~105、225*</td><td>101~104、(124~105)*</td><td>101~104</td><td>101~103</td></tr><tr><td>0603</td><td>101~226</td><td>101~106</td><td>101~106</td><td>101~225、475*、106*</td><td>101~105、225*</td><td>101~104</td></tr><tr><td>0805</td><td>471~476</td><td>471~226</td><td>471~106、(126~226)*</td><td>471~106、(126~226)*</td><td>471~105、(125~475)*</td><td>471~474、(564~105)*</td></tr><tr><td>1206</td><td>222~107</td><td>222~476</td><td>222~476</td><td>222~226</td><td>222~225、(275~106)*</td><td>222~105、(125~225)*</td></tr><tr><td>1210</td><td>822~107、157*、227*</td><td>822~107</td><td>822~107</td><td>822~476</td><td>822~106</td><td>822~335、(395~106)*</td></tr><tr><td>1812</td><td>563~107</td><td>563~107</td><td>563~476</td><td>563~476</td><td>563~226</td><td>563~335、(395~106)*</td></tr><tr><td>2220</td><td>104~107</td><td>104~107</td><td>104~107</td><td>104~107</td><td>104~226</td><td>104~475、(565~106)*</td></tr><tr><td>3025*</td><td>(226~107)*</td><td>(226~107)*</td><td>(226~107)*</td><td>(226~476)*</td><td>(475~226)*</td><td>(365~565)*</td></tr><tr><td colspan=\"8\">注:*标注容量范围对应温度特性仅为2C2。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 75,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "详细规范 > 3.4 标称电容量范围",
+      "caption": "表 4 标称电容量范围 （Y5U/Y5V 特性）",
+      "content": "<table><tr><td rowspan=\"2\" colspan=\"2\">尺寸代号</td><td colspan=\"6\">标称电容量范围(Y5U/Y5V)</td></tr><tr><td>6.3V</td><td>10V</td><td>16V</td><td>25V</td><td>50V</td><td>100V</td></tr><tr><td rowspan=\"9\">CT41L(CT41)</td><td>0201</td><td>101~474</td><td>101~224</td><td>101~224</td><td>101~104</td><td>101~152</td><td>/</td></tr><tr><td>0402</td><td>101~106</td><td>101~475</td><td>101~105</td><td>101~224</td><td>101~104</td><td>101~103</td></tr><tr><td>0603</td><td>101~226</td><td>101~106</td><td>101~106</td><td>101~225</td><td>101~105</td><td>101~104</td></tr><tr><td>0805</td><td>471~476</td><td>471~226</td><td>471~226</td><td>471~226</td><td>471~475</td><td>471~105</td></tr><tr><td>1206</td><td>222~107</td><td>222~476</td><td>222~476</td><td>222~226</td><td>222~475</td><td>222~225</td></tr><tr><td>1210</td><td>822~107</td><td>822~107</td><td>822~107</td><td>822~476</td><td>822~106</td><td>822~106</td></tr><tr><td>1812</td><td>563~107</td><td>563~107</td><td>563~476</td><td>563~476</td><td>563~226</td><td>563~106</td></tr><tr><td>2220</td><td>104~107</td><td>104~107</td><td>104~107</td><td>104~107</td><td>104~226</td><td>104~106</td></tr><tr><td>3025</td><td>226~107</td><td>226~107</td><td>226~107</td><td>226~476</td><td>475~226</td><td>365~685</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 76,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "详细规范 > 3.5 标称电容量允许偏差",
+      "content": "3.5 标称电容量允许偏差"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "详细规范 > 3.5 标称电容量允许偏差",
+      "content": "K:(±10%), M: (±20%)"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "详细规范 > 3.5 标称电容量允许偏差",
+      "content": "3.6 额定电压（ $\\mathbf{U}_{\\mathrm{R}}$ ）\n6.3V、10V、16V、25V、50V、100V。"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "详细规范 > 3.5 标称电容量允许偏差",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "详细规范 > 3.5 标称电容量允许偏差",
+      "content": "3"
+    },
+    {
+      "block_idx": 81,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.7 引出端",
+      "content": "3.7 引出端"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.7 引出端",
+      "content": "引出端为锡铅（铅含量大于等于4%, Z）、纯金(A)和纯锡(Y)。"
+    },
+    {
+      "block_idx": 83,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.8 工作温度范围及电压-温度极限",
+      "content": "3.8 工作温度范围及电压-温度极限"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.8 工作温度范围及电压-温度极限",
+      "content": "按本规范 4.6.1 规定进行试验，试验后温度特性满足表 5 规定。"
+    },
+    {
+      "block_idx": 85,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.8 工作温度范围及电压-温度极限",
+      "caption": "表 5 电压-温度极限要求",
+      "content": "<table><tr><td>电压-温度极限</td><td>温度范围[°C]</td><td>基准温度[°C]</td><td>容量随温度变化率</td></tr><tr><td>X7R</td><td>-55~+125</td><td>25</td><td>±15%</td></tr><tr><td>X5R</td><td>-55~+85</td><td>25</td><td>±15%</td></tr><tr><td>Y5U</td><td>-25~+85</td><td>25</td><td>-56~+22%</td></tr><tr><td>Y5V</td><td>-25~+85</td><td>25</td><td>-82~+22%</td></tr><tr><td>2C1</td><td>-55~+125</td><td>25</td><td>±20%</td></tr><tr><td>2C2</td><td>-55~+85</td><td>25</td><td>±20%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 86,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.9 电压处理",
+      "content": "3.9 电压处理"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.9 电压处理",
+      "content": "按本规范 4.6.2 规定试验后电容器应满足："
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.9 电压处理",
+      "content": "a) 介质耐电压（25 ℃）符合本规范 3.10 规定；"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.9 电压处理",
+      "content": "b) 电容量（25 ℃）应符合本规范 3.11 的规定；"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.9 电压处理",
+      "content": "c) 损耗角正切（25 ℃）应符合本规范 3.12 的规定；"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.9 电压处理",
+      "content": "d）绝缘电阻（25℃）应符合本规范3.13的规定。"
+    },
+    {
+      "block_idx": 92,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.10 介质耐电压",
+      "content": "3.10 介质耐电压"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.10 介质耐电压",
+      "content": "按GJB192B-2011中4.5.9规定试验后，电容器无击穿、飞弧和可见损伤。"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.10 介质耐电压",
+      "content": "注：3.4 标称电容量范围中“#”标注容量范围介质耐电压施加2倍额定电压。"
+    },
+    {
+      "block_idx": 95,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.11 电容量",
+      "content": "3.11 电容量"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.11 电容量",
+      "content": "按本规范4.6.3规定试验后，电容量应满足规定的允许偏差范围。"
+    },
+    {
+      "block_idx": 97,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "3.12 损耗角正切"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "按本规范 4.6.3 规定进行测试，满足以下要求："
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "a) $tg \\delta \\leqslant 0.05$ (除 b)、c)、d) 条外的其他规格);"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "b) $tg \\delta \\leqslant 0.1$ （额定电压为 6.3V 的产品，除 c）、d) 条的规格）；"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "$tg\\delta\\leqslant0.1$ （除c）、d）条的规格，X7R/2C1电容量大于以下容量时，0201尺寸容量>10nF；0402尺寸容量 $\\geqslant0.15\\ uF$ ；0603尺寸电容量 $\\geqslant0.47\\ uF$ ；0805、1206尺寸电容量 $\\geqslant2.2uF$ ；1210尺寸电容量 $\\geqslant10uF$ ；1812、2220尺寸电容量 $\\geqslant22uF$ ；3025尺寸电容量 $\\geqslant47uF$ ；"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "X5R/2C2/Y5V/Y5U 电容量大于以下容量时，0201 尺寸容量 >10nF；0402 尺寸容量 $\\geqslant$ 0.15 uF；0603 尺寸电容量 $\\geqslant$ 0.47 uF；0805 尺寸容量 $\\geqslant$ 1uF；1206 尺寸容量 $\\geqslant$ 10uF；1210 尺寸容量 $\\geqslant$ 22uF"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "Is-2021-05-06."
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "黄振娟."
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "2021.8.23"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "4"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "1812、2220 尺寸容量≥47uF；3025 尺寸容量≥100uF);"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "c) $\\mathrm{tg}\\delta \\leqslant 0.12$ ，1210,100uF; $\\mathrm{tg}\\delta \\leqslant 0.15$ ，1206,100uF;"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.12 损耗角正切",
+      "content": "d) $\\mathrm{tg}\\delta \\leqslant 0.125$ ，0402尺寸容量 $\\geqslant 0.47\\mathrm{uF}$ 。"
+    },
+    {
+      "block_idx": 111,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.13 绝缘电阻 $(\\mathsf{R_j})$",
+      "content": "3.13 绝缘电阻 $(\\mathsf{R_j})$"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.13 绝缘电阻 $(\\mathsf{R_j})$",
+      "content": "按本规范 4.6.4 规定试验后，绝缘电阻应不小于下列规定值："
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.13 绝缘电阻 $(\\mathsf{R_j})$",
+      "content": "a) $R_{j}$ (25 ℃): ≥4000MΩ 或 Rj·C $_{R}$ ≥100MΩ·μF，取较小者。"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.13 绝缘电阻 $(\\mathsf{R_j})$",
+      "content": "b) $R_{j}$ (125℃/85℃): ≥400MΩ或 $R_{j} \\cdot C_{R} \\geqslant 10M\\Omega \\cdot \\mu F$ ，取较小者。"
+    },
+    {
+      "block_idx": 115,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.14 可焊性",
+      "content": "3.14 可焊性"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.14 可焊性",
+      "content": "按本规范 4.6.5 规定试验后，电容器引出端浸焊表面至少有 95% 覆盖新的光滑焊料层。其余 5% 表面只能有小孔或粗糙点，且不得集中在一个区域。基层金属外露就表明可焊性不合格，如发生争议时，应实测这些孔洞的面积除以总面积，确定其百分比。"
+    },
+    {
+      "block_idx": 117,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.15 温度冲击和浸渍",
+      "content": "3.15 温度冲击和浸渍"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.15 温度冲击和浸渍",
+      "content": "按本规范 4.6.6 规定试验后，电容器应满足："
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.15 温度冲击和浸渍",
+      "content": "a) 外观检查应无机械损伤；"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.15 温度冲击和浸渍",
+      "content": "b) 电容量变化: 不超过初始测量值的±10%（初始容量值为该分组试验测量值）;"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.15 温度冲击和浸渍",
+      "content": "c) 损耗角正切符合本规范 3.12 的规定；"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.15 温度冲击和浸渍",
+      "content": "d) 绝缘电阻（25℃）不小于本规范 3.13 的初始值要求值的 30%。"
+    },
+    {
+      "block_idx": 123,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.16 耐焊接热",
+      "content": "3.16 耐焊接热"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.16 耐焊接热",
+      "content": "按本规范 4.6.7 规定试验后，电容器应满足："
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.16 耐焊接热",
+      "content": "a) 外观应无机械损伤、变形或电极外露，溶蚀应不超过安装面每边的25%;"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.16 耐焊接热",
+      "content": "b) 电容量变化: 不超过初始测量值的 -10%\\~20%（初始容量值为该分组试验测量值）;"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.16 耐焊接热",
+      "content": "c) 损耗角正切应不大于规范3.12初始要求；"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.16 耐焊接热",
+      "content": "d) 绝缘电阻（25℃）不小于本规范 3.13 初始要求值。"
+    },
+    {
+      "block_idx": 129,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.17 高温寿命",
+      "content": "3.17 高温寿命"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.17 高温寿命",
+      "content": "按本规范 4.6.8 规定试验后，电容器应满足："
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.17 高温寿命",
+      "content": "a) 外观检查无机械损伤；"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.17 高温寿命",
+      "content": "b) 电容量变化：不超过初始测量值的±20%（初始容量值为该分组试验测量值）；"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.17 高温寿命",
+      "content": "c) 损耗角正切不大于本规范 3.12 初始要求值的 2 倍；"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.17 高温寿命",
+      "content": "d) 绝缘电阻在 $25^{\\circ}$ C 下，不小于本规范 3.13 初始要求值的 30%。"
+    },
+    {
+      "block_idx": 135,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.18 端面结合强度",
+      "content": "3.18 端面结合强度"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.18 端面结合强度",
+      "content": "按本规范 4.6.9 规定试验后，电容器应满足："
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.18 端面结合强度",
+      "content": "a）电容器应进行外观检查，无断裂、电极脱落、镀层脱屑或其它机械损伤；"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.18 端面结合强度",
+      "content": "2017.12.29"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.18 端面结合强度",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "详细规范 > 3.18 端面结合强度",
+      "content": "5"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 3.18 端面结合强度",
+      "content": "b）电容量变化不大于初始测量值的±10%（初始容量值为该分组试验测量值）。"
+    },
+    {
+      "block_idx": 142,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "详细规范 > 3.19 稳态湿热",
+      "content": "3.19 稳态湿热"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 3.19 稳态湿热",
+      "content": "按本规范4.6.10规定进行试验后，电容器应满足："
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 3.19 稳态湿热",
+      "content": "a）外观检查：应无机械损伤且标志清晰。"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 3.19 稳态湿热",
+      "content": "b）绝缘电阻（25 ℃）：应符合本规范 3.13 规定的（25 ℃）初始要求值。"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 3.19 稳态湿热",
+      "content": "c) 电容量变化: 变化量应不大于初始测量值的±10%(初始容量值为该分组试验测量值)。"
+    },
+    {
+      "block_idx": 147,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "详细规范 > 3.20 抗剪切强度",
+      "content": "3.20 抗剪切强度"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 3.20 抗剪切强度",
+      "content": "按本规范 4.6.11 规定进行试验后，剪切力 F（N）不小于图 2019A-4 中 2.0X 曲线所示值。"
+    },
+    {
+      "block_idx": 149,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "详细规范 > 3.21 标志",
+      "content": "3.21 标志"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 3.21 标志",
+      "content": "片式电容器上省略标志。"
+    },
+    {
+      "block_idx": 151,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "详细规范 > 3.22 加工质量",
+      "content": "3.22 加工质量"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 3.22 加工质量",
+      "content": "在 10 倍放大镜下观察，符合本规范附录 A 的规定。"
+    },
+    {
+      "block_idx": 153,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 154,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.1 总则",
+      "content": "4.1 总则"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.1 总则",
+      "content": "除下列规定外，其余应符合GJB192B-2011第4章的规定。"
+    },
+    {
+      "block_idx": 156,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.2 检验分类",
+      "content": "4.2 检验分类"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.2 检验分类",
+      "content": "本规范规定的检验分类如下："
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.2 检验分类",
+      "content": "a）鉴定检验（见本规范4.4）；"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.2 检验分类",
+      "content": "b）质量一致性检验（见本规范4.5）。"
+    },
+    {
+      "block_idx": 160,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.3 检验条件",
+      "content": "4.3 检验条件"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.3 检验条件",
+      "content": "4.3.1 不得用手直接接触产品。经试验的产品，测试耐电压、绝缘电阻、损耗角正切等电性能前（有关试验规定的清洗与恢复之后），还应用绸布蘸酒精（分析纯）擦干净并恢复2h～3h。"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.3 检验条件",
+      "content": "4.3.2 电性能测试顺序为：电容量、损耗角正切值、耐电压、恢复至少24h后测绝缘电阻。"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.3 检验条件",
+      "content": "4.3.3 安装或焊接后，应用绸布蘸酒精（分析纯）将样品清洗干净并恢复2h～3h，然后重新测试耐电压、绝缘电阻、电容量、损耗角正切值等，并更换其中不合格品。"
+    },
+    {
+      "block_idx": 164,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.4 鉴定检验",
+      "content": "4.4 鉴定检验"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.4 鉴定检验",
+      "content": "样本提交可按组合电压提交，其中包括每种特性、每种额定电压中最大电容量的样品，共88只，按表6所示的顺序进行鉴定检验。"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.4 鉴定检验",
+      "content": "h.Ⅲ I-2017-06-18 董.杨娟 2017.5.16"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.4 鉴定检验",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "详细规范 > 4.4 鉴定检验",
+      "content": "6"
+    },
+    {
+      "block_idx": 169,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "详细规范 > 4.4 鉴定检验",
+      "caption": "表 6 鉴定检验",
+      "content": "<table><tr><td>检验项目</td><td>要求章条号 $^{b}$ </td><td>方法章条号 $^{b}$ </td><td>检验的样品数</td><td>允许不合格样品数</td></tr><tr><td>1组</td><td></td><td></td><td></td><td></td></tr><tr><td>电压处理</td><td>3.9</td><td>4.6.2</td><td></td><td></td></tr><tr><td>介质耐电压&quot;</td><td>3.10</td><td>总规范 4.5.9</td><td></td><td></td></tr><tr><td>绝缘电阻(125°C)&quot; (仅G等级)</td><td>3.13</td><td>4.6.4</td><td></td><td></td></tr><tr><td>电容量&quot;</td><td>3.11</td><td>4.6.3</td><td>88</td><td>0</td></tr><tr><td>损耗角正切&quot;</td><td>3.12</td><td>总规范 4.5.5</td><td></td><td></td></tr><tr><td>绝缘电阻(25°C)&quot;</td><td>3.13</td><td>4.6.4</td><td></td><td></td></tr><tr><td>外观和机械检查(材料、设计、结构和加工质量)</td><td>3.2, 3.3, 3.21, 3.22</td><td>3.3 及本规范附录A</td><td></td><td></td></tr><tr><td>2组</td><td></td><td></td><td></td><td></td></tr><tr><td>可焊性</td><td>3.14</td><td>4.6.5</td><td>6</td><td>0</td></tr><tr><td>3组</td><td></td><td></td><td></td><td></td></tr><tr><td>电压-温度极限</td><td>3.8</td><td>4.6.1</td><td rowspan=\"2\">18</td><td rowspan=\"2\">0</td></tr><tr><td>温度冲击和浸渍</td><td>3.15</td><td>4.6.6</td></tr><tr><td>4组</td><td></td><td></td><td></td><td></td></tr><tr><td>耐焊接热</td><td>3.16</td><td>4.6.7</td><td>9</td><td>0</td></tr><tr><td>5组</td><td></td><td></td><td></td><td></td></tr><tr><td>高温寿命</td><td>3.17</td><td>4.6.8</td><td>25</td><td>1</td></tr><tr><td>6组</td><td></td><td></td><td></td><td></td></tr><tr><td>端面结合强度&quot;</td><td>3.18</td><td>4.6.9</td><td>9</td><td>0</td></tr><tr><td>抗剪切强度</td><td>3.20</td><td>4.6.11</td><td>9</td><td></td></tr><tr><td>7组</td><td></td><td></td><td></td><td></td></tr><tr><td>稳态湿热(仅G等级)</td><td>3.19</td><td>4.6.10</td><td>12</td><td>0</td></tr><tr><td colspan=\"5\">注:“为1组电压处理的组成部分”除特别标注外,要求章节号和方法章节均为本规范章节号;“0201、0402尺寸不考查,采用抗剪切强度试验代替考查。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 170,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "详细规范 > 4.5 质量一致性检验",
+      "content": "4.5 质量一致性检验"
+    },
+    {
+      "block_idx": 171,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "详细规范 > 4.5.1 逐批检验",
+      "content": "4.5.1 逐批检验"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "详细规范 > 4.5.1 逐批检验",
+      "content": "逐批检验应由本规范表 7 规定的 A 组项目组成。检验的顺序，样本数和抽样方法按本规范表 7 的规定。"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "详细规范 > 4.5.1 逐批检验",
+      "content": "9.Ⅱ. Ⅴ-2016-06-63 黄树娟. 2016.11.21"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "详细规范 > 4.5.1 逐批检验",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "详细规范 > 4.5.1 逐批检验",
+      "content": "7"
+    },
+    {
+      "block_idx": 176,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "详细规范 > 4.5.1 逐批检验",
+      "caption": "表 7 A 组检验",
+      "content": "<table><tr><td rowspan=\"2\">检验项目</td><td rowspan=\"2\">要求章条号a</td><td rowspan=\"2\">试验方法章条号a</td><td colspan=\"2\">抽样方案</td></tr><tr><td>抽样数</td><td>允许不合格品数</td></tr><tr><td>A1 分组温度冲击(仅G等级)电压处理b(仅G等级)</td><td>3.153.9</td><td>4.6.64.6.2</td><td>100%</td><td>≤8%或1只,取较大者</td></tr><tr><td>A2 分组介质耐电压绝缘电阻(125°C)(仅G等级)绝缘电阻(25°C)电容量损耗角正切机械检查(仅外形尺寸)</td><td>3.103.133.133.113.123.2</td><td>总规范4.5.94.6.44.6.44.6.3总规范4.5.53.2</td><td>GJB192B-2011中表7的A栏</td><td>0</td></tr><tr><td>A3 分组外观检查尺寸要求外观</td><td>3.2、3.33.22</td><td>3.3本规范附录A</td><td>GJB192B-2011中表7的B栏</td><td>0</td></tr><tr><td>A4 分组可焊性c</td><td>3.14</td><td>4.6.5</td><td>13</td><td>0</td></tr><tr><td colspan=\"5\">注:除特别标注外,要求条款号和方法条款号均为本规范条款号;b电容器100%进行A1分组检验时,剔除率应不超过8%或1只,取较大者,若已进行该项试验,A1分组可不进行。c可焊性试验样品可采用筛选后产生的废品,成品检验对可焊性已考核时,A组检验中可不做此项。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 177,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "详细规范 > 4.5.2 周期检验",
+      "content": "4.5.2 周期检验"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "详细规范 > 4.5.2 周期检验",
+      "content": "周期检验由本规范表 8 规定的项目组成，按所示分组顺序进行，样品数按本规范表 8 规定，C 组试验的样本应在该生产周期内的第一个检验批中抽取每种特性的样品提交，并覆盖所有电压；检验周期 12 个月。"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "详细规范 > 4.5.2 周期检验",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "详细规范 > 4.5.2 周期检验",
+      "content": "8"
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "详细规范 > 4.5.2 周期检验",
+      "content": "bⅡ. 19-2013-06-30. 黄 2013.10."
+    },
+    {
+      "block_idx": 182,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "详细规范 > 4.5.2 周期检验",
+      "caption": "表 8 C 组检验 $^{a}$",
+      "content": "<table><tr><td>检验项目</td><td>要求章条号b</td><td>方法章条号b</td><td>检验的样品数</td><td>允许不合格样品数</td></tr><tr><td>C1分组</td><td></td><td></td><td></td><td></td></tr><tr><td>电压-温度极限</td><td>3.8</td><td>4.6.1</td><td rowspan=\"2\">12</td><td rowspan=\"2\">0</td></tr><tr><td>温度冲击和浸渍</td><td>3.15</td><td>4.6.6</td></tr><tr><td>C2分组</td><td></td><td></td><td></td><td></td></tr><tr><td>耐焊接热</td><td>3.16</td><td>4.6.7</td><td>6</td><td>0</td></tr><tr><td>C3分组</td><td></td><td></td><td></td><td></td></tr><tr><td>高温寿命(仅G等级)</td><td>3.17</td><td>4.6.8</td><td>25</td><td>1c</td></tr><tr><td>C4分组</td><td></td><td></td><td></td><td></td></tr><tr><td>端面结合强度d</td><td>3.18</td><td>4.6.9</td><td>6</td><td>0</td></tr><tr><td>抗剪切强度</td><td>3.20</td><td>4.6.11</td><td>6</td><td>0</td></tr><tr><td>C5分组</td><td></td><td></td><td></td><td></td></tr><tr><td>稳态湿热(仅G等级)</td><td>3.19</td><td>4.6.10</td><td>12</td><td>0</td></tr><tr><td colspan=\"5\">注:a七专等级产品进行C组检验还应按照本规范附录B要求执行;b要求条款号均本规范条款号;方法条款号均为本规范条款;c不允许出现短路、断路严重失效;d0201、0402尺寸不进行该项目考核。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 183,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "详细规范 > 4.6 检验方法",
+      "content": "4.6 检验方法"
+    },
+    {
+      "block_idx": 184,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "详细规范 > 4.6.1 电压-温度极限",
+      "content": "4.6.1 电压-温度极限"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "详细规范 > 4.6.1 电压-温度极限",
+      "content": "电容器应按 GJB192B-2011 方法 4.5.11 规定进行试验，并应采取下列细则："
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "详细规范 > 4.6.1 电压-温度极限",
+      "content": "a) 预处理：试验前对产品进行专门预处理，温度为产品特性的正极限温度，时间 1h。在试验的标准大气压条件下恢复 $(24 \\pm 1)$ h。然后在 $+25^{\\circ}C$ 下按本规范 3.11 的规定测量并记录电容量；"
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "详细规范 > 4.6.1 电压-温度极限",
+      "content": "b）试验程序：每个电容器应按表9的规定进行温度变化试验，应按本规范3.11规定的频率和电压下测量电容量，直到温度稳定并测量电容量。表9规定的每一温度点都要测量电容量，以建立真实的特性曲线，每个温度下的电容量测量应每隔5min测量一次，直到两个连续读数相差不超过 $1\\%$ ，则停止测量并读数。"
+    },
+    {
+      "block_idx": 188,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "详细规范 > 4.6.1 电压-温度极限",
+      "caption": "表 9 温度特性测试步骤",
+      "content": "<table><tr><td>步骤</td><td>直流电压</td><td>温度°C</td></tr><tr><td>A</td><td rowspan=\"4\">无</td><td>+25±2</td></tr><tr><td>Ba</td><td>-55±2</td></tr><tr><td>C(基准点)</td><td>+25±2</td></tr><tr><td>Db</td><td>+125 $_{0}^{+4}$ </td></tr><tr><td colspan=\"3\">注:a负极限温度,X7R、2C1、X5R、2C2为-55°C,Y5V、Y5U为-25°C。b正极限温度,X7R、2C1为+125°C,X5R、2C2、Y5V、Y5U为+85°C。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "详细规范 > 4.6.1 电压-温度极限",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "详细规范 > 4.6.1 电压-温度极限",
+      "content": "9"
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "详细规范 > 4.6.1 电压-温度极限",
+      "content": "15-2017-06-18 雪天姣姣。2017.5.16"
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.1 电压-温度极限",
+      "content": "c）温度特性计算：电容量变化作为温度的函数时应按下式计算（通常以百分数表示）"
+    },
+    {
+      "block_idx": 193,
+      "type": "equation",
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.1 电压-温度极限",
+      "content": "$$\n\\frac {\\Delta C}{C} = \\frac {C _ {i} - C _ {0}}{C _ {0}}\\tag{……(1}\n$$"
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.1 电压-温度极限",
+      "content": "式中："
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.1 电压-温度极限",
+      "content": "$C_{0}$ —在本规范表9中步骤C测得的电容量，pF；"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.1 电压-温度极限",
+      "content": "$C_{i}$ —在本规范表9中步骤B和D试验温度下测得的电容量，pF；"
+    },
+    {
+      "block_idx": 197,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.2 电压处理",
+      "content": "4.6.2 电压处理"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.2 电压处理",
+      "content": "在正极限温度 $^{+4}$ ℃下，对电容器施加2倍额定电压 $96_{0}^{+24}$ h后，测量电容器介质耐电压、绝缘电阻，并将电容器进行去老化处理：温度为150℃(仅X7R、2C1)或125℃(除X7R、2C1)，保持20min\\~1h，恢复6\\~24h后测试电容器的电容量和损耗角正切。"
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.2 电压处理",
+      "content": "备注：3.4 标称电容量范围中“#”标注容量范围电压处理施加1.5倍额定电压。"
+    },
+    {
+      "block_idx": 200,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.3 电容量",
+      "content": "4.6.3 电容量"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.3 电容量",
+      "content": "按GJB192B-2011中4.5.4的规定及下列要求："
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.3 电容量",
+      "content": "a) 测试频率:"
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.3 电容量",
+      "content": "1）对电容量 $\\leqslant10\\mu F$ 电容器，测试频率为 $(1\\pm0.1)\\mathrm{kHz}$ ;"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.3 电容量",
+      "content": "2) 对电容量 $>10\\ \\mu F$ 的电容器，测试频率为 $(120\\pm10)\\ \\text{Hz}$ ，仲裁频率为 $120\\ \\text{Hz}$ 。b) 测试电压："
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.3 电容量",
+      "content": "1）测试频率为 $(1.0\\pm0.1)$ kHz时，测试电压为 $(1.0\\pm0.2)$ Vr.m.s;"
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.3 电容量",
+      "content": "2）测试频率为 $120\\mathrm{Hz}$ 时，测试电压为 $(0.5\\pm 0.1)\\mathrm{Vr.m.s}$ 。"
+    },
+    {
+      "block_idx": 207,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.4 绝缘电阻",
+      "content": "4.6.4 绝缘电阻"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.4 绝缘电阻",
+      "content": "电容器应按 GJB360B-2009 方法 302 的规定进行试验并应采取下列细则："
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.4 绝缘电阻",
+      "content": "a）测试电压：测试电压为不大于额定电压的任何值，仲裁电压为额定电压。"
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.4 绝缘电阻",
+      "content": "b）试验温度： $(25\\pm3)$ ℃和正极限温度±3℃；"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.4 绝缘电阻",
+      "content": "c）测量点：各相互绝缘的引出端之间。"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.4 绝缘电阻",
+      "content": "d）如果高于 $50\\%$ 的相对湿度下测试结果不合格，可在低于 $50\\%$ 的任意相对湿度下再次测试绝缘电阻。"
+    },
+    {
+      "block_idx": 213,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.5 可焊性",
+      "content": "4.6.5 可焊性"
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.5 可焊性",
+      "content": "电容器应按 GJB360B-2009 方法 208 规定进行试验，并应采取下列细则："
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.5 可焊性",
+      "content": "焊槽法，老化条件3（“M”级产品不适用），将整个电容器浸入焊液面下约10mm～15mm，焊锡温度为 $(235\\pm5)$ ℃，浸焊时间 $(2\\pm0.5)$ s。"
+    },
+    {
+      "block_idx": 216,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.6 温度冲击和浸渍",
+      "content": "4.6.6 温度冲击和浸渍"
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.6 温度冲击和浸渍",
+      "content": "2021.8.23"
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.6 温度冲击和浸渍",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.6 温度冲击和浸渍",
+      "content": "$O_{x}v.$"
+    },
+    {
+      "block_idx": 220,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.6 温度冲击和浸渍",
+      "content": "IS-2021-05-06."
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.6 温度冲击和浸渍",
+      "content": "黄振娟."
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "详细规范 > 4.6.6 温度冲击和浸渍",
+      "content": "10"
+    },
+    {
+      "block_idx": 223,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.6.1 温度冲击",
+      "content": "4.6.6.1 温度冲击"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.6.1 温度冲击",
+      "content": "电容器应按GJB360B-2009方法107的规定进行试验，应采用下列细则："
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.6.1 温度冲击",
+      "content": "a）试验条件A，但在步骤3是在正极限温度下进行；"
+    },
+    {
+      "block_idx": 226,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.6.1 温度冲击",
+      "content": "b) 正、负极限温度下的保持时间为 30 min，极限温度间的转换时间应不大于 1 min，循环次数 10 次；"
+    },
+    {
+      "block_idx": 227,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.6.1 温度冲击",
+      "content": "c) 循环后的测量不适用。"
+    },
+    {
+      "block_idx": 228,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.6.2 浸渍",
+      "content": "4.6.6.2 浸渍"
+    },
+    {
+      "block_idx": 229,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.6.2 浸渍",
+      "content": "温度冲击后，应按GJB360B-2009方法104的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 230,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.6.2 浸渍",
+      "content": "a) 试验前对产品进行预处理：温度为 $150^{\\circ}\\mathrm{C}$ (仅X7R、2C1)或 $125^{\\circ}\\mathrm{C}$ (除X7R、2C1)，时间"
+    },
+    {
+      "block_idx": 231,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.6.2 浸渍",
+      "content": "1h，在试验的标准大气压条件下恢复（4\\~24）h，按本规范4.6.3规定测试电容量，容量值作为本组试验初始测量值；"
+    },
+    {
+      "block_idx": 232,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "详细规范 > b) 试验条件 B;",
+      "content": "b) 试验条件 B;"
+    },
+    {
+      "block_idx": 233,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > b) 试验条件 B;",
+      "content": "c) 最后一次循环后对产品按 a) 进行处理，恢复 6\\~24h 后，检查外观和测量电容器性能，电容器应符合本规范 3.15 的规定。"
+    },
+    {
+      "block_idx": 234,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.7 耐焊接热",
+      "content": "4.6.7 耐焊接热"
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.7 耐焊接热",
+      "content": "电容器应按 GJB 360B-2009 方法 210 的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.7 耐焊接热",
+      "content": "a）试验前检查：试验前对产品进行专门预处理，温度为 $150^{\\circ}\\mathrm{C}$ (仅X7R、2C1)或 $125^{\\circ}\\mathrm{C}$ (除X7R、2C1)，时间1h。在试验的标准大气压条件下恢复（6\\~24）h。然后在 $25^{\\circ}\\mathrm{C}$ 下按本规范4.6.3和4.6.4的规定测量并记录电容量、损耗角正切和绝缘电阻；"
+    },
+    {
+      "block_idx": 237,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.7 耐焊接热",
+      "content": "b）试验条件：试验条件 B，产品试验时应先预热，其条件为：预热温度为 $100 \\sim 150^{\\circ}C$ ，预热 10min。焊料温度为 $(260 \\pm 5)^{\\circ}\\mathrm{C}$ ，浸渍持续时间为 $(3 \\pm 1)\\mathrm{s}$ ;"
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.7 耐焊接热",
+      "content": "c）试验结束后，冷却时间为（10±1）min，最长48h，测量前检查电容器有无机械损伤，电容器在+25℃下按4.6.3和4.6.4的规定分别测量电容量、损耗角正切和绝缘电阻。"
+    },
+    {
+      "block_idx": 239,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.8 高温寿命",
+      "content": "4.6.8 高温寿命"
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.8 高温寿命",
+      "content": "按GJB360B-2009方法108规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.8 高温寿命",
+      "content": "a)预处理:试验前对产品进行专门预处理,温度为150℃(仅X7R、2C1)或125℃(除X7R、2C1),时间1h。在试验的标准大气压条件下恢复(6\\~24)h,按本规范4.6.3规定测试电容量,容量值作为本组试验初始测量值;"
+    },
+    {
+      "block_idx": 242,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "详细规范 > 4.6.8 高温寿命",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.8 高温寿命",
+      "content": "b) 试验条件：正极限温度 $_{0}^{+4}$ ℃，电容器上施加1.5倍额定电压，浪涌电流不超过50mA，持续时间1000h，试验后恢复时间（6\\~24）h；"
+    },
+    {
+      "block_idx": 244,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.8 高温寿命",
+      "content": "c）试验后对产品按a)进行处理，然后进行外观检查和测量：电容器应无机械损伤，标志清晰，应分别按本规范4.6.4和4.6.3规定测量电容器的绝缘电阻、电容量、损耗角正切。"
+    },
+    {
+      "block_idx": 245,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.9 端面结合强度",
+      "content": "4.6.9 端面结合强度"
+    },
+    {
+      "block_idx": 246,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.9 端面结合强度",
+      "content": "电容器应按 GB/T2693-2001 中 4.35 规定进行试验并应采用下列细则："
+    },
+    {
+      "block_idx": 247,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.9 端面结合强度",
+      "content": "a）电容器的电容量应按本规范4.6.3规定进行测量；"
+    },
+    {
+      "block_idx": 248,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.9 端面结合强度",
+      "content": "b）按照使片式电容器朝下的方式将印制板置于弯曲试验装置中（见图2），然后该板应在 $1\\mathrm{mm / s}$ 的弯曲速率下弯曲 $1_{0}^{+0.5}\\mathrm{mm}$ ，弯曲次数为1次；"
+    },
+    {
+      "block_idx": 249,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.9 端面结合强度",
+      "content": "c）电容器的电容量应在基板弯曲的状态下按本规范4.6.3规定进行测量；"
+    },
+    {
+      "block_idx": 250,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.9 端面结合强度",
+      "content": "d）印制板应允许从弯曲状态恢复原状并从试验夹具上取下。"
+    },
+    {
+      "block_idx": 251,
+      "type": "figure",
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.9 端面结合强度",
+      "caption": "图2 端面结合强度试验装置图",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/3642b0cc4e88a38314a386b51f37da2e2fd36af2af1c0e884be17f95377aea79.jpg",
+      "content": "图2 端面结合强度试验装置图",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n该图为端面结合强度试验装置的结构示意图，用于评估片状电容器在特定机械应力下的端面结合可靠性。图中展示了试验前和试验期间的印制板状态，通过施加弯曲应力来模拟实际应用中的机械应力，以检测电容器与印制板之间的结合强度。\n\n2) 坐标轴名称与单位：  \n单位：mm（毫米）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n- 试验前印制板：  \n  - 总长度：90 ± 2 mm  \n  - 中间支撑点间距：45 ± 2 mm  \n  - 支撑点直径：6 mm  \n  - 片状电容器：厚度为 6 mm  \n  - 支撑点：圆形，直径 6 mm  \n- 试验期间印制板：  \n  - 半径：340 mm  \n  - 宽度：最小为基板的实际宽度 + 5 mm（两侧各加 2.5 mm）  \n  - 试验期间印制板呈弯曲状态，弯曲半径为 340 mm  \n\n4) 体现的参数耦合或应力限制关系：  \n- 试验装置通过将印制板弯曲至半径为 340 mm 的弧形，模拟实际应用中的机械应力。  \n- 宽度要求为“最小为基板的实际宽度 + 5 mm（两侧各加 2.5 mm）”，确保试验过程中电容器与印制板的结合区域受到足够的应力。  \n- 支撑点间距为 45 ± 2 mm，确保试验过程中电容器两端受到均匀的支撑力。  \n- 试验前印制板为平面状态，试验期间为弯曲状态，通过对比两种状态下的结合强度，评估电容器的端面结合可靠性。"
+    },
+    {
+      "block_idx": 252,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.10 稳态湿热",
+      "content": "4.6.10 稳态湿热"
+    },
+    {
+      "block_idx": 253,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.10 稳态湿热",
+      "content": "电容器应按 GJB 360B-2009 方法 103 的规定进行试验, 并应采用下列细则:"
+    },
+    {
+      "block_idx": 254,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.10 稳态湿热",
+      "content": "a) 试验前对产品进行专门预处理: 温度为 $150^{\\circ}C$ (仅 X7R、2C1) 或 $125^{\\circ}C$ (除 X7R、2C1)，时间 1h，在试验的标准大气压条件下恢复 (6\\~24) h，按本规范 4.6.3 规定测试电容量，容量值作为本组试验初始测量值。"
+    },
+    {
+      "block_idx": 255,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.10 稳态湿热",
+      "content": "b）试验条件 A，温度为 $85^{\\circ}C$ ，相对湿度为 85%，时间 240 h。不必采用循环，应通过 $100 \\, k\\Omega$ 的电阻器持续施加 $(1.3 \\pm 0.25) \\, V$ 的直流电压。"
+    },
+    {
+      "block_idx": 256,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.10 稳态湿热",
+      "content": "c）试验后测量：试验后对产品按a)进行处理后，按本规范4.6.3、4.6.4测试电容量，"
+    },
+    {
+      "block_idx": 257,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.10 稳态湿热",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 258,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "详细规范 > 4.6.10 稳态湿热",
+      "content": "12"
+    },
+    {
+      "block_idx": 259,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 4.6.10 稳态湿热",
+      "content": "绝缘电阻。"
+    },
+    {
+      "block_idx": 260,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "详细规范 > 4.6.11 抗剪切强度",
+      "content": "4.6.11 抗剪切强度"
+    },
+    {
+      "block_idx": 261,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 4.6.11 抗剪切强度",
+      "content": "按 GJB548B-2005 方法 2019.2 试验，试验中所需要的焊接面积按其样品实测端面的面积计算，端面面积计算公式：宽度（B）×厚度（H），单位为 mm。推力施加面不短于两焊接面间之最大长度。"
+    },
+    {
+      "block_idx": 262,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5 交货准备",
+      "content": "5 交货准备"
+    },
+    {
+      "block_idx": 263,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5 交货准备",
+      "content": "按 GJB192B-2011 中第 5 章规定及下列要求："
+    },
+    {
+      "block_idx": 264,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.1 包装要求",
+      "content": "5.1 包装要求"
+    },
+    {
+      "block_idx": 265,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.1 包装要求",
+      "content": "a）电容器可编带或装在塑料袋（盒）中，每袋（盘）电容器应装在包装袋（盒）中，每袋内装同一型号、同一规格、同一失效率等级、同一批号、同一引出端的产品。"
+    },
+    {
+      "block_idx": 266,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.1 包装要求",
+      "content": "产品代号："
+    },
+    {
+      "block_idx": 267,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.1 包装要求",
+      "content": "0805、1206: 1000 只"
+    },
+    {
+      "block_idx": 268,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.1 包装要求",
+      "content": "1210: 500 只"
+    },
+    {
+      "block_idx": 269,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.1 包装要求",
+      "content": "1812、2220、3025：单独包装"
+    },
+    {
+      "block_idx": 270,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.1 包装要求",
+      "content": "b）每袋（盘）内应放有承制单位产品合格证。合格证上应标明："
+    },
+    {
+      "block_idx": 271,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.1 包装要求",
+      "content": "1）制造厂名称及商标；"
+    },
+    {
+      "block_idx": 272,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.1 包装要求",
+      "content": "2）产品型号、特性、额定电压、标称容量及允许误差；"
+    },
+    {
+      "block_idx": 273,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.1 包装要求",
+      "content": "3）产品批号和质量等级；"
+    },
+    {
+      "block_idx": 274,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.1 包装要求",
+      "content": "4）每袋（盘）内电容器数量。"
+    },
+    {
+      "block_idx": 275,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.1 包装要求",
+      "content": "5）执行详细规范编号。"
+    },
+    {
+      "block_idx": 276,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.2 装箱",
+      "content": "5.2 装箱"
+    },
+    {
+      "block_idx": 277,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.2 装箱",
+      "content": "包装袋应装在硬盒内，盒内应放有承制单位清单，清单标明："
+    },
+    {
+      "block_idx": 278,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.2 装箱",
+      "content": "a）制造厂名称；"
+    },
+    {
+      "block_idx": 279,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.2 装箱",
+      "content": "b）产品型号；"
+    },
+    {
+      "block_idx": 280,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.2 装箱",
+      "content": "c). 质量等级；"
+    },
+    {
+      "block_idx": 281,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.2 装箱",
+      "content": "d）电容器数量明细；"
+    },
+    {
+      "block_idx": 282,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.2 装箱",
+      "content": "$d_{20}$ . 75-2015-06-62. 黄. 2015.5."
+    },
+    {
+      "block_idx": 283,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.2 装箱",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 284,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "详细规范 > 5.2 装箱",
+      "content": "13"
+    },
+    {
+      "block_idx": 285,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 5.2 装箱",
+      "content": "e）执行详细规范编号。"
+    },
+    {
+      "block_idx": 286,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "详细规范 > 5.3 贮存",
+      "content": "5.3 贮存"
+    },
+    {
+      "block_idx": 287,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 5.3 贮存",
+      "content": "电容器应贮存在环境温度为 $15^{\\circ}C \\sim 35^{\\circ}C$ ，相对湿度不大于 80%，周围无酸性、碱性及有害气体的库房中，电容器的交货储存期不大于 12 个月。"
+    },
+    {
+      "block_idx": 288,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "详细规范 > 5.4 运输",
+      "content": "5.4 运输"
+    },
+    {
+      "block_idx": 289,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 5.4 运输",
+      "content": "装箱后的电容器允许使用任何方式运输，运输中应避免雨、雪的直接或间接淋袭及机械碰撞。"
+    },
+    {
+      "block_idx": 290,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6 说明事项",
+      "content": "6 说明事项"
+    },
+    {
+      "block_idx": 291,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.1 分类",
+      "content": "6.1 分类"
+    },
+    {
+      "block_idx": 292,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.1.1 类型命名",
+      "content": "6.1.1 类型命名"
+    },
+    {
+      "block_idx": 293,
+      "type": "figure",
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.1.1 类型命名",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/c56c3a8e13bafd63debd56e408b534fdc2e864dbe5ed0aac8432e5287aeb838a.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 294,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.1.1 类型命名",
+      "content": "质量等级 型号 尺寸代号 特性 额定电压 电容量 电容量允许偏差 内电极材料标识"
+    },
+    {
+      "block_idx": 295,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.1.2 质量等级",
+      "content": "6.1.2 质量等级"
+    },
+    {
+      "block_idx": 296,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.1.2 质量等级",
+      "content": "“G”为七专、“J”为普军、“M”为工业级。"
+    },
+    {
+      "block_idx": 297,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.1.3 型号",
+      "content": "6.1.3 型号"
+    },
+    {
+      "block_idx": 298,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.1.3 型号",
+      "content": "“CT”表示2类瓷介电容器，“4”表示多层结构，1表示贴片电容器，“L”为生产厂代号。"
+    },
+    {
+      "block_idx": 299,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.2 订货示例",
+      "content": "6.2 订货示例"
+    },
+    {
+      "block_idx": 300,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.2 订货示例",
+      "content": "七专(G): G CT41L - 0805 - X7R - 10V - 106 M - □ - Q/HK26008-2012+QZJ840624\n① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨\n普军(J): J CT41L - 0805 - X7R - 10V - 106 M - □ - Q/HK26008-2012\n① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨\n工业级(M): M CT41L - 0805 - X7R - 10V - 106 M - □ - Q/HK26008-2012\n① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨"
+    },
+    {
+      "block_idx": 301,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.2 订货示例",
+      "content": "注：①质量等级；②型号；③尺寸代号；④特性；⑤额定电压；⑥标称电容量；"
+    },
+    {
+      "block_idx": 302,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.2 订货示例",
+      "content": "⑦电容量允许偏差；⑧表示内电极材料标识，B表示镍内电极(当无要求进行标识时，内电极标识应空缺) ⑨产品标准代号。"
+    },
+    {
+      "block_idx": 303,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.3 失效处理",
+      "content": "6.3 失效处理"
+    },
+    {
+      "block_idx": 304,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.3 失效处理",
+      "content": "6.3.1 当引出端严重锈蚀、短断路、接触不良、功能不正常等视为严重失效。"
+    },
+    {
+      "block_idx": 305,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.3 失效处理",
+      "content": "6.3.2 对于严重失效及出现按有关总规范定义的典型失效，要进行失效分析，并提供失效分析报告，分析结果与批有关，则该批不得提交。验收试验严重失效数为0。"
+    },
+    {
+      "block_idx": 306,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.3.3 异常数据处理",
+      "content": "6.3.3 异常数据处理"
+    },
+    {
+      "block_idx": 307,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.3.3 异常数据处理",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 308,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.3.3 异常数据处理",
+      "content": "n\\_xiv 15-2019-6-67. 黄振娟. 2018.8.6"
+    },
+    {
+      "block_idx": 309,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "详细规范 > 6.3.3 异常数据处理",
+      "content": "14"
+    },
+    {
+      "block_idx": 310,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "详细规范 > 6.3.3 异常数据处理",
+      "content": "对抽样检验结果的数据进行统计分析，当数据分布出现异常时，应按总规范的有关规定采取有效措施妥善处理。"
+    },
+    {
+      "block_idx": 311,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "详细规范 > 6.4 关于贮存期",
+      "content": "6.4 关于贮存期"
+    },
+    {
+      "block_idx": 312,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "详细规范 > 6.4 关于贮存期",
+      "content": "产品贮存期由专项试验的结果单独给出，该专项试验由企业标准 Q/71302962-0.006.06-2003《无包封多层片式瓷介电容器贮存试验方法》具体规定。"
+    },
+    {
+      "block_idx": 313,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "详细规范 > 6.5 电容量允许偏差、电压、工作温度范围和质量水平的替代",
+      "content": "6.5 电容量允许偏差、电压、工作温度范围和质量水平的替代"
+    },
+    {
+      "block_idx": 314,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "详细规范 > 6.5 电容量允许偏差、电压、工作温度范围和质量水平的替代",
+      "content": "除非合同或订单中另有规定，标有较严容量允许偏差、较高额定电压、较宽工作温度范围和较高质量等级的产品，可以代替较宽容量允许偏差、较低额定电压电容器供货而应不必重新标识。"
+    },
+    {
+      "block_idx": 315,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "详细规范 > 6.5 电容量允许偏差、电压、工作温度范围和质量水平的替代",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 316,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "详细规范 > 6.5 电容量允许偏差、电压、工作温度范围和质量水平的替代",
+      "content": "15"
+    },
+    {
+      "block_idx": 317,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "详细规范 > 附录A",
+      "content": "附录A"
+    },
+    {
+      "block_idx": 318,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 21,
+      "breadcrumb": "电容器外观检查的判据",
+      "content": "电容器外观检查的判据"
+    },
+    {
+      "block_idx": 319,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "电容器外观检查的判据",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 320,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "电容器外观检查的判据 > A.1 检查方法",
+      "content": "A.1 检查方法"
+    },
+    {
+      "block_idx": 321,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "电容器外观检查的判据 > A.1 检查方法",
+      "content": "采用 10 倍显微镜进行外观质量检查。"
+    },
+    {
+      "block_idx": 322,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "电容器外观检查的判据 > A.2 缺陷判据",
+      "content": "A.2 缺陷判据"
+    },
+    {
+      "block_idx": 323,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "content": "A.2.1 引出端金属化"
+    },
+    {
+      "block_idx": 324,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "content": "a）端部的端头应完全包覆。允许有直径小于或等于0.15mm的孔洞（每个端头最多有3个孔洞）。见图A.1和A.2。"
+    },
+    {
+      "block_idx": 325,
+      "type": "figure",
+      "page": 21,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/1a6049cbf8ece0a9c17f33aaa0b4469b870c6d1e610d49d7fe30c41c37fec12a.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为电容器引出端金属化外观检查的缺陷判定示意图，用于标识引出端孔洞的可接受与拒收标准。\n\n2) 坐标轴名称与单位：  \n   无坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   拒收标准：  \n   - 1个孔洞尺寸大于 0.15mm；  \n   - 或超过3个孔洞。\n\n4) 体现的参数耦合或应力限制关系：  \n   引出端金属化区域的孔洞缺陷需满足：单个孔洞尺寸与孔洞数量的联合限制。若任一条件满足，则判定为拒收。"
+    },
+    {
+      "block_idx": 326,
+      "type": "figure",
+      "page": 21,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "caption": "图 A.1 金属化孔洞缺陷 图A.2 端头孔洞缺陷",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/be1d5e23140357ccc4ef7b2e49aef6cc7ff34ab371a34e17694aad1cfed2ce37.jpg",
+      "content": "图 A.1 金属化孔洞缺陷 图A.2 端头孔洞缺陷",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为电容器引出端金属化宽度的外观检查判据示意图，用于判定金属化区域是否符合设计规范。图中展示了引出端金属化区域的横截面，通过斜线填充表示金属化层，其宽度需在设计的最小与最大宽度之间。\n\n2) 坐标轴名称与单位：  \n   无坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 拒收条件：金属化宽度小于设计的最小宽度或大于设计的最大宽度。  \n   - 无具体数值，仅以“最小宽度”和“最大宽度”作为设计边界。\n\n4) 体现的参数耦合或应力限制关系：  \n   - 金属化宽度是关键尺寸参数，其范围受设计约束。  \n   - 宽度过小（< 最小宽度）可能导致接触不良或机械强度不足；宽度过大（> 最大宽度）可能影响封装或导致短路风险。  \n   - 该图体现了尺寸公差控制对产品可靠性的直接影响，即金属化宽度必须在设计容差范围内以确保电气和机械性能。"
+    },
+    {
+      "block_idx": 327,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "content": "b) 金属化区域不小于 0.15mm。若金属化区不小于规定的最小金属化区，只允许金属化区有空隙（见图 A.3）。"
+    },
+    {
+      "block_idx": 328,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 329,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "content": "16"
+    },
+    {
+      "block_idx": 330,
+      "type": "figure",
+      "page": 22,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "caption": "图A.3 金属化宽度缺陷",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/f7937485f9029f856c1dd8dc03522c026c4879944db6bbc5e43898709f399660.jpg",
+      "content": "图A.3 金属化宽度缺陷",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为电容器引出端金属化宽度缺陷的示意图，用于说明金属化层在引出端的宽度尺寸要求。图中展示了电容器主体与引出端的连接区域，通过对比金属化层的实际宽度与标准尺寸，判断是否合格。\n\n2) 坐标轴名称与单位：  \n   无坐标轴，为二维示意图，不涉及坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 图中未标注具体数值，但通过文字注释明确阈值边界：  \n     “若小于金属化尺寸为不合格”  \n     表示金属化宽度的最小允许尺寸为合格标准，任何小于该尺寸的均视为不合格。\n\n4) 体现的参数耦合或应力限制关系：  \n   - 金属化宽度是影响电容器引出端机械强度和电气连接可靠性的关键参数。  \n   - 宽度不足可能导致引出端易断裂、接触电阻增大或焊接不良，从而引发电性能失效或机械故障。  \n   - 该图强调了金属化尺寸的下限控制，属于尺寸公差控制范畴，体现“尺寸-可靠性”耦合关系。"
+    },
+    {
+      "block_idx": 331,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "content": "c）金属化边棱起层或金属化处理而使其减少到小于90%，见图D.4所示。"
+    },
+    {
+      "block_idx": 332,
+      "type": "figure",
+      "page": 22,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "caption": "图A.4 金属化层的缺损",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/ebdc250785e9ec1a13cb324e9667080060b495ef2f07d0a99566a791b70834e0.jpg",
+      "content": "图A.4 金属化层的缺损",
+      "vlm_transcription": "图A.4 金属化层的缺损  \n1) 图表类型与物理含义：示意图，展示电容器引出端金属化层存在缺损的外观形态，属于电容器外观检查的缺陷类型之一。  \n2) 坐标轴名称与单位：无坐标轴。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：无具体数值、阈值或尺寸参数。  \n4) 体现的参数耦合或应力限制关系：无。"
+    },
+    {
+      "block_idx": 333,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "content": "d）没有过多的金属化层或焊料延伸到隔离区内端头之外，金属化延伸没有超过两端电极之间空白带的1/3。见图A.5所示。"
+    },
+    {
+      "block_idx": 334,
+      "type": "figure",
+      "page": 22,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "caption": "图A.5 金属化延伸",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/d321cb9a0f5c83ea0c23c638e3ebc36f67aec7e6c183209036565a7d5343ff76.jpg",
+      "content": "图A.5 金属化延伸",
+      "vlm_transcription": "图A.5 金属化延伸  \n1) 图表类型与物理含义：外形尺寸公差图，展示电容器引出端金属化层在封装体上的延伸情况。  \n2) 坐标轴名称与单位：无坐标轴。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：无具体数值或参数。  \n4) 体现的参数耦合或应力限制关系：无。"
+    },
+    {
+      "block_idx": 335,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "content": "e）没有明显的杂质粘到焊接点上，焊接点上没有外露基底金属15%的孔洞，见图A.6所示。"
+    },
+    {
+      "block_idx": 336,
+      "type": "figure",
+      "page": 22,
+      "breadcrumb": "电容器外观检查的判据 > A.2.1 引出端金属化",
+      "caption": "图A.6 未浸锡表面",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/d3bb9a3a41fbed887b29f25bb09e0ba9ec56c749c783d46e42805d8db30843b7.jpg",
+      "content": "图A.6 未浸锡表面",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为电容器引出端金属化工艺的外观检查示意图，用于标识未浸锡表面的区域，属于外观缺陷判定的参考图。\n\n2) 坐标轴名称与单位：  \n   无坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   无具体数值、阈值或尺寸参数。\n\n4) 体现的参数耦合或应力限制关系：  \n   未浸锡表面指电容器引出端未经过锡浸润处理的区域，该区域可能影响焊接可靠性，属于外观检查中需避免的缺陷。"
+    },
+    {
+      "block_idx": 337,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "A.2.2 瓷体表面检查"
+    },
+    {
+      "block_idx": 338,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "a）瓷体表面应无任何裂纹。（见图 A.7）"
+    },
+    {
+      "block_idx": 339,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 340,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "17"
+    },
+    {
+      "block_idx": 341,
+      "type": "figure",
+      "page": 23,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "caption": "图A.7 裂纹缺陷",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/2f7c515568fc6a14774a7bed2ea1cffe84efcdc5cccc0cd3decd1433a5899001.jpg",
+      "content": "图A.7 裂纹缺陷",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为电容器瓷体表面缺陷的外观检查判据示意图，用于判定电容器是否因表面存在裂纹而被拒收。图中展示了从不同视角（顶面、端面、侧面）观察到的裂纹形态，以明确“表面有任何裂纹”即为不合格的判定标准。\n\n2) 坐标轴名称与单位：  \n   无坐标轴，非曲线图或表格，不涉及坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   无具体数值、阈值边界、斜率或尺寸参数。图中仅通过图形示意裂纹的存在，未提供裂纹长度、宽度或深度的量化标准。\n\n4) 体现的参数耦合或应力限制关系：  \n   体现的参数耦合关系为：电容器的外观完整性（裂纹存在）与可靠性/可接受性之间的直接关联。任何表面裂纹（无论大小或位置）均导致产品被拒收，表明该标准对裂纹的容忍度为零，即裂纹是不可接受的缺陷，可能影响电容器的电气性能和长期可靠性。"
+    },
+    {
+      "block_idx": 342,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "b) 瓷介层应无剥离，剥离是指瓷体层间开裂，瓷体不允许有沟纹（通常在侧面看）。（见图 D.8）"
+    },
+    {
+      "block_idx": 343,
+      "type": "figure",
+      "page": 23,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "caption": "图A.8 条痕和剥离缺陷",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/4d7ab93da5113769c36bab3db524fd8a730479f07bfb0f7bd7512a40a9d5ec59.jpg",
+      "content": "图A.8 条痕和剥离缺陷",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为电容器瓷体表面缺陷的外观检查示意图，用于识别和判定瓷片表面的条痕和剥离缺陷。图中展示了合格与不合格两种状态的顶面、端面和侧面视图，以供质量控制参考。\n\n2) 坐标轴名称与单位：  \n   无坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   无具体数值、阈值边界、斜率趋势或尺寸参数。\n\n4) 体现的参数耦合或应力限制关系：  \n   无参数耦合或应力限制关系。"
+    },
+    {
+      "block_idx": 344,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "c）粗糙的边缘是允许的，但是边缘瓷介层缺损从其所在平面算起的深度不应大于0.5mm，对于2225尺寸以下0805尺寸以上的电容器，边缘瓷介层缺损的最大特征尺寸不应大于0.5mm，对于2225尺寸以上（含2225尺寸）的电容器，边缘瓷介层缺损的最大特征尺寸不应大于所在边缘的10%或0.5mm取大者。（见图A.9）"
+    },
+    {
+      "block_idx": 345,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 346,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "18"
+    },
+    {
+      "block_idx": 347,
+      "type": "figure",
+      "page": 24,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/b49cb2ff77b33888d7efcda992af388ef965cb223c6a987c62b444f9c52dedf3.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：该图为电容器瓷体表面缺陷的外观检查示意图，用于定义因缺口导致的拒收标准。图中展示了从“顶面”视角观察的缺口，以及一个三维立体图，用以说明缺口在瓷体上的位置和形态。\n\n2) 坐标轴名称与单位：无坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- 缺口深度：相对于另一面的缺口深度大于 0.5mm。\n- 缺口最大特征尺寸：大于 0.5mm（2225 尺寸以下）。\n- 缺口最大特征尺寸：大于所在边缘的 10% 或 0.5mm 取大者（2225 尺寸以上含 2225 尺寸）。\n\n4) 体现的参数耦合或应力限制关系：该图定义了电容器瓷体表面缺口的拒收标准，涉及缺口深度、缺口最大特征尺寸与产品尺寸（2225 尺寸）之间的关系。当缺口深度超过 0.5mm，或缺口最大特征尺寸超过 0.5mm（对于尺寸小于 2225 的产品），或缺口最大特征尺寸超过所在边缘的 10% 或 0.5mm（对于尺寸大于或等于 2225 的产品）时，产品将被拒收。"
+    },
+    {
+      "block_idx": 348,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "拒收：相对于另一面的缺口深度大于0.5mm，或缺口的最大特征尺寸大于0.5mm（2225尺寸以下），或缺口的最大特征尺寸大于所在边缘的10%或0.5mm取大者（2225尺寸以上含2225尺寸）。"
+    },
+    {
+      "block_idx": 349,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "图 A.9 顶面和边缘缺损缺陷"
+    },
+    {
+      "block_idx": 350,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "d）突出、喇叭形或不规则边缘应不超过图 A.10 规定的范围。"
+    },
+    {
+      "block_idx": 351,
+      "type": "figure",
+      "page": 24,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "caption": "图A.10 翻边缺陷",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/c87201ac8e471ae5949fdda2cf2c4e3e240c9eb430be17ccec4bd0e6c5b844ab.jpg",
+      "content": "图A.10 翻边缺陷",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为电容器瓷体表面缺陷的外观检查示意图，具体展示“翻边”（flange）缺陷的形态及其判定标准。图中通过不同视图（立体图、剖面图、正视图）说明了瓷体边缘在封装过程中因工艺问题导致的边缘翘起或变形，属于外观质量控制中的缺陷分类。\n\n2) 坐标轴名称与单位：  \n   无坐标轴，为示意图，不涉及坐标系。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 图中未提供具体尺寸数值或量化参数。  \n   - 通过图示和标注“翻边边缘”、“可接收”、“拒收”来界定缺陷的可接受性。  \n   - “可接收”表示翻边缺陷在允许范围内，未超出标准限值；“拒收”表示翻边缺陷超出允许范围，视为不合格。  \n   - 未提供具体尺寸公差或角度阈值，但通过视觉对比明确区分合格与不合格状态。\n\n4) 体现的参数耦合或应力限制关系：  \n   - 该图体现的是制造工艺中瓷体边缘成型的几何一致性要求，翻边缺陷可能源于烧结过程中的应力不均或模具对齐偏差。  \n   - “可接收”与“拒收”的界限反映了工艺容差与产品可靠性之间的耦合关系：翻边过大可能导致封装强度下降、电极接触不良或在后续组装中产生机械应力集中，从而影响产品长期可靠性。  \n   - 该缺陷判定标准隐含了对材料热膨胀系数、烧结温度曲线、模具精度等工艺参数的限制要求。"
+    },
+    {
+      "block_idx": 352,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "e）瓷体表面不应有面积多余 $0.5\\mathrm{mm}^2$ 的表面突起、气泡、熔焊料颗粒或多余物，不应有伸出表面之外超过 $76\\mu \\mathrm{m}$ 高的熔焊料颗粒或多余物，不应有尺寸超过 $0.1\\mathrm{mm}$ 的表面突起、气泡或膨胀点（一般在底部和顶部）。（见图A.11）"
+    },
+    {
+      "block_idx": 353,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 354,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "19"
+    },
+    {
+      "block_idx": 355,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "caption": "图A.11 表面多余物和气泡等缺陷",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/ab522f6ed0796b7e0c9a1240465422ff5f8db078b14f23520fb75e7cfa8773c6.jpg",
+      "content": "图A.11 表面多余物和气泡等缺陷",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为电容器瓷体表面缺陷的外观检查示意图，用于判定表面多余物（如焊料、杂质等）是否超出允许范围。图中展示了正常与不合格的三种视图（顶面、端面、侧面），并明确指出“拒收”标准。\n\n2) 坐标轴名称与单位：  \n   无坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 拒收标准：多余焊料或其他物质的面积大于 0.5mm²。\n\n4) 体现的参数耦合或应力限制关系：  \n   无参数耦合或应力限制关系。"
+    },
+    {
+      "block_idx": 356,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "f) 瓷体中心部分相对表面平直部分的突起(扭曲)应不大于瓷体长度的 5%。(见图 A.12)"
+    },
+    {
+      "block_idx": 357,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "caption": "图A.12 瓷体翘曲缺陷",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/ddf1b13f31040fdd8312af33e3168bb636f1789662984256c71d705cb653dabb.jpg",
+      "content": "图A.12 瓷体翘曲缺陷",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为瓷体翘曲缺陷的示意图，用于定义电容器瓷体在制造或使用过程中因形变导致的翘曲度（d）与产品长度（z）之间的合格判据。\n\n2) 坐标轴名称与单位：  \n   - z：电容器的长度（单位：mm，未在图中标注，但为标准尺寸参数）。  \n   - d：瓷体翘曲度（即瓷体中心相对于两端的垂直偏移量，单位：mm，未在图中标注，但为形变量）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 关键尺寸参数：  \n     - z：电容器的长度（尺寸参数）。  \n     - d：翘曲度（形变量）。  \n   - 阈值边界：  \n     - 拒收条件：d > z 的 5%。  \n     - 合格条件：d ≤ z 的 5%。\n\n4) 体现的参数耦合或应力限制关系：  \n   - 参数耦合关系：翘曲度 d 与长度 z 呈正比关系，即翘曲度的允许上限由产品尺寸 z 决定。  \n   - 应力限制关系：该判据限制了瓷体在制造或使用过程中因热应力、机械应力或材料不均导致的形变，确保其翘曲度不超过尺寸 z 的 5%，以保证电容器的结构完整性、安装可靠性及电气性能。"
+    },
+    {
+      "block_idx": 358,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "g）瓷体表面不应有内电极外露。（见图 A.13）"
+    },
+    {
+      "block_idx": 359,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "caption": "图 A.13 内电极暴露缺陷",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_019__p00/images/1108b46673c246d5c54f14b2fdd228683c4101d1608b43cf7676e357484d5624.jpg",
+      "content": "图 A.13 内电极暴露缺陷",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为电容器瓷体表面缺陷的示意图，具体展示“内电极暴露”缺陷。其物理含义为：在电容器制造过程中，瓷体表面因工艺问题导致内部电极材料暴露于外部，形成潜在的电气短路或绝缘失效风险。\n\n2) 坐标轴名称与单位：  \n   无坐标轴，非曲线图或参数图，不涉及坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   无关键拐点、阈值边界、斜率趋势或尺寸/公式参数。图中未提供任何量化数据或尺寸标注。\n\n4) 体现的参数耦合或应力限制关系：  \n   体现的参数耦合关系为：瓷体完整性（物理结构）与电极封装完整性（电气性能）之间的耦合。若瓷体表面存在缺陷（如图示的“内电极暴露”），则可能导致电极与外部环境接触，引发绝缘性能下降、漏电流增加或击穿失效。该缺陷属于制造工艺控制的应力限制边界，需通过外观检查进行识别和拒收。"
+    },
+    {
+      "block_idx": 360,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "A.2.3 不应有影响电容器可靠性的其他外观缺陷。"
+    },
+    {
+      "block_idx": 361,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "'HK26008-2012"
+    },
+    {
+      "block_idx": 362,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "电容器外观检查的判据 > A.2.2 瓷体表面检查",
+      "content": "20"
+    },
+    {
+      "block_idx": 363,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 26,
+      "breadcrumb": "电容器外观检查的判据 > 附录B",
+      "content": "附录B"
+    },
+    {
+      "block_idx": 364,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 26,
+      "breadcrumb": "电容器外观检查的判据 > 七专等级周期试验补充试验项目",
+      "content": "七专等级周期试验补充试验项目"
+    },
+    {
+      "block_idx": 365,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "电容器外观检查的判据 > 七专等级周期试验补充试验项目",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 366,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "电容器外观检查的判据 > 七专等级周期试验补充试验项目",
+      "content": "“G”CT41L（CT41）的例行试验由本规范表8的C组检验和下表1组成。"
+    },
+    {
+      "block_idx": 367,
+      "type": "table",
+      "page": 26,
+      "breadcrumb": "电容器外观检查的判据 > 七专等级周期试验补充试验项目",
+      "caption": "表1",
+      "content": "<table><tr><td rowspan=\"2\">条款号和试验项目(见注1)</td><td rowspan=\"2\">D或ND(见注1)</td><td rowspan=\"2\">试验条件(</td><td colspan=\"3\">样本大小和合格判定数(见注1)</td><td rowspan=\"2\">性能要求</td></tr><tr><td>p</td><td>n</td><td>c</td></tr><tr><td>可焊性</td><td>D</td><td>本规范4.6.5</td><td>12</td><td>3</td><td>1</td><td>本规范3.14</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 368,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "电容器外观检查的判据 > 七专等级周期试验补充试验项目",
+      "content": "注1、本表中："
+    },
+    {
+      "block_idx": 369,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "电容器外观检查的判据 > 七专等级周期试验补充试验项目",
+      "content": "P—周期（月）;"
+    },
+    {
+      "block_idx": 370,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "电容器外观检查的判据 > 七专等级周期试验补充试验项目",
+      "content": "n一样本大小，且每个电压样品不少于1只；"
+    },
+    {
+      "block_idx": 371,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "电容器外观检查的判据 > 七专等级周期试验补充试验项目",
+      "content": "C—合格判定数（允许不合格品数）；"
+    },
+    {
+      "block_idx": 372,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "电容器外观检查的判据 > 七专等级周期试验补充试验项目",
+      "content": "D—破坏性的；"
+    },
+    {
+      "block_idx": 373,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "电容器外观检查的判据 > 七专等级周期试验补充试验项目",
+      "content": "ND—非破坏性的。"
+    },
+    {
+      "block_idx": 374,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "电容器外观检查的判据 > 七专等级周期试验补充试验项目",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 375,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "电容器外观检查的判据 > 七专等级周期试验补充试验项目",
+      "content": "21"
+    },
+    {
+      "block_idx": 376,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准",
+      "content": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准"
+    },
+    {
+      "block_idx": 377,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "编制说明"
+    },
+    {
+      "block_idx": 378,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "本规范为 G 等级、J 等级和 M 等级小体积大容量总规范，综合考虑 GJB192B-2011 和 GB/T9324-96 总规范就产品在鉴定检验抽样方案、温度特性、试验条件区别的基础上，结合详细规范的使用目的，确定参照 GJB192B-2011《有失效率等级的无包封多层片式瓷介固定电容器通用规范》的框架结构，结合 GB/T9324-1996《电子设备用固定电容器第 10 部分：分规范 多层片式瓷介电容器》及军用电子元器件七专技术条件 QZJ840624 的相关内容编制了 CT41L（CT41）型小体积大容量多层瓷介电容器详细规范 Q/HK26008-2012。"
+    },
+    {
+      "block_idx": 379,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "与 GJB192B-2011 总规范、GB/T9324-1996 及有关标准比较，主要修改、补充和增加的内容如下："
+    },
+    {
+      "block_idx": 380,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "a）电容器型号命名为CT41L（CT41），且本规范包括三种质量等级的产品；"
+    },
+    {
+      "block_idx": 381,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "b）温度特性包括 X7R，X5R，2C1，2C2，Y5U，Y5V；"
+    },
+    {
+      "block_idx": 382,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "c）绝缘电阻要求为：25℃时：4000 MΩ 或者 100 MΩ · μF，125℃时：400 MΩ 或者 10 MΩ · μF；"
+    },
+    {
+      "block_idx": 383,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "d）根据介质材料的特性，对损耗角正切值按照容量范围进行了明确规定；"
+    },
+    {
+      "block_idx": 384,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "e）依据 GB/T9324-1996 增加了“附录 A 电容器外观质量检查”作为本规范的规范性附录；"
+    },
+    {
+      "block_idx": 385,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "f）C2分组的12只样品改为耐焊接热和耐湿试验各6只。"
+    },
+    {
+      "block_idx": 386,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "g）耐焊接热、稳态湿热、温度冲击和浸渍、高温寿命试验前样品增加预处理，各试验容量变化率的初始测量值为该组试验前的容量测试值；"
+    },
+    {
+      "block_idx": 387,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "h）鉴定检验和 C 组检验中，特增加了端面结合强度和抗剪切强度试验(0201、0402 尺寸只进行抗剪切强度)，取代 GJB192B-2011 中的“3.22 引出端强度”试验项目。抗剪切试验明确焊接面积为端面面积。"
+    },
+    {
+      "block_idx": 388,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "i）高温寿命试验后不测 Rj（125℃）。"
+    },
+    {
+      "block_idx": 389,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "j）增加了电性能测试顺序。"
+    },
+    {
+      "block_idx": 390,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "k）质量一致性检验 A1 分组 100% 检验不合格品率由 GJB192B-2011 中规定的 8% 和重新检验的 3% 修改为：A1 分组 100% 检验的不合格品率不得大于 5% 或 1 只，取较大者，其余 Ac=0。"
+    },
+    {
+      "block_idx": 391,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "1）温度冲击和浸渍试验中，温度冲击的极限温度间转换时间由5min改为1min，10次循环。"
+    },
+    {
+      "block_idx": 392,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "m）规定了详细的包装要求；"
+    },
+    {
+      "block_idx": 393,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 394,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "huv IS-2017-06-18. 黄振娟 2017.5. N"
+    },
+    {
+      "block_idx": 395,
+      "type": "text",
+      "heading_level": null,
+      "page": 27,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "22"
+    },
+    {
+      "block_idx": 396,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "n）规定了质量水平替代要求和不同质量等级的订货示例；"
+    },
+    {
+      "block_idx": 397,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "o）增加附录 B 为七专等级产品 C 组检验补充试验项目规定。"
+    },
+    {
+      "block_idx": 398,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "Q/HK26008-2012"
+    },
+    {
+      "block_idx": 399,
+      "type": "text",
+      "heading_level": null,
+      "page": 28,
+      "breadcrumb": "CT41L(CT41)型小体积大容量多层片式瓷介电容器详细规范标准 > 编制说明",
+      "content": "23"
+    }
+  ]
+}

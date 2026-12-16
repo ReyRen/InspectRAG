@@ -1,0 +1,1429 @@
+{
+  "doc_id": "en_manual_020",
+  "lang": "en",
+  "space": "normative_datasheet",
+  "subdir": "datasheets",
+  "filename": "Vishay_VO617A_HighRel_Phototransistor_Optocoupler_Datasheet.pdf",
+  "rel_path": "datasets/english_open/datasheets/Vishay_VO617A_HighRel_Phototransistor_Optocoupler_Datasheet.pdf",
+  "total_pages": 11,
+  "num_parts": 1,
+  "size_bytes": 237004,
+  "sha256": "145893b5422f68cc3f2016e2dddfc33f6ee26f0d2444fe8889d0dc0388f805a1",
+  "num_blocks": 168,
+  "num_vlm_transcribed": 9,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$",
+      "content": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$"
+    },
+    {
+      "block_idx": 1,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/a5a1a273549c67b030d968cb20995ba5e2bb42d8c6538962a80382b44a02a318.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of the Vishay VO617A high-reliability phototransistor optocoupler in a SO-4 package, showing its physical form and pin configuration.\n\n2) Axes & units: Not applicable (no axes or units; this is a 3D rendering of a component).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves are present).\n\n4) Parameter coupling or stress constraints shown: Not applicable (no electrical or thermal constraints are depicted)."
+    },
+    {
+      "block_idx": 2,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "FEATURES"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "\\- Operating temperature from $-55^{\\circ}\\mathrm{C}$ to $+110^{\\circ}\\mathrm{C}$"
+    },
+    {
+      "block_idx": 4,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/353b5c42324365ecda48f1dc180e8d3f13eb2838f5a45138510918a2fbf21822.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "• Good CTR linearity depending on forward current"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "\\- Isolation voltage, $5300\\mathrm{V}_{\\mathrm{RMS}}$"
+    },
+    {
+      "block_idx": 7,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/8bfa9523655dae5417303384c1fc61310e678fb598c17124fd23d3556dcce720.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "\\- High collector emitter voltage, $V_{CEO} = 80$ V"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "\\- Low saturation voltage"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "\\- Fast switching times"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "\\- Low CTR degradation"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "RoHS COMPLIANT HALOGEN FREE"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "\\- Low coupling capacitance"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "GREEN (5-2008)"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "\\- End stackable, 0.100\" (2.54 mm) spacing"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "• High common mode interference immunity"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "content": "\\- Material categorization: for definitions of compliance please see www.vishay.com/doc?99912"
+    },
+    {
+      "block_idx": 18,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > FEATURES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/5c6dafd986dd50f8ed00a4dc9a2f18690cdea8f9b204de4a416931e3e746db47.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram of a phototransistor optocoupler, showing the internal electrical connections and symbol for the device. It illustrates the input (LED) and output (phototransistor) terminals and their configuration.\n\n2) Axes & units: Not applicable; this is a schematic diagram, not a plot.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable; no numerical data or curves are present.\n\n4) Parameter coupling or stress constraints shown: The diagram shows the electrical configuration: terminals 1 and 2 are the anode and cathode of the input LED, while terminals 3 and 4 are the collector and emitter of the output phototransistor. The arrow indicates the direction of light emission from the LED to the phototransistor. The device is designed for high reliability with a 5300 V$_{RMS}$ isolation voltage. The symbols below (UL, CQC, VDE, CE, etc.) indicate compliance with various safety and quality standards."
+    },
+    {
+      "block_idx": 19,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > DESCRIPTION",
+      "content": "DESCRIPTION"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > DESCRIPTION",
+      "content": "The 110 °C rated VO617A feature a high current transfer ratio, low coupling capacitance and high isolation voltage. These couplers have a GaAs infrared emitting diode, which is optically coupled to a silicon planar phototransistor detector, and is incorporated in a plastic DIP-4 package."
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > DESCRIPTION",
+      "content": "The coupling devices are designed for signal transmission between two electrically separated circuits."
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > DESCRIPTION",
+      "content": "The couplers are end-stackable with 2.54 mm spacing."
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > DESCRIPTION",
+      "content": "Creepage and clearance distances of > 8.0 mm are achieved with option 6 and option 8. This version complies with IEC 60950 (DIN VDE 0805) for reinforced insulation up to an operation voltage of 400 $V_{RMS}$ or DC. Specifications subject to change."
+    },
+    {
+      "block_idx": 24,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > APPLICATIONS",
+      "content": "APPLICATIONS"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > APPLICATIONS",
+      "content": "\\- AC adapters"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > APPLICATIONS",
+      "content": "\\- SMPS"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > APPLICATIONS",
+      "content": "\\- PLC"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > APPLICATIONS",
+      "content": "\\- Factory automation"
+    },
+    {
+      "block_idx": 29,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > LINKS TO ADDITIONAL RESOURCES",
+      "content": "LINKS TO ADDITIONAL RESOURCES"
+    },
+    {
+      "block_idx": 30,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > LINKS TO ADDITIONAL RESOURCES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/95a6328407d6130c4b5707dde7dfa0294ada5c17270ff34c4f75a15375ca9b55.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 31,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > LINKS TO ADDITIONAL RESOURCES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/140ec56f89f7cc60a3d3dcadf41b798d688317d4e45d9f9ecc942beffc1e9d72.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > LINKS TO ADDITIONAL RESOURCES",
+      "content": "SPICE Models"
+    },
+    {
+      "block_idx": 33,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > LINKS TO ADDITIONAL RESOURCES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/8b611022de47ce45f93b12927580b1101d2d9b01798b5a4f52d0f7eea2391bbf.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 34,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > LINKS TO ADDITIONAL RESOURCES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/35212b8a2f49dfbc07a17f9d966015b914dcf5eda86c8d4f7f2508b21ef03d5c.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 35,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "AGENCY APPROVALS"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "Safety application model number covering all products in this data sheet is VO617A. This model number should be used when consulting safety agency documents."
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "\\- UL / cUL 1577"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "• DIN EN 60747-5-5 (VDE 0884-5), available with option 1"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "• BSI"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "• CQC GB 4943.1-2022"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "• FIMKO"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "VO617A"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "Rev. 2.8, 22-Jan-2025"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "1"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "Document Number: 83430"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 50,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"9\">ORDERING INFORMATION</td></tr><tr><td colspan=\"9\">PART NUMBER</td></tr><tr><td rowspan=\"2\">AGENCY CERTIFIED / PACKAGE</td><td colspan=\"8\">CTR (%)</td></tr><tr><td colspan=\"8\">5 mA</td></tr><tr><td>UL, cUL, BSI, FIMKO</td><td>50 to 600</td><td>40 to 80</td><td>63 to 125</td><td>100 to 200</td><td>160 to 320</td><td>80 to 160</td><td>130 to 260</td><td>200 to 400</td></tr><tr><td>DIP-4</td><td>VO617A</td><td>VO617A-1</td><td>VO617A-2</td><td>VO617A-3</td><td>VO617A-4</td><td>VO617A-7</td><td>VO617A-8</td><td>VO617A-9</td></tr><tr><td>DIP-4, 400 mil, option 6</td><td>-</td><td>-</td><td>-</td><td>VO617A-3X006</td><td>VO617A-4X006</td><td>-</td><td>-</td><td>-</td></tr><tr><td>SMD-4, option 7</td><td>-</td><td>-</td><td>VO617A-2X007T</td><td>VO617A-3X007T</td><td>VO617A-4X007T</td><td>-</td><td>-</td><td>-</td></tr><tr><td>VDE, UL, cUL, BSI, FIMKO</td><td>50 to 600</td><td>40 to 80</td><td>63 to 125</td><td>100 to 200</td><td>160 to 320</td><td>80 to 160</td><td>130 to 260</td><td>200 to 400</td></tr><tr><td>DIP-4, 400 mil, option 6</td><td>-</td><td>-</td><td>-</td><td>VO617A-3X016</td><td>VO617A-4X016</td><td>VO617A-7X016</td><td>VO617A-8X016</td><td>VO617A-9X016</td></tr><tr><td>SMD-4, option 7</td><td>-</td><td>VO617A-1X017T</td><td>VO617A-2X017T</td><td>VO617A-3X017T</td><td>VO617A-4X017T</td><td>VO617A-7X017T</td><td>VO617A-8X017T</td><td>VO617A-9X017T</td></tr><tr><td>SMD-4, 400 mil, option 8</td><td>VO617A-X018T</td><td>-</td><td>-</td><td>VO617A-3X018T</td><td>VO617A-4X018T</td><td>-</td><td>-</td><td>-</td></tr></table>",
+      "footnote": "Note • Additional options may be possible, please contact sales office",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 51,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"5\">ABSOLUTE MAXIMUM RATINGS (Tamb = 25 °C, unless otherwise specified)</td></tr><tr><td>PARAMETER</td><td>CONDITIONS</td><td>SYMBOL</td><td>VALUE</td><td>UNIT</td></tr><tr><td colspan=\"5\">INPUT</td></tr><tr><td>Reverse voltage</td><td></td><td>VR</td><td>6</td><td>V</td></tr><tr><td>Forward current</td><td></td><td>IF</td><td>60</td><td>mA</td></tr><tr><td>Forward surge current</td><td>tp≤10 μs</td><td>IFSM</td><td>1.5</td><td>A</td></tr><tr><td>LED power dissipation</td><td></td><td>Pdiss</td><td>70</td><td>mW</td></tr><tr><td colspan=\"5\">OUTPUT</td></tr><tr><td>Collector emitter voltage</td><td></td><td>VCEO</td><td>80</td><td>V</td></tr><tr><td>Emitter collector voltage</td><td></td><td>VECO</td><td>7</td><td>V</td></tr><tr><td>Collector current</td><td></td><td>IC</td><td>50</td><td>mA</td></tr><tr><td>Collector peak current</td><td>tp/T = 0.5, tp ≤ 10 ms</td><td>ICM</td><td>100</td><td>mA</td></tr><tr><td>Output power dissipation</td><td></td><td>Pdiss</td><td>150</td><td>mW</td></tr><tr><td colspan=\"5\">COUPLER</td></tr><tr><td>Total power dissipation</td><td></td><td>Ptot</td><td>200</td><td>mW</td></tr><tr><td>Operation temperature</td><td></td><td>Tamb</td><td>-55 to +110</td><td>°C</td></tr><tr><td>Storage temperature range</td><td></td><td>Tstg</td><td>-55 to +150</td><td>°C</td></tr><tr><td>Soldering temperature</td><td>2 mm from case, ≤ 10 s</td><td>Tsld</td><td>260</td><td>°C</td></tr></table>",
+      "footnote": "Notes - Stresses in excess of the absolute maximum ratings can cause permanent damage to the device. Functional operation of the device is not implied at these or any other conditions in excess of those given in the operational sections of this document. Exposure to absolute maximum ratings for extended periods of the time can adversely affect reliability",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "VO617A"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "Rev. 2.8, 22-Jan-2025"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "2"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "Document Number: 83430"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 60,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "caption": "[Continued Table] Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "<table><tr><td colspan=\"5\">ABSOLUTE MAXIMUM RATINGS (Tamb = 25 °C, unless otherwise specified)</td></tr><tr><td colspan=\"8\">ELECTRICAL CHARACTERISTICS (Tamb = 25 °C, unless otherwise specified)</td></tr><tr><td>PARAMETER</td><td>TEST CONDITION</td><td>PART</td><td>SYMBOL</td><td>MIN.</td><td>TYP.</td><td>MAX.</td><td>UNIT</td></tr><tr><td colspan=\"8\">INPUT</td></tr><tr><td>Forward voltage</td><td>IF=60 mA</td><td>-</td><td>VF</td><td>1</td><td>1.35</td><td>1.65</td><td>V</td></tr><tr><td>Reverse current</td><td>VR=6 V</td><td>-</td><td>IR</td><td>-</td><td>0.01</td><td>10</td><td>μA</td></tr><tr><td>Junction capacitance</td><td>VR=0 V, f=1 MHz</td><td>-</td><td>Cj</td><td>-</td><td>13</td><td>-</td><td>pF</td></tr><tr><td colspan=\"8\">OUTPUT</td></tr><tr><td rowspan=\"7\">Collector emitter leakage current</td><td rowspan=\"7\">VCE=10 V</td><td>VO617A-1</td><td rowspan=\"7\">ICEO</td><td>-</td><td>2</td><td>50</td><td rowspan=\"7\">nA</td></tr><tr><td>VO617A-2</td><td>-</td><td>2</td><td>50</td></tr><tr><td>VO617A-3</td><td>-</td><td>5</td><td>100</td></tr><tr><td>VO617A-4</td><td>-</td><td>5</td><td>100</td></tr><tr><td>VO617A-7</td><td>-</td><td>5</td><td>100</td></tr><tr><td>VO617A-8</td><td>-</td><td>5</td><td>100</td></tr><tr><td>VO617A-9</td><td>-</td><td>5</td><td>100</td></tr><tr><td>Collector emitter capacitance</td><td>VCE=5 V, f=1 MHz</td><td>-</td><td>CCE</td><td>-</td><td>5.2</td><td>-</td><td>pF</td></tr><tr><td>Collector emitter breakdown voltage</td><td>IC=1 mA</td><td>-</td><td>BVCEO</td><td>80</td><td>-</td><td>-</td><td>V</td></tr><tr><td>Emitter collector breakdown voltage</td><td>IE=100 μA</td><td>-</td><td>BVECO</td><td>7</td><td>-</td><td>-</td><td>V</td></tr><tr><td colspan=\"8\">COUPLER</td></tr><tr><td>Collector emitter saturation voltage</td><td>IF=5 mA, IC=1.0 mA</td><td>-</td><td>VCEsat</td><td>-</td><td>0.25</td><td>0.4</td><td>V</td></tr><tr><td>Coupling capacitance</td><td>f=1 MHz</td><td>-</td><td>CC</td><td>-</td><td>0.4</td><td>-</td><td>pF</td></tr></table>",
+      "footnote": "Note - Minimum and maximum values are testing requirements. Typical values are characteristics of the device and are the result of engineering evaluation. Typical values are for information only and are not part of the testing requirements",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "VO617A"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "Rev. 2.8, 22-Jan-2025"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "3"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "Document Number: 83430"
+    },
+    {
+      "block_idx": 69,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "caption": "[Continued Table] [Continued Table] Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "<table><tr><td colspan=\"5\">ABSOLUTE MAXIMUM RATINGS (Tamb = 25 °C, unless otherwise specified)</td></tr><tr><td colspan=\"8\">CURRENT TRANSFER RATIO ( $T_{amb}$ =25°C, unless otherwise specified)</td></tr><tr><td>PARAMETER</td><td>TEST CONDITION</td><td>PART</td><td>SYMBOL</td><td>MIN.</td><td>TYP.</td><td>MAX.</td><td>UNIT</td></tr><tr><td rowspan=\"8\"> $I_{C}/I_{F}$ </td><td rowspan=\"8\"> $I_{F}$ =5 mA,  $V_{CE}$ =5 V</td><td>VO617A</td><td>CTR</td><td>50</td><td>-</td><td>600</td><td>%</td></tr><tr><td>VO617A-1</td><td>CTR</td><td>40</td><td>-</td><td>80</td><td>%</td></tr><tr><td>VO617A-2</td><td>CTR</td><td>63</td><td>-</td><td>125</td><td>%</td></tr><tr><td>VO617A-3</td><td>CTR</td><td>100</td><td>-</td><td>200</td><td>%</td></tr><tr><td>VO617A-4</td><td>CTR</td><td>160</td><td>-</td><td>320</td><td>%</td></tr><tr><td>VO617A-7</td><td>CTR</td><td>80</td><td>-</td><td>160</td><td>%</td></tr><tr><td>VO617A-8</td><td>CTR</td><td>130</td><td>-</td><td>260</td><td>%</td></tr><tr><td>VO617A-9</td><td>CTR</td><td>200</td><td>-</td><td>400</td><td>%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 70,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"8\">SWITCHING CHARACTERISTICS (Tamb = 25 °C, unless otherwise specified)</td></tr><tr><td>PARAMETER</td><td>TEST CONDITION</td><td>CTR BIN</td><td>SYMBOL</td><td>MIN.</td><td>TYP.</td><td>MAX.</td><td>UNIT</td></tr><tr><td colspan=\"8\">NON-SATURATED</td></tr><tr><td>Rise and fall time</td><td>IF=5 mA, VCC=5 V, RL=75 Ω</td><td>-</td><td>tr, tf</td><td>-</td><td>2</td><td>-</td><td>μs</td></tr><tr><td>Turn-on time</td><td rowspan=\"2\">IF=5 mA, VCC=5 V, RL=75 Ω</td><td>-</td><td>ton</td><td>-</td><td>3</td><td>-</td><td>μs</td></tr><tr><td>Turn-off time</td><td>-</td><td>toff</td><td>-</td><td>2.3</td><td>-</td><td>μs</td></tr><tr><td>Cut-off frequency</td><td>IF=5 mA, VCC=5 V, RL=75 Ω</td><td>-</td><td>fctr</td><td>-</td><td>190</td><td>-</td><td>kHz</td></tr><tr><td colspan=\"8\">SATURATED</td></tr><tr><td>Turn-on time</td><td>IF=5 mA</td><td>-</td><td>ton</td><td>-</td><td>6</td><td>-</td><td>μs</td></tr><tr><td>Turn-off time</td><td>IF=5 mA</td><td>-</td><td>toff</td><td>-</td><td>25</td><td>-</td><td>μs</td></tr><tr><td>Rise time</td><td>IF=5 mA</td><td>-</td><td>tr</td><td>-</td><td>4.6</td><td>-</td><td>μs</td></tr><tr><td>Fall time</td><td>IF=5 mA</td><td>-</td><td>tf</td><td>-</td><td>15</td><td>-</td><td>μs</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 71,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "caption": "95 10804-3 Fig. 2 - Test Circuit, Non-Saturated Operation",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/05653874ba2055ab373d5f6905debafda5ac1ad6edf4eef9bedfa8a51a1bc0f8.jpg",
+      "content": "95 10804-3 Fig. 2 - Test Circuit, Non-Saturated Operation",
+      "vlm_transcription": "1) Figure type & purpose: Test circuit for non-saturated operation of a phototransistor optocoupler, used to characterize electrical performance under specified conditions.\n\n2) Axes & units: Not applicable (no graph; schematic diagram).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- Input current pulse: IF (pulsed), 0 to IF (amplitude not specified, but implied by circuit).\n- Input pulse parameters: tp/T = 0.01 (duty cycle), tp = 50 µs (pulse width).\n- Input resistance: RG = 50 Ω.\n- Supply voltage: +5 V.\n- Load resistance: RL = 1 MΩ (for Channel II).\n- Load capacitance: CL = 20 pF (for Channel II).\n- Grounded resistor: 50 Ω (in series with input).\n- Channel I: measures output voltage across phototransistor (collector-emitter).\n- Channel II: measures output voltage across RL and CL (output signal).\n\n4) Parameter coupling or stress constraints shown:\n- Input drive: 50 Ω source resistance (RG) with 50 µs pulse at 1% duty cycle.\n- Output loading: 1 MΩ resistor and 20 pF capacitor (RL and CL) in parallel with output.\n- Supply: +5 V DC.\n- Non-saturated operation: implied by circuit configuration (no base resistor, collector resistor chosen to avoid saturation).\n- Input current IF is not specified numerically but is the variable being applied.\n- The circuit is designed to test the optocoupler's response under high-reliability, non-saturated conditions."
+    },
+    {
+      "block_idx": 72,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "caption": "Fig. 3 - Test Circuit, Saturated Operation",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/cdeb9e8585e481119b019aa6869d811eff7bfd2800336725a7ff99b8786308ef.jpg",
+      "content": "Fig. 3 - Test Circuit, Saturated Operation",
+      "vlm_transcription": "1) Figure type & purpose: Test circuit for measuring the saturated operation of a phototransistor optocoupler, specifically for determining the propagation delay and rise/fall times under specified conditions.\n\n2) Axes & units: Not applicable (no graph; this is a circuit diagram).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- Forward current: $I_F = 10 \\text{ mA}$\n- Input resistance: $R_G = 50\\ \\Omega$\n- Propagation delay: $t_p = 50\\ \\mu\\text{s}$\n- Ratio of propagation delay to period: $\\frac{t_p}{T} = 0.01$\n- Output load resistance: $R_L \\geq 1\\ \\text{M}\\Omega$ (for oscilloscope)\n- Output load capacitance: $C_L \\leq 20\\ \\text{pF}$ (for oscilloscope)\n- Output resistor: $1\\ \\text{k}\\Omega$\n- Input resistor: $50\\ \\Omega$\n- Supply voltage: $+5\\ \\text{V}$\n\n4) Parameter coupling or stress constraints shown:\n- The circuit is configured for saturated operation of the phototransistor.\n- The input is driven by a square wave with $I_F = 10\\ \\text{mA}$, $R_G = 50\\ \\Omega$, and $t_p = 50\\ \\mu\\text{s}$.\n- The output is measured across a $1\\ \\text{k}\\Omega$ resistor with an oscilloscope having $R_L \\geq 1\\ \\text{M}\\Omega$ and $C_L \\leq 20\\ \\text{pF}$.\n- The propagation delay $t_p$ is constrained to be $50\\ \\mu\\text{s}$, and the ratio $t_p/T = 0.01$ implies a minimum period $T = 5\\ \\text{ms}$.\n- The circuit ensures that the phototransistor operates in saturation, with the output voltage swing determined by the $1\\ \\text{k}\\Omega$ load and the $+5\\ \\text{V}$ supply."
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "VO617A"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "Rev. 2.8, 22-Jan-2025"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "4"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "Document Number: 83430"
+    },
+    {
+      "block_idx": 81,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "caption": "[Continued Table] Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > AGENCY APPROVALS",
+      "content": "<table><tr><td colspan=\"8\">SWITCHING CHARACTERISTICS (Tamb = 25 °C, unless otherwise specified)</td></tr><tr><td>PARAMETER</td><td>CONDITION</td><td>SYMBOL</td><td>VALUE</td><td>UNIT</td></tr><tr><td>Climatic classification</td><td>According to IEC 68 part 1</td><td></td><td>55 / 115 / 21</td><td></td></tr><tr><td>Pollution degree</td><td>According to DIN VDE 0109</td><td></td><td>2</td><td></td></tr><tr><td>Comparative tracking index</td><td>Insulation group IIIa</td><td>CTI</td><td>175</td><td></td></tr><tr><td>Maximum rated withstanding isolation voltage</td><td>According to UL1577, t = 1 min</td><td> $V_{ISO}$ </td><td>5300</td><td> $V_{RMS}$ </td></tr><tr><td>Maximum transient isolation voltage</td><td>According to DIN EN 60747-5-5</td><td> $V_{IOTM}$ </td><td>8000</td><td> $V_{peak}$ </td></tr><tr><td>Maximum repetitive peak isolation voltage</td><td>According to DIN EN 60747-5-5</td><td> $V_{IORM}$ </td><td>890</td><td> $V_{peak}$ </td></tr><tr><td rowspan=\"2\">Isolation resistance</td><td> $T_{amb}=115°C, V_{IO}=500 V$ </td><td> $R_{IO}$ </td><td> $\\geq 10^{11}$ </td><td>Ω</td></tr><tr><td> $T_{amb}=175°C, V_{IO}=500 V$ </td><td> $R_{IO}$ </td><td> $\\geq 10^9$ </td><td>Ω</td></tr><tr><td>Output safety power</td><td></td><td> $P_{SO}$ </td><td>700</td><td>mW</td></tr><tr><td>Input safety current</td><td></td><td> $I_{SI}$ </td><td>400</td><td>mA</td></tr><tr><td>Input safety temperature</td><td></td><td> $T_S$ </td><td>175</td><td>°C</td></tr><tr><td>Creepage distance</td><td>DIP-4</td><td></td><td> $\\geq 7$ </td><td>mm</td></tr><tr><td>Clearance distance</td><td>DIP-4</td><td></td><td> $\\geq 7$ </td><td>mm</td></tr><tr><td>Creepage distance</td><td>DIP-4, 400 mil, option 6</td><td></td><td> $\\geq 8$ </td><td>mm</td></tr><tr><td>Clearance distance</td><td>DIP-4, 400 mil, option 6</td><td></td><td> $\\geq 8$ </td><td>mm</td></tr><tr><td>Creepage distance</td><td>SMD-4, option 7</td><td></td><td> $\\geq 7$ </td><td>mm</td></tr><tr><td>Clearance distance</td><td>SMD-4, option 7</td><td></td><td> $\\geq 7$ </td><td>mm</td></tr><tr><td>Creepage distance</td><td>SMD-4, 400 mil, option 8</td><td></td><td> $\\geq 8$ </td><td>mm</td></tr><tr><td>Clearance distance</td><td>SMD-4, 400 mil, option 8</td><td></td><td> $\\geq 8$ </td><td>mm</td></tr><tr><td>Insulation thickness</td><td></td><td>DTI</td><td> $\\geq 0.4$ </td><td>mm</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 82,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Note",
+      "content": "Note"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Note",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Note",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Note",
+      "content": "VO617A"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Note",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Note",
+      "content": "- As per DIN EN 60747-5-5, § 7.4.3.8.2, this optocoupler is suitable for “safe electrical insulation” only within the safety ratings. Compliance with the safety ratings shall be ensured by means of protective circuits"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Note",
+      "content": "Rev. 2.8, 22-Jan-2025"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Note",
+      "content": "5"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Note",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Note",
+      "content": "Document Number: 83430"
+    },
+    {
+      "block_idx": 92,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "VO617A"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "Rev. 2.8, 22-Jan-2025"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "6"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "Document Number: 83430"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "VO617A"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "Rev. 2.8, 22-Jan-2025"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "7"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > TYPICAL CHARACTERISTICS ( $T_{amb} = 25\\ ^{\\circ}C$ , unless otherwise specified)",
+      "content": "Document Number: 83430"
+    },
+    {
+      "block_idx": 111,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > PACKAGE DIMENSIONS (in millimeters)",
+      "content": "PACKAGE DIMENSIONS (in millimeters)"
+    },
+    {
+      "block_idx": 112,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > PACKAGE DIMENSIONS (in millimeters)",
+      "caption": "Fig. 17 - Package Drawings",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/bb5df608debae420cc03b95d60fa9b2b30aefc808a7ac53ebc270089b6d8a032.jpg",
+      "content": "Fig. 17 - Package Drawings",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing (package drawing) for a high-reliability phototransistor optocoupler, showing critical dimensions and tolerances for three different lead configurations (Options 6, 7, and 8).\n\n2) Axes & units: All dimensions are in millimeters (mm). The drawing uses standard orthographic projection (top, side, and end views) to define the 3D geometry.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall package height: 6.5 ± 0.5 mm\n- Package width: 4.58 ± 0.3 mm\n- Package length: 7.62 ± 0.3 mm (typical for Options 6, 7, 8)\n- Pin 1 identifier: A circular indentation on the top surface.\n- Lead thickness: 0.26 mm\n- Lead width: 0.5 ± 0.1 mm\n- Lead length (from package edge): 2.8 ± 0.5 mm\n- Lead tip width: 0.5 typ.\n- Lead-to-lead spacing (center-to-center): 7.62 to 9.98 mm\n- Option 6: Lead length = 10.16 typ., Lead height = 2.7 min., Lead width = 0.1 min., Lead-to-lead spacing = 7.62 typ.\n- Option 7: Lead length = 10.16 ± 0.3 mm, Lead height = 0.35 +0.25/-0.03 mm, Lead width = 0.6 min., Lead-to-lead spacing = 8 min.\n- Option 8: Lead length = 12.1 max., Lead height = 0.25 ± 0.1 mm, Lead width = 0.76 mm, Lead-to-lead spacing = 9.27 min.\n- Lead bend radius: R 0.25 mm\n- Lead-to-lead spacing (bottom view): 11.05 mm (Option 7), 9.95 min. (Option 8), 13 mm (Option 8, bottom view)\n- Lead-to-lead spacing (bottom view): 1.52 mm (Option 7), 1.78 mm (Option 7"
+    },
+    {
+      "block_idx": 113,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > PACKAGE MARKING",
+      "content": "PACKAGE MARKING"
+    },
+    {
+      "block_idx": 114,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > PACKAGE MARKING",
+      "caption": "Fig. 18 - Example of VO617A-3X017T",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/c9224e380ff2b9b1339a76e75addb3ca536a79ae48876f7f992544b00f2284ca.jpg",
+      "content": "Fig. 18 - Example of VO617A-3X017T",
+      "vlm_transcription": "1) Figure type & purpose: This is a package marking example for a Vishay VO617A-3 high-reliability phototransistor optocoupler, showing the printed identification code on the device's surface.\n\n2) Axes & units: Not applicable (not a graph or chart).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The marking consists of:\n- A circular symbol (likely indicating the top side or orientation).\n- UL logo (Underwriters Laboratories certification).\n- DVE logo (likely a Vishay internal or regional certification mark).\n- Part number: VO617A-3.\n- Lot code: V YWW 25 (where V is likely a date code, YWW is a week/year code, and 25 is a year code, e.g., 2025).\n\n4) Parameter coupling or stress constraints shown: Not applicable (this is a static marking, not a performance or stress diagram)."
+    },
+    {
+      "block_idx": 115,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "Notes"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "\\- The VDE logo is only marked on option 1 parts. Option information is not marked on the part"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "\\- Tape and reel suffix (T) is not part of the package marking"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "VO617A"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "Rev. 2.8, 22-Jan-2025"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "8"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "Document Number: 83430"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 127,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "caption": "PACKING INFORMATION",
+      "content": "<table><tr><td colspan=\"4\">DEVICE PER TUBE</td></tr><tr><td>TYPE</td><td>UNITS/TUBE</td><td>TUBES/BOX</td><td>UNITS/BOX</td></tr><tr><td>DIP-4</td><td>100</td><td>40</td><td>4000</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 128,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "caption": "",
+      "content": "<table><tr><td colspan=\"2\">DEVICE PER TAPE AND REEL</td></tr><tr><td>TYPE</td><td>UNITS/REEL</td></tr><tr><td>SMD-4, option 7</td><td>1000</td></tr><tr><td>SMD-4, 400 mil, option 8</td><td>2000</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 129,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "caption": "Fig. 19 - Tape and Reel Shipping Medium",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/3f2211a782c6daab61655ec25e601239bae0840c3d015c0a8dcf822ede8359b9.jpg",
+      "content": "Fig. 19 - Tape and Reel Shipping Medium",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a tape and reel shipping medium for an optocoupler.  \n2) Axes & units: Vertical dimension labeled \"13\"\" (inches).  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The overall diameter of the reel is 13 inches. A tape slot is present in the core. A label area is located at the top of the reel, designated for \"Regular, special, or bar code label\".  \n4) Parameter coupling or stress constraints shown: No stress constraints or parameter couplings are shown; the diagram is purely mechanical."
+    },
+    {
+      "block_idx": 130,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "caption": "Fig. 20 - Tape and Packing for Option 7 (1000 units per reel)",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/54f80fdea480a90df662244ca73fa5b9ad7eedfb2820581be19939748578f3d2.jpg",
+      "content": "Fig. 20 - Tape and Packing for Option 7 (1000 units per reel)",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a tape and reel packaging system for an optocoupler, specifically for Option 7 (1000 units per reel). It defines the physical layout and critical dimensions for automated handling and assembly.\n\n2) Axes & units: The drawing is a 2D orthographic projection (top view and side view) with dimensions in millimeters (mm). The primary axis is the length of the tape, with secondary dimensions defining the width and height of the component pockets and the tape itself.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Tape width: 16 ± 0.3 mm\n- Component pocket width: 12 ± 0.1 mm\n- Component pocket height: 7.5 ± 0.1 mm\n- Component pocket depth: 1.75 ± 0.1 mm\n- Component pocket spacing (center-to-center): 2 ± 0.1 mm\n- Component pocket spacing (from end of tape): 4 ± 0.1 mm\n- Component pocket hole diameter: Ø 1.55 ± 0.05 mm\n- Tape thickness: 0.3 ± 0.05 mm\n- Component pocket width (for the rightmost component): 4 ± 0.1 mm (this appears to be a specific dimension for a different component type or a different section of the tape, possibly a different package or a different row).\n\n4) Parameter coupling or stress constraints shown:\n- The dimensions are tightly controlled with specified tolerances to ensure proper alignment and feeding in automated pick-and-place machinery.\n- The hole diameter (Ø 1.55 ± 0.05 mm) is critical for the tape's alignment pins or for securing the tape to the reel.\n- The spacing between components (2 ± 0.1 mm) and the spacing from the end of the tape (4 ± 0.1 mm) are crucial for the correct positioning of the components during the assembly process.\n- The tape thickness (0.3 ± 0.05 mm) affects the mechanical stability and the ability to be handled by automated equipment.\n- The overall dimensions and tolerances are designed to ensure that the components are securely held in place and can be reliably picked up and placed by automated equipment without damage."
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "VO617A"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "Rev. 2.8, 22-Jan-2025"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "9"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "Document Number: 83430"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 139,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "caption": "Fig. 21 - Tape and Reel Packaging for Option 8 (2000 units per reel)",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_020__p00/images/a3a838d03493188d880577ad3aa212a45463f7ad5ae32e128099ad3138641e90.jpg",
+      "content": "Fig. 21 - Tape and Reel Packaging for Option 8 (2000 units per reel)",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for tape and reel packaging of an optocoupler, showing the layout and critical dimensions for automated handling and assembly.\n\n2) Axes & units: The drawing is a 2D plan view with no explicit axes. All dimensions are in millimeters (mm).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall width: 24 ± 0.3 mm\n- Overall height: 11.5 ± 0.1 mm\n- Lead pitch: 4 ± 0.1 mm, 8 ± 0.1 mm, 2 ± 0.1 mm (repeated pattern)\n- Lead diameter: Ø 1.50 ± 0.05 mm\n- Reel tape thickness: 0.4 ± 0.05 mm\n- Reel tape slot width: 1.75 ± 0.1 mm\n- Reel tape slot depth: 0.4 ± 0.05 mm\n- Reel tape slot spacing: 4 ± 0.1 mm, 8 ± 0.1 mm, 2 ± 0.1 mm (matches lead pitch)\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the mechanical dimensions and tolerances for the tape and reel packaging, which are critical for ensuring proper feeding and handling in automated assembly equipment. The tight tolerances (e.g., ±0.1 mm for lead pitch and ±0.05 mm for lead diameter) ensure reliable alignment and connection during automated pick-and-place processes. The overall dimensions and slot dimensions are designed to fit standard reel handling machinery."
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "Floor life: unlimited"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "Conditions: $T_{amb} < 30\\ ^{\\circ}C$ , RH < 85 %"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "Moisture sensitivity level 1, according to J-STD-020"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "VO617A"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "Rev. 2.8, 22-Jan-2025"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "10"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "Document Number: 83430"
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Optocoupler, Phototransistor Output, High Reliability, 5300 V $_{RMS}$ > Notes",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 151,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "Disclaimer"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "ALL PRODUCT, PRODUCT SPECIFICATIONS AND DATA ARE SUBJECT TO CHANGE WITHOUT NOTICE TO IMPROVE RELIABILITY, FUNCTION OR DESIGN OR OTHERWISE."
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay Intertechnology, Inc., its affiliates, agents, and employees, and all persons acting on its or their behalf (collectively, \"Vishay\"), disclaim any and all liability for any errors, inaccuracies or incompleteness contained in any datasheet or in any other disclosure relating to any product."
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay makes no warranty, representation or guarantee regarding the suitability of the products for any particular purpose or the continuing production of any product. To the maximum extent permitted by applicable law, Vishay disclaims (i) any and all liability arising out of the application or use of any product, (ii) any and all liability, including without limitation special, consequential or incidental damages, and (iii) any and all implied warranties, including warranties of fitness for particular purpose, non-infringement and merchantability."
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "Statements regarding the suitability of products for certain types of applications are based on Vishay's knowledge of typical requirements that are often placed on Vishay products in generic applications. Such statements are not binding statements about the suitability of products for a particular application. It is the customer's responsibility to validate that a particular product with the properties described in the product specification is suitable for use in a particular application. Parameters provided in datasheets and / or specifications may vary in different applications and performance may vary over time. All operating parameters, including typical parameters, must be validated for each customer application by the customer's technical experts. Product specifications do not expand or otherwise modify Vishay's terms and conditions of purchase, including but not limited to the warranty expressed therein."
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "Hyperlinks included in this datasheet may direct users to third-party websites. These links are provided as a convenience and for informational purposes only. Inclusion of these hyperlinks does not constitute an endorsement or an approval by Vishay of any of the products, services or opinions of the corporation, organization or individual associated with the third-party website. Vishay disclaims any and all liability and bears no responsibility for the accuracy, legality or content of the third-party website or for that of subsequent links."
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay products are not designed for use in life-saving or life-sustaining applications or any application in which the failure of the Vishay product could result in personal injury or death unless specifically qualified in writing by Vishay. Customers using or selling Vishay products not expressly indicated for use in such applications do so at their own risk. Please contact authorized Vishay personnel to obtain written terms and conditions regarding products designed for such applications."
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "No license, express or implied, by estoppel or otherwise, to any intellectual property rights is granted by this document or by any conduct of Vishay. Product names and markings noted herein may be trademarks of their respective owners."
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "Legal Disclaimer Notice"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "Vishay"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "© 2026 VISHAY INTERTECHNOLOGY, INC. ALL RIGHTS RESERVED"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "Revision: 01-Jan-2026"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "1"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "Document Number: 91000"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Disclaimer",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    }
+  ]
+}

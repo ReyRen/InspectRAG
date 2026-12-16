@@ -1,0 +1,1019 @@
+{
+  "doc_id": "en_mech_023",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "TI_Semiconductor_Package_Reliability_Derating_and_Blacks_Equation_Models.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/TI_Semiconductor_Package_Reliability_Derating_and_Blacks_Equation_Models.pdf",
+  "total_pages": 8,
+  "num_parts": 1,
+  "size_bytes": 1099589,
+  "sha256": "97483668e94b015791724a08df72318907cc3318ac07952b185469106419d216",
+  "num_blocks": 124,
+  "num_vlm_transcribed": 5,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT",
+      "content": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT"
+    },
+    {
+      "block_idx": 1,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > TEXAS INSTRUMENTS",
+      "content": "TEXAS INSTRUMENTS"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > TEXAS INSTRUMENTS",
+      "content": "Kejun Zeng, Lance Wright, Thies Puchert, Heiko Tamm, Soenke Lawrenz, and Blake Travis"
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > ABSTRACT",
+      "content": "ABSTRACT"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > ABSTRACT",
+      "content": "The reliability of electronic packages plays an important role in the overall lifetime of a system. Failure mechanisms for Flip Chip On Lead (FCOL) packages such as HotRod or Flip Chip Small Outline Transistor (FC-SOT) are detailed and investigated experimentally. Texas Instruments (TI) has carried out an electromigration test for HotRod package at certain temperatures with given densities of electric current. Parameters of a kinetic model, Black's Equation, are determined from the test data. With those parameters, a derating curve is generated for customers to estimate the lifetime of a FCOL device under their use conditions. Higher junction temperatures lead to a reduced lifetime so improving cooling through PCB design is critical to meet application requirements."
+    },
+    {
+      "block_idx": 5,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > Table of Contents",
+      "content": "Table of Contents"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > Table of Contents",
+      "content": "1 Introduction....2   \n2 Limiting Wear-Out Mechanism....3   \n3 Influential Factors for Flip Chip Solder Joint Reliability....4   \n4 Determination of Model Parameters....5   \n5 Derating With Temperature....5   \n6 PCB Design to Improve Cooling....6   \n7 Summary....6   \n8 References....7"
+    },
+    {
+      "block_idx": 7,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > List of Figures",
+      "content": "List of Figures"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > List of Figures",
+      "content": "Figure 1-1. HotRod Structure and Die Attachment....2\nFigure 1-2. Cross Sectional Illustration of a Flip Chip Joint Inside HotRod and FC-SOT....2\nFigure 1-3. External Appearance of FC-SOT....2\nFigure 2-1. Cross Section of HotRod Mounted on Board....3\nFigure 2-2. Cross Sectional Illustration of FC-SOT Structure and Solder Joints of Leads on Board....4\nFigure 5-1. Derating Curve of HotRod and FC-SOT Packages (lifetime in years in the temperature of 105°C - 150°C)....6\nFigure 5-2. Derating Curve of HotRod and FC-SOT Packages (lifetime in hours in the temperature range of 125°C - 150°C)....6"
+    },
+    {
+      "block_idx": 9,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > Trademarks",
+      "content": "Trademarks"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > Trademarks",
+      "content": "All trademarks are the property of their respective owners."
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > Trademarks",
+      "content": "SPRACS3 – JUNE 2020\nSubmit Document Feedback"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > Trademarks",
+      "content": "Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > Trademarks",
+      "content": "1"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > Trademarks",
+      "content": "Copyright © 2020 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 15,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "content": "1 Introduction"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "content": "HotRod is a plastic QFN (Quad Flat No Leads) package with a flip chip inside. The power device or die is directly attached to the leadframe, as shown in Figure 1-1. Connection between die and leadframe is through the flip chip solder joints between Cu post and leadframe (see Figure 1-2). This construction results in an innovative package that has improved electrical and thermal performance over traditional leaded packages. For more details of the package structure, see HotRod QFN Package PCB Attachment."
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "content": "FC-SOT is another type of flip chip package on leadframe. Its internal connection has the same structure as in HotRod (see Figure 1-2), but its external structure is different. Unlike HotRod packages in which the leads are molded with their bottom and end exposed, the leads of FC-SOT packages are not molded (see Figure 1-3)."
+    },
+    {
+      "block_idx": 18,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "caption": "Figure 1-1. HotRod Structure and Die Attachment",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_023__p00/images/932b653426e5eea5cd0c6305e2d5c567e8a79c6ec9d16f1848d4bb36f3413f5c.jpg",
+      "content": "Figure 1-1. HotRod Structure and Die Attachment",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical cross-section diagram of a HotRod flip-chip package, illustrating the die attachment structure and key components for reliability analysis.\n\n2) Axes & units: Not applicable (no axes or units; it is a 3D schematic).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data, curves, or formulas shown).\n\n4) Parameter coupling or stress constraints shown: The diagram shows the die (silicon) mounted on a leadframe with a mold compound encapsulating the structure. The die is attached directly to the leadframe, indicating a flip-chip configuration. The leadframe provides mechanical support and electrical interconnection. The mold protects the die and bond wires (though not visible in this cross-section). This structure implies thermal and mechanical stress constraints related to CTE mismatch between silicon, leadframe, and mold, which are critical for reliability in high-temperature or high-vibration environments. The die is electrically connected via flip-chip bonding (implied by the structure), which affects thermal resistance and reliability."
+    },
+    {
+      "block_idx": 19,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "caption": "Figure 1-2. Cross Sectional Illustration of a Flip Chip Joint Inside HotRod and FC-SOT",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_023__p00/images/c82551ea6e07f8bf11fdb405e4725d1647bc9e53017473950bed40c3164ed6c1.jpg",
+      "content": "Figure 1-2. Cross Sectional Illustration of a Flip Chip Joint Inside HotRod and FC-SOT",
+      "vlm_transcription": "1) Figure type & purpose: Cross-sectional schematic illustrating the internal structure of a flip chip joint in a HotRod and FC-SOT package, showing the physical layout of key components for reliability analysis.\n\n2) Axes & units: Not applicable (no axes or units; this is a 2D cross-sectional diagram).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data, curves, or formulas are present).\n\n4) Parameter coupling or stress constraints shown: The diagram shows the physical arrangement of components: a silicon die (top), a polyimide layer (on the die), a copper post (Cu post) connecting the die to the leadframe, and a solder joint (solder) at the interface between the Cu post and the leadframe. The stress constraints implied are mechanical and thermal, with the solder joint being a critical point for reliability due to thermal cycling and mechanical stress between the silicon die and the leadframe. The Cu post acts as a thermal and electrical path, and the polyimide layer provides insulation and stress relief."
+    },
+    {
+      "block_idx": 20,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "caption": "Figure 1-3. External Appearance of FC-SOT",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_023__p00/images/9a4fb10d740f7a7e372b738b507dd62abb5696fa2ed0bf8abfcfb6fa29eb0180.jpg",
+      "content": "Figure 1-3. External Appearance of FC-SOT",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a Flip Chip on Lead (FC-SOT) package, illustrating the external appearance and key structural components (lead and mold) for reliability analysis.\n\n2) Axes & units: Not applicable (no axes or units; this is a 3D schematic, not a plot).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data, curves, or formulas are present).\n\n4) Parameter coupling or stress constraints shown: The image identifies the \"Lead\" (the metallic connection points) and the \"Mold\" (the encapsulating plastic body), indicating the physical structure relevant to thermal and mechanical stress in reliability models. The package is a Texas Instruments FC-SOT, which implies specific thermal and electrical characteristics, but no explicit stress constraints or coupling are shown."
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "content": "As the industry has driven to smaller Flip Chip On Lead (FCOL) packages, like HotRod and FC-SOT, the size of interconnects has been greatly reduced. Thus, the density of electric current in the interconnects has been increased so much that Joule heating and electromigration could be major contributing factors for the failure of electronic packages."
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "content": "This application report discusses the different failure mechanisms for FCOL packages. The experimental results of HotRod will then be used to model internal flip-chip joint reliability, thus providing a basis for derating curves that can help designers equate given qualification standards to their application-specific use cases."
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "content": "Being aware of potential failure modes for FCOL packages and understanding the impact of high junction temperature and high current density on package lifetime is beneficial for system designers so that they can ensure that their design will meet system requirements in their application-specific use conditions."
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "content": "Introduction"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "content": "TEXAS INSTRUMENTS\nwww.ti.com"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "content": "2"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "content": "Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "content": "Copyright © 2020 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 1 Introduction",
+      "content": "SPRACS3 – JUNE 2020\nSubmit Document Feedback"
+    },
+    {
+      "block_idx": 30,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 2 Limiting Wear-Out Mechanism",
+      "content": "2 Limiting Wear-Out Mechanism"
+    },
+    {
+      "block_idx": 31,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "- HotRod packages"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "HotRod packages are molded and mechanically singulated from a matrix of leadframes. During surface mounting on the customer's printed circuit board (PCB), the leads are soldered on pads. Areas that could cause failure over time include:"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "\\- Package molding compound"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "\\- Internal and external solder joints as shown in Figure 2-1:"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "\\- Flip chip joints between silicon die and leadframe inside package"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "\\- Lead-to-pad joints between package and board"
+    },
+    {
+      "block_idx": 37,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "caption": "Figure 2-1. Cross Section of HotRod Mounted on Board",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_023__p00/images/50fad1d658b08c7880e78fb223187619ba538cabdb154cc33d2c33df18712435.jpg",
+      "content": "Figure 2-1. Cross Section of HotRod Mounted on Board",
+      "vlm_transcription": "1) Figure type & purpose: Cross-sectional micrograph of a HotRod flip-chip package mounted on a board, illustrating the physical structure and material interfaces relevant to reliability analysis.\n\n2) Axes & units: Not applicable (no graph or coordinate system).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data or curves).\n\n4) Parameter coupling or stress constraints shown: The image shows the physical layout of the package, including the silicon die, mold compound, leadframe, solder joint, and bond pad on the board. The solder joint is a critical interface for thermal and mechanical stress, particularly under thermal cycling. The proximity of the silicon die to the leadframe and the solder joint suggests potential for thermal mismatch stress. The mold compound encapsulates the die and provides mechanical support, but may introduce additional stress due to CTE mismatch. The leadframe acts as a heat sink and mechanical support, with the solder joint being the primary electrical and thermal connection to the board. The bond pad on the board is the final connection point. The image highlights the potential for failure at the solder joint due to thermal cycling and mechanical stress, which is a key consideration in reliability and derating calculations for flip-chip packages."
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "First, the integrity of the molding compound in HotRod packages after stressing has been investigated. No mold crack or delamination was found and molding compound lifetime was evaluated at 50k hours at $150^{\\circ}$ C. Therefore, wear out of molding compound is ruled out as a potential failure mechanism of HotRod packages."
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "Next, an experimental study of HotRod lead-to-pad joints found that the microstructure of solder joints was very different after stressing at 170°C compared with 150°C. After stressing with 2 amperes at 170°C for 800 hours, high level of voiding was observed in the joints. The Ni plating on the leadframe was completely consumed by solder reaction, forming Ni-Sn intermetallic compound (IMC) crystals. Sn atoms diffused through the channels among the IMC crystals to the Cu post, generating large voids in the bulk of solder. After stressing with 1 ampere at 150°C for 3500 hours, the Ni plating was still continuous and uniform in thickness. There was no void in either the bulk of solder or the interfacial region because diffusion of Sn was blocked by Ni plating. Though the electric current in the samples stressed at 170°C was twice of that in the samples stressed at 150°C, detailed analysis of the microstructure did not find any sign of electromigration in the solder joints, an indication that the high level of voiding in the solder joints from package to PCB after stressing at 170°C for 800 hours was a result of thermal exposure alone. As a result, there is a temperature boundary between 150°C and 170°C beyond which the solder joints from package to PCB will fail, though the exact temperature of this boundary was not yet determined. To be safe, the junction temperature in HotRod packages should not exceed 150°C to avoid external lead-to-pad solder joint failure."
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "Based on these results, the wear-out of the internal flip chip solder joints is the limiting failure mechanism for reliability of HotRod packages on board at temperatures below $150^{\\circ}$ C. This mechanism is discussed in Section 3."
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "TEXAS INSTRUMENTS\nwww.ti.com"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "Limiting Wear-Out Mechanism"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "Copyright © 2020 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "SPRACS3 – JUNE 2020\nSubmit Document Feedback"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - HotRod packages",
+      "content": "3"
+    },
+    {
+      "block_idx": 47,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • FC-SOT packages",
+      "content": "• FC-SOT packages"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • FC-SOT packages",
+      "content": "FC-SOT packages use the same set of packaging materials as HotRod packages. Since their leads are not molded, during reflow of PCB assembly, the molten solder not only wets the bottom and end of the leads, but also their top surface and side walls. After reflow, the leads are located inside the bulk of solder, as shown in Figure 2-2. Because of this, the external solder joints of FC-SOT to board are stronger than those of HotRod. They can tolerate higher level of voiding and withstand higher stress. Therefore, the wear out of the flip chip solder joints is the limiting mechanism for reliability of FC-SOT packages on board, similarly to HotRod packages."
+    },
+    {
+      "block_idx": 49,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • FC-SOT packages",
+      "caption": "Figure 2-2. Cross Sectional Illustration of FC-SOT Structure and Solder Joints of Leads on Board 3 Influential Factors for Flip Chip Solder Joint Reliability",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_023__p00/images/03d66a3512a01f4de54eb1ae998ed99ec152595708769c62ebe15f6166ea3bb7.jpg",
+      "content": "Figure 2-2. Cross Sectional Illustration of FC-SOT Structure and Solder Joints of Leads on Board 3 Influential Factors for Flip Chip Solder Joint Reliability",
+      "vlm_transcription": "1) Figure type & purpose: Cross-sectional schematic illustrating the structure of a Flip Chip on Lead (FC-SOT) package, specifically showing the interconnection between the silicon die, copper post, lead, solder joint, and bond pad on the substrate. Its purpose is to identify key components and interfaces relevant to solder joint reliability.\n\n2) Axes & units: Not applicable. This is a 2D cross-sectional diagram without coordinate axes or quantitative units.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. The image is a qualitative schematic and does not contain numerical data, limits, slopes, or formulas.\n\n4) Parameter coupling or stress constraints shown: The diagram shows the physical layout of the FC-SOT package, highlighting the solder joint between the lead and the bond pad as a critical interface. The presence of the silicon die, copper post, and lead suggests that thermal and mechanical stresses (e.g., from CTE mismatch, thermal cycling, or mechanical shock) are transferred through these components to the solder joint, which is the focus of reliability analysis. The structure implies that the solder joint is subjected to stress due to the direct connection from the silicon die via the copper post and lead to the bond pad."
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effects of high temperature",
+      "content": "• Effects of high temperature"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effects of high temperature",
+      "content": "When exposed to high temperature either due to ambient or Joule heating or both, diffusion of atoms is accelerated in the internal solder joints, causing fast growth of intermetallic compounds and formation of voids in the interface of the solder joints, which will eventually lead to package failure. The classic Arrhenius Equation can be used to describe the influence of temperature on package lifetime $[1]$ :"
+    },
+    {
+      "block_idx": 52,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effects of high temperature",
+      "content": "$$\n\\mathrm{MTTF} = \\mathrm{A} \\exp \\left(\\frac {\\mathrm{E} _ {\\mathrm{a}}}{\\mathrm{kT}}\\right)\\tag{1}\n$$"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effects of high temperature",
+      "content": "where,"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effects of high temperature",
+      "content": "– MTTF: mean time to failure"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effects of high temperature",
+      "content": "– A: empirical constant"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effects of high temperature",
+      "content": "– T: temperature in Kelvin (°C+273.15)"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effects of high temperature",
+      "content": "\\- $E_{a}$ : activation energy in eV"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effects of high temperature",
+      "content": "\\- k: Boltzman constant (8.616 X $10^{5}$ eV/K)"
+    },
+    {
+      "block_idx": 59,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effect of current density",
+      "content": "• Effect of current density"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effect of current density",
+      "content": "In addition to temperature, the flow of electric current can also affect the diffusion of atoms in the interconnects, a phenomenon known as electromigration. The driving force for electromigration is the momentum transfer from electrons to thermally activated atoms. The direction of atomic mass transport in electromigration is the same as the electron flow. Electromigration can cause depletion of metals and formation of voids at cathode and extrusion or hillock formation at anode, where mass flux divergence exists."
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effect of current density",
+      "content": "In the industry, Black's Equation is widely accepted to model the performance of a package in electromigration testing. It is similar to the Arrhenius Equation, but with an additional factor describing the effect of electric current density on package reliability [2]:"
+    },
+    {
+      "block_idx": 62,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effect of current density",
+      "content": "$$\n\\mathrm{MTTF} = \\mathrm{Aj} ^ {- n} \\exp \\left(\\frac {\\mathrm{E} _ {a}}{\\mathrm{kT}}\\right)\\tag{2}\n$$"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effect of current density",
+      "content": "where, j is the current density and n is the exponent for current density."
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effect of current density",
+      "content": "Influential Factors for Flip Chip Solder Joint Reliability"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effect of current density",
+      "content": "TEXAS INSTRUMENTS\nwww.ti.com"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effect of current density",
+      "content": "4"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effect of current density",
+      "content": "Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effect of current density",
+      "content": "Copyright © 2020 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > • Effect of current density",
+      "content": "SPRACS3 – JUNE 2020\nSubmit Document Feedback"
+    },
+    {
+      "block_idx": 70,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 4 Determination of Model Parameters",
+      "content": "4 Determination of Model Parameters"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 4 Determination of Model Parameters",
+      "content": "Reliability of HotRod under the condition of high temperature and high current density has been characterized by electromigration testing. The test vehicle had Sn-Ag solder cap on bare Cu post and selective Ni/Pd/Au plating on leadframe. The stressing conditions: current density 11-12.5A (400-460 mA/ $\\mu$ m $^{2}$ ); temperature on chip 144, 152, and 160°C."
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 4 Determination of Model Parameters",
+      "content": "During stressing, samples were put in an oil bath to effectively remove Joule heating and maintain uniformity and stability of temperature. The temperature of the Cu post joints to leadframe during testing was monitored using the on-chip temperature sensor, and the ambient temperature was adjusted to bring the Cu post temperature to the target temperature. The temperature difference between the sample and oil bath was controlled to be $<10^{\\circ}$ C."
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 4 Determination of Model Parameters",
+      "content": "By fitting the experimental data of MTTF to Equation 2, the model parameters are determined: current density exponent n = 2.78 and activation energy Ea = 1.25 eV."
+    },
+    {
+      "block_idx": 74,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 5 Derating With Temperature",
+      "content": "5 Derating With Temperature"
+    },
+    {
+      "block_idx": 75,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Approach",
+      "content": "- Approach"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Approach",
+      "content": "Once the parameters in Equation 2 are determined from experimental data, the acceleration factor (AF) due to thermal effect alone can be calculated:"
+    },
+    {
+      "block_idx": 77,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Approach",
+      "content": "$$\nA F = \\exp \\left[ \\frac {E _ {a}}{k} \\left(\\frac {1}{T _ {\\text { Use }}} - \\frac {1}{T _ {\\text { Ref }}}\\right) \\right]\\tag{3}\n$$"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Approach",
+      "content": "where, $T_{Use}$ is the use temperature and $T_{Ref}$ is the temperature at which a reference data point of package reliability was obtained; both temperatures are in Kelvin ( $^{\\circ}$ C+273.15); the electric current density is assumed the same under both conditions."
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Approach",
+      "content": "The lifetime of the package under use condition can be calculated, or derating curves can be generated for different junction temperatures:"
+    },
+    {
+      "block_idx": 80,
+      "type": "equation",
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Approach",
+      "content": "$$\n\\mathsf {H} _ {\\text { Use }} = \\mathsf {A F} \\times \\mathsf {H} _ {\\text { Ref }}\\tag{4}\n$$"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Approach",
+      "content": "where, $H_{Ref}$ is a reference data point and $H_{Use}$ is the lifetime at use temperature. It should be noted that the type of the calculated lifetime from Equation 4 depends on the type of the reference data. For example, if a package has passed a certain amount of hours ( $H_{Ref}$ ) at $T_{Ref}$ in the high temperature storage test without failure, the number of hours HUse calculated from Equation 4 is the time the package is expected to pass at $T_{Use}$ without failure."
+    },
+    {
+      "block_idx": 82,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Derating curve",
+      "content": "- Derating curve"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Derating curve",
+      "content": "TI's semiconductor technologies are developed with a minimum goal of fewer than 50 Failures in Time (FITs) at 100k Power-On-Hours (POH) and 105°C junction temperature, as stated in the Texas Instruments General Quality Guidelines. This means that, with the power constantly on (24 hours / 7 days per week), TI's semiconductor devices are typically expected to reach the normal or useful lifetime of 100k hours at 105°C with the maximum failure rate below 0.5%. Beyond that, the mechanisms of the end life of the silicon devices start to occur and failure rate increases. For the definition of normal life and FIT, see TI's reliability terminology page."
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Derating curve",
+      "content": "Taking this 100k POH at 105°C as a reference data point and using the activation energy as determined in Section 4, a derating curve is generated from Equation 3 and Equation 4 for HotRod and FC-SOT packages, as shown in Figure 5-1. Since as pointed out above the type of the calculated lifetime by Equation 4 depends on the type of the reference data, the lifetime in Figure 5-1 is the guaranteed normal or useful life of the packages with the maximum failure rate less than 0.5%."
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Derating curve",
+      "content": "As expected from the theory of atomic diffusion and its effect on solder joint reliability, a strong dependence of the package/solder joint lifetime on the junction temperature is clearly demonstrated in Figure 5-1. For example, if the junction temperature is $110^{\\circ}$ C, the lifetime of HotRod and FC-SOT packages will be about 7 years. If the junction temperature is increased to $115^{\\circ}$ C, their lifetime will be reduced to about 4 years."
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Derating curve",
+      "content": "TEXAS INSTRUMENTS\nwww.ti.com"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Derating curve",
+      "content": "Determination of Model Parameters"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Derating curve",
+      "content": "Copyright © 2020 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Derating curve",
+      "content": "SPRACS3 – JUNE 2020\nSubmit Document Feedback"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Derating curve",
+      "content": "Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > - Derating curve",
+      "content": "5"
+    },
+    {
+      "block_idx": 92,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 6 PCB Design to Improve Cooling",
+      "content": "6 PCB Design to Improve Cooling"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 6 PCB Design to Improve Cooling",
+      "content": "Since the junction temperature has a great impact on package lifetime and board-level reliability, it is important to keep the junction temperature as low as possible. This can be realized by improving cooling through the PCB. There are several key variables that can be optimized to enable the best thermal performance of PCB:"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 6 PCB Design to Improve Cooling",
+      "content": "The first key variable is the amount of copper connected to the device. Since HotRod and FC-SOT packages do not have a single thermal pad, connecting the high current pins to as large as possible areas of copper is the best approach. The optimal pins vary by device, but typically connecting the GND and VIN pins to large areas of copper is the easiest and provides the most benefits."
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 6 PCB Design to Improve Cooling",
+      "content": "In applications where the board area may be limited, other methods to reduce the junction temperature are to increase the thickness of the copper layers or to use a multi-layer PCB with thermal vias pulling the heat into internal planes. For many applications, use of 2 oz copper can provide a significant reduction in temperatures compared to thinner copper."
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 6 PCB Design to Improve Cooling",
+      "content": "Placing thermal vias as close to the device pins as possible can also help to draw the heat away from the device. Thermal vias are most commonly placed near the device's GND pin, as the vias can conduct the heat into large ground planes in the PCB."
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 6 PCB Design to Improve Cooling",
+      "content": "Other system-level factors, such as any enclosure surrounding the board assembly, attachment of the board to an external body, and any forced airflow, can also aid in cooling the device. For more guidelines for PCB design for HotRod packages, see HotRod QFN Package PCB Attachment."
+    },
+    {
+      "block_idx": 98,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 7 Summary",
+      "content": "7 Summary"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 7 Summary",
+      "content": "In summary, FCOL packages are susceptible to various failure mechanisms that are exacerbated at high temperatures. This means that the junction temperature in the application-specific use case has a large impact on package lifetime and board-level reliability."
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 7 Summary",
+      "content": "For junction temperatures below $150^{\\circ}$ C, the internal solder joints between die and leadframe are the limiting factor and parameters in Black's Equation were experimentally determined to correlate the junction temperature and current density to the mean time to failure for FCOL packages. This model was used to estimate the lifetime at temperatures below $150^{\\circ}$ C based on known reference data from qualification results or industry standards. Junction temperatures above $150^{\\circ}$ C should be ruled out to avoid external lead-to-pad solder joint failures."
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 7 Summary",
+      "content": "Overall, reducing the junction temperature at which FCOL packages such as HotRod or FC-SOT operate will help to extend the normal life of the device. Optimizing the thermal performance of the PCB layout is a step that systems designers can take to improve the lifetime of their design and meet requirements for their application."
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 7 Summary",
+      "content": "PCB Design to Improve Cooling"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 7 Summary",
+      "content": "TEXAS INSTRUMENTS\nwww.ti.com"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 7 Summary",
+      "content": "6"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 7 Summary",
+      "content": "Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 7 Summary",
+      "content": "Copyright © 2020 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 7 Summary",
+      "content": "SPRACS3 – JUNE 2020\nSubmit Document Feedback"
+    },
+    {
+      "block_idx": 108,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 8 References",
+      "content": "8 References"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 8 References",
+      "content": "1. JEDEC standard JEP122C, \"Failure Mechanisms and Models for Semiconductor Devices\", March 2006. https://www.jedec.org/standards-documents/docs/jep-122e"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 8 References",
+      "content": "2. S. Brandenburg and S. Yeh, \"Electromigration study of flip chip bump solder joints\", Proc. Surface Mount Inter. Conf., San Jose, CA, August 1998, pp. 337–344."
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 8 References",
+      "content": "TEXAS INSTRUMENTS\nwww.ti.com"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 8 References",
+      "content": "References"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 8 References",
+      "content": "SPRACS3 – JUNE 2020\nSubmit Document Feedback"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 8 References",
+      "content": "Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 8 References",
+      "content": "7"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Report Derating and Lifetime Calculations for Flip Chip On Lead Packages HotRod and FC-SOT > 8 References",
+      "content": "Copyright © 2020 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 117,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 8,
+      "breadcrumb": "IMPORTANT NOTICE AND DISCLAIMER",
+      "content": "IMPORTANT NOTICE AND DISCLAIMER"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "IMPORTANT NOTICE AND DISCLAIMER",
+      "content": "TI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATA SHEETS), DESIGN RESOURCES (INCLUDING REFERENCE DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES \"AS IS\" AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD PARTY INTELLECTUAL PROPERTY RIGHTS."
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "IMPORTANT NOTICE AND DISCLAIMER",
+      "content": "These resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable standards, and any other safety, security, regulatory or other requirements."
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "IMPORTANT NOTICE AND DISCLAIMER",
+      "content": "These resources are subject to change without notice. TI grants you permission to use these resources only for development of an application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you will fully indemnify TI and its representatives against, any claims, damages, costs, losses, and liabilities arising out of your use of these resources."
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "IMPORTANT NOTICE AND DISCLAIMER",
+      "content": "TI's products are provided subject to TI's Terms of Sale or other applicable terms available either on ti.com or provided in conjunction with such TI products. TI's provision of these resources does not expand or otherwise alter TI's applicable warranties or warranty disclaimers for TI products."
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "IMPORTANT NOTICE AND DISCLAIMER",
+      "content": "TI objects to and rejects any additional or different terms you may have proposed."
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "IMPORTANT NOTICE AND DISCLAIMER",
+      "content": "Mailing Address: Texas Instruments, Post Office Box 655303, Dallas, Texas 75265\nCopyright © 2022, Texas Instruments Incorporated"
+    }
+  ]
+}

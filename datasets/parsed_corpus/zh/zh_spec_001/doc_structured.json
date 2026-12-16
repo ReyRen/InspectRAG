@@ -1,0 +1,3855 @@
+{
+  "doc_id": "zh_spec_001",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "(G) CC41-0402-CG -50V-1000pF-J(N)_福建火炬电子科技股份有限公司_详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/(G) CC41-0402-CG -50V-1000pF-J(N)_福建火炬电子科技股份有限公司_详细规范.pdf",
+  "total_pages": 26,
+  "num_parts": 1,
+  "size_bytes": 4321109,
+  "sha256": "6b4a389a68d7ae8b9091c3ee6801bc80491e22d098b0f1bc923f15578e62f5fa",
+  "num_blocks": 471,
+  "num_vlm_transcribed": 11,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "福建火炬电子科技股份有限公司企业军用标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "FL 5910"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业军用标准",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范",
+      "content": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范",
+      "content": "非受控"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范",
+      "content": "2013-12-01 发布"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范",
+      "content": "2013-12-10 实施"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范",
+      "content": "福建火炬电子科技股份有限公司 批准"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范",
+      "content": "Q/HJ"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范",
+      "content": "1. 2017年，公司与上海浦东发展银行股份有限公司签订了《关于使用部分闲置募集资金进行现金管理的协议》，同意公司使用不超过人民币3,000万元的闲置募集资金进行现金管理。"
+    },
+    {
+      "block_idx": 10,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 目次",
+      "content": "目次"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 目次",
+      "content": "目次....II\n前言....IV\n1 范围....1\n2 引用文件....1\n3 要求....1\n3.1 总则....1\n3.2 设计结构和外观尺寸....1\n3.3 标称电容量范围及允许偏差....2\n3.4 损耗角正切....2\n3.5 绝缘电阻....2\n3.6 介质耐电压....2\n3.7 工作温度范围....2\n3.8 温度特性....3\n3.9 温度冲击、温度负荷、常温受潮....4\n3.10 引出端强度....4\n3.11 端面镀层结合强度（仅适用片式电容器）....4\n3.12 可焊性....4\n3.13 耐焊接热....4\n3.14 浸泡....4\n3.15 外观质量....4\n3.16 抗剪强度（仅适用片式电容器）....4\n3.17 温度特性....4\n3.18 稳态湿热....5\n3.19 耐湿....5\n3.20 高温寿命....5\n4 质量保证规定....5\n4.1 检验责任....5\n4.2 检验条件....5\n4.3 检验分类....5\n4.4 检验规则....5\n4.5 周期检验（C组检验）....7\n4.6 检验方法....8\n4.7 用户监制....12\n4.8 用户验收....12\n4.9 用户破坏性物理分析（DPA）....12\n4.10 失效处理....12\n5 交货准备....12\n5.1 包装....12\n5.2 贮存....12\n5.3 运输....12\n5.4 包装标志....12\n5.5 合格证书....12\n6 说明事项....13\n6.1 预定用途....13\n6.2 型号规格的组成形式....13"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 目次",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 目次",
+      "content": "II"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 目次",
+      "content": "6.3 订货文件内容.... 13\n6.4 电容器本体标志的说明.... 13\n附录 A 用户监制.... 15\n附录 B 用户验收.... 16\n附录 C 用户破坏性物理分析（DPA）.... 17\n附录 D 失效处理.... 18\n附录 E 超声波检查.... 19"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 目次",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 目次",
+      "content": "III"
+    },
+    {
+      "block_idx": 17,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 前言",
+      "content": "本规范是参照QZJ 840624《瓷介电容器“七专”技术条件》及GJB 192B-2011《有失效率等级的无包封多层瓷介固定电容器通用规范》制定的详细规范。"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 前言",
+      "content": "本规范的附录A、附录B、附录C、附录D、附录E是规范性附录。"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 前言",
+      "content": "本规范起草单位：福建火炬电子科技股份有限公司。。"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 前言",
+      "content": "本规范主要起草人：王巧珊、张子山。"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 前言",
+      "content": "本规范标准化审查：蒋建波。"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 前言",
+      "content": "本规范批准人：蔡明通。"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 前言",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 前言",
+      "content": "IV"
+    },
+    {
+      "block_idx": 26,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范",
+      "content": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范"
+    },
+    {
+      "block_idx": 27,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 1 范围",
+      "content": "本规范规定了中国航天科工防御技术研究院专用(G)CC41型、(G)CT41G型（片式）；(G)CC4型、(G)CT4G型（引线式）军用“七专”多层瓷介固定电容器（以下简称电容器）的详细要求。"
+    },
+    {
+      "block_idx": 29,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "下列文件中的有关条款通过引用而成为本规范的条款。凡注日期或版次的引用文件，其后的任何修改单（不包含勘误的内容）或修订版本都不适用于本规范，但提倡使用本规范的各方探讨使用其最新版本的可能性。凡不注日期或版次的引用文件，其最新版本适用于本规范。"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "GB/T 2471 电阻器和电容器优先数系"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "GB/T 2828.1 计数抽样检验程序 第一部分：按接收质量限（AQL）检索的逐批检验抽样计划"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB 360B-2009 电子及电气元件试验方法"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB 546 电子元器件质量保证大纲"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB 548B-2005 微电子器件试验方法和程序"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB 192B-2011 有失效率等级的无包封多层瓷介固定电容器通用规范"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB 841-1990 故障报告、分析和纠正措施系统"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "GJB 4027A-2006 军用电子元器件破坏性物理分析方法"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "QZJ 840624 瓷介电容器 “七专” 技术条件"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 2 引用文件",
+      "content": "SJ 20394 电容器包装规范"
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 42,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "3.1 总则"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "电容器应符合本规范的所有要求。"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "按本规范提交的电容器，其产品质量应是按照QZJ 840624《瓷介电容器“七专”技术条件》和GJB 546及本规范的要求和程序进行鉴定和维持。"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "3.2 设计结构和外观尺寸"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "（G）CC41型、（G）CT41G型见图1和表1。"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "（G）CC4型、（G）CT4G型见图2和表2。"
+    },
+    {
+      "block_idx": 48,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "caption": "图1 片式电容器结构图",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_001__p00/images/df6073c7fd2a23faf80908fb1448ca21e6b9506d1067bbe157a495b40594feb8.jpg",
+      "content": "图1 片式电容器结构图",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为片式电容器的结构示意图，用于说明其三维几何外形和关键尺寸参数。\n\n2) 坐标轴名称与单位：  \n   无坐标轴，为三维几何结构图。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - L：电容器的长度（单位：mm）  \n   - W：电容器的宽度（单位：mm）  \n   - T：电容器的厚度（单位：mm）  \n   - t：电容器端子的厚度（单位：mm）  \n\n4) 体现的参数耦合或应力限制关系：  \n   该图展示了电容器的外形尺寸参数（L、W、T）与端子厚度（t）之间的几何关系，用于定义电容器的物理结构，为后续的安装、焊接和机械应力分析提供基础尺寸依据。尺寸参数之间无直接的函数关系，但共同决定了电容器的体积和机械强度。"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "1"
+    },
+    {
+      "block_idx": 51,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_001__p00/images/58b5c2ed18cabfb647171255950ba4bd038eaee0b3296aea87f65c40a4f41d20.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，展示多层瓷介电容器的物理结构与关键尺寸参数。\n\n2) 坐标轴名称与单位：无坐标轴，为二维尺寸标注图，所有尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- W：顶部直径，表示电容器顶部的宽度。\n- H：总高度，表示电容器从底部到顶部的总高度。\n- L：主体高度，表示电容器主体部分的高度。\n- F：底部直径，表示电容器底部的宽度。\n- d：颈部直径，表示电容器颈部的宽度。\n- T：引线直径，表示引线的直径。\n- H：引线高度，表示引线从电容器顶部到引线末端的长度。\n\n4) 体现的参数耦合或应力限制关系：\n- 电容器的总高度 H 由主体高度 L 和引线高度 H 组成，即 H = L + H。\n- 电容器的顶部直径 W 和底部直径 F 影响电容器的稳定性与安装尺寸。\n- 颈部直径 d 影响电容器的机械强度和电气连接可靠性。\n- 引线直径 T 和引线高度 H 影响电容器的电气连接和机械强度。"
+    },
+    {
+      "block_idx": 52,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_001__p00/images/10be20395412778cb6a4f02beca2a894a7d61028400cb432a4359eecee84bf74.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，展示多层瓷介电容器的物理外形及关键尺寸参数。  \n2) 坐标轴名称与单位：无坐标轴，为二维尺寸标注图。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - W：顶部电极宽度，单位 mm；  \n   - L：总长度（从底部引线端到顶部电极顶部），单位 mm；  \n   - F：引线间距（两引线中心距），单位 mm；  \n   - d：引线直径，单位 mm；  \n   - T：顶部电极厚度，单位 mm。  \n4) 体现的参数耦合或应力限制关系：引线间距 F 与电容器整体尺寸 W、L 相关，引线直径 d 影响机械强度与焊接可靠性，T 与 W 共同决定电极面积，影响电容值与耐压能力。尺寸公差未标注，但实际应用中需满足装配与电气性能要求。"
+    },
+    {
+      "block_idx": 53,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "caption": "图2 引线式电容器结构图 表1 片式电容器外形尺寸",
+      "footnote": "单位：mm",
+      "img_rel_path": "parts/zh_spec_001__p00/images/eaa69c59d639ab426c0d9f968adc16c003c6975d9370a2a840dd8c7b62bc301f.jpg",
+      "content": "图2 引线式电容器结构图 表1 片式电容器外形尺寸",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为引线式电容器的结构示意图，用于说明其外形尺寸和引线配置。图中展示了电容器的主体部分（陶瓷体）和引出的两个引线，标注了关键的几何尺寸参数。\n\n2) 坐标轴名称与单位：  \n   无坐标轴，为二维结构示意图，尺寸标注单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - W：电容器主体顶部宽度，单位 mm。  \n   - H：电容器主体高度（从底部到顶部），单位 mm。  \n   - L：引线总长度（从主体底部到引线末端），单位 mm。  \n   - F：引线间距（两引线之间的水平距离），单位 mm。  \n   - d：引线直径，单位 mm。  \n   - T：引线末端直径（或引线端部直径），单位 mm。  \n\n4) 体现的参数耦合或应力限制关系：  \n   - 引线长度 L 与引线间距 F 影响电容器的安装空间和机械强度。  \n   - 引线直径 d 和末端直径 T 影响焊接可靠性与机械强度。  \n   - 主体尺寸 W 和 H 决定电容器的体积和电容量范围。  \n   - 引线间距 F 与引线长度 L 的比例关系影响电容器在电路板上的布局和抗弯折能力。  \n   - 尺寸公差未在图中体现，但实际应用中需符合标准公差要求以保证装配一致性。"
+    },
+    {
+      "block_idx": 54,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "caption": "",
+      "content": "<table><tr><td>尺寸代码</td><td>0402</td><td>0603</td><td>0805</td><td>1206</td><td>1210</td><td>1812</td><td>2225</td></tr><tr><td>L</td><td> $1.00 \\pm 0.05$ </td><td> $1.60 \\pm 0.15$ </td><td> $2.00 \\pm 0.20$ </td><td> $3.20 \\pm 0.20$ </td><td> $3.20 \\pm 0.30$ </td><td> $4.50 \\pm 0.40$ </td><td> $5.70 \\pm 0.50$ </td></tr><tr><td>W</td><td> $0.50 \\pm 0.05$ </td><td> $0.80 \\pm 0.15$ </td><td> $1.25 \\pm 0.20$ </td><td> $1.60 \\pm 0.20$ </td><td> $2.50 \\pm 0.20$ </td><td> $3.20 \\pm 0.30$ </td><td> $6.50 \\pm 0.60$ </td></tr><tr><td>Tmax</td><td> $0.50 \\pm 0.05$ </td><td>0.90</td><td>1.35</td><td>1.80</td><td>2.70</td><td>3.50</td><td>3.50</td></tr><tr><td>t</td><td> $0.25 \\pm 0.10$ </td><td> $0.35 \\pm 0.25$ </td><td> $0.50 \\pm 0.25$ </td><td> $0.50 \\pm 0.35$ </td><td> $0.60 \\pm 0.30$ </td><td> $0.90 \\pm 0.60$ </td><td> $0.90 \\pm 0.60$ </td></tr><tr><td>端头材料</td><td colspan=\"7\">代码:N</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 55,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "caption": "表2 引线式电容器外形尺寸 单位：mm",
+      "content": "<table><tr><td>尺寸代码</td><td>0805</td><td>0805</td><td>1206</td><td>1210</td><td>1812</td><td>2225</td></tr><tr><td> $W_{max}$ </td><td>4.83</td><td>4.83</td><td>5.84</td><td>5.84</td><td>7.11</td><td>8.62</td></tr><tr><td> $H_{max}$ </td><td>3.81</td><td>3.81</td><td>4.06</td><td>4.50</td><td>6.00</td><td>8.62</td></tr><tr><td> $T_{max}$ </td><td>3.17</td><td>3.17</td><td>3.17</td><td>3.17</td><td>4.06</td><td>4.06</td></tr><tr><td>F</td><td>2.54±0.10</td><td>5.08±0.10</td><td>5.08±0.10</td><td>5.08±0.10</td><td>5.08±0.12</td><td>5.08±0.12</td></tr><tr><td>d</td><td>0.50±0.05</td><td>0.50±0.05</td><td>0.50±0.05</td><td>0.50±0.05</td><td>0.60±0.05</td><td>0.60±0.05</td></tr><tr><td>腿长L</td><td>25.40±1.00</td><td>25.40±1.00</td><td>25.40±1.00</td><td>25.40±1.00</td><td>25.40±1.00</td><td>25.40±1.00</td></tr><tr><td>腿形</td><td>b</td><td>c</td><td>a</td><td>a</td><td>a</td><td>a</td></tr><tr><td colspan=\"7\">注:a)如无特别要求,腿长均按本表规定出厂。b)如无特别要求,腿形以c和a形式出厂。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "3.3 标称电容量范围及允许偏差见表3和表4。"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "3.4 损耗角正切见表3。"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "3.5 绝缘电阻见表3。"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "电容器应能承受4.6.6规定的直流试验电压而无击穿或损坏。"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "3.7 工作温度范围 $-55^{\\circ}C \\sim +125^{\\circ}C$"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "content": "2"
+    },
+    {
+      "block_idx": 63,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "caption": "表3",
+      "content": "<table><tr><td rowspan=\"2\">检测项目</td><td rowspan=\"2\" colspan=\"2\">内容</td><td colspan=\"2\">标准要求</td></tr><tr><td>允许偏差</td><td>损耗角正切</td></tr><tr><td rowspan=\"10\">电容量允许偏差、损耗角正切</td><td rowspan=\"2\">0R1~100(CG)</td><td rowspan=\"6\">25V、50V、100V、200V、250V、500V、630V、1000V、2000V</td><td>±0.5pF(D)</td><td rowspan=\"3\">≤1/400+20C</td></tr><tr><td>±0.25pF(C)</td></tr><tr><td>110~300(CG)</td><td>±5%(J)</td></tr><tr><td>330~102(CG)</td><td>±5%(J)</td><td rowspan=\"3\">≤10x10-4</td></tr><tr><td rowspan=\"2\">&gt;102(CG)</td><td>±5%(J)</td></tr><tr><td>±10%(K)</td></tr><tr><td>102~104(X7R)</td><td>25V、50V、100V</td><td>±10%(K)</td><td rowspan=\"3\">6.3V: ≤1000x10-410V: ≤1000x10-416V: ≤500x10-425V、50V: ≤350x10-4100V: ≤250x10-4</td></tr><tr><td rowspan=\"2\">≥154(X7R)</td><td rowspan=\"2\">6.3V、10V、16V、25V、50V、100V</td><td rowspan=\"3\">±10%(K)±20%(M)</td></tr><tr></tr><tr><td>≥101(X7R)</td><td>200V、250V、500V、630V、1000V、2000V</td><td>≥200V: ≤250x10-4</td></tr><tr><td rowspan=\"4\">绝缘电阻</td><td rowspan=\"2\">CG</td><td>0R5~103</td><td colspan=\"2\">≥10GΩ</td></tr><tr><td>&gt;103</td><td colspan=\"2\">≥100CRMΩ</td></tr><tr><td rowspan=\"2\">X7R</td><td>CR&lt;104</td><td colspan=\"2\">≥4GΩ</td></tr><tr><td>CR≥104</td><td colspan=\"2\">≥100CRMΩ</td></tr><tr><td rowspan=\"3\">介质耐电压</td><td rowspan=\"3\">额定电压</td><td>6.3V、10V、16V、25V、50V、100V、200V</td><td colspan=\"2\">2.5倍UR</td></tr><tr><td>250V</td><td colspan=\"2\">2.0倍UR</td></tr><tr><td>500V、630V、1000V、2000V</td><td colspan=\"2\">1.5倍UR</td></tr><tr><td colspan=\"5\">备注:1. CG标称电容量值采用E12系列,X7R标称电容量值采用E6系列;2. 0402、0603尺寸的X7R电容器,或者容量大于1μF的X7R电容器,损耗角正切值DF≤1000x10-4。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 64,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.1 总则",
+      "caption": "表4 电容量允许偏差标准要求和标准加严代码",
+      "content": "<table><tr><td colspan=\"2\">标准要求</td><td colspan=\"8\">标准加严</td></tr><tr><td>代码</td><td>允许偏差</td><td>代码</td><td>允许偏差</td><td>代码</td><td>允许偏差</td><td>代码</td><td>允许偏差</td><td>代码</td><td>允许偏差</td></tr><tr><td>J</td><td>±5%</td><td>W</td><td>+5-0%</td><td>Y</td><td>+0-5%</td><td>G</td><td>±2%</td><td>F</td><td>±1%</td></tr><tr><td>K</td><td>±10%</td><td>U</td><td>+10-0%</td><td>N</td><td>+0-10%</td><td>J</td><td>±5%</td><td>/</td><td>/</td></tr><tr><td>M</td><td>±20%</td><td>V</td><td>+20-0%</td><td>T</td><td>+0-20%</td><td>/</td><td>/</td><td>/</td><td>/</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 65,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.8 温度特性",
+      "content": "3.8 温度特性"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.8 温度特性",
+      "content": "a）（G）CC41型、（G）CC4型：CG；"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.8 温度特性",
+      "content": "b) （G）CT41G型、（G）CT4G型：X7R。"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.8 温度特性",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.8 温度特性",
+      "content": "3"
+    },
+    {
+      "block_idx": 70,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.9 温度冲击、温度负荷、常温受潮",
+      "content": "3.9 温度冲击、温度负荷、常温受潮"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.9 温度冲击、温度负荷、常温受潮",
+      "content": "电容器应按4.6.2.1、4.6.2.2、4.6.2.3规定进行试验，试验后应无可见损伤，并符合下列要求："
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.9 温度冲击、温度负荷、常温受潮",
+      "content": "a）介质耐电压（+25℃）：按3.6的规定；"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.9 温度冲击、温度负荷、常温受潮",
+      "content": "b) 绝缘电阻（+25℃）：不小于初始要求值；"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.9 温度冲击、温度负荷、常温受潮",
+      "content": "c) 损耗角正切（+25℃）：应不超过3.4的规定值；"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.9 温度冲击、温度负荷、常温受潮",
+      "content": "d) 电容量：应在允许的偏差范围内。"
+    },
+    {
+      "block_idx": 76,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.10 引出端强度",
+      "content": "3.10 引出端强度"
+    },
+    {
+      "block_idx": 77,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.10.1 片式电容器的引出端强度",
+      "content": "3.10.1 片式电容器的引出端强度"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.10.1 片式电容器的引出端强度",
+      "content": "按4.6.7.1进行试验，电容器应无端头松动或脱落。"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.10.1 片式电容器的引出端强度",
+      "content": "注：0603及0603以下尺寸电容器不要求。"
+    },
+    {
+      "block_idx": 80,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.10.2 引线式电容器的引出端强度",
+      "content": "3.10.2 引线式电容器的引出端强度"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.10.2 引线式电容器的引出端强度",
+      "content": "按4.6.7.2进行试验，引出端应无松动或断裂现象。"
+    },
+    {
+      "block_idx": 82,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.11 端面镀层结合强度（仅适用片式电容器）",
+      "content": "3.11 端面镀层结合强度（仅适用片式电容器）"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.11 端面镀层结合强度（仅适用片式电容器）",
+      "content": "按4.6.8规定进行试验时，电容量变化应符合下列要求："
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.11 端面镀层结合强度（仅适用片式电容器）",
+      "content": "a) CG特性： $\\Delta C/C\\leqslant\\pm0.5\\%$ 或 $\\Delta C\\leqslant\\pm0.5pF$ ，取较大者；"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.11 端面镀层结合强度（仅适用片式电容器）",
+      "content": "b) X7R特性: $\\Delta C/C \\leqslant_{-5}^{+0}\\%$ ;"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.11 端面镀层结合强度（仅适用片式电容器）",
+      "content": "c) 电容器应无机械损伤。"
+    },
+    {
+      "block_idx": 87,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.12 可焊性",
+      "content": "3.12 可焊性"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.12 可焊性",
+      "content": "按QZJ 840624第3.4的规定。"
+    },
+    {
+      "block_idx": 89,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.13 耐焊接热",
+      "content": "3.13 耐焊接热"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.13 耐焊接热",
+      "content": "按QZJ 840624第3.5的规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.13 耐焊接热",
+      "content": "a）电容量变化"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.13 耐焊接热",
+      "content": "CG特性： $\\Delta C/C\\leqslant\\pm0.5\\%$ 或 $\\Delta C\\leqslant\\pm0.5pF$ ，取较大者；"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.13 耐焊接热",
+      "content": "X7R特性： $\\Delta C/C \\leqslant_{-5}^{+12.5}\\%$ 。"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.13 耐焊接热",
+      "content": "b) 损耗角正切：应不超过3.4的规定值。"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.13 耐焊接热",
+      "content": "c) 绝缘电阻：应不小于初始要求值。"
+    },
+    {
+      "block_idx": 96,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.14 浸泡",
+      "content": "3.14 浸泡"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.14 浸泡",
+      "content": "按QZJ 840624第3.9的规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.14 浸泡",
+      "content": "a）介质耐电压：按3.6的规定。"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.14 浸泡",
+      "content": "b) 电容量变化:"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.14 浸泡",
+      "content": "CG特性： $\\Delta C/C\\leqslant\\pm3\\%$ 或 $\\Delta C\\leqslant\\pm0.5pF$ ，取较大者；"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.14 浸泡",
+      "content": "X7R特性： $\\Delta C/C\\leqslant\\pm10\\%$"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.14 浸泡",
+      "content": "c）损耗角正切：应不超过3.4的规定值。"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.14 浸泡",
+      "content": "d) 绝缘电阻：应不小于初始要求值。"
+    },
+    {
+      "block_idx": 104,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.15 外观质量",
+      "content": "3.15 外观质量"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.15 外观质量",
+      "content": "按4.6.1进行检查，电容器表面不允许有裂痕、缺瓷现象；引线或端头光亮，不得有锈迹或发暗；标志清晰。"
+    },
+    {
+      "block_idx": 106,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.16 抗剪强度（仅适用片式电容器）",
+      "content": "3.16 抗剪强度（仅适用片式电容器）"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.16 抗剪强度（仅适用片式电容器）",
+      "content": "按4.6.12进行检查，电容器应无机械损伤。"
+    },
+    {
+      "block_idx": 108,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.17 温度特性",
+      "content": "3.17 温度特性"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.17 温度特性",
+      "content": "按 4.6.13 规定进行试验时，电容量变化应不超过表 5 规定。"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.17 温度特性",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.17 温度特性",
+      "content": "4"
+    },
+    {
+      "block_idx": 112,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.17 温度特性",
+      "caption": "表5 温度特性",
+      "content": "<table><tr><td>代码</td><td>相对25°C的电容量变化</td></tr><tr><td>CG</td><td>(0±30)ppm/K</td></tr><tr><td>X7R</td><td>±15%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 113,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.18 稳态湿热",
+      "content": "3.18 稳态湿热"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.18 稳态湿热",
+      "content": "按 4.6.14 规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.18 稳态湿热",
+      "content": "a）外观检查：应无机械损伤且标志清晰。"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.18 稳态湿热",
+      "content": "b）绝缘电阻：应符合3.5规定的初始要求值。"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.18 稳态湿热",
+      "content": "c) 电容量变化:"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.18 稳态湿热",
+      "content": "X7R 特性：变化量应不大于初始测量值的±10%。"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.18 稳态湿热",
+      "content": "CG特性：与初始测量值比较，应不大于0.3%或0.3 pF，取较大者。"
+    },
+    {
+      "block_idx": 120,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.19 耐湿",
+      "content": "3.19 耐湿"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.19 耐湿",
+      "content": "按 4.6.15 规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.19 耐湿",
+      "content": "a）外观检查：应无机械损伤且标志清晰。"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.19 耐湿",
+      "content": "b）介质耐电压：应按3.6规定。"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.19 耐湿",
+      "content": "c）绝缘电阻：应符合3.5规定的初始要求值。"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.19 耐湿",
+      "content": "d) 电容量变化:"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.19 耐湿",
+      "content": "X7R 特性：变化量应不大于初始测量值的±10%。"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.19 耐湿",
+      "content": "CG特性：与初始测量值比较，应不大于0.5%或0.5pF，取较大者。"
+    },
+    {
+      "block_idx": 128,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.20 高温寿命",
+      "content": "3.20 高温寿命"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.20 高温寿命",
+      "content": "按 4.6.16 规定进行试验时，电容器应符合下列要求："
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.20 高温寿命",
+      "content": "a）外观检查：应无腐蚀和机械损伤。"
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.20 高温寿命",
+      "content": "b）绝缘电阻：应不小于初始要求值的50%"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.20 高温寿命",
+      "content": "c）电容量变化："
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.20 高温寿命",
+      "content": "X7R 特性：变化量应不大于初始测量值的±10%。"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.20 高温寿命",
+      "content": "CG特性：与初始测量值比较，应不大于2.0%或0.5 pF，取较大者。"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 3.20 高温寿命",
+      "content": "d）损耗角正切：应不大于初始要求值的1.2倍。"
+    },
+    {
+      "block_idx": 136,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 137,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.1 检验责任",
+      "content": "4.1 检验责任"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.1 检验责任",
+      "content": "除非合同或订单中另有规定，承制方应负责完成本规范规定的所有检验。"
+    },
+    {
+      "block_idx": 139,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.2 检验条件",
+      "content": "4.2 检验条件"
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.2 检验条件",
+      "content": "除非另有规定，所有检验均应在GJB 360B规定的试验的标准大气条件下进行。但相对湿度不得超过75%。电压表的准确度应不超过规定电压的±2.0%。除非另有规定，所有高于25℃的试验温度，其误差为 $^{+4}_{0}$ ℃。"
+    },
+    {
+      "block_idx": 141,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.3 检验分类",
+      "content": "4.3 检验分类"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.3 检验分类",
+      "content": "电容器检验分类如下："
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.3 检验分类",
+      "content": "a）筛选；"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.3 检验分类",
+      "content": "b) 交收试验；"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.3 检验分类",
+      "content": "c) 例行试验；"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.3 检验分类",
+      "content": "d) 周期检验。"
+    },
+    {
+      "block_idx": 147,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4 检验规则",
+      "content": "4.4 检验规则"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4 检验规则",
+      "content": "5"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4 检验规则",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 150,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.1 筛选",
+      "content": "4.4.1 筛选"
+    },
+    {
+      "block_idx": 151,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.1.1 检验程序",
+      "content": "4.4.1.1 检验程序"
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.1.1 检验程序",
+      "content": "电容器按4.6.2.1、4.6.2.2、4.6.2.3和4.6.2.4规定进行百分之百的筛选。筛选检验顺序为：温度冲击、温度负荷、常温受潮、超声波检查（仅片式电容器）。"
+    },
+    {
+      "block_idx": 153,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.1.2 合格判据",
+      "content": "4.4.1.2 合格判据"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.1.2 合格判据",
+      "content": "试验后按表3标准要求和附录E规定剔除不合格品。温度冲击、温度负荷、常温受潮试验后，测量和检查的顺序为介质耐电压、绝缘电阻、电容值、损耗角正切、外观质量。最后进行超声波检查（仅片式电容器）。"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.1.2 合格判据",
+      "content": "不合格品率PDA大于3%时，判批次不合格。"
+    },
+    {
+      "block_idx": 156,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.2 交收试验",
+      "content": "4.4.2 交收试验"
+    },
+    {
+      "block_idx": 157,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.2.1 交收试验方式",
+      "content": "4.4.2.1 交收试验方式"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.2.1 交收试验方式",
+      "content": "交收试验按下列方式之一进行："
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.2.1 交收试验方式",
+      "content": "a）在供方试验中心进行试验，双方派员参加。"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.2.1 交收试验方式",
+      "content": "b) 需方委托供方全权进行检验。"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.2.1 交收试验方式",
+      "content": "c) 需方收到电容器一个月内进行复验。"
+    },
+    {
+      "block_idx": 162,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.2.2 交收试验原则",
+      "content": "4.4.2.2 交收试验原则"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.2.2 交收试验原则",
+      "content": "提交验收的电容器实行一次性通过原则或由双方技术部门商定后，对此条款进行补充说明。"
+    },
+    {
+      "block_idx": 164,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.2.3 交收试验程序",
+      "content": "4.4.2.3 交收试验程序"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.2.3 交收试验程序",
+      "content": "交收试验由表6组成并按顺序进行试验。"
+    },
+    {
+      "block_idx": 166,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.2.3 交收试验程序",
+      "caption": "表6 交收试验",
+      "content": "<table><tr><td>组别</td><td>试验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>IL</td><td>AQL</td></tr><tr><td>1组</td><td>外观和机械检查</td><td>3.2、3.15</td><td>4.6.1</td><td>S-4</td><td>2.5</td></tr><tr><td rowspan=\"4\">2组</td><td>标称电容量及允许偏差</td><td>3.3</td><td>4.6.3</td><td rowspan=\"4\">II</td><td rowspan=\"4\">1.0</td></tr><tr><td>损耗角正切</td><td>3.4</td><td>4.6.4</td></tr><tr><td>绝缘电阻</td><td>3.5</td><td>4.6.5</td></tr><tr><td>介质耐电压</td><td>3.6</td><td>4.6.6</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 167,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.3 例行试验",
+      "content": "4.4.3 例行试验"
+    },
+    {
+      "block_idx": 168,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.3.1 检验要求",
+      "content": "4.4.3.1 检验要求"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.3.1 检验要求",
+      "content": "例行试验按每一提交批进行。"
+    },
+    {
+      "block_idx": 170,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.3.2 检验程序",
+      "content": "4.4.3.2 检验程序"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.3.2 检验程序",
+      "content": "例行试验由表7项目组成，并按所示顺序进行。"
+    },
+    {
+      "block_idx": 172,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.4 提交报告",
+      "content": "4.4.4 提交报告"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.4 提交报告",
+      "content": "提交电容器时，提供该批电容器的筛选报告、例行试验报告和交收试验报告。"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.4 提交报告",
+      "content": "有关检验数据和检验报告保存5年，时间从报告批准之日算起。"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.4 提交报告",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.4 提交报告",
+      "content": "6"
+    },
+    {
+      "block_idx": 177,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.4.4 提交报告",
+      "caption": "表7 例行试验",
+      "content": "<table><tr><td>试验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>抽样方案</td><td>合格判据</td></tr><tr><td colspan=\"5\">B1分组(对片式电容器)</td></tr><tr><td>B1a 分组引出端强度</td><td>3.10.1</td><td>4.6.7.1</td><td>3</td><td rowspan=\"6\">1(B1b 分组、B1f分组不允许出现失效)</td></tr><tr><td>B1b 分组端面镀层结合强度</td><td>3.11</td><td>4.6.8</td><td>10</td></tr><tr><td>B1c 分组可焊性</td><td>3.12</td><td>4.6.9</td><td>6</td></tr><tr><td>B1d 分组耐焊接热</td><td>3.13</td><td>4.6.10</td><td>6</td></tr><tr><td>B1e 分组浸泡</td><td>3.14</td><td>4.6.11</td><td>5</td></tr><tr><td>B1f 分组抗剪强度</td><td>3.16</td><td>4.6.12</td><td>10</td></tr><tr><td colspan=\"5\">B2分组(对引线式电容器)</td></tr><tr><td>B2a 分组引出端强度</td><td>3.10.2</td><td>4.6.7.2</td><td>3</td><td rowspan=\"4\">1</td></tr><tr><td>B2b 分组可焊性</td><td>3.12</td><td>4.6.9</td><td>6</td></tr><tr><td>B2c 分组耐焊接热</td><td>3.13</td><td>4.6.10</td><td>6</td></tr><tr><td>B2d 分组浸泡</td><td>3.14</td><td>4.6.11</td><td>5</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 178,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.5 周期检验（C组检验）",
+      "content": "4.5 周期检验（C组检验）"
+    },
+    {
+      "block_idx": 179,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.5.1 检验组成",
+      "content": "4.5.1 检验组成"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.5.1 检验组成",
+      "content": "周期检验应按表8规定的项目及所示的顺序进行。应从筛选检验合格的检验批中随机抽取样品。除了该检验不符合本规范的要求（见4.5.4）之外，已经通过了筛选检验和例行试验的产品不必等待周期检验的结果而延期发货。"
+    },
+    {
+      "block_idx": 181,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.5.1 检验组成",
+      "caption": "表8 周期检验",
+      "content": "<table><tr><td>试验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>抽样方案</td><td>合格判据</td></tr><tr><td>C1 分组温度特性</td><td>3.17</td><td>4.6.13</td><td>12</td><td>0</td></tr><tr><td>C2 分组稳态湿热</td><td>3.18</td><td>4.6.14</td><td>12</td><td>0</td></tr><tr><td>C3 分组耐湿</td><td>3.19</td><td>4.6.15</td><td>12</td><td>1</td></tr><tr><td>C4 分组高温寿命</td><td>3.20</td><td>4.6.16</td><td>25</td><td>1</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 182,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.5.2 抽样方案",
+      "content": "4.5.2 抽样方案"
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.5.2 抽样方案",
+      "content": "每6个月，应从该周期内第一个生产批中每种温度特性中抽取样品进行检验。"
+    },
+    {
+      "block_idx": 184,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.5.3 样品处理",
+      "content": "4.5.3 样品处理"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.5.3 样品处理",
+      "content": "经受过C组检验的样品不应按合同或订单交货。"
+    },
+    {
+      "block_idx": 186,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.5.4 不合格",
+      "content": "4.5.4 不合格"
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.5.4 不合格",
+      "content": "如果样本未能通过C组检验，承制方应向有关主管部门和用户报告失效情况，并根据不合格的原因，对材料或工艺或对两者采取纠正措施，而且认为适当时，对用基本相同的材料和工艺在基本相同的条件下制造的、以及认为经受相同失效的，可以修复的全部产品采取纠正措施。在采取有关主管部门和用户认可的纠正措施之前，应暂停产品的验收和交货。在采取纠正措施后，应对追加的样本重新进行C组检验（由有关主管部门和用户决定进行全部项目的检验或进行原来样本失效项目的检验），同时，可以重新开始筛选检验和例行试验，但在C组复验表明纠正措施是成功之前，不得进行最后的验收和交货。若重新检验后仍不合格，则应将有关不合格和采取的纠正措施的资料提交给有关主管部门和用户。"
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.5.4 不合格",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.5.4 不合格",
+      "content": "7"
+    },
+    {
+      "block_idx": 190,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6 检验方法",
+      "content": "4.6 检验方法"
+    },
+    {
+      "block_idx": 191,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.1 外观和机械检查",
+      "content": "4.6.1 外观和机械检查"
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.1 外观和机械检查",
+      "content": "应在放大10倍的情况下对电容器进行外观质量检查，并用适当精度的量具检查其外形尺寸，以证实材料、设计、结构、外形尺寸和加工质量是否符合3.2和3.15要求。"
+    },
+    {
+      "block_idx": 193,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2 温度冲击、温度负荷、常温受潮和超声波检查（仅片式电容器）",
+      "content": "4.6.2 温度冲击、温度负荷、常温受潮和超声波检查（仅片式电容器）"
+    },
+    {
+      "block_idx": 194,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.1 温度冲击",
+      "content": "4.6.2.1 温度冲击"
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.1 温度冲击",
+      "content": "电容器应按GJB 192B-2011中第4.5.12.1的要求进行，并采用下列细则进行试验："
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.1 温度冲击",
+      "content": "a）试验条件A，但步骤3试验温度为 $125_{-0}^{+4}$ ℃；"
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.1 温度冲击",
+      "content": "b) 循环次数：20次；"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.1 温度冲击",
+      "content": "c) 各极限温度下试验时间：15min;"
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.1 温度冲击",
+      "content": "d) 转换时间： $\\leqslant$ 1min。"
+    },
+    {
+      "block_idx": 200,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.2 温度负荷",
+      "content": "4.6.2.2 温度负荷"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.2 温度负荷",
+      "content": "按GJB 192B-2011中第4.5.3的要求进行，并采用下列细则进行试验："
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.2 温度负荷",
+      "content": "a）试验方法：按GJB 360B-2009方法108"
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.2 温度负荷",
+      "content": "b) 试验温度: $125_{-0}^{+4} \\mathrm{C}$ ;"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.2 温度负荷",
+      "content": "c) 施加电压：额定电压500V以下电容器施加2倍额定电压，额定电压500V、630V电容器施加1.2倍额定电压，额定电压1000V及以上电容器施加1.0倍额定电压；"
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.2 温度负荷",
+      "content": "d) 试验时间：96h。"
+    },
+    {
+      "block_idx": 206,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.3 常温受潮",
+      "content": "4.6.2.3 常温受潮"
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.3 常温受潮",
+      "content": "电容器应下列规定进行试验："
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.3 常温受潮",
+      "content": "a）试验温度： $(25\\pm5)$ ℃；"
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.3 常温受潮",
+      "content": "b) 相对湿度： $(93 \\pm 3) \\%$ ;"
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.3 常温受潮",
+      "content": "c) 试验时间：48小时。"
+    },
+    {
+      "block_idx": 211,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.4 超声波检查（仅片式电容器）",
+      "content": "4.6.2.4 超声波检查（仅片式电容器）"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.4 超声波检查（仅片式电容器）",
+      "content": "电容器应按附录E的规定进行超声波检查，并应符合下列要求："
+    },
+    {
+      "block_idx": 213,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.4 超声波检查（仅片式电容器）",
+      "content": "a）采用水作为超声波检查时的介质。"
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.2.4 超声波检查（仅片式电容器）",
+      "content": "b) 采用频率为 $75MHz \\pm 25MHz$ 的探头进行扫描检查。"
+    },
+    {
+      "block_idx": 215,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.3 电容量",
+      "content": "4.6.3 电容量"
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.3 电容量",
+      "content": "电容器应按GJB 360B-2009方法305的规定进行测量，并应采用下列细则："
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.3 电容量",
+      "content": "a) CG:"
+    },
+    {
+      "block_idx": 218,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.3 电容量",
+      "content": "$$\nC _ {R} \\leqslant 1 0 0 0 p F \\quad 1 M H z \\pm 1 0 0 k H z \\quad 0. 5 V \\sim 5 V (\\text {有效值});\n$$"
+    },
+    {
+      "block_idx": 219,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.3 电容量",
+      "content": "$$\n\\mathrm{C} _ {\\mathrm{R}} > 1 0 0 0 \\mathrm{pF} \\quad 1 \\mathrm{kHz} \\pm 1 0 0 \\mathrm{Hz} \\quad 1 \\mathrm{V} \\pm 0. 2 \\mathrm{V} (\\text {有效值}) 。\n$$"
+    },
+    {
+      "block_idx": 220,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.3 电容量",
+      "content": "b) X7R:"
+    },
+    {
+      "block_idx": 221,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.3 电容量",
+      "content": "$$\n\\mathrm{C} _ {\\mathrm{R}} \\leqslant 1 0 \\mu \\mathrm{F} \\quad 1 \\mathrm{kHz} \\pm 1 0 0 \\mathrm{Hz} \\quad 1 \\mathrm{V} \\pm 0. 2 \\mathrm{V} (\\text {有效值});\n$$"
+    },
+    {
+      "block_idx": 222,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.3 电容量",
+      "content": "$$\n\\mathrm{C} _ {\\mathrm{R}} > 1 0 \\mu \\mathrm{F} \\quad 1 2 0 \\mathrm{Hz} \\pm 1 0 \\mathrm{Hz} \\quad 0. 5 \\mathrm{V} \\pm 0. 1 \\mathrm{V} (\\text {有效值}) 。\n$$"
+    },
+    {
+      "block_idx": 223,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.4 损耗角正切",
+      "content": "4.6.4 损耗角正切"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.4 损耗角正切",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.4 损耗角正切",
+      "content": "8"
+    },
+    {
+      "block_idx": 226,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.4 损耗角正切",
+      "content": "损耗角正切应采用电容电桥或其他等效方法测量，测量频率和电压按4.6.3的规定。"
+    },
+    {
+      "block_idx": 227,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.5 绝缘电阻",
+      "content": "4.6.5 绝缘电阻"
+    },
+    {
+      "block_idx": 228,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.5 绝缘电阻",
+      "content": "电容器应按GJB 360B-2009方法302的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 229,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.5 绝缘电阻",
+      "content": "a）相对湿度：≤70%；"
+    },
+    {
+      "block_idx": 230,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.5 绝缘电阻",
+      "content": "b) 施加电压：额定电压；"
+    },
+    {
+      "block_idx": 231,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.5 绝缘电阻",
+      "content": "c) 测试点：两引出端之间；"
+    },
+    {
+      "block_idx": 232,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.5 绝缘电阻",
+      "content": "d) 读数时间：应连续施加测试电压60秒±5秒并立即读数。当测试仪上绝缘电阻读数与规定极限值一致且是稳定的或继续升高时，可以比规定时间提前结束测试。"
+    },
+    {
+      "block_idx": 233,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.6 介质耐电压",
+      "content": "4.6.6 介质耐电压"
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.6 介质耐电压",
+      "content": "电容器应按GJB 360B-2009方法301的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.6 介质耐电压",
+      "content": "a）电压性质和幅值：按表3规定的直流电压；"
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.6 介质耐电压",
+      "content": "b) 试验电压施加时间： $5s \\pm 1s$ ，试验电压应在1s内升到试验电压值；"
+    },
+    {
+      "block_idx": 237,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.6 介质耐电压",
+      "content": "c) 试验电压施加点：两引出端之间；"
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.6 介质耐电压",
+      "content": "d) 浪涌电流极限值：应限制在50mA以下；"
+    },
+    {
+      "block_idx": 239,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.6 介质耐电压",
+      "content": "e) 试验后检查：应检查电容器是否损坏或击穿。"
+    },
+    {
+      "block_idx": 240,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7 引出端强度",
+      "content": "4.6.7 引出端强度"
+    },
+    {
+      "block_idx": 241,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.1 片式电容器的引出端强度试验(0402、0603尺寸电容器不要求)",
+      "content": "4.6.7.1 片式电容器的引出端强度试验(0402、0603尺寸电容器不要求)"
+    },
+    {
+      "block_idx": 242,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.1 片式电容器的引出端强度试验(0402、0603尺寸电容器不要求)",
+      "content": "电容器应按GJB 360B-2009方法211的规定，并采用下列细则进行试验："
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.1 片式电容器的引出端强度试验(0402、0603尺寸电容器不要求)",
+      "content": "a) 试验条件A：轴向两端焊上钉子头，钉子头直径： $1.02\\mathrm{mm}\\pm 0.13\\mathrm{mm}$ ；其中一个端头固定，负荷逐渐施加到另一个端头上；"
+    },
+    {
+      "block_idx": 244,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.1 片式电容器的引出端强度试验(0402、0603尺寸电容器不要求)",
+      "content": "b) 受试时间： $10s \\pm 1s$ ;"
+    },
+    {
+      "block_idx": 245,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.1 片式电容器的引出端强度试验(0402、0603尺寸电容器不要求)",
+      "content": "c) 施加的力： $10N \\pm 1N$ ;"
+    },
+    {
+      "block_idx": 246,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.1 片式电容器的引出端强度试验(0402、0603尺寸电容器不要求)",
+      "content": "d) 合格判据：目视检查电容器应无端头松动或脱落。"
+    },
+    {
+      "block_idx": 247,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.2 引线式电容器的引出端强度试验",
+      "content": "4.6.7.2 引线式电容器的引出端强度试验"
+    },
+    {
+      "block_idx": 248,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.2 引线式电容器的引出端强度试验",
+      "content": "电容器应按GJB 360B-2009方法211的规定，并采用下列细则进行试验："
+    },
+    {
+      "block_idx": 249,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.2 引线式电容器的引出端强度试验",
+      "content": "a）试验条件A-拉力试验"
+    },
+    {
+      "block_idx": 250,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.2 引线式电容器的引出端强度试验",
+      "content": "固定电容器本体。"
+    },
+    {
+      "block_idx": 251,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.2 引线式电容器的引出端强度试验",
+      "content": "施加的力： $10\\mathrm{N}\\pm 1\\mathrm{N}$ ，施加力的方向：径向。"
+    },
+    {
+      "block_idx": 252,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.2 引线式电容器的引出端强度试验",
+      "content": "受试时间： $10s \\pm 1s$ 。"
+    },
+    {
+      "block_idx": 253,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.2 引线式电容器的引出端强度试验",
+      "content": "b) 试验条件C-弯曲试验"
+    },
+    {
+      "block_idx": 254,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.2 引线式电容器的引出端强度试验",
+      "content": "施加的力： $5N \\pm 1N$ ，弯曲周期数：3。"
+    },
+    {
+      "block_idx": 255,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.7.2 引线式电容器的引出端强度试验",
+      "content": "c) 合格判据：电容器应无引出端松动或脱落。"
+    },
+    {
+      "block_idx": 256,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.8 端面镀层结合强度（仅对片式电容器）",
+      "content": "4.6.8 端面镀层结合强度（仅对片式电容器）"
+    },
+    {
+      "block_idx": 257,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.8 端面镀层结合强度（仅对片式电容器）",
+      "content": "电容器应按下列规定进行试验："
+    },
+    {
+      "block_idx": 258,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.8 端面镀层结合强度（仅对片式电容器）",
+      "content": "a) 电容器的电容量应按4.6.3规定进行测量。"
+    },
+    {
+      "block_idx": 259,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.8 端面镀层结合强度（仅对片式电容器）",
+      "content": "b) 按照使片式电容器朝下的方式将印制板置于弯曲试验装置中（见图3），然后该板应在1mm/s的弯曲速率下弯曲1mm。"
+    },
+    {
+      "block_idx": 260,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.8 端面镀层结合强度（仅对片式电容器）",
+      "content": "c) 电容器的电容量应在基板弯曲的状态下按4.6.3规定进行测量。"
+    },
+    {
+      "block_idx": 261,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.8 端面镀层结合强度（仅对片式电容器）",
+      "content": "d) 印制板应允许从弯曲状态恢复原状并从试验夹具上取下。"
+    },
+    {
+      "block_idx": 262,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.8 端面镀层结合强度（仅对片式电容器）",
+      "content": "e) 最后检查和要求：电容器应进行外观检查并无可见机械损伤，电容量的变化应不超过第3.11规定的极限。"
+    },
+    {
+      "block_idx": 263,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.8 端面镀层结合强度（仅对片式电容器）",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 264,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.8 端面镀层结合强度（仅对片式电容器）",
+      "content": "9"
+    },
+    {
+      "block_idx": 265,
+      "type": "figure",
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.8 端面镀层结合强度（仅对片式电容器）",
+      "caption": "图3 弯曲试验装置",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_001__p00/images/bb0134a8de42e4821663b5b4decca4b40e9db0d994a9c015792c538d5c90ef6f.jpg",
+      "content": "图3 弯曲试验装置",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为“弯曲试验装置”示意图，用于评估片状电容器端面镀层的结合强度。通过将电容器置于特定曲率半径的支撑上并施加弯曲应力，模拟其在实际应用中可能遇到的机械应力环境，以检验镀层的附着力和可靠性。\n\n2) 坐标轴名称与单位：  \n   无坐标轴，为二维工程尺寸图，单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 试验期间印刷板：长度为 45 ± 2 mm（两侧各 45 ± 2 mm）。  \n   - 片状电容器：厚度为 1.6 mm。  \n   - 支撑：半径为 340 mm。  \n   - 焊料：位于电容器两端，用于固定。  \n   - 宽度：定义为“最小为基板的实际宽度 + 5（两侧面）”，即宽度 = 实际基板宽度 + 10 mm（两侧各加 5 mm）。  \n   - 试验期间印刷板与支撑的接触点：位于支撑的两端，形成弯曲支点。  \n   - 弯曲半径：340 mm（由支撑的半径决定）。  \n   - 电容器与支撑的接触点：位于电容器的两端，距离中心对称。\n\n4) 体现的参数耦合或应力限制关系：  \n   - 电容器的弯曲应力与支撑半径（340 mm）直接相关，半径越小，弯曲应力越大。  \n   - 电容器的厚度（1.6 mm）和长度（45 ± 2 mm）决定了其在弯曲过程中的形变程度。  \n   - 焊料的厚度和位置影响电容器与支撑的接触稳定性，进而影响应力分布。  \n   - 试验期间印刷板的长度（45 ± 2 mm）与电容器的长度匹配，确保试验条件的一致性。  \n   - 宽度的定义（实际基板宽度 + 10 mm）确保了试验装置的通用性，适用于不同尺寸的电容器。  \n   - 电容器在弯曲过程中，其端面镀层承受拉伸和压缩"
+    },
+    {
+      "block_idx": 266,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.9 可焊性",
+      "content": "4.6.9 可焊性"
+    },
+    {
+      "block_idx": 267,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.9 可焊性",
+      "content": "电容器应按QZJ 840624第3.4的规定进行试验。"
+    },
+    {
+      "block_idx": 268,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.10 耐焊接热",
+      "content": "4.6.10 耐焊接热"
+    },
+    {
+      "block_idx": 269,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.10 耐焊接热",
+      "content": "电容器应按QZJ 840624第3.5的规定，并采用下列细则进行试验："
+    },
+    {
+      "block_idx": 270,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.10 耐焊接热",
+      "content": "a) 对X7R电容器，初始测量之前，电容器应进行去老化处理，去老化处理条件是：样品在温度为 $150_{0}^{+4}$ ℃下，不施加电压放置1h后，在室温（25℃）下恢复24h。"
+    },
+    {
+      "block_idx": 271,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.10 耐焊接热",
+      "content": "b) 对X7R电容器，恢复时间为 $24h\\pm2h$ ，测量后若电容量增大，其变化量超过规定值，则允许恢复时间延长到 $48h\\pm2h$ 。"
+    },
+    {
+      "block_idx": 272,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.11 浸泡",
+      "content": "4.6.11 浸泡"
+    },
+    {
+      "block_idx": 273,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.11 浸泡",
+      "content": "电容器应按QZJ 840624第3.9的规定进行试验。"
+    },
+    {
+      "block_idx": 274,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.12 抗剪强度（仅适用片式电容器）",
+      "content": "4.6.12 抗剪强度（仅适用片式电容器）"
+    },
+    {
+      "block_idx": 275,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.12 抗剪强度（仅适用片式电容器）",
+      "content": "应按 GJB 548B-2005 方法 2019.2 的规定，并应采用下列细则："
+    },
+    {
+      "block_idx": 276,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.12 抗剪强度（仅适用片式电容器）",
+      "content": "a）剪切力不小于GJB 548B-2005方法2019.2图4中2倍曲线所示值；"
+    },
+    {
+      "block_idx": 277,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.12 抗剪强度（仅适用片式电容器）",
+      "content": "b) 抽样方案：(10，0)。"
+    },
+    {
+      "block_idx": 278,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.13 温度特性",
+      "content": "4.6.13 温度特性"
+    },
+    {
+      "block_idx": 279,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.13 温度特性",
+      "content": "对于X7R电容器，试验之前应进行去老化处理，去老化处理条件是：样品在温度为 $150_{0}^{+4}$ ℃下，不施加电压放置1h后，在室温（25℃）下恢复24h±2h。"
+    },
+    {
+      "block_idx": 280,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.13 温度特性",
+      "content": "电容器应按表9的规定进行试验，应按4.6.3规定的频率和电压测量电容量。每个温度下的电容量测量应每隔5min测量一次，直到两个连续读数相差不超过1%，则停止测量并读数。只有标称电容量大于等于10 pF的电容器才进行这种测量，标称电容量小于10 pF的电容器，其温度特性可认为与用同一批介质材料制造的大于等于10 pF电容器的电压-温度特性相同。额定电压大于200V的电容器，在同一批介质材料和场强相同的基础上，允许采用经过批准的替代试验方法。"
+    },
+    {
+      "block_idx": 281,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.13 温度特性",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 282,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.13 温度特性",
+      "content": "10"
+    },
+    {
+      "block_idx": 283,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.13 温度特性",
+      "caption": "表9 温度特性",
+      "content": "<table><tr><td>步骤</td><td>直流电压</td><td>温度(°C)</td></tr><tr><td>A</td><td rowspan=\"5\">无</td><td>+25±2</td></tr><tr><td>B</td><td>-55±2</td></tr><tr><td>Ca</td><td>+25±2</td></tr><tr><td>D</td><td>+125±2</td></tr><tr><td>E</td><td>+25±2</td></tr><tr><td colspan=\"3\">a基准点。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 284,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.14 稳态湿热",
+      "content": "4.6.14 稳态湿热"
+    },
+    {
+      "block_idx": 285,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.14 稳态湿热",
+      "content": "应按GJB 360B-2009方法103的规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 286,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.14 稳态湿热",
+      "content": "a）对于X7R电容器，初始测量之前应进行去老化处理，去老化处理条件是：样品在温度为 $150_{0}^{+4}$ ℃下，不施加电压放置1h后，在室温（25℃）下恢复24h±2h。"
+    },
+    {
+      "block_idx": 287,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.14 稳态湿热",
+      "content": "b）初始测量：按4.6.3规定测量电容量。"
+    },
+    {
+      "block_idx": 288,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.14 稳态湿热",
+      "content": "c）试验条件：A，温度为85℃，相对湿度为85%，时间240 h。不必采用循环，应通过100 kΩ的电阻器持续施加（1.3±0.25）V的直流电压。"
+    },
+    {
+      "block_idx": 289,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.14 稳态湿热",
+      "content": "d）最终测量：完成240 h后，从试验箱中取出电容器，在25 ℃下放置（3.5±0.5）h使其干燥和稳定后（在通过100 kΩ的电阻器施加1.3 V±0.25 V电压的情况下），按照4.6.5和4.6.3规定分别测量绝缘电阻（测试电压为1.3 V±0.25 V）和电容量，并检查电容器有无机械损伤和标志模糊现象。"
+    },
+    {
+      "block_idx": 290,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.14 稳态湿热",
+      "content": "e）片式电容器可以加上引线以供安装和加负荷之用，也可用机械方式加负荷。"
+    },
+    {
+      "block_idx": 291,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.14 稳态湿热",
+      "content": "注：试验过程中，加在任何被测电容器上的电压都不得大于1.55V"
+    },
+    {
+      "block_idx": 292,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.15 湿热",
+      "content": "4.6.15 湿热"
+    },
+    {
+      "block_idx": 293,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.15 湿热",
+      "content": "应按GJB 360B-2009方法106规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 294,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.15 湿热",
+      "content": "a）对于X7R电容器，初始测量之前应进行去老化处理，去老化处理条件是：样品在温度为 $150_{0}^{+4}$ ℃下，不施加电压放置1h后，在室温（25℃）下恢复24h±2h。"
+    },
+    {
+      "block_idx": 295,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.15 湿热",
+      "content": "b）初始测量：按4.6.3规定测量电容量。"
+    },
+    {
+      "block_idx": 296,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.15 湿热",
+      "content": "c）循环次数：20次连续循环，但步骤7a和7b应省略。"
+    },
+    {
+      "block_idx": 297,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.15 湿热",
+      "content": "d）负荷电压：在引出端间施加直流电压50V或额定电压，取较小者。"
+    },
+    {
+      "block_idx": 298,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.15 湿热",
+      "content": "e）试验后的检查：最后一次循环的第6步完成后，电容器应在 $(25\\pm5)$ ℃和相对湿度≤60%的条件下恢复（18～24）h，然后进行外观检查以确定有无机械损伤和标志模糊现象。然后应分别按4.5.4、4.5.9和4.5.6的规定测量电容量、介质耐电压和绝缘电阻。"
+    },
+    {
+      "block_idx": 299,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.16 高温寿命",
+      "content": "4.6.16 高温寿命"
+    },
+    {
+      "block_idx": 300,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.16 高温寿命",
+      "content": "应按GJB 360B-2009方法108规定进行试验，并应采用下列细则："
+    },
+    {
+      "block_idx": 301,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.16 高温寿命",
+      "content": "a）对于X7R电容器，初始测量之前应进行去老化处理，去老化处理条件是：样品在温度为 $150_{0}^{+4}$ ℃下，不施加电压放置1h后，在室温（25℃）下恢复24h±2h。"
+    },
+    {
+      "block_idx": 302,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.16 高温寿命",
+      "content": "b）试验温度和允许偏差： $125_{0}^{+4}$ ℃。"
+    },
+    {
+      "block_idx": 303,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.16 高温寿命",
+      "content": "c）工作条件：额定电压500V以下电容器施加2倍额定电压，额定电压500V、630V电容器施加1.2倍额定电压，额定电压1000V及以上电容器施加1.0倍额定电压；浪涌电流应不超过50 mA。必要时，可在电路中串联一个合适的限流电阻器。"
+    },
+    {
+      "block_idx": 304,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.16 高温寿命",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 305,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.16 高温寿命",
+      "content": "11"
+    },
+    {
+      "block_idx": 306,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.16 高温寿命",
+      "content": "d）试验时间：1000h。"
+    },
+    {
+      "block_idx": 307,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.6.16 高温寿命",
+      "content": "e）试验后的测量：电容器恢复后，应检查外观有无腐蚀和机械损伤现象；再分别按4.6.3、4.6.4和4.6.5规定测量电容量、损耗角正切和绝缘电阻，应符合3.20的规定。"
+    },
+    {
+      "block_idx": 308,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.7 用户监制",
+      "content": "4.7 用户监制"
+    },
+    {
+      "block_idx": 309,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.7 用户监制",
+      "content": "用户监制按附录A规定。"
+    },
+    {
+      "block_idx": 310,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.8 用户验收",
+      "content": "4.8 用户验收"
+    },
+    {
+      "block_idx": 311,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.8 用户验收",
+      "content": "用户验收按附录B规定。"
+    },
+    {
+      "block_idx": 312,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.9 用户破坏性物理分析（DPA）",
+      "content": "4.9 用户破坏性物理分析（DPA）"
+    },
+    {
+      "block_idx": 313,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.9 用户破坏性物理分析（DPA）",
+      "content": "用户破坏性物理分析（DPA）按附录C规定。"
+    },
+    {
+      "block_idx": 314,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.10 失效处理",
+      "content": "4.10 失效处理"
+    },
+    {
+      "block_idx": 315,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 4.10 失效处理",
+      "content": "失效处理按附录D规定。"
+    },
+    {
+      "block_idx": 316,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5 交货准备",
+      "content": "5 交货准备"
+    },
+    {
+      "block_idx": 317,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1 包装",
+      "content": "5.1 包装"
+    },
+    {
+      "block_idx": 318,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.1 包装要求",
+      "content": "5.1.1 包装要求"
+    },
+    {
+      "block_idx": 319,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.1 包装要求",
+      "content": "按SJ 20394的要求。"
+    },
+    {
+      "block_idx": 320,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.2 包装代码",
+      "content": "5.1.2 包装代码"
+    },
+    {
+      "block_idx": 321,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.2 包装代码",
+      "content": "a）片式电容器"
+    },
+    {
+      "block_idx": 322,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.2 包装代码",
+      "content": "T: 表示散包装"
+    },
+    {
+      "block_idx": 323,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.2 包装代码",
+      "content": "E: 表示7\"盘卷装塑料带包装"
+    },
+    {
+      "block_idx": 324,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.2 包装代码",
+      "content": "b）引线式电容器"
+    },
+    {
+      "block_idx": 325,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.2 包装代码",
+      "content": "T: 表示散包装"
+    },
+    {
+      "block_idx": 326,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.2 包装代码",
+      "content": "A: 表示编带卷式包装"
+    },
+    {
+      "block_idx": 327,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.2 包装代码",
+      "content": "B: 表示编带折叠式包装"
+    },
+    {
+      "block_idx": 328,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.2 包装代码",
+      "content": "注：如无特别说明，出厂前以散包装形式。"
+    },
+    {
+      "block_idx": 329,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.3 装箱",
+      "content": "5.1.3 装箱"
+    },
+    {
+      "block_idx": 330,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.3 装箱",
+      "content": "装有电容器的包装盒在运输时应装入包装箱中，箱内空隙处应填塞，箱盖下面应放有装箱单，其上应标明："
+    },
+    {
+      "block_idx": 331,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.3 装箱",
+      "content": "a）供方名称或商标；"
+    },
+    {
+      "block_idx": 332,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.3 装箱",
+      "content": "b) 电容器型号、规格、合同号、电容器数量；"
+    },
+    {
+      "block_idx": 333,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.3 装箱",
+      "content": "c）本详细规范编号；"
+    },
+    {
+      "block_idx": 334,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.1.3 装箱",
+      "content": "d) 装箱人姓名或代号。"
+    },
+    {
+      "block_idx": 335,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.2 贮存",
+      "content": "5.2 贮存"
+    },
+    {
+      "block_idx": 336,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.2 贮存",
+      "content": "电容器应贮存在环境温度为 $-10^{\\circ}C \\sim 40^{\\circ}C$ 、相对湿度不大于80%、周围环境不应有酸性、碱性或其它有害气体的库房中。"
+    },
+    {
+      "block_idx": 337,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.3 运输",
+      "content": "5.3 运输"
+    },
+    {
+      "block_idx": 338,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.3 运输",
+      "content": "装有电容器的包装箱允许用任何方式运输，运输中应避免雨、雪的直接或间接淋袭及机械碰撞。"
+    },
+    {
+      "block_idx": 339,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.4 包装标志",
+      "content": "5.4 包装标志"
+    },
+    {
+      "block_idx": 340,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.4 包装标志",
+      "content": "包装箱上应标明：“防潮”、“小心轻放”等字样或图案。箱上应写明收件人姓名、详细地址、邮编、制造厂名称及商标、详细地址、邮编；必要时用透明胶粘带覆盖。"
+    },
+    {
+      "block_idx": 341,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.5 合格证书",
+      "content": "5.5 合格证书"
+    },
+    {
+      "block_idx": 342,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.5 合格证书",
+      "content": "每批交付电容器应出具合格证书，证书包括以下内容："
+    },
+    {
+      "block_idx": 343,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.5 合格证书",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 344,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.5 合格证书",
+      "content": "12"
+    },
+    {
+      "block_idx": 345,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.5 合格证书",
+      "content": "a）供方名称；"
+    },
+    {
+      "block_idx": 346,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.5 合格证书",
+      "content": "b) 电容器型号和尺寸代码；"
+    },
+    {
+      "block_idx": 347,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.5 合格证书",
+      "content": "c) 标称电容量和允许偏差；"
+    },
+    {
+      "block_idx": 348,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.5 合格证书",
+      "content": "d) 额定电压；"
+    },
+    {
+      "block_idx": 349,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.5 合格证书",
+      "content": "e) 温度特性;"
+    },
+    {
+      "block_idx": 350,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.5 合格证书",
+      "content": "f) 电容器数量；"
+    },
+    {
+      "block_idx": 351,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.5 合格证书",
+      "content": "g）电容器生产批号；"
+    },
+    {
+      "block_idx": 352,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.5 合格证书",
+      "content": "h) 本标准代号；"
+    },
+    {
+      "block_idx": 353,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 5.5 合格证书",
+      "content": "i）加盖承制方质量检验专用章。"
+    },
+    {
+      "block_idx": 354,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6 说明事项",
+      "content": "6 说明事项"
+    },
+    {
+      "block_idx": 355,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.1 预定用途",
+      "content": "6.1 预定用途"
+    },
+    {
+      "block_idx": 356,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.1 预定用途",
+      "content": "军用通讯、雷达、炮弹引信、舰上及航天、航空等军用地面电子设备。"
+    },
+    {
+      "block_idx": 357,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.2 型号规格的组成形式",
+      "content": "6.2 型号规格的组成形式"
+    },
+    {
+      "block_idx": 358,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.2.1 片式电容器",
+      "content": "6.2.1 片式电容器"
+    },
+    {
+      "block_idx": 359,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.2.1 片式电容器",
+      "content": "(G) CC41 1206 CG 50V 102 J N\n七专 型号 尺寸代码 温度特性 额定电压 容量代码 允许偏差 端头代码\n注：包装代码见本规范5.1.2 a)。"
+    },
+    {
+      "block_idx": 360,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.2.2 引线式电容器",
+      "content": "6.2.2 引线式电容器"
+    },
+    {
+      "block_idx": 361,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.2.2 引线式电容器",
+      "content": "(G) CC4 1206 CG 50V 102 J H\n七专 型号 尺寸代码 温度特性 额定电压 容量代码 允许偏差 腿形代码\n注：包装代码见本规范 5.1.2 b)。"
+    },
+    {
+      "block_idx": 362,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.3 订货文件内容",
+      "content": "6.3 订货文件内容"
+    },
+    {
+      "block_idx": 363,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.3 订货文件内容",
+      "content": "订货文件应列出下列内容："
+    },
+    {
+      "block_idx": 364,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.3 订货文件内容",
+      "content": "a）本规范的编号、名称、日期；"
+    },
+    {
+      "block_idx": 365,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.3 订货文件内容",
+      "content": "b) 完整的型号规格；"
+    },
+    {
+      "block_idx": 366,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.3 订货文件内容",
+      "content": "c) 对电容器是否有特别要求；"
+    },
+    {
+      "block_idx": 367,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.3 订货文件内容",
+      "content": "d) 包装要求。"
+    },
+    {
+      "block_idx": 368,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.4 电容器本体标志的说明",
+      "content": "6.4 电容器本体标志的说明"
+    },
+    {
+      "block_idx": 369,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.4.1 片式电容器",
+      "content": "6.4.1 片式电容器"
+    },
+    {
+      "block_idx": 370,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.4.1 片式电容器",
+      "content": "a）尺寸0402、0603、0805系列电容器本体上不作标识。"
+    },
+    {
+      "block_idx": 371,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.4.1 片式电容器",
+      "content": "b) 尺寸0805以上系列电容器本体一般不作标识，用户有要求时，按下图标识。"
+    },
+    {
+      "block_idx": 372,
+      "type": "figure",
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.4.1 片式电容器",
+      "caption": "图4 片式电容器本体标识",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_001__p00/images/f682bbc9e54f19197e6a378cec58660fbd5639d35699623ebcb9093399dc75d7.jpg",
+      "content": "图4 片式电容器本体标识",
+      "vlm_transcription": "图4 片式电容器本体标识  \n1) 图表类型与物理含义：本体标识示意图，用于说明军用“七专”多层瓷介电容器的外壳标记位置。  \n2) 坐标轴名称与单位：无坐标轴。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：无。  \n4) 体现的参数耦合或应力限制关系：无。"
+    },
+    {
+      "block_idx": 373,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.4.2 引线式电容器",
+      "content": "6.4.2 引线式电容器"
+    },
+    {
+      "block_idx": 374,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.4.2 引线式电容器",
+      "content": "引线式电容器正面标识电容量代码、制造商标志、精度、额定电压、材料特性代码；背面标识。"
+    },
+    {
+      "block_idx": 375,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.4.2 引线式电容器",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 376,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.4.2 引线式电容器",
+      "content": "13"
+    },
+    {
+      "block_idx": 377,
+      "type": "figure",
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.4.2 引线式电容器",
+      "caption": "图5 引线电容器标识",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_001__p00/images/8553583b6afb91f363939e766b2814d013b013dd4bd02081dc28788bfc648253.jpg",
+      "content": "图5 引线电容器标识",
+      "vlm_transcription": "图5 引线电容器标识\n\n1) 图表类型与物理含义：  \n该图为引线式多层瓷介电容器的正面与背面标识示意图，用于说明电容器上标记的各代码所代表的电气参数、材料特性、制造信息及军用标准。\n\n2) 坐标轴名称与单位：  \n无坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n- 制造商标志：102  \n- 精度代码：  \n  - J = ±5%  \n  - K = ±10%  \n- 材料特性代码：  \n  - R = X7R  \n  - C = X5R  \n  - N = NPO  \n- 额定电压代码：  \n  - J = 6.3V  \n  - Z = 10V  \n  - Y = 16V  \n  - 3 = 25V  \n  - 5 = 50V  \n  - 1 = 100V  \n  - 2 = 200V  \n  - P = 250V  \n  - 7 = 500V  \n- 军用“七专”标志：G（位于电容器背面）  \n\n4) 体现的参数耦合或应力限制关系：  \n- 电容器的额定电压由其电压代码决定，不同代码对应不同电压等级，如“J”对应6.3V，“P”对应250V。  \n- 材料特性代码（R、C、N）分别对应不同的介电材料（X7R、X5R、NPO），影响电容器的温度稳定性、容值变化率等性能。  \n- 精度代码（J、K）表示电容容值的允许偏差范围，J为±5%，K为±10%。  \n- “G”为军用“七专”标志，表明该电容器符合特定的军用标准，可能涉及更高的可靠性要求和环境适应性。  \n- 标识中的“102”表示电容值为10×10²pF = 1000pF。  \n- 电容器的额定电压、材料特性、精度和容值共同决定了其在电路中的"
+    },
+    {
+      "block_idx": 378,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.4.2 引线式电容器",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 379,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 6.4.2 引线式电容器",
+      "content": "14"
+    },
+    {
+      "block_idx": 380,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 附录A",
+      "content": "附录A"
+    },
+    {
+      "block_idx": 381,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 附录A",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 382,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 附录A",
+      "content": "用户监制"
+    },
+    {
+      "block_idx": 383,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 附录A",
+      "content": "除另有协议外，用户监制按下列规定进行："
+    },
+    {
+      "block_idx": 384,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 附录A",
+      "content": "A. 1 用户或其委托单位可以对承制方的质量保证体系、产品设计与结构、原材料、外购件、制造工艺等进行监督检查，并对与产品技术、质量及可靠性要求有关的任何试验和检验进行检查，但产品的最终质量由承制方负责。"
+    },
+    {
+      "block_idx": 385,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 附录A",
+      "content": "A.2 用户监制可以结合产品验收进行。"
+    },
+    {
+      "block_idx": 386,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 附录A",
+      "content": "A. 3 监制工作的重点是失效产品的分析、纠正措施及质量控制的有效性。"
+    },
+    {
+      "block_idx": 387,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 附录A",
+      "content": "A.4 如果用户未按双方约定时间派人复检，则视为自动放弃。"
+    },
+    {
+      "block_idx": 388,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 附录A",
+      "content": "1. 2017年1月1日"
+    },
+    {
+      "block_idx": 389,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 附录A",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 390,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 附录A",
+      "content": "15"
+    },
+    {
+      "block_idx": 391,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 附录B",
+      "content": "附录B"
+    },
+    {
+      "block_idx": 392,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > (规范性附录)",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 393,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > (规范性附录)",
+      "content": "用户验收"
+    },
+    {
+      "block_idx": 394,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > (规范性附录)",
+      "content": "除另有协议外，用户验收按下列规定进行："
+    },
+    {
+      "block_idx": 395,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > (规范性附录)",
+      "content": "B.1 用户或其委托单位到承制方按照规范要求进行试验（检验）、文件与数据审查等工作，并决定是否接受产品。验收时承制方提供的文件包括筛选报告、例行试验报告、DPA报告、交收试验报告、失效分析报告（适用时）、产品合格证等。"
+    },
+    {
+      "block_idx": 396,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > (规范性附录)",
+      "content": "B.2 除另有规定外，用户验收按100%进行检验，除个别外观轻缺陷允许剔除，其余Ac=0。"
+    },
+    {
+      "block_idx": 397,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > (规范性附录)",
+      "content": "B.3 DPA按附录C的规定进行。"
+    },
+    {
+      "block_idx": 398,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > (规范性附录)",
+      "content": "B.4 交货前储存期要求：除另有规定外，产品交货前的储存期不得少于1个月，但不得多于18个月。"
+    },
+    {
+      "block_idx": 399,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > (规范性附录)",
+      "content": "B.5 用户验收试验项目按下表B-1执行。"
+    },
+    {
+      "block_idx": 400,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > (规范性附录)",
+      "content": "B.6 用户验收结束时签署验收报告。"
+    },
+    {
+      "block_idx": 401,
+      "type": "table",
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > (规范性附录)",
+      "caption": "表 B-1 验收试验项目及要求",
+      "content": "<table><tr><td>试验项目</td><td>要求章条号</td><td>试验方法章条号</td><td>样品数</td><td>允许不合格品数</td></tr><tr><td>外观和机械检查</td><td>无可见损伤和缺陷</td><td>目检</td><td rowspan=\"5\">100%</td><td rowspan=\"5\">0(个别外观轻缺陷允许剔除)</td></tr><tr><td>标称电容量及允许偏差</td><td>3.3</td><td>4.6.3</td></tr><tr><td>损耗角正切</td><td>3.4</td><td>4.6.4</td></tr><tr><td>绝缘电阻</td><td>3.5</td><td>4.6.5</td></tr><tr><td>介质耐电压</td><td>3.6</td><td>4.6.6</td></tr><tr><td colspan=\"5\">a)表中章条号均引自本规范。b)在耐电压或绝缘电阻测试后,电容量的测量可以推迟到24h之后进行。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 402,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > (规范性附录)",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 403,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > (规范性附录)",
+      "content": "16"
+    },
+    {
+      "block_idx": 404,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > 附录C",
+      "content": "附录C"
+    },
+    {
+      "block_idx": 405,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "（规范性附录） 用户破坏性物理分析（DPA）"
+    },
+    {
+      "block_idx": 406,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "除另有协议外，破坏性物理分析（DPA）按下列规定进行："
+    },
+    {
+      "block_idx": 407,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "C. 1 DPA 按 GJB 4027A-2006 工作项目 0202 的规定进行。抽样方案按 GJB 4027A-2006 中 4.1 的规定，每批 5 只。"
+    },
+    {
+      "block_idx": 408,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "C.2 破坏性物理分析（DPA）应在用户认可的试验室进行。当需要在承制方进行时，用户可指定人员在场参加并监督试验或委托承制方进行。当需要在第三方进行时，试验费用由用户负责。"
+    },
+    {
+      "block_idx": 409,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "1"
+    },
+    {
+      "block_idx": 410,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 411,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "中国航天科工防御技术研究院专用 (G) CC41 型、(G) CT41G 型、(G) CC4 型和 (G) CT4G 型 军用 “七专” 多层瓷介电容器详细规范 > （规范性附录） 用户破坏性物理分析（DPA）",
+      "content": "17"
+    },
+    {
+      "block_idx": 412,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 22,
+      "breadcrumb": "附录D",
+      "content": "附录D"
+    },
+    {
+      "block_idx": 413,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 22,
+      "breadcrumb": "(规范性附录)",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 414,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 22,
+      "breadcrumb": "失效处理",
+      "content": "失效处理"
+    },
+    {
+      "block_idx": 415,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "失效处理",
+      "content": "除另有协议外，失效处理按下列规定进行："
+    },
+    {
+      "block_idx": 416,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "失效处理 > D.1 严重失效",
+      "content": "D.1 严重失效"
+    },
+    {
+      "block_idx": 417,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "失效处理 > D.1 严重失效",
+      "content": "a）当出现严重锈蚀，短、断路，接触不良等功能异常视为严重失效。"
+    },
+    {
+      "block_idx": 418,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "失效处理 > D.1 严重失效",
+      "content": "b）对于严重失效，要进行失效分析，并提供失效分析报告。分析结果若与批次有关，则该批不得交货。"
+    },
+    {
+      "block_idx": 419,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "失效处理 > D.2 异常数据处理",
+      "content": "D.2 异常数据处理"
+    },
+    {
+      "block_idx": 420,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "失效处理 > D.2 异常数据处理",
+      "content": "对于抽样检验，要对检验结果的数据进行统计分析，当数据分布出现异常时，应按GJB 192B-2011的有关规定采取有效措施妥善处理。"
+    },
+    {
+      "block_idx": 421,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "失效处理 > D.3 归零要求",
+      "content": "D.3 归零要求"
+    },
+    {
+      "block_idx": 422,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "失效处理 > D.3 归零要求",
+      "content": "应按GJB 841-1990规定，确立失效报告、失效分析和纠正措施系统；对于元件在验收检验及使用过程中出现的本质失效，承制方应按“定位准确、机理清楚、问题复现、措施有效、举一反三”的要求进行归零，并提供报告。"
+    },
+    {
+      "block_idx": 423,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "失效处理 > D.3 归零要求",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 424,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "失效处理 > D.3 归零要求",
+      "content": "18"
+    },
+    {
+      "block_idx": 425,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 23,
+      "breadcrumb": "附录E",
+      "content": "附录E"
+    },
+    {
+      "block_idx": 426,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 23,
+      "breadcrumb": "(规范性附录)",
+      "content": "(规范性附录)"
+    },
+    {
+      "block_idx": 427,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 23,
+      "breadcrumb": "超声波检查",
+      "content": "超声波检查"
+    },
+    {
+      "block_idx": 428,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E. 1 范围",
+      "content": "E. 1 范围"
+    },
+    {
+      "block_idx": 429,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E. 1 范围",
+      "content": "本附录规定了电容器超声波检查的程序、方法和判据。"
+    },
+    {
+      "block_idx": 430,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.2 引用文件",
+      "content": "E.2 引用文件"
+    },
+    {
+      "block_idx": 431,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.2 引用文件",
+      "content": "本章无内容。"
+    },
+    {
+      "block_idx": 432,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.3 设备",
+      "content": "E.3 设备"
+    },
+    {
+      "block_idx": 433,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.3 设备",
+      "content": "超声波无损检测的原理是利用超声波的穿透与反射的特性来检测物体中的缺陷。超声波检测仪可选用A-Scan、C-Scan、Q-Ban、T-Scan、3V等扫描方式，将电容器芯片内部空洞、分层、裂纹等缺陷，以波形信号和黑白明暗反差的图像将扫描结果显示出来（图像显示选用对称的黑白颜色图）。通过黑白颜色的渐变和反差，结合波形信号和扫描图像，来判定和测量缺陷。"
+    },
+    {
+      "block_idx": 434,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.4 检查方法",
+      "content": "E.4 检查方法"
+    },
+    {
+      "block_idx": 435,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.4.1 备扫阶段",
+      "content": "E.4.1 备扫阶段"
+    },
+    {
+      "block_idx": 436,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.4.1 备扫阶段",
+      "content": "将电容器样品整齐有序地水平排布在环树脂玻璃层压板或玻璃平板等载板上，然后将排布好的载板放入超声波检测仪水槽中，用吹瓶驱除电容器表面或边缘气泡。耦合流体应是去离子水或纯净水。选择75MHz的探头，安装到超声波检测仪上。"
+    },
+    {
+      "block_idx": 437,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.4.2 扫描阶段",
+      "content": "E.4.2 扫描阶段"
+    },
+    {
+      "block_idx": 438,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.4.2 扫描阶段",
+      "content": "将探头降至水中，移到样品的上方，初步扫描确认样品位置。"
+    },
+    {
+      "block_idx": 439,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.4.2 扫描阶段",
+      "content": "将光标点击在样品上，先聚焦电容器上表面的TOF $_{上}$ 值，把“绿色门线”移到上表面波形处，上、下调节探头高度（同时调节能量大小），直到找出上表面正波最大值的TOF $_{上}$ 值。此时扫描能得到样品表面超声图像。"
+    },
+    {
+      "block_idx": 440,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.4.2 扫描阶段",
+      "content": "聚焦电容器下表面的TOF $_{下}$ 值，把“绿色门线”移到下表面波形处（上表面正波后面出现的第一个负波），调节能量大小并上、下调节探头高度，直到找出下表面负波绝对值最大的TOF $_{下}$ 值。"
+    },
+    {
+      "block_idx": 441,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.4.2 扫描阶段",
+      "content": "若向下聚焦一直不能找出负波绝对值的最大值，说明电容器较厚不能穿透，需要更换穿透能力更强的探头或对电容器正、反两面分别聚焦扫描。"
+    },
+    {
+      "block_idx": 442,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.4.2 扫描阶段",
+      "content": "计算TOF= $\\left(\\mathrm{TOF}_{\\text{上}}+\\mathrm{TOF}_{\\text{下}}\\right)/2$ ，将探头调到TOF值处，把“绿色门线”移到电容器上、下表面之间的整个内部区域，然后设置扫描面积、扫描中心点、速度等参数，最后开始扫描。"
+    },
+    {
+      "block_idx": 443,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.4.3 观察判定",
+      "content": "E.4.3 观察判定"
+    },
+    {
+      "block_idx": 444,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.4.3 观察判定",
+      "content": "依据E.5 超声波检查判据，对扫描得出的图像进行判定，剔除载板上的不良品。"
+    },
+    {
+      "block_idx": 445,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.4.4 样品处理",
+      "content": "E.4.4 样品处理"
+    },
+    {
+      "block_idx": 446,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.4.4 样品处理",
+      "content": "超声波检测结束后，合格品用酒精进行清洗，然后置于85℃的烘箱中烘干1小时。"
+    },
+    {
+      "block_idx": 447,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "content": "E.5 超声波检查判据"
+    },
+    {
+      "block_idx": 448,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "content": "扫描图像选用对称的黑白颜色图显示，见图E.1、E.2所示。图E.1、E.2均为合格品。"
+    },
+    {
+      "block_idx": 449,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 450,
+      "type": "text",
+      "heading_level": null,
+      "page": 23,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "content": "19"
+    },
+    {
+      "block_idx": 451,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "content": "空洞为扫描图像中，不规则的灰白亮点。空洞的任一直径长度不得大于 $50\\mu m$ 。内部空洞缺陷，见图E.3所示。"
+    },
+    {
+      "block_idx": 452,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "content": "分层指扫描图像中，不规则的灰白区域。分层缺陷，见图E.4所示。"
+    },
+    {
+      "block_idx": 453,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "content": "裂纹为扫描图像中，细长且有方向性的黑色或灰色或白色线条。裂纹缺陷，见图E.5所示。"
+    },
+    {
+      "block_idx": 454,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "content": "缺损为扫描图像中，样品边缘出现的异常凹坑。缺损缺陷，见图E.6所示。"
+    },
+    {
+      "block_idx": 455,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "content": "异常杂质为扫描图像中，样品内部灰色或白色的无方向性线条或呈现特殊图案的区域。内部异常杂质，见图E.7所示。"
+    },
+    {
+      "block_idx": 456,
+      "type": "figure",
+      "page": 24,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_001__p00/images/2fec2892169ea8a72edda5ded36ef30c9d9f28ea43242563e6cad4bac1249fb9.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 457,
+      "type": "figure",
+      "page": 24,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "caption": "图 E.1 底面回声消失扫描（Loss of Back Echo）",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_001__p00/images/494515ccf60ffa5bd9301578594d9deff6534ac90f063a6bf0d17acc2dbc5e6a.jpg",
+      "content": "图 E.1 底面回声消失扫描（Loss of Back Echo）",
+      "vlm_transcription": "图 E.1 底面回声消失扫描（Loss of Back Echo）\n\n1) 图表类型与物理含义：  \n   该图为超声波检测中底面回声消失的典型示意图，用于判断电容器内部是否存在分层、空洞或脱层等缺陷。当超声波在材料内部传播时，若存在缺陷导致声波能量被散射或吸收，底面回声信号将显著减弱或完全消失。\n\n2) 坐标轴名称与单位：  \n   无明确坐标轴，为二维灰度图像，横纵坐标未标注，仅表示超声波扫描区域的声学响应分布。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 图像中心为大面积黑色区域，表示底面回声消失，即超声波信号在该区域未返回或返回信号极弱。  \n   - 周边存在灰度渐变区域，表示声波反射强度由强到弱的过渡，反映缺陷边缘的声学衰减。  \n   - 无具体数值坐标，但可定性判断：底面回声消失区域（黑色）为缺陷区，其边界为声学信号从正常到消失的临界点。\n\n4) 体现的参数耦合或应力限制关系：  \n   - 底面回声消失与材料内部缺陷（如分层、空洞）直接相关，反映封装完整性。  \n   - 超声波检测中，回声强度与材料密度、界面结合状态、缺陷尺寸和位置耦合。  \n   - 当缺陷尺寸超过超声波波长或界面结合失效时，底面回声消失，表明产品不可靠。  \n   - 该图用于判定是否满足“无底面回声消失”（No Loss of Back Echo）的可靠性要求，是封装质量的关键判据。"
+    },
+    {
+      "block_idx": 458,
+      "type": "figure",
+      "page": 24,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "caption": "图 E.2 实体扫描（Bluk Scan） 图 E.3 空洞",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_001__p00/images/4ec8c456b5cee770a14cd6c25e696f4ba4e49c9733e1a498c6d488564ad4a1fb.jpg",
+      "content": "图 E.2 实体扫描（Bluk Scan） 图 E.3 空洞",
+      "vlm_transcription": "图 E.2 实体扫描（Bluk Scan）  \n1) 图表类型与物理含义：超声波检测中用于识别电容器内部实体结构的扫描图像，显示材料密度均匀性与内部缺陷（如空洞、裂纹）的分布情况。  \n2) 坐标轴名称与单位：无明确坐标轴，为二维灰度图像，灰度值反映超声波反射强度。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：图像中心为高密度实体区域（深黑色），边缘存在不规则亮斑（白色/浅灰色），表示材料界面或空洞；无具体数值或尺寸标注。  \n4) 体现的参数耦合或应力限制关系：无直接参数耦合或应力限制关系，仅用于定性判断内部结构完整性。"
+    },
+    {
+      "block_idx": 459,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 460,
+      "type": "text",
+      "heading_level": null,
+      "page": 24,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "content": "20"
+    },
+    {
+      "block_idx": 461,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_001__p00/images/9d43b388c1012d3a5d49fb649e794e31e895e08da69d83dd1fd1ec9d4d311493.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 462,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "caption": "图 E.4 分层",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_001__p00/images/46d013a20351724ce57ad619ab2241143a14963929a8df9c79c3d527edcc842f.jpg",
+      "content": "图 E.4 分层",
+      "vlm_transcription": "图 E.4 分层  \n1) 图表类型与物理含义：超声波检测图像，显示电容器内部存在分层缺陷的典型特征。  \n2) 坐标轴名称与单位：无坐标轴，为二维灰度成像。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：图像中呈现两个对称的、明亮的垂直条状区域，位于电容器主体内部，其边缘模糊，表明存在空隙或界面分离；底部有一条弧形亮带，可能为封装边缘或反射信号。  \n4) 体现的参数耦合或应力限制关系：分层缺陷通常由热应力、机械应力或材料不兼容引起，超声波检测通过反射信号强度和形态判断内部结构完整性，亮区对应高反射率区域，表明存在气隙或脱层，属于不可接受的失效模式。"
+    },
+    {
+      "block_idx": 463,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "caption": "图 E.5 裂纹",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_001__p00/images/442b55a1e00072a543ae2732b1f71caadfa6fe3eb4c0078adf167aa6c04236a6.jpg",
+      "content": "图 E.5 裂纹",
+      "vlm_transcription": "图 E.5 裂纹  \n1) 图表类型与物理含义：超声波检测图像，显示电容器内部裂纹缺陷的典型特征。  \n2) 坐标轴名称与单位：无坐标轴。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：图像右侧可见不规则条状反射信号，对应裂纹在超声波扫描中的回波特征；左侧为均匀暗区，代表无缺陷区域。  \n4) 体现的参数耦合或应力限制关系：裂纹表现为超声波信号的异常反射，其存在导致电容器内部结构完整性破坏，可能引发电性能失效。"
+    },
+    {
+      "block_idx": 464,
+      "type": "figure",
+      "page": 25,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "caption": "图 E.6 缺损 图 E.7 内部异常杂质",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_001__p00/images/7b49e1cfe7422726b88c6aa5091f9131ee4c8bf0d318d7b3206a96ff0e38e82e.jpg",
+      "content": "图 E.6 缺损 图 E.7 内部异常杂质",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 465,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "content": "Q/HJ 20006.1-2013"
+    },
+    {
+      "block_idx": 466,
+      "type": "text",
+      "heading_level": null,
+      "page": 25,
+      "breadcrumb": "超声波检查 > E.5 超声波检查判据",
+      "content": "21"
+    },
+    {
+      "block_idx": 467,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 26,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业标准更改单",
+      "content": "福建火炬电子科技股份有限公司企业标准更改单"
+    },
+    {
+      "block_idx": 468,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业标准更改单",
+      "content": "TE-QR-G377"
+    },
+    {
+      "block_idx": 469,
+      "type": "table",
+      "page": 26,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业标准更改单",
+      "caption": "",
+      "content": "<table><tr><td>更改次数</td><td colspan=\"4\">第1次更改</td></tr><tr><td>标准编号</td><td colspan=\"4\">Q/HJ20006.1-2013</td></tr><tr><td>标准名称</td><td colspan=\"4\">中国航天科工防御技术研究院专用(G)CC41型、(G)CT41G型、(G)CC4型和(G)CT4G型军用“七专”多层瓷介电容器详细规范</td></tr><tr><td colspan=\"5\">更改原因:(1)表3规定的2类产品容量范围102~104(X7R)的电压范围需要扩展,增加10V、16V电压产品。</td></tr><tr><td>标准章条号(或图表号)</td><td colspan=\"2\">更改前内容</td><td colspan=\"2\">更改后内容</td></tr><tr><td rowspan=\"2\">表3</td><td colspan=\"2\"></td><td colspan=\"2\"></td></tr><tr><td>102~104(X7R)</td><td>25V、50V、100V</td><td>102~104(X7R)</td><td>10V、16V、25V、50V、100V</td></tr><tr><td>申请</td><td colspan=\"4\">刘梦颖 2020.12.07</td></tr><tr><td>审核</td><td colspan=\"4\">王凯星 2020.12.07</td></tr><tr><td>标准化</td><td colspan=\"4\">黄张霞 2020.12.07</td></tr><tr><td>会签</td><td colspan=\"4\">黄宾祥 2020.12.7 胡玉楠 2020.12.07</td></tr><tr><td>批准</td><td colspan=\"4\">张文卫 2020.12.07</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 470,
+      "type": "text",
+      "heading_level": null,
+      "page": 26,
+      "breadcrumb": "福建火炬电子科技股份有限公司企业标准更改单",
+      "content": "第1页共1页"
+    }
+  ]
+}

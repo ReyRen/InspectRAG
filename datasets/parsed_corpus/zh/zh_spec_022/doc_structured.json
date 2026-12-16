@@ -1,0 +1,2950 @@
+{
+  "doc_id": "zh_spec_022",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "G RY99-A-3W-0.8Ω-G 北京七一八友晟电子有限公司  QRV 20061-2003【详细规范】.pdf",
+  "rel_path": "datasets/original/详细规范/G RY99-A-3W-0.8Ω-G 北京七一八友晟电子有限公司  QRV 20061-2003【详细规范】.pdf",
+  "total_pages": 24,
+  "num_parts": 1,
+  "size_bytes": 1042136,
+  "sha256": "2baa0276a5bd499dc66784aa8aeaa6d9ff5d7e1ef87414e7ab38f28c7e9bdb35",
+  "num_blocks": 359,
+  "num_vlm_transcribed": 3,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "G RY99-A-3W-0.8Ω-G 北京七一八友晟电子有限公司  QRV 20061-2003【详细规范】.pdf",
+      "content": "Q/RV"
+    },
+    {
+      "block_idx": 1,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "北京七一八友晟电子有限公司 企业军用标准",
+      "content": "北京七一八友晟电子有限公司 企业军用标准"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "北京七一八友晟电子有限公司 企业军用标准",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范",
+      "content": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范"
+    },
+    {
+      "block_idx": 4,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_022__p00/images/ae076c134223c7a44c3226a0c64cdc8e9b15cd05d404e98364af9b256f49edb5.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范",
+      "content": "2003-1-10 发布"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范",
+      "content": "2003-9-10 实施"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范",
+      "content": "北京七一八友晟电子有限公司 批准"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范",
+      "content": "标准化室"
+    },
+    {
+      "block_idx": 9,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范 > 前言",
+      "content": "本规范是包含产品全部要求的详细规范。"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范 > 前言",
+      "content": "本规范的附录A是规范性附录。"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范 > 前言",
+      "content": "本规范起草单位：北京七一八友晟电子有限公司。"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范 > 前言",
+      "content": "本规范主要起草人：李本德、雷雪华、毛贵蕊"
+    },
+    {
+      "block_idx": 14,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范 > 前言",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_022__p00/images/6bac46807d423939157b7fcee148e7eba52bdf94d94a1ef72cc2e3566446849d.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范 > 前言",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型 耐电冲击金属氧化膜固定电阻器 详细规范 > 前言",
+      "content": "I"
+    },
+    {
+      "block_idx": 17,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范",
+      "content": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范"
+    },
+    {
+      "block_idx": 18,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 1 范围",
+      "content": "本规范规定了RY94、RY95、RY97、RY98、RY99型耐电冲击金属氧化膜固定电阻器的详细要求。"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 1 范围",
+      "content": "本规范适用于有电冲击和熔断要求的RY94、RY95、RY97、RY98、RY99型耐电冲击金属氧化膜固定电阻器。"
+    },
+    {
+      "block_idx": 21,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 22,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 2.1 规范性引用文件",
+      "content": "2.1 规范性引用文件"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 2.1 规范性引用文件",
+      "content": "下列文件中的条款通过本规范的引用而成为本规范的条款。凡是注日期的引用文件，其随后所有的修改单（不包括勘误的内容）或修订版均不适用于本规范，然而，鼓励根据本标准达成协议的各方研究是否可使用这些文件的最新版本。凡是不标注日期的引用文件，其最新版本适用于本规范。"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 2.1 规范性引用文件",
+      "content": "GB/T 2471-1995 电阻器和电容器的优先数系"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 2.1 规范性引用文件",
+      "content": "GB/T 2691-1994 电阻器和电容器的标志代码"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 2.1 规范性引用文件",
+      "content": "GJB 179A-1996 计数抽样检验程序及表"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 2.1 规范性引用文件",
+      "content": "GJB 360A-1996 电子及电气元件试验方法"
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 2.2 优先顺序",
+      "content": "2.2 优先顺序"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 2.2 优先顺序",
+      "content": "本规范的规定与本规范引用文件有矛盾时，应以本规范的规定为准。"
+    },
+    {
+      "block_idx": 30,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 31,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.1 总则",
+      "content": "3.1 总则"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.1 总则",
+      "content": "RY94、RY95、RY97、RY98、RY99型耐电冲击金属氧化膜固定电阻器应符合本规范的所有要求。"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.1 总则",
+      "content": "其主要性能参数及特性见表1。"
+    },
+    {
+      "block_idx": 34,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.1 总则",
+      "caption": "表 1 性能汇总表",
+      "content": "<table><tr><td colspan=\"2\">型号</td><td colspan=\"2\">RY94</td><td colspan=\"2\">RY95</td><td colspan=\"2\">RY97</td><td colspan=\"2\">RY98</td><td colspan=\"2\">RY99</td></tr><tr><td>特性</td><td>A</td><td>B</td><td>A</td><td>B</td><td>A</td><td>B</td><td>A</td><td>B</td><td>A</td><td colspan=\"2\">B</td></tr><tr><td>熔断时间</td><td>≤300ms</td><td>不适用</td><td>≤5s</td><td>不适用</td><td>≤5s</td><td>不适用</td><td>≤5s</td><td>不适用</td><td>≤5s</td><td colspan=\"2\">不适用</td></tr><tr><td colspan=\"2\">极限电冲击功率</td><td colspan=\"2\">1Ω~5Ω: 145W;&gt;5Ω~36Ω: 100W</td><td colspan=\"2\">200W</td><td colspan=\"2\">250W</td><td colspan=\"2\">300W</td><td colspan=\"2\">800W</td></tr><tr><td colspan=\"2\">极限电冲击时间</td><td colspan=\"2\">100ms</td><td colspan=\"2\">100ms</td><td colspan=\"2\">200ms</td><td colspan=\"2\">300ms</td><td colspan=\"2\">300ms</td></tr><tr><td colspan=\"2\">70°C时的额定功耗</td><td colspan=\"2\">0.25W</td><td colspan=\"2\">0.5W</td><td colspan=\"2\">1W</td><td colspan=\"2\">2W</td><td colspan=\"2\">3W</td></tr><tr><td colspan=\"2\">零功耗时的最高环境温度</td><td colspan=\"2\">150°C</td><td colspan=\"2\">150°C</td><td colspan=\"2\">150°C</td><td colspan=\"2\">150°C</td><td colspan=\"2\">150°C</td></tr><tr><td colspan=\"2\">阻值范围</td><td colspan=\"2\">1Ω~36Ω</td><td colspan=\"2\">1Ω~36Ω</td><td colspan=\"2\">1Ω~36Ω</td><td colspan=\"2\">1Ω~36Ω</td><td colspan=\"2\">1Ω~36Ω</td></tr><tr><td colspan=\"2\">电阻-温度特性 $10^{-6}/^{\\circ}C$ </td><td colspan=\"2\">250</td><td colspan=\"2\">250</td><td colspan=\"2\">250</td><td colspan=\"2\">250</td><td colspan=\"2\">250</td></tr><tr><td rowspan=\"10\">阻值最大变化率±%</td><td>温度冲击(见3.8条)</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td></tr><tr><td>低温工作(见3.9条)</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td></tr><tr><td>一般电冲击(见3.10.1条)</td><td colspan=\"2\">0.2</td><td colspan=\"2\">0.2</td><td colspan=\"2\">0.2</td><td colspan=\"2\">0.2</td><td colspan=\"2\">0.2</td></tr><tr><td>极限电冲击(见3.10.2条)</td><td colspan=\"2\">3</td><td colspan=\"2\">3</td><td colspan=\"2\">3</td><td colspan=\"2\">3</td><td colspan=\"2\">3</td></tr><tr><td>介质耐压(见3.12条)</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td></tr><tr><td>耐焊接热(见3.14条)</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td></tr><tr><td>耐湿(见3.15条)</td><td colspan=\"2\">1.5</td><td colspan=\"2\">1.5</td><td colspan=\"2\">1.5</td><td colspan=\"2\">1.5</td><td colspan=\"2\">1.5</td></tr><tr><td>寿命(见3.17条)</td><td colspan=\"2\">1.0</td><td colspan=\"2\">1.0</td><td colspan=\"2\">1.0</td><td colspan=\"2\">1.0</td><td colspan=\"2\">1.0</td></tr><tr><td>冲击(见3.19条)</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td></tr><tr><td>高频振动(见3.20条)</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td><td colspan=\"2\">0.5</td></tr><tr><td colspan=\"2\">阻值允许偏差(±%)</td><td colspan=\"2\">5</td><td colspan=\"2\">5</td><td colspan=\"2\">5</td><td colspan=\"2\">5</td><td colspan=\"2\">5</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.1 总则",
+      "content": "Q/RV20061—2003"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.1 总则",
+      "content": "]"
+    },
+    {
+      "block_idx": 37,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.1 总则",
+      "caption": "[Continued Table] 表 1 性能汇总表",
+      "content": "",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 38,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.2 合格鉴定",
+      "content": "3.2 合格鉴定"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.2 合格鉴定",
+      "content": "按照本规范供货的电阻器应是经鉴定合格（见4.4）的产品。"
+    },
+    {
+      "block_idx": 40,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.3 材料",
+      "content": "3.3 材料"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.3 材料",
+      "content": "材料应符合本规范的规定。但是，当某种材料未明确规定时，应选用能使电阻器满足本规范性能要求的材料，任何材料的验收或认可都不能代替成品的验收。"
+    },
+    {
+      "block_idx": 42,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4 设计和结构",
+      "content": "3.4 设计和结构"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4 设计和结构",
+      "content": "Q/RV20061—2003"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4 设计和结构",
+      "content": "2"
+    },
+    {
+      "block_idx": 45,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4.1 设计、结构和外形尺寸",
+      "content": "3.4.1 设计、结构和外形尺寸"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4.1 设计、结构和外形尺寸",
+      "content": "电阻器的设计、结构和外形尺寸应符合图 1 的规定。每只电阻器应包括一个金属氧化膜电阻部件，并用不燃性防潮绝缘材料对其进行防护。"
+    },
+    {
+      "block_idx": 47,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4.1 设计、结构和外形尺寸",
+      "caption": "α: 引线根部漆层长度。",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_022__p00/images/14c398dceb61fa5e9afc88d9d4704121e9d7fd50b377abdc49f267dd07d54977.jpg",
+      "content": "α: 引线根部漆层长度。",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸公差图，展示电阻器引线根部漆层长度的尺寸要求。  \n2) 坐标轴名称与单位：无坐标轴，为二维尺寸图，单位为毫米（mm）。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - α：引线根部漆层长度，标注最小值 α_min 和最大值 α_max。  \n   - l：引线根部到电阻体端部的长度，为固定尺寸。  \n   - L：电阻体总长度，为固定尺寸。  \n4) 体现的参数耦合或应力限制关系：α_min 和 α_max 定义了引线根部漆层长度的公差范围，确保引线与电阻体连接处的机械强度和电气绝缘性能，防止因漆层过短导致绝缘失效或过长影响装配。"
+    },
+    {
+      "block_idx": 48,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4.1 设计、结构和外形尺寸",
+      "caption": "",
+      "footnote": "单位为 $\\mathrm{mm}$",
+      "img_rel_path": "parts/zh_spec_022__p00/images/49b98dbb762f394eb6ab1c232c06784418ab40ec94b28c94a15e08d6ee375044.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，表示电阻器的圆形主体及其外径D。\n2) 坐标轴名称与单位：无坐标轴，D为直径，单位为毫米（mm）。\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：D为电阻器的外径尺寸。\n4) 体现的参数耦合或应力限制关系：无。"
+    },
+    {
+      "block_idx": 49,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4.1 设计、结构和外形尺寸",
+      "caption": "图1 电阻器外形图",
+      "content": "<table><tr><td rowspan=\"2\" colspan=\"2\">尺寸符号</td><td>L</td><td>D</td><td colspan=\"3\">l</td><td colspan=\"3\">d</td><td>α</td></tr><tr><td>最大</td><td>最大</td><td>最小</td><td>标称</td><td>最大</td><td>最小</td><td>标称</td><td>最大</td><td>最大</td></tr><tr><td rowspan=\"5\">数值</td><td>RY94</td><td>7</td><td>2.5</td><td>24</td><td>27</td><td>30</td><td>0.55</td><td>0.6</td><td>0.65</td><td>1</td></tr><tr><td>RY95</td><td>10.5</td><td>3.9</td><td>24</td><td>27</td><td>30</td><td>0.55</td><td>0.6</td><td>0.65</td><td>1</td></tr><tr><td>RY97</td><td>13.0</td><td>4.5</td><td>24</td><td>27</td><td>30</td><td>0.75</td><td>0.8</td><td>0.85</td><td>2.0</td></tr><tr><td>RY98</td><td>16.0</td><td>6.5</td><td>24</td><td>27</td><td>30</td><td>0.75</td><td>0.8</td><td>0.85</td><td>2.0</td></tr><tr><td>RY99</td><td>24.9</td><td>9.5</td><td>24</td><td>27</td><td>30</td><td>0.75</td><td>0.8</td><td>0.85</td><td>2.0</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4.2 引出线",
+      "content": "3.4.2 引出线"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4.2 引出线",
+      "content": "引出线为镀锡铜线，以便于焊接。"
+    },
+    {
+      "block_idx": 52,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.5 额定功耗",
+      "content": "3.5 额定功耗"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.5 额定功耗",
+      "content": "电阻器应该有一个在 $70^{\\circ}$ C 环境温度下按满负荷连续工作而确定的额定功耗值。这个额定功耗值取决于电阻器满足寿命要求的能力（见 3.17）。当环境温度超过 $70^{\\circ}$ C 时应按图 2 中的曲线降额。"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.5 额定功耗",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.5 额定功耗",
+      "content": "3"
+    },
+    {
+      "block_idx": 56,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4.1 设计、结构和外形尺寸",
+      "content": "3.4.1 设计、结构和外形尺寸"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4.1 设计、结构和外形尺寸",
+      "content": "电阻器的设计、结构和外形尺寸应符合图1的规定。每只电阻器应包括一个金属氧化膜电阻部件，并用不燃性防潮绝缘材料对其进行防护。"
+    },
+    {
+      "block_idx": 58,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4.1 设计、结构和外形尺寸",
+      "caption": "α: 引线根部漆层长度。",
+      "footnote": "单位为 $\\mathrm{mm}$",
+      "img_rel_path": "parts/zh_spec_022__p00/images/17a4f95912c01d4841142a32e79b45259e96ba115483fef766f70c04d741d95f.jpg",
+      "content": "α: 引线根部漆层长度。",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为RY99型金属氧化膜固定电阻器的外形尺寸图，展示了电阻器的轴向引线结构及其关键几何参数。\n\n2) 坐标轴名称与单位：  \n   无坐标轴，为二维工程尺寸图，所有尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - d：引线直径，单位 mm。  \n   - α：引线根部漆层长度，单位 mm。  \n   - l：引线伸出电阻体端部的长度，单位 mm。  \n   - L：电阻体主体长度，单位 mm。  \n   - D：电阻体主体外径，单位 mm。  \n   （注：图中未提供具体数值，仅标注符号参数。）\n\n4) 体现的参数耦合或应力限制关系：  \n   - 引线根部漆层长度 α 与引线直径 d 存在设计约束，确保引线与电阻体连接处的绝缘可靠性。  \n   - 引线伸出长度 l 与电阻体长度 L 共同决定电阻器整体尺寸，影响安装空间与机械强度。  \n   - 外径 D 与长度 L 决定电阻体的体积与散热能力，间接影响功率承受能力。  \n   - 所有尺寸参数共同构成电阻器的机械兼容性与电气连接可靠性边界。"
+    },
+    {
+      "block_idx": 59,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4.1 设计、结构和外形尺寸",
+      "caption": "图 1 电阻器外形图",
+      "content": "<table><tr><td rowspan=\"2\" colspan=\"2\">尺寸符号</td><td>L</td><td>D</td><td colspan=\"3\">l</td><td colspan=\"3\">d</td><td>α</td></tr><tr><td>最大</td><td>最大</td><td>最小</td><td>标称</td><td>最大</td><td>最小</td><td>标称</td><td>最大</td><td>最大</td></tr><tr><td rowspan=\"5\">数值</td><td>RY94</td><td>7</td><td>2.5</td><td>24</td><td>27</td><td>30</td><td>0.55</td><td>0.6</td><td>0.65</td><td>1</td></tr><tr><td>RY95</td><td>10.5</td><td>3.9</td><td>24</td><td>27</td><td>30</td><td>0.55</td><td>0.6</td><td>0.65</td><td>1</td></tr><tr><td>RY97</td><td>13.0</td><td>4.5</td><td>24</td><td>27</td><td>30</td><td>0.75</td><td>0.8</td><td>0.85</td><td>2.0</td></tr><tr><td>RY98</td><td>16.0</td><td>6.5</td><td>24</td><td>27</td><td>30</td><td>0.75</td><td>0.8</td><td>0.85</td><td>2.0</td></tr><tr><td>RY99</td><td>24.9</td><td>9.5</td><td>24</td><td>27</td><td>30</td><td>0.75</td><td>0.8</td><td>0.85</td><td>2.0</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 60,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4.2 引出线",
+      "content": "3.4.2 引出线"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.4.2 引出线",
+      "content": "引出线为镀锡铜线，以便于焊接。"
+    },
+    {
+      "block_idx": 62,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.5 额定功耗",
+      "content": "3.5 额定功耗"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.5 额定功耗",
+      "content": "电阻器应该有一个在 $70^{\\circ}$ C 环境温度下按满负荷连续工作而确定的额定功耗值。这个额定功耗值取决于电阻器满足寿命要求的能力（见 3.17）。当环境温度超过 $70^{\\circ}$ C 时应按图 2 中的曲线降额。"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.5 额定功耗",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.5 额定功耗",
+      "content": "3"
+    },
+    {
+      "block_idx": 66,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.6 额定电压",
+      "content": "3.6 额定电压"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.6 额定电压",
+      "content": "电阻器应该有一个相当于额定功耗的额定直流（d.c.）或近似于正弦波的工频交流有效值（a.c.r.m.s.）连续工作电压，该电压按下式确定："
+    },
+    {
+      "block_idx": 68,
+      "type": "equation",
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.6 额定电压",
+      "content": "$$\nU _ {R} = \\sqrt {P \\times R}\n$$"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.6 额定电压",
+      "content": "式中： $L_{R}$ ——额定电压，V；"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.6 额定电压",
+      "content": "P—额定功耗，W；"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.6 额定电压",
+      "content": "$P$ —标称阻值， $\\Omega$ 。"
+    },
+    {
+      "block_idx": 72,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.7 直流电阻",
+      "content": "3.7 直流电阻"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.7 直流电阻",
+      "content": "当按4.6.2条规定测试时，电阻器的直流电阻应在规定的标称阻值允许偏差范围之内（见6.2.6）。"
+    },
+    {
+      "block_idx": 74,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.8 温度冲击",
+      "content": "3.8 温度冲击"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.8 温度冲击",
+      "content": "当按4.6.3条规定试验时，电阻器应无机械损伤，阻值变化不应超过± $(0.5\\%R+0.05\\Omega)$ 。"
+    },
+    {
+      "block_idx": 76,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.9 低温工作",
+      "content": "3.9 低温工作"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.9 低温工作",
+      "content": "当按4.6.4条规定试验时，电阻器应无机械损伤，阻值变化不应超过±（0.5%R+0.05Ω）。"
+    },
+    {
+      "block_idx": 78,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.10 电冲击",
+      "content": "3.10 电冲击"
+    },
+    {
+      "block_idx": 79,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.10.1 一般电冲击",
+      "content": "3.10.1 一般电冲击"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.10.1 一般电冲击",
+      "content": "当按4.6.5条规定进行试验时，电阻器应无飞弧、燃烧或焦化现象；阻值变化不应超过±（0.2%R - 0.05Ω）；"
+    },
+    {
+      "block_idx": 81,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.10.2 极限电冲击",
+      "content": "3.10.2 极限电冲击"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.10.2 极限电冲击",
+      "content": "当按4.6.5条规定进行试验时，电阻器应无燃烧现象；阻值变化不应超过± $(3\\%R+0.05\\Omega)$ 。"
+    },
+    {
+      "block_idx": 83,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.11 引出端强度",
+      "content": "3.11 引出端强度"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.11 引出端强度",
+      "content": "当按4.6.6条规定试验时，引出端不应出现断裂、松动或其他机械损伤；阻值变化不应超过±(0.5%R=0.05Ω)。"
+    },
+    {
+      "block_idx": 85,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.12 介质耐压",
+      "content": "3.12 介质耐压"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.12 介质耐压",
+      "content": "当按4.6.7条规定试验时，电阻器应无机械损伤、闪络、飞弧或绝缘击穿现象；阻值变化不应超过 $= 0.5\\% R + 0.05\\Omega$ 。"
+    },
+    {
+      "block_idx": 87,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 313 绝缘电阻",
+      "content": "313 绝缘电阻"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 313 绝缘电阻",
+      "content": "当按4.6.8条规定测试时，绝缘电阻不应低于 $10G\\Omega$ 。"
+    },
+    {
+      "block_idx": 89,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.14 耐焊接热",
+      "content": "3.14 耐焊接热"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.14 耐焊接热",
+      "content": "当按4.6.9条规定试验时，电阻器应无机械损伤；阻值变化不应超过±（0.5%R+0.05Ω）。"
+    },
+    {
+      "block_idx": 91,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.15 耐湿",
+      "content": "3.15 耐湿"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.15 耐湿",
+      "content": "1. $\\frac{1}{2}$ ."
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.15 耐湿",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.15 耐湿",
+      "content": "4"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.15 耐湿",
+      "content": "当按 4.6.10 条规定试验时，电阻器应无机械损伤；阻值变化不应超过±（1.5%R+0.05Ω）。试验后，介质耐压应符合 3.12 条的规定，绝缘电阻不应低于 100MΩ。"
+    },
+    {
+      "block_idx": 96,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.16 电阻一温度特性",
+      "content": "3.16 电阻一温度特性"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.16 电阻一温度特性",
+      "content": "当按 4.6.11 条规定测试时，表 8 中每个温度下相对于室温的电阻-温度特性不应超过 $\\pm250\\times10^{-6}$ ℃。"
+    },
+    {
+      "block_idx": 98,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.17 寿命",
+      "content": "3.17 寿命"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.17 寿命",
+      "content": "当按4.6.12条规定试验时，电阻器应无机械损伤；阻值变化不应超过±（ $1.0\\% \\mathrm{R} + 0.05\\Omega$ ）。"
+    },
+    {
+      "block_idx": 100,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.18 可焊性",
+      "content": "3.18 可焊性"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.18 可焊性",
+      "content": "当按4.6.13条规定试验时，电阻器的引出线应满足试验方法中对导线引出端的判据。"
+    },
+    {
+      "block_idx": 102,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.19 冲击（规定脉冲）",
+      "content": "3.19 冲击（规定脉冲）"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.19 冲击（规定脉冲）",
+      "content": "当按4.6.14条规定试验时，电阻器应无机械损伤；阻值变化不应超过±（0.5%R+0.05Ω）。试验过程中应无电气不连续现象。"
+    },
+    {
+      "block_idx": 104,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.20 高频振动",
+      "content": "3.20 高频振动"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.20 高频振动",
+      "content": "当按4.6.15条规定试验时，电阻器应无机械损伤；阻值变化不应超过±（0.5%R+0.05Ω）。试验过程中应无电气不连续现象。"
+    },
+    {
+      "block_idx": 106,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.21 标志",
+      "content": "3.21 标志"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.21 标志",
+      "content": "在电阻器主体上应用色带标出标称阻值、标称阻值允许偏差及耐电冲击标记，以上标志应符合6.2.5条规定。在包装盒上应标出制造厂商标、产品型号、额定功耗、极限电冲击功耗、特性、标称阻值、标称阻值允许偏差、生产批号。"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.21 标志",
+      "content": "所有试验结束后标志应保持清楚。"
+    },
+    {
+      "block_idx": 109,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.22 加工质量",
+      "content": "3.22 加工质量"
+    },
+    {
+      "block_idx": 110,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.22.1 加工",
+      "content": "3.22.1 加工"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.22.1 加工",
+      "content": "电阻器应采用使其质量一致的方法进行加工，不应有影响寿命、使用性能或外观的其它缺陷。"
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.22.2 焊接",
+      "content": "3.22.2 焊接"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.22.2 焊接",
+      "content": "当进行焊接时，只能采用非腐蚀性焊接，但在焊接后能将腐蚀性成份完全除去的情况除外。焊接前电气连接处的机械牢靠，焊接后应保持电气连续。"
+    },
+    {
+      "block_idx": 114,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.23 耐溶剂性",
+      "content": "3.23 耐溶剂性"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.23 耐溶剂性",
+      "content": "当按4.6.16条规定试验时，电阻器应无机械损伤，标志应清楚。"
+    },
+    {
+      "block_idx": 116,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.24 熔断特性",
+      "content": "3.24 熔断特性"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.24 熔断特性",
+      "content": "当按 4.6.17 条规定试验时，流过电阻器的电流下降到最初试验电流的 1/50 以下称为熔断。从对电阻器加上规定的过负荷开始，到发生熔断时所需的时间称为熔断时间。熔断时间应满足表 1 规定。"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.24 熔断特性",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 3.24 熔断特性",
+      "content": "5"
+    },
+    {
+      "block_idx": 120,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 121,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.1 责任",
+      "content": "4.1 责任"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.1 责任",
+      "content": "除非合同或订单中另有规定，承制方应负责完成本规范的所有检验。除合同中另有规定外，承制方可以使用他自己的或任何其它适合于完成本规范规定检验要求的设施，但有关主管部门不许可的除外。"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.1 责任",
+      "content": "所有产品必须符合本规范第3章全部要求。本规范规定的检验应成为承制方的整个检验体系的一部分。如果合同中包括本规范未规定的检验要求，承制方还应保证提交验收的产品符合合同要求。质量一致性检验的抽样不允许提交明知有缺陷的产品，也不能要求订购方接受有缺陷的产品。"
+    },
+    {
+      "block_idx": 124,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.2 检验分类",
+      "content": "4.2 检验分类"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.2 检验分类",
+      "content": "本规范规定的检验分为："
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.2 检验分类",
+      "content": "a) 鉴定检验"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.2 检验分类",
+      "content": "b) 质量一致性检验。"
+    },
+    {
+      "block_idx": 128,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.3 检验条件和注意事项",
+      "content": "4.3 检验条件和注意事项"
+    },
+    {
+      "block_idx": 129,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.3.1 检验条件",
+      "content": "4.3.1 检验条件"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.3.1 检验条件",
+      "content": "除非本规范中另有规定，所有检验都应在 GJB360A “一般要求” 中规定的标准大气条件下进行。"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.3.2 注意事项",
+      "content": "4.3.2 注意事项"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.3.2 注意事项",
+      "content": "除耐湿和温度冲击试验外，在检验过程中应采取适当措施以防潮气在电阻器上凝聚。在将电阻器的引线焊在接线端上时也应采取措施以防产生热损伤。"
+    },
+    {
+      "block_idx": 133,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4 鉴定检验",
+      "content": "4.4 鉴定检验"
+    },
+    {
+      "block_idx": 134,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.1 试验室",
+      "content": "4.4.1 试验室"
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.1 试验室",
+      "content": "鉴定检验应在有关部门认可的试验室进行。"
+    },
+    {
+      "block_idx": 136,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.2 抽样",
+      "content": "4.4.2 抽样"
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.2 抽样",
+      "content": "样品应从生产线上、并且是用正常生产所用的设备和工艺生产出来的产品中随机抽取。每个型号的电阻器应单独进行鉴定。"
+    },
+    {
+      "block_idx": 138,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.3 检验程序",
+      "content": "4.4.3 检验程序"
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.3 检验程序",
+      "content": "鉴定检验应按表2规定的项目和顺序进行检验。所有样品都应经过1组的检验，然后50只样品 $^{注}$ 按照表2的规定分到2至5组进行各组的检验。"
+    },
+    {
+      "block_idx": 140,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.4 不合格品数",
+      "content": "4.4.4 不合格品数"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.4 不合格品数",
+      "content": "不合格品数超过表 2 规定的不合格品数时，则鉴定检验为不合格。"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.4 不合格品数",
+      "content": "6"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.4 不合格品数",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.4 不合格品数",
+      "content": "注：50 只样品是抽取一种阻值的样品数。"
+    },
+    {
+      "block_idx": 145,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.4 不合格品数",
+      "caption": "表 2 鉴定检验",
+      "content": "<table><tr><td>检验项目</td><td>要求章条号</td><td>方法章条号</td><td>允许不合格品数 $^a$ </td></tr><tr><td>1组一所有样品外观和机械检查 $^b$ 直流电阻 $^c$ </td><td>见3.3到3.4.1,3.21到3.22.13.7</td><td>4.6.14.6.2</td><td rowspan=\"6\">0</td></tr><tr><td>2组-10只样品温度冲击 $^c$ 低温工作电冲击(一般电冲击)引出端强度</td><td>3.83.93.10.13.11</td><td>4.6.34.6.44.6.54.6.6</td></tr><tr><td>3组-10只样品介质耐压 $^c$ 绝缘电阻温度冲击耐焊接热耐湿</td><td>3.123.133.83.143.15</td><td>4.6.74.6.84.6.34.6.94.6.10</td></tr><tr><td>4组-10只样品电阻-温度特性 $^c$ 寿命</td><td>3.163.17</td><td>4.6.114.6.12</td></tr><tr><td>5组-10只样品电冲击(极限电冲击)熔断特性 $^d$ </td><td>3.10.23.24</td><td>4.6.54.6.17</td></tr><tr><td>6组-10只样品可焊性耐溶剂性冲击(规定脉冲)弯频振动</td><td>3.183.233.193.20</td><td>4.6.134.6.164.6.144.6.15</td></tr><tr><td colspan=\"4\">a.一个电阻器在一组的一项或一项以上试验中不合格时,算作一个不合格品。b.标志不合格是指那些不清楚、不正确或不完全的标志。c.非破坏性试验。d.仅适用于A特性。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.4 不合格品数",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.4.4 不合格品数",
+      "content": "7"
+    },
+    {
+      "block_idx": 148,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5 质量一致性检验",
+      "content": "4.5 质量一致性检验"
+    },
+    {
+      "block_idx": 149,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1 逐批检验",
+      "content": "4.5.1 逐批检验"
+    },
+    {
+      "block_idx": 150,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.1 逐批检验的组成",
+      "content": "4.5.1.1 逐批检验的组成"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.1 逐批检验的组成",
+      "content": "逐批检验应由 A 组和 B 组检验组成。除了 C 组检验不合格时应按 4.5.2.4 条规定处理之外，已通过 A 组和 B 组检验的产品不必因等待 C 组检验结果而延期交货。"
+    },
+    {
+      "block_idx": 152,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.2 检验批",
+      "content": "4.5.1.2 检验批"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.2 检验批",
+      "content": "一个检验批应由同一型号、同一特性、同一涂层的电阻器组成。一个检验批的周期最长不得超过一个月。"
+    },
+    {
+      "block_idx": 154,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.3 拒收批",
+      "content": "4.5.1.3 拒收批"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.3 拒收批",
+      "content": "如果一个检验批被拒收，承制方可对该批进行返工以改进缺陷或剔除不合格品，并重新提交检验。重新提交的批应与新的批分开，并应清楚地标出是重新提交批。重新提交批应采用 GJB179A 中的加严检验程序进行检验。"
+    },
+    {
+      "block_idx": 156,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.4 A组检验",
+      "content": "4.5.1.4 A组检验"
+    },
+    {
+      "block_idx": 157,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.4.1 检验程序",
+      "content": "4.5.1.4.1 检验程序"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.4.1 检验程序",
+      "content": "A 组检验应由表 3 规定的项目并用同一套样品按照规定的顺序进行检验。"
+    },
+    {
+      "block_idx": 159,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.4.2 抽样方案",
+      "content": "4.5.1.4.2 抽样方案"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.4.2 抽样方案",
+      "content": "统计抽样和检验应按 GJB179A 的一般检查水平 II，可接受质量水平（AQL）应符合表 3 的规定。严重不合格品和轻不合格品按 GJB179A 中的定义。样品中的标称阻值和阻值允许偏差应有代表性，并尽可能与该批中的电阻器成比例"
+    },
+    {
+      "block_idx": 161,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.4.2 抽样方案",
+      "caption": "表 3 A 组检验",
+      "content": "<table><tr><td rowspan=\"2\">检验项目</td><td rowspan=\"2\">要求章条号</td><td rowspan=\"2\">方法章条号</td><td colspan=\"2\">AQL</td></tr><tr><td>严重不合格品</td><td>轻不合格品</td></tr><tr><td>外观和机械检查:</td><td></td><td></td><td></td><td></td></tr><tr><td>主轴尺寸</td><td>3.4</td><td rowspan=\"4\">4.6.1</td><td rowspan=\"4\">1.0</td><td rowspan=\"4\">4.0</td></tr><tr><td>引线直径和长度</td><td>3.4</td></tr><tr><td>标志</td><td>3.21</td></tr><tr><td>加工质量</td><td>3.22</td></tr><tr><td>直流电阻</td><td>3.7</td><td>4.6.2</td><td>1.0</td><td>/</td></tr><tr><td colspan=\"5\">a. 标志不合格品是指那些不清楚,不正确或不完全的标志。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.4.2 抽样方案",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.4.2 抽样方案",
+      "content": "8"
+    },
+    {
+      "block_idx": 164,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.5 B组检验",
+      "content": "4.5.1.5 B组检验"
+    },
+    {
+      "block_idx": 165,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.5.1 检验程序",
+      "content": "4.5.1.5.1 检验程序"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.5.1 检验程序",
+      "content": "B 组检验应按表 4 规定的项目和顺序进行检验"
+    },
+    {
+      "block_idx": 167,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.5.1 检验程序",
+      "caption": "表 4 B 组检验",
+      "content": "<table><tr><td>检验项目</td><td>要求章条号</td><td>方法章条号</td></tr><tr><td>电阻-温度特性</td><td>3.16</td><td>4.6.11</td></tr><tr><td>介质耐压a</td><td>3.12</td><td>4.6.7</td></tr><tr><td>温度冲击</td><td>3.8</td><td>4.6.3</td></tr><tr><td>电冲击</td><td>3.10</td><td>4.6.5</td></tr><tr><td>熔断特性b</td><td>3.24</td><td>4.6.17</td></tr><tr><td colspan=\"3\">a.仅作大气压下的。b.仅适用于A特性。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 168,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.5.2 抽样方案",
+      "content": "4.5.1.5.2 抽样方案"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.5.2 抽样方案",
+      "content": "B 组检验的样品应从经过 A 组检验合格的批中抽取。统计抽样和检验应按 GJB179A 的特殊检查水平 S-4，可接受质量水平（AQL）为 1.0。除非另有规定，合同开始应使用正常检验。"
+    },
+    {
+      "block_idx": 170,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.5.3 样品的处理",
+      "content": "4.5.1.5.3 样品的处理"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.1.5.3 样品的处理",
+      "content": "经受过 B 组检验的样品不应再按合同或订单交货。"
+    },
+    {
+      "block_idx": 172,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2 周期检验",
+      "content": "4.5.2 周期检验"
+    },
+    {
+      "block_idx": 173,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.1 周期检验的组成",
+      "content": "4.5.2.1 周期检验的组成"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.1 周期检验的组成",
+      "content": "周期检验应由 C 组检验组成。C 组检验应按表 5 规定的项目和顺序进行检验。样品应从该检验周期内生产的并经过 A 组和 B 组检验合格的批中按每个型号、每个特性进行抽取。"
+    },
+    {
+      "block_idx": 175,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.2 抽样方案",
+      "content": "4.5.2.2 抽样方案"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.2 抽样方案",
+      "content": "每六个月对每个型号、每个特性的最低阻值和最高阻值之间的60只样品进行检验。其中40只样品介于最低阻值和最高阻值之间的任一阻值经受C1组、C2组、C3组、C5组的检验，每组10只；余下的20只样品-10只接近或等于最高阻值，另10只接近或等于最低阻值）经受C4组的检验。"
+    },
+    {
+      "block_idx": 177,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.3 样品的处理",
+      "content": "4.5.2.3 样品的处理"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.3 样品的处理",
+      "content": "经受过 C 组检验的样品不应再按合同或订单交货。"
+    },
+    {
+      "block_idx": 179,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.4 替代检验",
+      "content": "4.5.2.4 替代检验"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.4 替代检验",
+      "content": "在 C 组检验中，可以用 A 特性的检验代替 B 特性的检验代替，但不能用 B 特性的检验代替 A 特性"
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.4 替代检验",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.4 替代检验",
+      "content": "9"
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.4 替代检验",
+      "content": "的检验代替。"
+    },
+    {
+      "block_idx": 184,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.4 替代检验",
+      "caption": "表 5 C 组检验",
+      "content": "<table><tr><td>检验项目</td><td>要求章条号</td><td>方法章条号</td><td>检验周期月</td><td>检验样品数只</td><td>允许不合格品数只</td></tr><tr><td>C1组</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>温度冲击</td><td>3.8</td><td>4.6.3</td><td></td><td></td><td></td></tr><tr><td>低温工作</td><td>3.9</td><td>4.6.4</td><td>6</td><td>10</td><td></td></tr><tr><td>电冲击(一般电冲击)</td><td>3.10.1</td><td>4.6.5</td><td></td><td></td><td></td></tr><tr><td>引出端强度</td><td>3.11</td><td>4.6.6</td><td></td><td></td><td></td></tr><tr><td>C2组</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>介质耐压</td><td>3.12</td><td>4.6.7</td><td></td><td></td><td></td></tr><tr><td>绝缘电阻</td><td>3.13</td><td>4.6.8</td><td>6</td><td>10</td><td></td></tr><tr><td>温度冲击</td><td>3.8</td><td>4.6.3</td><td></td><td></td><td></td></tr><tr><td>耐焊接热</td><td>3.14</td><td>4.6.9</td><td></td><td></td><td></td></tr><tr><td>耐湿</td><td>3.15</td><td>4.6.10</td><td></td><td></td><td></td></tr><tr><td>C3组</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>电阻-温度特性</td><td>3.16</td><td>4.6.11</td><td>6</td><td>10</td><td></td></tr><tr><td>寿命</td><td>3.17</td><td>4.6.12</td><td></td><td></td><td></td></tr><tr><td>C4组</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>电冲击(极限电冲击)</td><td>3.10.2</td><td>4.6.5</td><td>6</td><td>20</td><td></td></tr><tr><td>熔断特性 $^a$ </td><td>3.24</td><td>3.17</td><td></td><td></td><td></td></tr><tr><td>C5组</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>可焊性</td><td>3.18</td><td>4.6.13</td><td></td><td></td><td></td></tr><tr><td>耐溶剂性</td><td>3.23</td><td>4.6.16</td><td>6</td><td>10</td><td></td></tr><tr><td>冲击(规定脉冲)</td><td>3.19</td><td>4.6.14</td><td></td><td></td><td></td></tr><tr><td>高频振动</td><td>3.20</td><td>4.6.15</td><td></td><td></td><td></td></tr><tr><td colspan=\"6\">a. 仪适用于A特性</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 185,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.5 不合格",
+      "content": "4.5.2.5 不合格"
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.5 不合格",
+      "content": "如果C组检验不合格，承制方应对材料或工艺、或同时对两者采取纠正措施，并对那些基本上是在同样条件下、用同样的材料和工艺制造出来的、并且认为是属于同一种失效的、而且是能够修复的产品采取纠正措施。在采取纠正措施之前，产品的验收和发货应予暂停。在采取了纠正措施之后，应该重新抽取样品进行 C 组检验。A 组和 B 组检验可以重新开始，但是要一直等到 C 组重新检验结果表明采取的措施是成功的时候才能最后验收和发货。"
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.5 不合格",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.5.2.5 不合格",
+      "content": "10"
+    },
+    {
+      "block_idx": 189,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6 检验方法",
+      "content": "4.6 检验方法"
+    },
+    {
+      "block_idx": 190,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.1 外观和机械检查",
+      "content": "4.6.1 外观和机械检查"
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.1 外观和机械检查",
+      "content": "应检查电阻器以证明材料、设计、结构、外形尺寸、标志和加工质量是否符合相应的要求。（见3.3到3.4.1，3.21到3.22.1）"
+    },
+    {
+      "block_idx": 192,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.2 直流电阻（见3.7条）",
+      "content": "4.6.2 直流电阻（见3.7条）"
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.2 直流电阻（见3.7条）",
+      "content": "应按 GJB360A. 方法 303 以及下列规定测量阻值："
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.2 直流电阻（见3.7条）",
+      "content": "a）测量仪器：任何一项试验中都应使用同一台测量仪器；但不要求在所有试验中都必须使用同一台测量仪器；"
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.2 直流电阻（见3.7条）",
+      "content": "b) 测试电压：应使用直流电压测量阻值，该电压要保证有必要的测试灵敏度，并且不会使电阻器产生明显的温升，最高测试电压不应超过 0.1V。选定的测试电压应加到电阻器的引出端上，以后凡是测量阻值时都应使用这个选定的电压。"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.2 直流电阻（见3.7条）",
+      "content": "c) 温度：表 2 第 1 组中规定的阻值测量应在 $25^{\\circ}C \\pm 2^{\\circ}C$ 下进行。其它所有试验中，除非另有规定，每项试验的中间和最后测量阻值时的温度应在初始测量温度的 $\\pm 2^{\\circ}C$ 范围之内。"
+    },
+    {
+      "block_idx": 197,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.3 温度冲击（见3.8条）",
+      "content": "4.6.3 温度冲击（见3.8条）"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.3 温度冲击（见3.8条）",
+      "content": "应按 GJB360A. 方法 107 以及下列规定进行试验："
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.3 温度冲击（见3.8条）",
+      "content": "a) 安装：应采用除焊接以外的方法将电阻器安装固定；"
+    },
+    {
+      "block_idx": 200,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.3 温度冲击（见3.8条）",
+      "content": "b) 试验条件：采用 F;"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.3 温度冲击（见3.8条）",
+      "content": "c) 初始测量：应按 4.6.2 条规定测量直流电阻；"
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.3 温度冲击（见3.8条）",
+      "content": "d) 最后测量：应在试验后3h内，当电阻器在室温下达到稳定后按4.6.2条规定再次测量直流电阻。试验后应检查电阻器有无机械损伤。"
+    },
+    {
+      "block_idx": 203,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.4 低温工作（见3.9条）",
+      "content": "4.6.4 低温工作（见3.9条）"
+    },
+    {
+      "block_idx": 204,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.4.1 安装",
+      "content": "4.6.4.1 安装"
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.4.1 安装",
+      "content": "应该利用电阻器的引出端安装固定，每个电阻器的周围至少要有 25mm 的自由空间，安装件对气流围绕电阻器流动应无明显的阻碍作用。"
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.4.1 安装",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.4.1 安装",
+      "content": "11"
+    },
+    {
+      "block_idx": 208,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.4.2 程序",
+      "content": "4.6.4.2 程序"
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.4.2 程序",
+      "content": "按 4.6.2 条规定测量直流电阻，然后将安装好的电阻器放入室温状态的冷冻箱中。在不少于 1.5h 的时间内温度逐渐降到 $-65^{\\circ}-5^{\\circ}C$ 。在 C 组检验中，承制方可选择将电阻器放入已经调到最低温度的冷冻箱中。电阻器在最低温度下保持 1h 后，按 3.6 条规定施加满负荷连续工作电压 45min。电阻器可以单独加负荷也可以并联加负荷。去掉电压 15min 后，箱内温度应在 8h 时间之内逐渐回升到室温，从箱中取出电阻器并在 $25^{\\circ}C\\pm5^{\\circ}C$ 的温度下保持大约 24h，然后应按 4.6.2 条规定再次测量阻值，检查电阻器有无机械损伤。"
+    },
+    {
+      "block_idx": 210,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.5 电冲击（见3.10条）",
+      "content": "4.6.5 电冲击（见3.10条）"
+    },
+    {
+      "block_idx": 211,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.5.1 安装",
+      "content": "4.6.5.1 安装"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.5.1 安装",
+      "content": "电阻器应水平安装在自由空间，除安装基座之外，在距离电阻器75mm之内不应有任何物体存在，电阻器距离下面的安装基座不少于50mm。电阻器应安装在静止大气中，除电阻器工作发热而产生的对流之外不应有其它气流存在。"
+    },
+    {
+      "block_idx": 213,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.5.2 程序",
+      "content": "4.6.5.2 程序"
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.5.2 程序",
+      "content": "a) 初始测量：应按4.6.2条规定测量直流电阻；"
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.5.2 程序",
+      "content": "b) 试验条件：电冲击试验应使用直流稳压电源，直流电压应加在电阻器的引出端上。冲击电压和冲击时间见表6；"
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.5.2 程序",
+      "content": "c) 最后测量：试验过程中应检查电阻器有无飞弧、燃烧或焦化现象，去掉电压在室温下稳定30min后，应按4.6.2条规定再次测量阻值。"
+    },
+    {
+      "block_idx": 217,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.5.2 程序",
+      "caption": "表6 电冲击条件",
+      "content": "<table><tr><td rowspan=\"2\" colspan=\"2\">产品型号</td><td colspan=\"2\">一般电冲击</td><td colspan=\"2\">极限电冲击</td></tr><tr><td>冲击电压V</td><td>冲击时间</td><td>冲击电压V</td><td>冲击时间</td></tr><tr><td rowspan=\"2\">RY94</td><td>1Ω~5Ω</td><td rowspan=\"2\"> $\\sqrt{3(W) \\times R(\\Omega)}$ </td><td rowspan=\"2\">5s</td><td> $\\sqrt{145(W) \\times R(\\Omega)}$ </td><td rowspan=\"2\">100ms</td></tr><tr><td>&gt;5Ω~36Ω</td><td> $\\sqrt{100(W) \\times R(\\Omega)}$ </td></tr><tr><td colspan=\"2\">RY95</td><td> $\\sqrt{6(W) \\times R(\\Omega)}$ </td><td>5s</td><td> $\\sqrt{200(W) \\times R(\\Omega)}$ </td><td>100ms</td></tr><tr><td colspan=\"2\">RY97</td><td> $\\sqrt{12(W) \\times R(\\Omega)}$ </td><td>5s</td><td> $\\sqrt{250(W) \\times R(\\Omega)}$ </td><td>200ms</td></tr><tr><td colspan=\"2\">RY98</td><td> $\\sqrt{18(W) \\times R(\\Omega)}$ </td><td>5s</td><td> $\\sqrt{300(W) \\times R(\\Omega)}$ </td><td>300ms</td></tr><tr><td colspan=\"2\">RY99</td><td> $\\sqrt{36(W) \\times R(\\Omega)}$ </td><td>5s</td><td> $\\sqrt{800(W) \\times R(\\Omega)}$ </td><td>300ms</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.5.2 程序",
+      "content": "Q/RV20061—2003"
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.5.2 程序",
+      "content": "12"
+    },
+    {
+      "block_idx": 220,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.6 引出端强度（见3.11条）",
+      "content": "4.6.6 引出端强度（见3.11条）"
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.6 引出端强度（见3.11条）",
+      "content": "应按 GJB360A. 方法 211 以及下列规定进行试验："
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.6 引出端强度（见3.11条）",
+      "content": "a) 初始测量：应按 4.6.2 条规定测量阻值；"
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.6 引出端强度（见3.11条）",
+      "content": "b) 试验条件:"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.6 引出端强度（见3.11条）",
+      "content": "拉力试验：试验条件 A。应夹紧电阻器的一根引出线，将 10N 的拉力加在另一根引出线上；"
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.6 引出端强度（见3.11条）",
+      "content": "扭转试验：试验条件D；"
+    },
+    {
+      "block_idx": 226,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.6 引出端强度（见3.11条）",
+      "content": "c）最后测量：应按4.6.2条规定再次测量阻值，并检查引出端有无断裂、松动或其它机械损伤。"
+    },
+    {
+      "block_idx": 227,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7 介质耐压（见3.12条）",
+      "content": "4.6.7 介质耐压（见3.12条）"
+    },
+    {
+      "block_idx": 228,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.1 在大气压下",
+      "content": "4.6.7.1 在大气压下"
+    },
+    {
+      "block_idx": 229,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.1 在大气压下",
+      "content": "应按 GJB360A. 方法 301 以及下列规定进行试验："
+    },
+    {
+      "block_idx": 230,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.1 在大气压下",
+      "content": "a) 安装：将电阻器放在 $90^{\\circ}$ V 形金属块内，V 形块的大小应使电阻器主体不致伸到它的端部之外。电阻器引线的位置应使其与 V 形块上任何一点之间的距离不小于电阻器半径与引线半径之差。"
+    },
+    {
+      "block_idx": 231,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.1 在大气压下",
+      "content": "b) 初始测量：应按 4.6.2 条规定测量阻值；"
+    },
+    {
+      "block_idx": 232,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.1 在大气压下",
+      "content": "c) 试验电压见表7:"
+    },
+    {
+      "block_idx": 233,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.1 在大气压下",
+      "content": "d) 电压的性质：近似于正弦波的工频（不大于100Hz）交流有效值电压；"
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.1 在大气压下",
+      "content": "c) 施加电压的速度：100V/s;"
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.1 在大气压下",
+      "content": "f) 试验持续时间：1min:"
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.1 在大气压下",
+      "content": "g) 试验电压的施加点：连在一起的引出端与 V 形块之间；"
+    },
+    {
+      "block_idx": 237,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.1 在大气压下",
+      "content": "h) 最后测量：试验过程中应检查电阻器有无闪络、飞弧和绝缘击穿现象；试验后应按 4.6.2 条规定再次测量阻值，并检查电阻器有无机械损伤。"
+    },
+    {
+      "block_idx": 238,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "content": "4.6.7.2 在低气压下"
+    },
+    {
+      "block_idx": 239,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "content": "应按 GJB360A 方法 105 以及下列规定进行试验："
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "content": "a) 安装：与 4.6.7.1a 的规定相同；"
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "content": "b) 初始测量：应按 4.6.2 条规定测量阻值；"
+    },
+    {
+      "block_idx": 242,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "content": "c) 试验压力等级：B（11.59kPa）；"
+    },
+    {
+      "block_idx": 243,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "content": "(1) 试验电压见表7:"
+    },
+    {
+      "block_idx": 244,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "content": "e) 电压的性质：与4.6.7.1d的规定相同；"
+    },
+    {
+      "block_idx": 245,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "content": "f) 施加电压的速度：100V/s;"
+    },
+    {
+      "block_idx": 246,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "content": "g) 试验持续时间： $1\\mathrm{min}$"
+    },
+    {
+      "block_idx": 247,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 248,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "content": "13"
+    },
+    {
+      "block_idx": 249,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "content": "h) 试验电压的施加点：与 4.6.7.1g 的规定相同；"
+    },
+    {
+      "block_idx": 250,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "content": "i) 最后测量：试验过程中应检查电阻器有无闪络、飞弧和绝缘击穿现象；试验后应按4.6.2条规定再次测量阻值，并检查电阻器有无机械损伤。"
+    },
+    {
+      "block_idx": 251,
+      "type": "table",
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.7.2 在低气压下",
+      "caption": "表7 介质耐压电压表",
+      "content": "<table><tr><td colspan=\"2\">产品型号</td><td>RY94</td><td>RY95</td><td>RY97</td><td>RY98</td><td>RY99</td></tr><tr><td rowspan=\"2\">试验电压V</td><td>大气压下</td><td>350</td><td>500</td><td>500</td><td>500</td><td>700</td></tr><tr><td>低气压下</td><td>150</td><td>250</td><td>250</td><td>250</td><td>350</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 252,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.8 绝缘电阻（见3.13条）",
+      "content": "4.6.8 绝缘电阻（见3.13条）"
+    },
+    {
+      "block_idx": 253,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.8 绝缘电阻（见3.13条）",
+      "content": "应按 GJB 360A. 方法 302 及以下规定进行测试:"
+    },
+    {
+      "block_idx": 254,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.8 绝缘电阻（见3.13条）",
+      "content": "a) 安装：与4.6.7.1a的规定相同；"
+    },
+    {
+      "block_idx": 255,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.8 绝缘电阻（见3.13条）",
+      "content": "b) 测试条件：A;"
+    },
+    {
+      "block_idx": 256,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.8 绝缘电阻（见3.13条）",
+      "content": "c) 测试点：连在一起的引出端与 V 形块之间。"
+    },
+    {
+      "block_idx": 257,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.9 耐焊接热（见 3.14 条）",
+      "content": "4.6.9 耐焊接热（见 3.14 条）"
+    },
+    {
+      "block_idx": 258,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.9 耐焊接热（见 3.14 条）",
+      "content": "应按 GJB 360A. 方法 210 及以下规定进行试验:"
+    },
+    {
+      "block_idx": 259,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.9 耐焊接热（见 3.14 条）",
+      "content": "a) 样品的准备：样品应该是在以前任何一项试验中都没有经过焊接的；"
+    },
+    {
+      "block_idx": 260,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.9 耐焊接热（见 3.14 条）",
+      "content": "b) 初始测量：应按 4.6.2 条规定测量阻值；"
+    },
+    {
+      "block_idx": 261,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.9 耐焊接热（见 3.14 条）",
+      "content": "c) 试验条件：A；"
+    },
+    {
+      "block_idx": 262,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.9 耐焊接热（见 3.14 条）",
+      "content": "d) 浸渍深度：浸到距电阻器主体 3.5mm 处；"
+    },
+    {
+      "block_idx": 263,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.9 耐焊接热（见 3.14 条）",
+      "content": "e) 最后测量：浸渍之后电阻器最少应冷却 3h，按 4.6.2 条规定再次测量阻值，并检查电阻器有无机械损伤。"
+    },
+    {
+      "block_idx": 264,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.10 耐湿（见 3.15 条）",
+      "content": "4.6.10 耐湿（见 3.15 条）"
+    },
+    {
+      "block_idx": 265,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.10 耐湿（见 3.15 条）",
+      "content": "应按 GJB 360A. 方法 106 以及下列规定进行试验："
+    },
+    {
+      "block_idx": 266,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.10 耐湿（见 3.15 条）",
+      "content": "a) 安装：将电阻器引线焊接到安装架的接线片上。接线片的间距应使电阻器每根引线从固定点到电阻器主体间的长度约为 10mm。"
+    },
+    {
+      "block_idx": 267,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.10 耐湿（见 3.15 条）",
+      "content": "b) 初始测量：预处理周期结束后应立即按 4.6.2 条规定测量阻值。"
+    },
+    {
+      "block_idx": 268,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.10 耐湿（见 3.15 条）",
+      "content": "c) 负荷电压：在步骤1和步骤4的最初2h内，将 $100\\%$ 额定功耗的直流电压施加在电阻器的两个引出端上。"
+    },
+    {
+      "block_idx": 269,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.10 耐湿（见 3.15 条）",
+      "content": "d) 极化电压：不适用"
+    },
+    {
+      "block_idx": 270,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.10 耐湿（见 3.15 条）",
+      "content": "Q/RV20061—2003"
+    },
+    {
+      "block_idx": 271,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.10 耐湿（见 3.15 条）",
+      "content": "14"
+    },
+    {
+      "block_idx": 272,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.10 耐湿（见 3.15 条）",
+      "content": "e) 辅助循环：辅助循环步骤7b不适用；步骤7a只在最初9个循环中的任意5个循环内进行。"
+    },
+    {
+      "block_idx": 273,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.10 耐湿（见 3.15 条）",
+      "content": "f) 最后测量：最后一个循环的步骤6完成后，电阻器应在 $25 \\pm 2^{\\circ} \\mathrm{C}$ 和高湿状态下保持 $1.5 \\sim 3.5 \\mathrm{~h}$ 。然后从箱中取出电阻器，不作任何处理，在 $1 \\sim 2 \\mathrm{~h}$ 之内分别按4.6.2、4.6.7和4.6.8条规定进行阻值、介质耐压和绝缘电阻测试，并检查电阻器有无机械损伤。"
+    },
+    {
+      "block_idx": 274,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.11 电阻-温度特性（见3.16条）",
+      "content": "4.6.11 电阻-温度特性（见3.16条）"
+    },
+    {
+      "block_idx": 275,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.11 电阻-温度特性（见3.16条）",
+      "content": "应按 GJB360A. 方法 304 以及下列规定进行测试："
+    },
+    {
+      "block_idx": 276,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.11 电阻-温度特性（见3.16条）",
+      "content": "a) 基准温度：室温；"
+    },
+    {
+      "block_idx": 277,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.11 电阻-温度特性（见3.16条）",
+      "content": "b) 测试温度：按表8的规定；"
+    },
+    {
+      "block_idx": 278,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.11 电阻-温度特性（见3.16条）",
+      "content": "b) 温度的稳定度：电阻器应在表 8 规定的每个测试温度下保持 30～45min。测试温度的稳定度为 $\\pm2^{\\circ}C$ 。"
+    },
+    {
+      "block_idx": 279,
+      "type": "table",
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.11 电阻-温度特性（见3.16条）",
+      "caption": "表 8 电阻-温度特性测试条件",
+      "content": "<table><tr><td rowspan=\"2\">顺序</td><td colspan=\"2\">测试温度°C</td></tr><tr><td>鉴定检验和C组检验</td><td>B组检验</td></tr><tr><td>1</td><td>室温a</td><td>室温a</td></tr><tr><td>2</td><td>-15±3</td><td>—</td></tr><tr><td>3</td><td>-55±3</td><td>—</td></tr><tr><td>4</td><td>室温1</td><td>—</td></tr><tr><td>5</td><td>65±3</td><td>—</td></tr><tr><td>6</td><td>150±3</td><td>150±3</td></tr><tr><td colspan=\"3\">a.这个温度应作为其下每个温度的基准温度。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 280,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.12 寿命（见3.17条）",
+      "content": "4.6.12 寿命（见3.17条）"
+    },
+    {
+      "block_idx": 281,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.12 寿命（见3.17条）",
+      "content": "应按 GJB360A. 方法 108 以及下列规定进行试验："
+    },
+    {
+      "block_idx": 282,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.12 寿命（见3.17条）",
+      "content": "a) 安装：电阻器应安装在轻质的接线端上。每根引线的安装固定点至电阻器主体的距离为 25mm。电阻器的安装应使温度彼此之间不会产生明显的影响，电阻器上不应有明显的通风。"
+    },
+    {
+      "block_idx": 283,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.12 寿命（见3.17条）",
+      "content": "b) 初始测量：安装之后将电阻器放在室温下稳定之后按4.6.2条规定测量阻值。"
+    },
+    {
+      "block_idx": 284,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.12 寿命（见3.17条）",
+      "content": "c) 试验条件：在 $70^{\\circ}\\mathrm{C} \\pm 5^{\\circ}\\mathrm{C}$ 温度下，间断地（1.5h通电，0.5h断电）对电阻器施加1.5倍的额定电压历时 $96_{\\mathrm{m}}^{-15}\\mathrm{h}$ 。"
+    },
+    {
+      "block_idx": 285,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.12 寿命（见3.17条）",
+      "content": "d) 最后测试：经过 $96_{-0}^{-0.5}$ h 之后，于 0.5h 断电周期结束时按按 4.6.2 条规定测量阻值，并检查电阻器有无机械损伤。"
+    },
+    {
+      "block_idx": 286,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.12 寿命（见3.17条）",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 287,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.12 寿命（见3.17条）",
+      "content": "15"
+    },
+    {
+      "block_idx": 288,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.13 可焊性（见3.18条）",
+      "content": "4.6.13 可焊性（见3.18条）"
+    },
+    {
+      "block_idx": 289,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.13 可焊性（见3.18条）",
+      "content": "应按 GJB360A. 方法 208 进行测试。两根引线都应浸到距电阻器主体 1.6mm 处。"
+    },
+    {
+      "block_idx": 290,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.14 冲击（规定脉冲）（见3.19条）",
+      "content": "4.6.14 冲击（规定脉冲）（见3.19条）"
+    },
+    {
+      "block_idx": 291,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.14 冲击（规定脉冲）（见3.19条）",
+      "content": "应按 GJB360A. 方法 213 以及下列规定进行试验："
+    },
+    {
+      "block_idx": 292,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.14 冲击（规定脉冲）（见3.19条）",
+      "content": "a) 安装：在距离电阻器主体 6mm 处将电阻器引线刚性的固定在合适的夹具上，同时将电阻器主体夹住。夹具的设计结构应保证电阻器安装点与冲击台做同样的运动。试验中使用的测试引线应为直径不大于 0.6mm 的绞合导线，长度不应过长，以使其对电阻器的影响最小。安装时应使电阻器在最严酷的方向上承受试验应力；"
+    },
+    {
+      "block_idx": 293,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.14 冲击（规定脉冲）（见3.19条）",
+      "content": "b) 初始测量：应按 4.6.2 条规定测量阻值；"
+    },
+    {
+      "block_idx": 294,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.14 冲击（规定脉冲）（见3.19条）",
+      "content": "c) 冲击次数和方向：应在互相垂直的两个方向的每个方向上冲击5次，总共冲击10次；一个方向与电阻器的纵轴线垂直，另一个方向与电阻器的纵轴线平行；"
+    },
+    {
+      "block_idx": 295,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.14 冲击（规定脉冲）（见3.19条）",
+      "content": "d) 试验条件：I（1000m/s $^{2}$ ，6ms后峰锯齿波）；"
+    },
+    {
+      "block_idx": 296,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.14 冲击（规定脉冲）（见3.19条）",
+      "content": "c) 中间测量：试验过程中，应该用灵敏的监测装置自动监测和记录每个电阻器，以确定是否有大于或等于0.1ms的电气不连续现象；"
+    },
+    {
+      "block_idx": 297,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.14 冲击（规定脉冲）（见3.19条）",
+      "content": "1) 最后测量：应按 4.6.2 条规定再次测量电阻值，并检查电阻器有无机械和电气损伤。"
+    },
+    {
+      "block_idx": 298,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.15 高频振动（见3.20条）",
+      "content": "4.6.15 高频振动（见3.20条）"
+    },
+    {
+      "block_idx": 299,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.15 高频振动（见3.20条）",
+      "content": "按 GJB360A. 方法 204 以及下列规定进行试验："
+    },
+    {
+      "block_idx": 300,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.15 高频振动（见3.20条）",
+      "content": "a) 安装：同4.6.14a的规定，夹具的设计结构应保证电阻器的安装点与振动台做同样的运动，并在试验频率范围内无共振现象，夹具的这些特性应在振动台上监测。试验中使用的测试引线应为直径不大于 $0.6\\mathrm{mm}$ 的绞合导线，长度不应过长，以使其对电阻器的影响最小。由于振动台周围有电磁场，可能需要使用屏蔽电缆，该电缆应夹在安装电阻器的夹具上；"
+    },
+    {
+      "block_idx": 301,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.15 高频振动（见3.20条）",
+      "content": "b) 初始测量：应按 4.6.2 条规定测量阻值；"
+    },
+    {
+      "block_idx": 302,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.15 高频振动（见3.20条）",
+      "content": "c) 试验条件：B;"
+    },
+    {
+      "block_idx": 303,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.15 高频振动（见3.20条）",
+      "content": "d) 振动方向：应在互相垂直的两个方向的每个方向上振动 4h，共振动 8h。一个方向与电阻器的纵轴线垂直，另一个方向与电阻器的纵轴线平行；"
+    },
+    {
+      "block_idx": 304,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.15 高频振动（见3.20条）",
+      "content": "3）中间测量：试验过程中，应该用灵敏的监测装置自动监测和记录每个电阻器，以确定是否有大于或等于0.1ms的电气不连续现象；"
+    },
+    {
+      "block_idx": 305,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.15 高频振动（见3.20条）",
+      "content": "1. 最正测量：应按4.62条规定再次测量电阻值，并检查电阻器有无机械和电气损伤。"
+    },
+    {
+      "block_idx": 306,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.16 耐溶剂性（见3.23条）",
+      "content": "4.6.16 耐溶剂性（见3.23条）"
+    },
+    {
+      "block_idx": 307,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.16 耐溶剂性（见3.23条）",
+      "content": "应按 GJB360A 方法 215 以及下列规定进行试验："
+    },
+    {
+      "block_idx": 308,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.16 耐溶剂性（见3.23条）",
+      "content": "a) 电阻器主体的标志部分应进行刷拭；"
+    },
+    {
+      "block_idx": 309,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.16 耐溶剂性（见3.23条）",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 310,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.16 耐溶剂性（见3.23条）",
+      "content": "16"
+    },
+    {
+      "block_idx": 311,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.16 耐溶剂性（见3.23条）",
+      "content": "b) 样品数：按表 2 和表 5 的规定；"
+    },
+    {
+      "block_idx": 312,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.16 耐溶剂性（见3.23条）",
+      "content": "c) 应检查电阻器有无机械损伤，标志是否清楚。"
+    },
+    {
+      "block_idx": 313,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.17 熔断特性（见3.24条）",
+      "content": "4.6.17 熔断特性（见3.24条）"
+    },
+    {
+      "block_idx": 314,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.17.1 安装",
+      "content": "4.6.17.1 安装"
+    },
+    {
+      "block_idx": 315,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.17.1 安装",
+      "content": "电阻器应水平安装在自由空间，除安装基座之外，在距离电阻器75mm之内不应有任何物体存在，电阻器距离下面的安装基座不少于50mm。电阻器应安装在静止大气中，除电阻器工作发热而产生的对流之外不应有其它气流存在；"
+    },
+    {
+      "block_idx": 316,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.17.2 程序",
+      "content": "4.6.17.2 程序"
+    },
+    {
+      "block_idx": 317,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.17.2 程序",
+      "content": "d) 初始测量：应按4.6.2条规定测量直流电阻；"
+    },
+    {
+      "block_idx": 318,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.17.2 程序",
+      "content": "e) 试验方法：应使用直流稳压电源，直流电压应加在电阻器的引出端上。熔断试验电压见表9。试验过程中应观察电流表，计算熔断时间。"
+    },
+    {
+      "block_idx": 319,
+      "type": "table",
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 4.6.17.2 程序",
+      "caption": "表9 熔断试验电压",
+      "content": "<table><tr><td colspan=\"2\">产品型号</td><td>熔断电压V</td></tr><tr><td rowspan=\"2\">RY94</td><td> $1\\Omega \\sim 5\\Omega$ </td><td> $\\sqrt{145(W) \\times R(\\Omega)}$ </td></tr><tr><td> $>5\\Omega \\sim 36\\Omega$ </td><td> $\\sqrt{100(W) \\times R(\\Omega)}$ </td></tr><tr><td colspan=\"2\">RY95</td><td> $\\sqrt{200(W) \\times R(\\Omega)}$ </td></tr><tr><td colspan=\"2\">RY97</td><td> $\\sqrt{250(W) \\times R(\\Omega)}$ </td></tr><tr><td colspan=\"2\">RY98</td><td> $\\sqrt{300(W) \\times R(\\Omega)}$ </td></tr><tr><td colspan=\"2\">RY99</td><td> $\\sqrt{800(W) \\times R(\\Omega)}$ </td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 320,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 5 交货准备",
+      "content": "5 交货准备"
+    },
+    {
+      "block_idx": 321,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 5 交货准备",
+      "content": "包装要求应符合 SJ20393 的规定。"
+    },
+    {
+      "block_idx": 322,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6 说明事项",
+      "content": "6 说明事项"
+    },
+    {
+      "block_idx": 323,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.1 预定用途",
+      "content": "6.1 预定用途"
+    },
+    {
+      "block_idx": 324,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.1 预定用途",
+      "content": "电阻器预定用于有瞬间大脉冲及在一定条件下要求电阻器能快速熔断的电路。"
+    },
+    {
+      "block_idx": 325,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2 分类",
+      "content": "6.2 分类"
+    },
+    {
+      "block_idx": 326,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.1 型号规格",
+      "content": "6.2.1 型号规格"
+    },
+    {
+      "block_idx": 327,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.1 型号规格",
+      "content": "本规范所涉及的电阻器，其型号规格的组成应符合下述示例要求："
+    },
+    {
+      "block_idx": 328,
+      "type": "table",
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.1 型号规格",
+      "caption": "",
+      "content": "<table><tr><td>RY97</td><td>A</td><td>250W</td><td>1Ω</td><td>J</td></tr><tr><td>型号</td><td>特性</td><td>极限电冲击功率</td><td>标称阻值</td><td>阻值允许偏差</td></tr><tr><td>(见6.2.2)</td><td>(见6.2.3)</td><td>(见6.2.4)</td><td>(见6.2.5)</td><td>(见6.2.6)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 329,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.1 型号规格",
+      "content": "Q/RV20061—2003"
+    },
+    {
+      "block_idx": 330,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.1 型号规格",
+      "content": "17"
+    },
+    {
+      "block_idx": 331,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.2 型号",
+      "content": "6.2.2 型号"
+    },
+    {
+      "block_idx": 332,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.2 型号",
+      "content": "型号由两个字母 RY 及其后跟随的两位数字组成；两个字母表示金属氧化膜电阻器，两位数字的十位数字表示耐电冲击，个位数字表示电阻器尺寸。"
+    },
+    {
+      "block_idx": 333,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.3 特性",
+      "content": "6.2.3 特性"
+    },
+    {
+      "block_idx": 334,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.3 特性",
+      "content": "特性按照表1用一个字母表示。"
+    },
+    {
+      "block_idx": 335,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.4 极限电冲击功率",
+      "content": "6.2.4 极限电冲击功率"
+    },
+    {
+      "block_idx": 336,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.4 极限电冲击功率",
+      "content": "极限电冲击功率用三位数字和一个字母表示，三位数字表示极限电冲击功率的数值，字母 W 表示极限电冲击功率的单位为瓦特。"
+    },
+    {
+      "block_idx": 337,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.5 标称阻值",
+      "content": "6.2.5 标称阻值"
+    },
+    {
+      "block_idx": 338,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.5 标称阻值",
+      "content": "标称阻值以欧姆为单位，标称阻值的表示方法应符合 GB2691-94《电阻器和电容器的标志代码》及如下规定：第一、第二、第三条色带表示有效数字，第四条色带表示乘数，第五条色带表示阻值允许偏差，在第五条色带上打一蓝点表示耐电冲击。"
+    },
+    {
+      "block_idx": 339,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.5 标称阻值",
+      "content": "阻值范围应符合表1的规定。阻值系列按其允许偏差优先采用GB2471中的E24系列。"
+    },
+    {
+      "block_idx": 340,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.6 阻值允许偏差",
+      "content": "6.2.6 阻值允许偏差"
+    },
+    {
+      "block_idx": 341,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.6 阻值允许偏差",
+      "content": "阻值允许偏差：±5%，用字母J表示。"
+    },
+    {
+      "block_idx": 342,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.6 阻值允许偏差",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 343,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "RY94、RY95、RY97、RY98、RY99型耐电冲击 金属氧化膜固定电阻器详细规范 > 6.2.6 阻值允许偏差",
+      "content": "18"
+    },
+    {
+      "block_idx": 344,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 22,
+      "breadcrumb": "附录A",
+      "content": "附录A"
+    },
+    {
+      "block_idx": 345,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 22,
+      "breadcrumb": "鉴定检验程序",
+      "content": "鉴定检验程序"
+    },
+    {
+      "block_idx": 346,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "鉴定检验程序",
+      "content": "(补充件)"
+    },
+    {
+      "block_idx": 347,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "鉴定检验程序 > A1 范围",
+      "content": "A1 范围"
+    },
+    {
+      "block_idx": 348,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "鉴定检验程序 > A1 范围",
+      "content": "A1.1 本附录详述了本规范所包括的电阻器鉴定检验的样品及样品的合格资格扩展到本规范所包括的其它电阻器的程序。"
+    },
+    {
+      "block_idx": 349,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "鉴定检验程序 > A2 提交",
+      "content": "A2 提交"
+    },
+    {
+      "block_idx": 350,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "鉴定检验程序 > A2.1 样本",
+      "content": "A2.1 样本"
+    },
+    {
+      "block_idx": 351,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "鉴定检验程序 > A2.1 样本",
+      "content": "对于申请鉴定的产品，应按每个型号和特性的最低阻值和最高阻值各提交50只样品。RY94型产品如果在最低阻值和最高阻值之间包括 $5\\Omega$ 时，还应提交10只 $5\\Omega$ 样品按表2的第5组进行试验。"
+    },
+    {
+      "block_idx": 352,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 22,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "A3 鉴定合格的范围"
+    },
+    {
+      "block_idx": 353,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "任何一个型号的电阻器鉴定合格所包括的阻值范围应为鉴定检验样品的最低和最高阻值所包括的范围。每种保护封装或涂层应分别提交，熔断特性鉴定合格所包括的范围应符合表 A1 的规定。"
+    },
+    {
+      "block_idx": 354,
+      "type": "table",
+      "page": 22,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "caption": "表 A1 熔断特性鉴定合格的范围",
+      "content": "<table><tr><td>提交的特性</td><td>合格的特性</td></tr><tr><td>A</td><td>A、B</td></tr><tr><td>B</td><td>B</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 355,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "Q/RV20061-2003"
+    },
+    {
+      "block_idx": 356,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "content": "19"
+    },
+    {
+      "block_idx": 357,
+      "type": "table",
+      "page": 23,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "caption": "七一八友晟电子有限公司\n企业（军用）标准更改单",
+      "content": "<table><tr><td colspan=\"3\">更改次数</td><td colspan=\"8\">第01次</td><td colspan=\"3\">更改日期</td><td colspan=\"7\"></td></tr><tr><td colspan=\"3\">标准编号</td><td colspan=\"18\">Q/RV20061-2003</td></tr><tr><td colspan=\"3\">标准名称</td><td colspan=\"18\">RY94、RY95、RY97、RY98、RY99型耐电冲击金属氧化膜固定电阻器详细规范</td></tr><tr><td colspan=\"21\">更改理由:1、将原规范阻值范围进行扩展。2、将介质耐压试验的试验电压更改为与国军标产品试验要求一致</td></tr><tr><td>标准章条号(和图表号)</td><td colspan=\"10\">更改前内容</td><td colspan=\"10\">更改后内容</td></tr><tr><td rowspan=\"8\">3 要求</td><td colspan=\"10\">表1 性能汇总表</td><td colspan=\"10\">表1 性能汇总表</td></tr><tr><td>型号</td><td colspan=\"2\">RY94</td><td colspan=\"2\">RY95</td><td colspan=\"2\">RY97</td><td colspan=\"2\">RY98</td><td>RY99</td><td>型号</td><td colspan=\"2\">RY94</td><td colspan=\"2\">RY95</td><td colspan=\"2\">RY97</td><td colspan=\"2\">RY98</td><td>RY99</td></tr><tr><td>特性</td><td>A</td><td>B</td><td>A</td><td>B</td><td>A</td><td>B</td><td>A</td><td>B</td><td>A</td><td>B</td><td>特性</td><td>A</td><td>B</td><td>A</td><td>B</td><td>A</td><td>B</td><td>A</td><td>B</td></tr><tr><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td></tr><tr><td>极限电冲击功率</td><td colspan=\"2\">1Ω~5Ω:145W;&gt;5Ω~10Ω:100W</td><td colspan=\"2\">200W</td><td colspan=\"2\">250W</td><td colspan=\"2\">300W</td><td>800W</td><td>极限电冲击功率</td><td colspan=\"2\">1Ω~5Ω:145W;&gt;5Ω~36Ω:100W</td><td colspan=\"2\">200W</td><td colspan=\"2\">250W</td><td colspan=\"2\">300W</td><td>800W</td></tr><tr><td>...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td>...</td><td>...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td>...</td></tr><tr><td>阻值范围</td><td colspan=\"2\">1Ω~10Ω</td><td colspan=\"2\">1Ω~10Ω</td><td colspan=\"2\">1Ω~10Ω</td><td colspan=\"2\">1Ω~10Ω</td><td>1Ω~10Ω</td><td>阻值范围</td><td colspan=\"2\">1Ω~36Ω</td><td colspan=\"2\">1Ω~36Ω</td><td colspan=\"2\">1Ω~36Ω</td><td colspan=\"2\">1Ω~36Ω</td><td>1Ω~36Ω</td></tr><tr><td>...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td>...</td><td>...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td>...</td></tr><tr><td rowspan=\"6\">4.6.5.2程序</td><td colspan=\"10\">表6 电冲击条件</td><td colspan=\"10\">表6 电冲击条件</td></tr><tr><td rowspan=\"2\" colspan=\"3\">产品型号</td><td colspan=\"4\">一般电冲击</td><td colspan=\"3\">极限电冲击</td><td rowspan=\"2\" colspan=\"3\">产品型号</td><td colspan=\"3\">一般电冲击</td><td colspan=\"4\">极限电冲击</td></tr><tr><td colspan=\"2\">冲击电压V</td><td colspan=\"2\">冲击时间</td><td colspan=\"2\">冲击电压V</td><td>冲击时间</td><td colspan=\"2\">冲击电压V</td><td>冲击时间</td><td colspan=\"2\">冲击电压V</td><td colspan=\"2\">冲击时间</td></tr><tr><td rowspan=\"2\">RY94</td><td colspan=\"2\">1Ω~5Ω</td><td rowspan=\"2\" colspan=\"2\">...</td><td rowspan=\"2\" colspan=\"2\">...</td><td colspan=\"2\">...</td><td>...</td><td rowspan=\"3\">RY94</td><td colspan=\"2\">1Ω~5Ω</td><td rowspan=\"2\" colspan=\"2\">...</td><td rowspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td></tr><tr><td colspan=\"2\">&gt;5Ω~10Ω</td><td colspan=\"2\">...</td><td>...</td><td colspan=\"2\">&gt;5Ω~36Ω</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td></tr><tr><td colspan=\"3\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td>...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td>...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td></tr><tr><td colspan=\"3\">拟制/日期</td><td colspan=\"8\">杨柳 2019.7.18</td><td colspan=\"3\">审核/日期</td><td colspan=\"7\">李杨 2019.7.18</td></tr><tr><td colspan=\"3\">标准化审查/日期</td><td colspan=\"8\">张鑫凯 2019.7.18</td><td colspan=\"3\">批准/日期</td><td colspan=\"7\">唐洪涛 2019.7.18</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 358,
+      "type": "table",
+      "page": 24,
+      "breadcrumb": "鉴定检验程序 > A3 鉴定合格的范围",
+      "caption": "[Continued Table] 七一八友晟电子有限公司\n企业（军用）标准更改单",
+      "content": "<table><tr><td colspan=\"3\">更改次数</td><td colspan=\"8\">第01次</td><td colspan=\"3\">更改日期</td><td colspan=\"7\"></td></tr><tr><td>标准章条号(和图表号)</td><td colspan=\"6\">更改前内容</td><td colspan=\"7\">更改后内容</td></tr><tr><td rowspan=\"4\">4.6.7检验方法</td><td colspan=\"6\">表7介质耐压电压表</td><td colspan=\"7\">表7介质耐压电压表</td></tr><tr><td colspan=\"2\">产品型号</td><td>RY94</td><td>RY95</td><td>RY97</td><td>RY98、RY99</td><td colspan=\"2\">产品型号</td><td>RY94</td><td>RY95</td><td>RY97</td><td>RY98</td><td>RY99</td></tr><tr><td rowspan=\"2\">试验电压V</td><td>大气压下</td><td>350</td><td>500</td><td>700</td><td>800</td><td rowspan=\"2\">试验电压V</td><td>大气压下</td><td>350</td><td>500</td><td>500</td><td>500</td><td>700</td></tr><tr><td>低气压下</td><td>150</td><td>250</td><td>350</td><td>400</td><td>低气压下</td><td>150</td><td>250</td><td>250</td><td>250</td><td>350</td></tr><tr><td rowspan=\"5\">4.6.17熔断特性</td><td colspan=\"6\">表9熔断试验电压</td><td colspan=\"7\">表9熔断试验电压</td></tr><tr><td colspan=\"4\">产品型号</td><td colspan=\"2\">熔断电压V</td><td colspan=\"4\">产品型号</td><td colspan=\"3\">熔断电压V</td></tr><tr><td rowspan=\"2\" colspan=\"2\">RY94</td><td colspan=\"2\">1Ω~5Ω</td><td colspan=\"2\"> $\\sqrt{145(W)\\times R(\\Omega)}$ </td><td rowspan=\"2\" colspan=\"2\">RY94</td><td colspan=\"2\">1Ω~5Ω</td><td colspan=\"3\"> $\\sqrt{145(W)\\times R(\\Omega)}$ </td></tr><tr><td colspan=\"2\">&gt;5Ω~10Ω</td><td colspan=\"2\"> $\\sqrt{100(W)\\times R(\\Omega)}$ </td><td colspan=\"2\">&gt;5Ω~36Ω</td><td colspan=\"3\"> $\\sqrt{100(W)\\times R(\\Omega)}$ </td></tr><tr><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"2\">...</td><td colspan=\"3\">...</td></tr><tr><td colspan=\"3\">拟制/日期</td><td colspan=\"4\">杨柳 2019.7.18</td><td colspan=\"3\">审核/日期</td><td colspan=\"4\">高明 2019.7.18</td></tr><tr><td colspan=\"3\">标准化审查/日期</td><td colspan=\"4\">张鑫凯 2019.7.18</td><td colspan=\"3\">批准/日期</td><td colspan=\"4\">唐洪流 2019.7.18</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    }
+  ]
+}

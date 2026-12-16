@@ -1,0 +1,188 @@
+{
+  "doc_id": "zh_manual_006",
+  "lang": "zh",
+  "space": "normative_datasheet",
+  "subdir": "产品手册",
+  "filename": "射频同轴连接器_SMA-KHD19_技术规格说明书（产品手册）.pdf",
+  "rel_path": "datasets/original/产品手册/射频同轴连接器_SMA-KHD19_技术规格说明书（产品手册）.pdf",
+  "total_pages": 1,
+  "num_parts": 1,
+  "size_bytes": 235165,
+  "sha256": "84372502dfcd7ee5b6f62be509802c7e2d79d4d824ce267a05a3b06c03e07bca",
+  "num_blocks": 20,
+  "num_vlm_transcribed": 3,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "射频同轴连接器外形图"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "尊敬的 \\_\\_\\_\\_"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "您好！"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "以下是为您定制的产品，请核实后签字确认回传。如有其它要求，请来电！"
+    },
+    {
+      "block_idx": 4,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "caption": "",
+      "content": "<table><tr><td>产品型号</td><td colspan=\"6\">SMA-KHD19</td></tr><tr><td>执行标准</td><td colspan=\"6\">GJB 976A-2009</td></tr><tr><td>配接电缆</td><td colspan=\"3\">——</td><td>未注公差</td><td colspan=\"2\">IT13级</td></tr><tr><td colspan=\"4\">性能指标</td><td colspan=\"3\">材料镀层</td></tr><tr><td>特性阻抗</td><td>50Ω</td><td>频率范围</td><td>DC~18GHz</td><td></td><td>材料</td><td>镀层</td></tr><tr><td>温度范围</td><td>-55°C~+125°C</td><td>使用寿命</td><td>500次</td><td>内导体</td><td>铍青铜</td><td>金</td></tr><tr><td>绝缘电阻</td><td>≥5000MΩ</td><td>介质耐压</td><td>1000V</td><td>绝缘介质</td><td>聚四氟乙烯</td><td></td></tr><tr><td>盐雾</td><td colspan=\"3\">48小时</td><td>外壳</td><td>黄铜</td><td>金</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 5,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_manual_006__p00/images/1c0f858141418e2f680ccb060e341dbb12e850a946fa619addf71d4de8dacf4e.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸公差图，展示SMA-KHD19射频同轴连接器的二维轮廓及关键尺寸公差。\n\n2) 坐标轴名称与单位：无坐标轴，尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- 外形尺寸：总长 5.6 mm，总宽 6.1 mm。\n- 中心孔：直径 φ0.5 mm，公差 ±0.2 mm。\n- 内部结构：中心圆孔直径 φ0.5 mm，周围有对称的矩形槽，槽宽 1 mm，槽间距 2.9 mm。\n- 顶部和底部对称结构：高度 3.7 mm，宽度 5.6 mm。\n\n4) 体现的参数耦合或应力限制关系：尺寸公差控制连接器的机械配合精度，中心孔直径和位置公差影响电气连接的稳定性，对称结构确保安装时的对中性，避免应力集中。"
+    },
+    {
+      "block_idx": 6,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_manual_006__p00/images/18c5695f46280a9f08bf236603cdd39fe3326e5d909f06a603cdf1d3f5c2de5c.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸公差图，展示SMA-KHD19射频同轴连接器的二维轮廓及关键尺寸标注。\n\n2) 坐标轴名称与单位：无坐标轴，尺寸单位为毫米（mm）。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- 总长度：13.5 mm\n- 主体部分长度：7.7 mm\n- 端部突出部分长度：3.9 mm\n- 端部突出部分宽度：2 mm\n- 螺纹规格：1/4\"-36UNS-2A\n\n4) 体现的参数耦合或应力限制关系：无明确参数耦合或应力限制关系，仅提供几何尺寸信息。"
+    },
+    {
+      "block_idx": 7,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_manual_006__p00/images/8cd74614a0127e47f0c7676ded5bd29a65a06bd0a43c537777b99a995a06bd29.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：该图为射频同轴连接器（SMA-KHD19）的外形轮廓图，展示其三维结构的二维正视图，用于说明连接器的外部几何形状和尺寸布局。\n\n2) 坐标轴名称与单位：无坐标轴，为无量纲的几何轮廓图。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：无具体数值、拐点或尺寸标注，仅以红色线条勾勒出连接器的外形轮廓，包括圆柱形主体、台阶结构和末端的F形接口部分。\n\n4) 体现的参数耦合或应力限制关系：无。该图仅表示外形结构，未体现电气参数、机械应力或材料性能等耦合关系。"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "设计：夏先锋2016.12.19"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "审核：赵景涛2016.12.19"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "批准：王健2016.12.19"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "用户确认:"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "西安金波科技有限责任公司"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "电话: 029-68064592"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "029-68064593(市场部)"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "网址：www.xiangoldwave.com"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "029-68064588-816 029-68064589-819（技术部）"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "E-mail: sales@xiangoldwave.com"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "传真: 029-68064590"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "射频同轴连接器外形图",
+      "content": "029-68064591"
+    }
+  ]
+}

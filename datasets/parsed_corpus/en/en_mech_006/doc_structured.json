@@ -1,0 +1,839 @@
+{
+  "doc_id": "en_mech_006",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_Degradation_and_Proton_Damage_in_Linear_and_Digital_Optocouplers.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_Degradation_and_Proton_Damage_in_Linear_and_Digital_Optocouplers.pdf",
+  "total_pages": 9,
+  "num_parts": 1,
+  "size_bytes": 526854,
+  "sha256": "1d0fbb523bd25b582f0064cfb8807ad28ea34c60d4d319cec3162b4c99f8bf59",
+  "num_blocks": 103,
+  "num_vlm_transcribed": 0,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers†",
+      "content": "Proton Damage in Linear and Digital Optocouplers†"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers†",
+      "content": "A. H. Johnston, and B. G. Rax\nJet Propulsion Laboratory\nCalifornia Institute of Technology\nPasadena, California"
+    },
+    {
+      "block_idx": 2,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Introduction",
+      "content": "Introduction"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Introduction",
+      "content": "Optocoupler failures occurred on the Topex-Poseidon spacecraft after about two years of operation. Later work in the laboratory showed that the failures were due to extreme sensitivity of LEDs within the optocouplers to displacement damage from protons [1-3]. Although earlier work had been done on displacement damage in light-emitting diodes, none of the devices studied previously had been heavily damaged at the low radiation levels where the optocouplers failed in space [4-7]. Subsequent work has shown that LED damage varies over an extremely wide range, depending on the particular manufacturing technology."
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Introduction",
+      "content": "This paper discusses proton degradation of linear and digital optocouplers. One obvious way to harden optocoupler technologies is to select LEDs that are more resistant to displacement damage. A direct comparison is made of degradation of a commercial linear optocoupler from one manufacturer with a modified version of the same device with a different LED technology. Other factors, including degradation of optical photoresponse and transistor gain are also discussed, along with basic comparisons of digital and analog optocouplers. Linear optocouplers are designed with somewhat different requirements than digital optocouplers, which not only affects their radiation response but also the interpretation of radiation test data."
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Introduction",
+      "content": "Optocoupler degradation depends on the degradation of both III-V and silicon devices, Consequently there is some ambiguity about how to compare damage at different proton energies because the energy dependence of non-ionizing energy loss (NIEL) is different for the two materials. In addition, recent experimental data on the energy dependence of proton damage in LEDs [8] does not agree with earlier calculation of NIEL for GaAs semiconductors that was based primarily on JFETs [9], suggesting that there are unresolved issues relating to NIEL in III-V devices. We have chosen to do our experimental work with 50 MeV protons, which is near the peak in the proton energy spectrum for many earth-orbiting systems with shielding thicknesses of about 100 mils of aluminum. This reduces the magnitude of adjustments to account for the energy dependence compared to the approach used for solar cell degradation (10 MeV equivalent damage)."
+    },
+    {
+      "block_idx": 6,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "Comparison of Standard and Hardened Optocouplers"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "The standard optocoupler produced by this manufacturer uses a diffused LED with amphoteric doping. The degradation of a typical LED from the standard device is compared with degradation of a double-heterojunction LED that is used in the hardened optocouplers in Figure 1. The revised LED provides about an order of magnitude improvement compared to the normal LED. The phototransistor was the same in both the hardened and standard devices."
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "The degradation of optocouplers fabricated with the two LED technologies is shown in Figure 2. The devices were irradiated with bias applied to the collector of the phototransistor, but with no forward current through the LED. Note the strong dependence of the degradation on the forward"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "$^{\\dagger}$ The research in this paper was carried out by the Jet Propulsion Laboratory, California Institute of Technology, under contract with the National Aeronautics and Space Administration, Code AE, under the NASA Microelectronics Space Radiation Effects Program (MSREP)."
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "1"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "current of these analog optocouplers. Although the degree of improvement in radiation response is roughly what is expected from substitution of the LED, a closer examination of the results shows that there is actually less damage in the hardened device than expected from the difference in LED degradation alone. This is caused by the particular way in which analog optocouplers are designed to reduce both the variability in CTR between units and to \"flatten\" the strong negative temperature coefficient of the LED."
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "Figure 3 shows how CTR current dependence of the unhardened optocoupler changes after irradiation (the duty cycle of the measurements was low to eliminate possible interference from"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "current-enhanced annealing [8]). The main reason for this dependence is the current dependence of phototransistor gain. At low radiation levels the change in (optical) drive current as the LED degrades is small, so the operating point of the phototransistor remains near the flat region (with the normal range of LED currents). However, at higher radiation levels the light output of the LED is markedly reduced, and the operating point shifts to regions with steeper slope, where the falloff in CTR with current increases the amount of degradation beyond that expected from just the LED degradation."
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "Figure 4 shows the current dependence of CTR for the improved optocouplers. Initially these devices are deliberately operated well beyond the peak in the transistor characteristics (high injection region). This reduces the sensitivity to temperature effects in the LED and tightens the distribution of CTR. It also causes degradation in CTR to be less than the degradation in LED output because the reduced light output from the LED shifts operation to lower transistor current, where the transistor gain is higher. Thus, the particular way in which analog devices are designed tends to mask internal changes in operating conditions until the collector current falls below the peak in the operating characteristics."
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "As a result, linear optocouplers have a different dependence on fluence than digital optocouplers. CTR degradation in digital devices tends to track LED degradation, exhibiting large changes at low fluence levels which gradually “flatten” at higher fluences. The CTR degradation of linear optocouplers is less severe at lower radiation levels than that of digital optocouplers because the normal operating region of linear optocouplers is above the peak current region."
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "2"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "Some further comments are in order regarding LED degradation. Although only a limited number of LED types have been subjected to radiation testing, the evidence to date suggests that there are fundamental differences in the radiation sensitivity of two basic types of LEDs: diffused LEDs, which are fabricated with GaAs or AlGaAs (depending on wavelength); and double-heterojunction (DH) LEDs, which are fabricated with a more complex process that involves two or more layers of dissimilar semiconductor materials. Diffused LEDs are less costly to manufacture, and have very high efficiency near the wavelength where silicon has maximum responsivity (approximately 900 nm)."
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "Figure 5 compares the degradation of five different types of LEDs from various manufacturers (the measurement current is approximately 40% of the maximum recommended current). Note that the DH technology devices have at least an order of magnitude less degradation compared to diffused LEDs. Degradation of the diffused LEDs is very similar, even though the material properties are different. For example, the 930 nm LEDs are fabricated with GaAs, while the other two diffused LEDs are fabricated with AlGaAs."
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "In addition to the difference in degradation, the two types of LED technologies also differ in the way that the damage anneals after irradiation. Damage in the diffused LEDs is affected by current flow during or after irradiation $[2, 7, 10]$ . Substantial damage may recover when high operating currents are used, even for time periods of a few minutes. This is not only important for applications, but also needs to be carefully"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "considered when doing radiation tests on LEDs or optocouplers. If measurements are extended into the high operating current region, a substantial amount of damage may anneal, reducing the apparent degradation when a series of stepped irradiation-and-measurement sequences are used. Although that may be appropriate for applications with high current, it may cause substantial underestimation of the damage that occurs with low forward current. Operating conditions during and after testing need to be carefully planned to take this dependence into account."
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Comparison of Standard and Hardened Optocouplers",
+      "content": "In contrast, damage in double-heterojunction LEDs exhibits only a very slight dependence on operating current."
+    },
+    {
+      "block_idx": 22,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Phototransistor Degradation",
+      "content": "Phototransistor Degradation"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Phototransistor Degradation",
+      "content": "Linear optocouplers and some simplified digital optocouplers use basic phototransistors as detectors, although many digital optocouplers use more complex amplifier stages. Phototransistor gain degradation is one factor that contributes to CTR degradation in basic optocouplers, and that factor still remains when LEDs with improved radiation performance are used."
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Phototransistor Degradation",
+      "content": "Figure 6 shows how protons degrade the gain of typical phototransistors. Five volts was applied between the collector and emitter during irradiation; the base region was left floating to simulate typical optocoupler applications. Measurements after irradiation were made in the conventional way, evaluating the transistor by applying a base current and measuring the resulting collector current just as for a normal transistor. One transistor is from a digital optocoupler and the other is from an analog optocoupler. In both cases very little degradation occurs until relatively high radiation levels are reached. These results were taken at a constant collector current (1 mA for the 4N49, and 100 $\\mu$ A for the transistor from the analog optocoupler). Far less degradation occurs when the phototransistors are irradiated to equivalent total dose levels with cobalt-60 gamma rays, so that the damage is dominated by displacement effects."
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Phototransistor Degradation",
+      "content": "Although discrete transistors are usually operated at fixed current, when phototransistors are used in an optocoupler the degradation of the LED light output will steadily reduce the operating current when the optocoupler is irradiated. Thus, the dependence of the transistor degradation on operating current must also be taken into account."
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Phototransistor Degradation",
+      "content": "3"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Phototransistor Degradation",
+      "content": "Figure 7 shows how the current dependence of phototransistor gain is affected by radiation. As shown in the figure, at a fluence of $3 \\times 10^{10}$ p/cm $^{2}$ the decrease in gain due to the shift in operating characteristics is comparable to the decrease in gain due to radiation. This can have a significant effect on the overall degradation of CTR. For example, the optical power of the 880 nm LED used in the standard linear optocoupler falls by about a factor of two at $3 \\times 10^{10}$ p/cm $^{2}$ (see figure 1). This lowers the operating current, and increases the degradation in CTR."
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Optical Photoresponse Degadation",
+      "content": "Optical Photoresponse Degadation"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Optical Photoresponse Degadation",
+      "content": "Selecting LEDs that are more resistant to radiation and modifying the detector circuit to reduce the dependence of CTR on transistor gain results in optocouplers with far less degradation to proton displacement damage than conventional optocouplers that operate at 880 nm. However, if conventional silicon photodetectors are used, there will still be significant degradation of the optical photoresponse. Most photodetectors use a high/low p-n junction that allows some light be collected by diffusion. Photoresponse degradation is affected by wavelength because the optical absorption depth depends on wavelength (it is also affected by temperature, and that topic will be addressed in the full paper)."
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Optical Photoresponse Degadation",
+      "content": "At 880 nm, the “1/e” absorption depth in silicon is approximately 46 $\\mu$ m, while at 700 nm the absorption depth is 5.6 $\\mu$ m. Some of the optical carriers will be collected within the depletion region, which is approximately 2 $\\mu$ m for typical photodetectors with lightly doped substrates. However, a large fraction of the light is collected by diffusion. The minority carrier diffusion length $L_{n}$ in a p-substrate is"
+    },
+    {
+      "block_idx": 31,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Optical Photoresponse Degadation",
+      "content": "$$\nL _ {n} = [ D \\tau ] ^ {1 / 2}\\tag{1}\n$$"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Optical Photoresponse Degadation",
+      "content": "where D is the diffusion constant, and $\\tau$ is the minority carrier lifetime. The diffusion length is reduced as the minority carrier lifetime degrades from radiation [11]. The diffusion length must be approximately three times greater than the absorption length in order to collect nearly all of the carriers. Measurable degradation occurs when the diffusion length falls below that threshold point."
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Optical Photoresponse Degadation",
+      "content": "Figure 8 shows the photoresponse of silicon detectors from three different optocoupler technologies (the photoresponse was measured at the wavelength used in the optocoupler application). Note that there is about an order of magnitude difference in the fluence at which significant degradation occurs, which correlates with the wavelength. The dashed lines show calculations of photoresponse based on a model for solar cell degradation [12]. There is close agreement between the calculations and experimental data for the three devices at 50 MeV."
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Optical Photoresponse Degadation",
+      "content": "4"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Optical Photoresponse Degadation",
+      "content": "Photoresponse measurements were also made on a discrete phototransistor that can be used over a wide range of wavelengths. The phototransistor was connected as a diode, measuring optically induced photocurrent in the base-collector junction. These results are shown in Figure 9. They are in general agreement with the results for detectors used in the optocouplers in Figure 8. Note that the degradation is much greater at longer wavelengths, in agreement with the assumption that the degradation is dominated by changes in minority carrier diffusion length."
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Optical Photoresponse Degadation",
+      "content": "The results in Figures 8 and 9 suggest that there is an upper limit to the radiation level for silicon-based detector technologies that corresponds to the inherent limitations of photoresponse. However, other silicon detectors are available which do not depend on collection of photo-induced current from diffusion. A P-I-N detector was also evaluated at"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Optical Photoresponse Degadation",
+      "content": "various wavelengths. It was reverse biased at -5 V, which was sufficient to fully deplete the i-region of this device. Those results are shown in Figure 10, using the same scale as that of the phototransistor in Figure 9. Far less degradation occurs, particularly at longer wavelengths. This illustrates that alternative detector technologies can improve optocoupler performance even further, more consistent with the improved performance of double-heterojunction LEDs."
+    },
+    {
+      "block_idx": 38,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Discussion",
+      "content": "Discussion"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Discussion",
+      "content": "Three underlying factors contribute to optocoupler degradation. All three factors are affected by displacement damage, and it is important to do radiation tests with high-energy protons, not just gamma rays, in order to determine how optocouplers will survive in typical space environments."
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Discussion",
+      "content": "The most important factor is LED degradation. As noted in earlier work $[1-3]$ , certain types of LED technologies are extremely sensitive to displacement damage. However, it is possible to select optocouplers with double-heterojunction LEDs that are inherently more resistant to displacement damage. This typically will increase the radiation hardness by an order of magnitude or more. One must keep in mind however that optocouplers are hybrid devices. The specifications usually do not include the wavelength or basic technology of the LEDs. Some manufacturers purchase LEDs from external suppliers, and have little knowledge or control of the LED technology that they use other than their operation within the electrical specifications of the overall optocoupler."
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Discussion",
+      "content": "5"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Discussion",
+      "content": "Variations in LED technology and supplier can cause optocoupler hardness to vary over a wide range, limiting the value of archival radiation test data."
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Discussion",
+      "content": "Although one would normally expect transistor gain degradation to be important, typical phototransistors in modern devices have relatively narrow base regions which reduce their sensitivity to displacement damage. They also are relatively resistant to ionization damage. Even though gain degradation is the least important factor, the current dependence of transistor gain will add to the CTR degradation as the LED output degrades. That factor is particularly important for optocouplers with sensitive LEDs because the light output decreases so much at low radiation levels."
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Discussion",
+      "content": "The third factor, optical photoresponse, has not received sufficient attention. For optocouplers with improved LED hardness, optical photoresponse is the largest contributor to CTR degradation, which is evident by comparing the LED degradation in Figure 1 with photoresponse degradation in Figures 8 and 9. Photoresponse degradation depends on wavelength because the absorption coefficient is wavelength dependent. It is possible to design structures with epitaxial layers that reduce the effective absorption depth, but that also reduces the responsivity and efficiency. There are also alternative detector technologies with less degradation (see Figure 10), but it is likely that the photoresponse of conventional silicon photodetectors will be the limiting factor in the radiation performance of most optocouplers."
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Discussion",
+      "content": "Radiation can also affect light transmission through the coupling material. That mechanism has not been important in any of the optocouplers that we have evaluated to date."
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > Discussion",
+      "content": "In summary, this paper has discussed proton degradation in two basic types of optocouplers. By selecting improved LED technologies, it is possible to use optocouplers at equivalent total dose levels of 20 krad(Si) or more in environments that are dominated by protons. With improved LEDs, photoresponse degradation is the most important factor in optocoupler degradation. Optocouplers that operate at shorter wavelength are less affected by photoresponse degradation because the light is absorbed in much shallower regions. That provides an inherent advantages for optocouplers that operate in the visible range (approximately 700 nm) compared to those that operate near the peak in silicon responsivity (900 nm)."
+    },
+    {
+      "block_idx": 47,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "References"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "1. B. G. Rax, et al., \"Total Dose and Proton Damage in Optocouplers,\" IEEE Trans. Nucl. Sci., 43, 3167 (1996). opto paper"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "2. M. D'Ordine, \"Proton Displacement Damage in Optocouplers,\" 1997 IEEE Radiation Effects Data Workshop, IEEE pub. 97TH8293, p. 122."
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "3. A. H. Johnston, \"Proton Damage Effects in Commercial Optocouplers,\" collected papers from RADECS98, p. 87."
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "4. B. H. Rose and C. E. Barnes, \"Proton Damage Effects on Light Emitting Diodes,\" J. Appl. Phys., 53(3), 1992 (1982)."
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "5. C. E. Barnes, \"The Effects of Radiation on Optoelectronic Devices,\" SPIE, 721, 18 (1986)."
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "6. H. Lischka, et al, \"Radiation Effect in Light Emitting Diodes, Laser Diodes, Photodiodes and Optocouplers,\" RADECS93 Proceedings, p. 226."
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "7. H. Lischka, et al., \"Gamma and Neutron Irradiation of Optoelectronic Devices,\" RADECS95 Proceedings, p. 560."
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "8. A. L. Barry, et al., \"The Energy Dependence of Lifetime Damage Constants in GaAs LEDs for 1-500 MeV Protons,\" IEEE Trans. Nucl. Sci., 42, 2104 (1995)."
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "9. G. P. Summers, et al., \"Displacement Damage in GaAs Structures,\" IEEE Trans. Nucl. Sci., 35, 1221 (1988)."
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "10. A. H. Johnston, B. G. Rax and L. Selva, \"Proton Irradiation of Light-Emitting Diodes,\" to be presented at the Nuclear and Space Radiation Effects Conference, Norfolk, Virginia, July, 1999."
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "11. G. C. Messenger and M. S. Ash, The Effects of Radiation on Electronic Systems, New York: Van Nostrand Rheinhold, 1992."
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "12. JPL Solar Cell Radiation Handbook, JPL Publication 82-69, November, 1982."
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Proton Damage in Linear and Digital Optocouplers† > References",
+      "content": "6"
+    },
+    {
+      "block_idx": 61,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 7,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston",
+      "content": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston"
+    },
+    {
+      "block_idx": 62,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 1 - Outline",
+      "content": "1 - Outline"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 1 - Outline",
+      "content": "Basic Relationships\nComparison of Standard and Hardened Optocoupler Responses\nComparison of Different LED Technologies\nPhototransistor Gain Degradation\nPhotoresponse Degradation\nConclusions"
+    },
+    {
+      "block_idx": 64,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 2 - Basic Relationships",
+      "content": "2 - Basic Relationships"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 2 - Basic Relationships",
+      "content": "Three Factors Are Important in Optocoupler Degradation\nLED Output Power\nTransistor or Amplifier Gain\nPhotoresponse"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 2 - Basic Relationships",
+      "content": "LED Degradation Often Dominates\nDisplacement Damage (protons)\nDepends on LED Technology"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 2 - Basic Relationships",
+      "content": "Two Basic Types of Optocouplers\nDigital Optocouplers\nLinear Optocouplers"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 2 - Basic Relationships",
+      "content": "3 - Figure 1 from paper (Degradation of the two LED technologies used in standard and hardened optocouplers)"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 2 - Basic Relationships",
+      "content": "4 - Figure 2 from paper (Degradation of standard and special versions of the OLH300 linear optocoupler)"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 2 - Basic Relationships",
+      "content": "5 - Figure 3 from paper (Degradation of the standard version of the optocoupler at various LED forward currents)"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 2 - Basic Relationships",
+      "content": "6 - Figure 4 from paper (Degradation of the special version of the optocoupler at various LED forward currents"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 2 - Basic Relationships",
+      "content": "7 - Figure 5 from paper (Degradation of several different LED technologies when they are irradiated with protons)"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 2 - Basic Relationships",
+      "content": "8 - Figure 6 from paper (Gain degradation of phototransistors used in two different types of optocouplers)"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 2 - Basic Relationships",
+      "content": "9 - Figure 7 from paper (Dependence of phototransistor gain on operating current; transistor from an analog optocoupler process)"
+    },
+    {
+      "block_idx": 75,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "10 - Photoresponse"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "Silicon Absorption Coefficient Depends on Wavelength"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "Typical Absorption Depth"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "\\- 7 μm at a wavelength of 650 nm"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "\\- 12 μm at a wavelength of 800 nm"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "\\- 60 μm at a wavelength of 900 nm"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "Most of the Light Is Collected by Diffusion"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "\\- Diffusion Length L = $\\sqrt{D\\tau}$ ,"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "where D is the diffusion constant and $\\tau$ is the minority carrier lifetime"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "\\- Displacement Damage Degrades Lifetime, Reducing L"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "\\- Less Significant for Shorter Wavelengths because of Reduced Absorption Depth"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "11 - Figure 8 from paper (Degradation of optocoupler photoresponse for detectors from three different optocoupler technologies)"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "12 - Figure 9 from paper (Degradation of the photoresponse of a general-purpose phototransistor at various wavelengths)"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 10 - Photoresponse",
+      "content": "13 - Figure 10 from paper (Degradation of the photoresponse of a P-I-N detector at various wavelengths)"
+    },
+    {
+      "block_idx": 89,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "13 - Conclusions"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "Results for Hardened Optocoupler Show More than 10X Improvement"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "\\- Photoresponse Degradation Becomes Significant"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "\\- Current Dependence of Phototransistor also Affects Results"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "Double-Heterojunction LEDs Much Less Degraded by Radiation"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "Optocoupler Selection Techniques"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "\\- Analog Optocouplers Are Designed Differently"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "Masks Some Mechanisms"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "Introduces Nonlinearities in Response"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "\\- LED Technology Is the First-Order Problem"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "\\- Best Performance"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "Double-Heterojunction LEDs"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "Short Wavelengths"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Viewgraphs for Presentation on Proton Damage in Linear and Digital Optocouplers A. H. Johnston > 13 - Conclusions",
+      "content": "High-Gain Amplifiers"
+    }
+  ]
+}

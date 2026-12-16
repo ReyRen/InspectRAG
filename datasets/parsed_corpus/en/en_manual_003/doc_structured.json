@@ -1,0 +1,2516 @@
+{
+  "doc_id": "en_manual_003",
+  "lang": "en",
+  "space": "normative_datasheet",
+  "subdir": "datasheets",
+  "filename": "SV_Microwave_MIL-PRF-39012_SMA_RF_Connector_Datasheet.pdf",
+  "rel_path": "datasets/english_open/datasheets/SV_Microwave_MIL-PRF-39012_SMA_RF_Connector_Datasheet.pdf",
+  "total_pages": 18,
+  "num_parts": 1,
+  "size_bytes": 3172146,
+  "sha256": "02f0790844f0a3d589aeb39250e9667135dcac9d3f2ad2bf66a5b9e7b0283da6",
+  "num_blocks": 266,
+  "num_vlm_transcribed": 94,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "SMA Interface at a Glance",
+      "content": "SMA Interface at a Glance"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "SMA Interface at a Glance",
+      "content": "SMA is an acronym for SubMiniature version A and was developed in the 1960's. Using a threaded interface, 50 Ohm SMA connectors are precision subminiature units that provide excellent electrical performance from DC to 26.5 GHz. These high-performance connectors are compact in size and mechanically have outstanding durability. Built in accordance with MIL-PRF-39012 and CECC 22110/111, SMA connectors can be mated with all connectors that meet these spec mating diameters regardless of manufacturer."
+    },
+    {
+      "block_idx": 2,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "SMA Interface at a Glance",
+      "caption": "Electrical Specifications",
+      "content": "<table><tr><td>Impedance</td><td>50Ω</td></tr><tr><td>Frequency</td><td>18 GHz (select models to 26.5 GHz)</td></tr><tr><td>VSWR</td><td>1.05 + .005 f</td></tr><tr><td>Insertion Loss</td><td>.03 √ f</td></tr><tr><td>Shielding Effectiveness</td><td>≥ -90 - f dB</td></tr><tr><td>Dielectric Withstanding Voltage</td><td>1000 VRMS</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 3,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "SMA Interface at a Glance",
+      "caption": "Mechanical Specifications",
+      "content": "<table><tr><td>Mating Cycles</td><td>500</td></tr><tr><td>Mating Torque</td><td>7 - 10 in - lbs</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 4,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "SMA Interface at a Glance > Environmental Specifications",
+      "content": "Environmental Specifications"
+    },
+    {
+      "block_idx": 5,
+      "type": "table",
+      "page": 1,
+      "breadcrumb": "SMA Interface at a Glance > Environmental Specifications",
+      "caption": "",
+      "content": "<table><tr><td>Temperature Rating</td><td>-65°C to +165°C</td></tr><tr><td>Corrosion (Salt Spray)</td><td>MIL-STD-202, Method 101, Condition B</td></tr><tr><td>Vibration</td><td>MIL-STD-202, Method 204, Condition D, 20 Gs</td></tr><tr><td>Shock</td><td>MIL-STD-202, Method 213, Condition I, 100 Gs</td></tr><tr><td>Thermal Shock</td><td>MIL-STD-202, Method 107. Cond. B, -65°C to +125°C</td></tr><tr><td>Moisture Resistance</td><td>MIL-STD-202, Method 106, Less Step 7B</td></tr><tr><td>Barometric Pressure (Altitude)</td><td>MIL-STD-202, Method 105, Condition C, 70k Ft.</td></tr></table>",
+      "footnote": "Note: Specifications, dimensions and images are typical for the series and may vary by part number",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "SMA Interface at a Glance > Environmental Specifications",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "SMA Interface at a Glance > Environmental Specifications",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "SMA Interface at a Glance > Environmental Specifications",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "SMA Interface at a Glance > Environmental Specifications",
+      "content": "16"
+    },
+    {
+      "block_idx": 10,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Environmental Specifications",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/d6c80d794099bc2e92121bae2398629a19a1edd241a73829642b2a1a739c3b4f.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA connector interface, showing key physical dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (implied by the .312 value and standard SMA connector specifications).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: L (dimension not specified numerically, only labeled).\n- Hexagonal interface: .312 HEX. (nominal dimension of the hexagonal section, likely the width across flats).\n- Central bore: A circular hole is shown at the end of the connector body, with a diameter not specified in the drawing.\n- No tolerances, slopes, or formulas are provided.\n\n4) Parameter coupling or stress constraints shown: The drawing indicates the physical interface geometry, including the hexagonal section for tooling and the central bore for electrical connection. The .312 HEX. dimension implies a standard tool size for installation, which is critical for mechanical integrity and proper mating. No stress constraints or environmental derating are shown."
+    },
+    {
+      "block_idx": 11,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "content": "Male Cable Connector"
+    },
+    {
+      "block_idx": 12,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/9478b51d86006fa067ad47e6c9c38e4891fa122306344ed12bb00a6da6e3a9fc.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA coaxial connector, illustrating its physical structure for mating and assembly.\n2) Axes & units: Not applicable (2D schematic, no axes).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data)."
+    },
+    {
+      "block_idx": 13,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "caption": "[Continued Table] SMA Interface at a Glance > Environmental Specifications",
+      "content": "<table><tr><td>Temperature Rating</td><td>-65°C to +165°C</td></tr><tr><td>Cable</td><td>P/N</td><td>L</td></tr><tr><td>.047</td><td>SF2911-60172</td><td>.499&quot;</td></tr><tr><td>.085</td><td>2906-6002</td><td>.442&quot;</td></tr><tr><td>.085</td><td>SF2906-6002</td><td>.442&quot;</td></tr><tr><td>.085</td><td>M39012/79B3101</td><td>.449&quot;</td></tr><tr><td>.141</td><td>SF2902-6005</td><td>.499&quot;</td></tr><tr><td>.141</td><td>SF2902-6001</td><td>.330&quot;</td></tr></table>",
+      "footnote": "'SF' denotes passivated Stainless Finish",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 14,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/71633807dac62b38540b8608080b87a9217ee28eec6d8550bb7c2b6baf9c8565.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male cable connector, showing key external dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D cross-sectional view with no explicit axes. Dimensions are in inches (implied by the decimal format and standard for MIL-PRF-39012).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n   - Overall length: .834 inches.\n   - Hexagonal body diameter: .312 inches (labeled \".312 HEX.\").\n   - The drawing shows a hexagonal section (likely for tooling) transitioning to a cylindrical section, with a shoulder and a smaller diameter section (likely the contact or interface).\n\n4) Parameter coupling or stress constraints shown: The hex dimension (.312 HEX.) indicates a tooling requirement for installation. The overall length (.834) and shoulder dimensions define the mechanical interface and mating depth, which are critical for proper electrical contact and mechanical stability. No explicit tolerances are shown, but the dimensions are precise to the thousandth of an inch."
+    },
+    {
+      "block_idx": 15,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "caption": "Male Cable Connector",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/70182bc2fb9101d7410a98accfeccca847894ac36f9e106991c95ee727059d8e.jpg",
+      "content": "Male Cable Connector",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA cable connector, illustrating its physical structure for identification and assembly.\n\n2) Axes & units: Not applicable (no axes or units; this is a 3D model, not a graph).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data, limits, or formulas are shown in the image).\n\n4) Parameter coupling or stress constraints shown: Not applicable (no stress, coupling, or constraint information is depicted)."
+    },
+    {
+      "block_idx": 16,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "caption": "",
+      "content": "<table><tr><td>Cable</td><td>P/N</td></tr><tr><td>RG-58</td><td>2900-6001</td></tr><tr><td>RG-58</td><td>SF2900-6001</td></tr><tr><td>RG-58</td><td>M39012/55B3115</td></tr><tr><td>RG-174</td><td>2903-6001</td></tr><tr><td>RG-174</td><td>M39012/55-3126</td></tr><tr><td>RG-174</td><td>M39012/55-3128</td></tr></table>",
+      "footnote": "'SF' denotes passivated Stainless Finish",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 17,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/f5135d9f23a05fc1090c075162283839f355a215867383a58b1ecb4f1913b71e.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA cable connector, showing key physical dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D side view with a single horizontal dimension line indicating length in inches (in).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas: \n- Total length: 1.250 in.\n- Hexagonal body diameter: .312 in. (labeled \".312 HEX.\").\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the physical geometry and size of the connector, which are critical for mechanical fit, torque application, and mating with a female connector. The hexagonal shape allows for tool engagement during installation. No electrical, thermal, or mechanical stress constraints are depicted."
+    },
+    {
+      "block_idx": 18,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "content": "Male Cable Connector"
+    },
+    {
+      "block_idx": 19,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/9c2a1bc349377021bd76045540a5c302b3d283d023f300c349f9ffaf92436879.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA RF connector, illustrating its physical structure for assembly and interface purposes.\n2) Axes & units: Not applicable; this is a 3D isometric view, not a graph.\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable; no numerical data, scales, or formulas are present.\n4) Parameter coupling or stress constraints shown: Not applicable; no operational parameters, stress conditions, or coupling relationships are depicted."
+    },
+    {
+      "block_idx": 20,
+      "type": "table",
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "caption": "",
+      "content": "<table><tr><td>Cable</td><td>P/N</td></tr><tr><td>RG-174</td><td>M39012/55B3112</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "content": "Still looking? Contact us for access to over 10,000 products."
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "content": "17"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 26,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes",
+      "content": "Male Cable Connector, Lockwire Holes"
+    },
+    {
+      "block_idx": 27,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/2efc07056b25d922a3e5ea725a594078a65c141295262d40ce6450e3e8c92f23.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male cable connector, showing the hexagonal interface and key dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D orthographic projection (top and side views) with linear dimensions in inches (in).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: .440 in\n- Hexagonal interface width: .312 in\n- Three lockwire holes: 3X Ø.020 in, equally spaced (EQ. SPACED) around the hex\n- No explicit tolerances are provided in the drawing.\n\n4) Parameter coupling or stress constraints shown: The hexagonal interface (.312 in) is designed for tool engagement (e.g., wrench). The lockwire holes (3X Ø.020 in, EQ. SPACED) are for mechanical retention (e.g., preventing rotation or disconnection). The .440 in length defines the overall size for mating with a female connector. No electrical, thermal, or mechanical stress constraints are depicted."
+    },
+    {
+      "block_idx": 28,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/fc0341830c085f383e30c82b596821b30c74310758b088fe945237f7a10eb9b3.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA cable connector, showing the hexagonal body, threaded interface, and internal pin, intended to illustrate the physical design and key features like lockwire holes.\n\n2) Axes & units: Not applicable; this is a 3D isometric rendering, not a graph.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, tolerances, or formulas are visible in the image.\n\n4) Parameter coupling or stress constraints shown: The image shows the physical structure of the connector, including the hexagonal body for tooling, the threaded interface for mating, and the internal pin. The presence of lockwire holes indicates a design feature for securing the connector to prevent loosening under vibration, which is a mechanical stress constraint. However, no specific stress values or coupling parameters are provided."
+    },
+    {
+      "block_idx": 29,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes",
+      "caption": "[Continued Table] SMA Interface at a Glance > Male Cable Connector",
+      "content": "<table><tr><td>Cable</td><td>P/N</td></tr><tr><td>Cable</td><td>P/N</td></tr><tr><td>.085</td><td>M39012/79B3001</td></tr><tr><td>.085</td><td>M39012/79-3007</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 30,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes",
+      "content": "Male Cable Connector, Lockwire Holes"
+    },
+    {
+      "block_idx": 31,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/d99caf9e0b90ae20b9b59d87d5dcab6d522cff8264c65234d5c67f5b533d00ec.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA RF connector, showing key dimensions for the hexagonal body and mounting features.\n\n2) Axes & units: The drawing uses linear dimensions in inches (implied by the decimal values and standard engineering practice for this connector type).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: 1.250 inches.\n- Hexagonal body diameter: .312 inches.\n- Three mounting holes: 3X ø.020 (diameter), equally spaced (EQ. SPACED) around a circle.\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the physical geometry for mechanical assembly and mounting. The .312 hex provides a grip for a wrench, and the 3X ø.020 holes are for lockwire or mechanical fastening, indicating a requirement for secure, vibration-resistant installation. No electrical, thermal, or mechanical stress limits are specified."
+    },
+    {
+      "block_idx": 32,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/b2c028ef92b435f1a85d26e28bef1d7dad72f62b69f05310f1a29eb783de867b.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA RF connector, illustrating its physical structure and key features for assembly and specification.\n2) Axes & units: Not applicable (2D schematic, no axes).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data)."
+    },
+    {
+      "block_idx": 33,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes",
+      "caption": "",
+      "content": "<table><tr><td>Cable</td><td>P/N</td></tr><tr><td>RG-58</td><td>M39012/55B3015</td></tr><tr><td>RG-174</td><td>M39012/55B3012</td></tr><tr><td>M17-152-00001</td><td>M39012/55-3030</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 34,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, R/A",
+      "content": "Male Cable Connector, R/A"
+    },
+    {
+      "block_idx": 35,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, R/A",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/e5686db75c768c2cf5b3a92badf602c9ae514edf53681fdeee61b630d7978aa7.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male cable connector, showing critical external dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D orthographic projection (side view) with linear dimensions in inches (implied by the decimal format and standard for MIL-PRF-39012).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall length: .689 inches.\n   - Hexagonal body width: .312 inches (labeled as \".312 HEX.\").\n   - Height (H): Not numerically specified; dimension is shown with a leader line but no value.\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical envelope of the connector, which constrains mechanical fit and clearance in a system. The hex dimension (.312\") is critical for tooling (e.g., wrench) engagement. The overall length (.689\") and height (H) define the space required for installation and mating. No electrical, thermal, or mechanical stress constraints are depicted."
+    },
+    {
+      "block_idx": 36,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, R/A",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/d9fcd01bf8bd3d77ed3788520ba7eb9a4b5ae8b596e44b28ddd01db6fac0bdff.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA RF connector, illustrating its physical structure for assembly and interface purposes.\n2) Axes & units: Not applicable; this is a 3D isometric view, not a graph.\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, tolerances, or formulas are visible in the image.\n4) Parameter coupling or stress constraints shown: No stress constraints or parameter couplings are depicted. The image shows the connector's geometry, including the hexagonal body, threaded coupling nut, and center pin, but no operational or environmental constraints."
+    },
+    {
+      "block_idx": 37,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, R/A",
+      "caption": "",
+      "content": "<table><tr><td>Cable</td><td>P/N</td><td>H</td></tr><tr><td>.085</td><td>SF2915-6001</td><td>.312”</td></tr><tr><td>.085</td><td>M39012/80B3101</td><td>.310”</td></tr><tr><td>.085</td><td>M39012/80-3107</td><td>.625”</td></tr><tr><td>.141</td><td>2912-6001</td><td>.312”</td></tr><tr><td>.141</td><td>SF2912-6001</td><td>.312”</td></tr><tr><td>.141</td><td>M39012/80-3106</td><td>.625”</td></tr><tr><td>.141</td><td>M39012/80-3108</td><td>.625”</td></tr><tr><td>RG-58</td><td>M39012/56-3109</td><td>.524”</td></tr><tr><td>RG-174</td><td>M39012/56-3107</td><td>1.125”</td></tr><tr><td>RG-178</td><td>M39012/56-3106</td><td>.524”</td></tr></table>",
+      "footnote": "'SF' denotes passivated Stainless Finish",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, R/A",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, R/A",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, R/A",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, R/A",
+      "content": "18"
+    },
+    {
+      "block_idx": 42,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, R/A",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/2d465ef588fb7d328e59b98bb158b4073c9413c517467b169eff42bbbde7c285.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA RF connector, showing critical dimensions for mating and assembly.\n\n2) Axes & units: The drawing uses a 2D orthographic projection with no explicit axes. Dimensions are in inches (in).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall length (from end of hex to end of body): .549 in\n   - Hexagonal body width: .312 in\n   - Height of the cylindrical body (from centerline to top): .524 in\n   - The drawing includes centerlines and symmetry, indicating a symmetrical component.\n\n4) Parameter coupling or stress constraints shown: The dimensions define the physical interface for mating with a female connector. The .312 in hex allows for tooling (e.g., wrench) to secure the connector. The .549 in overall length and .524 in height define the space envelope and mating depth, which are critical for mechanical fit and electrical performance. No explicit tolerances are provided in the drawing."
+    },
+    {
+      "block_idx": 43,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, R/A",
+      "content": "Male Cable Connector, R/A"
+    },
+    {
+      "block_idx": 44,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, R/A",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/edb13926821418637082b84fd9d9830224abeeaf379faeeba682e5523823d5fd.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA RF connector, showing its physical structure for assembly and interface purposes.  \n2) Axes & units: Not applicable (3D model, no plotted axes).  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, tolerances, or formulas are visible.  \n4) Parameter coupling or stress constraints shown: No stress constraints or parameter couplings are depicted.  \n\nThe image is a 3D rendering of a connector, not a technical diagram with data.  \nSKIP"
+    },
+    {
+      "block_idx": 45,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, R/A",
+      "caption": "[Continued Table] SMA Interface at a Glance > Male Cable Connector, R/A",
+      "content": "<table><tr><td>Cable</td><td>P/N</td><td>H</td></tr><tr><td>Cable</td><td>P/N</td></tr><tr><td>RG-58</td><td>2910-6001</td></tr><tr><td>RG-58</td><td>M39012/56B3114</td></tr><tr><td>RG-58</td><td>M39012/56B3116</td></tr><tr><td>RG-58</td><td>M39012/56B3117</td></tr><tr><td>RG-58</td><td>M39012/56-3128</td></tr><tr><td>RG-174</td><td>2913-6001</td></tr><tr><td>RG-174</td><td>SF2913-6001</td></tr><tr><td>RG-174</td><td>M39012/56B3119</td></tr><tr><td>RG-178</td><td>M39012/56-3125</td></tr></table>",
+      "footnote": "'SF' denotes passivated Stainless Finishv",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 46,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, R/A",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/fb7053df9e4631d6dee5fed28701707979dd8ece88a78064f1f1c2e307f74e78.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male cable connector, showing critical external dimensions for mating and installation.\n\n2) Axes & units: The drawing uses orthogonal views (side and top) with linear dimensions in inches (in). No explicit axes are plotted.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall width (top view): .558 in\n   - Overall height (side view): .573 in\n   - Hexagonal body width: .312 in (labeled \".312 HEX.\")\n   - All dimensions are nominal values; no tolerances are specified in the drawing.\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical envelope of the connector, which constrains mechanical fit and clearance in a system. The hexagonal feature (.312 HEX.) indicates a standard wrench size for installation, implying a mechanical stress constraint during assembly. No electrical, thermal, or environmental stress constraints are depicted."
+    },
+    {
+      "block_idx": 47,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Swept R/A",
+      "content": "Male Cable Connector, Swept R/A"
+    },
+    {
+      "block_idx": 48,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Swept R/A",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/eaaff8783d054b15bcd744f07eee5a8e4163a7199712c13fa33bc21f052b11a6.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA cable connector, showing its physical structure and key features for assembly and interface.\n2) Axes & units: Not applicable (2D schematic, no axes).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data)."
+    },
+    {
+      "block_idx": 49,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Swept R/A",
+      "caption": "",
+      "content": "<table><tr><td>Cable</td><td>P/N</td></tr><tr><td>.047</td><td>SF2912-60955</td></tr><tr><td>.085</td><td>SF2915-6605</td></tr><tr><td>.141</td><td>SF2912-6605</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "content": "Male Cable Connector, Lockwire Holes, R/A"
+    },
+    {
+      "block_idx": 51,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/acf834819c71b4a91632450cb57ce1dc07bd19a77dc6ec865929617e758289b9.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA RF connector, showing critical dimensions for mating, assembly, and interface compliance.\n\n2) Axes & units: The drawing uses a 2D orthographic projection (front and side views) with linear dimensions in inches (in).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: .738 in\n- Overall height: .428 in\n- Hexagonal body diameter: .312 in (labeled \".312 HEX.\")\n- Three mounting holes: 3X Ø.020 in, equally spaced (EQ. SPACED)\n- The drawing includes centerlines and symmetry lines, indicating the component is symmetric about the central axis.\n\n4) Parameter coupling or stress constraints shown:\n- The .312 HEX. dimension indicates a hexagonal interface for tooling (e.g., wrench) engagement, implying torque application during assembly.\n- The 3X Ø.020 EQ. SPACED holes are for mounting, suggesting mechanical stability and alignment requirements.\n- The .738 in length and .428 in height define the physical envelope, constraining space in the system.\n- The .020 in hole diameter and equal spacing ensure consistent mechanical attachment and alignment, critical for reliable electrical contact and minimizing stress on the connector interface."
+    },
+    {
+      "block_idx": 52,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/3d8e616dbeee01ab7e5638bed565a27549dcca027d511dcdeb7b25e278eb0931.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA RF connector, showing the interface geometry for a cable connector with lockwire holes and a right-angle (R/A) configuration.\n\n2) Axes & units: Not applicable (3D solid model, no axes or units shown).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, tolerances, or formulas are visible in the image.\n\n4) Parameter coupling or stress constraints shown: The image shows a right-angle (R/A) configuration with a hexagonal body and a threaded coupling nut, indicating a mechanical interface for mating with a female connector. The presence of lockwire holes suggests a requirement for mechanical stability and prevention of loosening under vibration. No stress constraints or parameter couplings are explicitly shown."
+    },
+    {
+      "block_idx": 53,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "caption": "",
+      "content": "<table><tr><td>Cable</td><td>P/N</td></tr><tr><td>.085</td><td>M39012/80-3005</td></tr><tr><td>.141</td><td>M39012/80-3006</td></tr><tr><td>.141</td><td>M39012/80-3008</td></tr><tr><td>M17/152-00001</td><td>M39012/56-3030</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "content": "Still looking? Contact us for access to over 10,000 products."
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "content": "19"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 59,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > SMA SERIES",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 60,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "content": "Male Cable Connector, Lockwire Holes, R/A"
+    },
+    {
+      "block_idx": 61,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/d43d5d41b4ee5122dd27c951efe931c2a03a4ef4946dc37883225d64f72d0e32.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male cable connector, showing key physical dimensions and features for manufacturing and assembly.\n\n2) Axes & units: The drawing uses a 2D orthographic projection with no explicit axes. All dimensions are in inches (implied by the decimal format and standard for MIL-PRF-39012).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length (top view): .548 inches\n- Overall height (side view): .524 inches\n- Hexagonal nut diameter: .312 inches\n- Lockwire hole diameter: .020 inches\n- Lockwire hole count: 3\n- Lockwire hole spacing: Equally spaced (EQ. SPACED) around the hex\n\n4) Parameter coupling or stress constraints shown:\n- The hexagonal nut (.312 HEX) is designed for tool engagement during installation.\n- The three equidistant lockwire holes (.020 dia) are for securing the connector to a mating interface, preventing rotation or loosening under vibration.\n- The dimensions define the physical envelope and interface requirements for mating with a corresponding female SMA connector."
+    },
+    {
+      "block_idx": 62,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/60cf23fe5f74439ea20413377eecbd668e62c9916790b9334a257d4797796707.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male cable connector, showing the interface geometry for mating with a female connector, including the lockwire hole feature.\n\n2) Axes & units: Not applicable (3D solid model, no axes or units shown).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data, curves, or formulas present).\n\n4) Parameter coupling or stress constraints shown: The image shows a hexagonal body for tooling, a threaded interface for mating, a central pin, and a lockwire hole for mechanical retention. The design implies constraints for torque, alignment, and mechanical stability during mating, but no specific values or stress limits are provided."
+    },
+    {
+      "block_idx": 63,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "caption": "[Continued Table] SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "content": "<table><tr><td>Cable</td><td>P/N</td></tr><tr><td>Cable</td><td>P/N</td></tr><tr><td>RG-174</td><td>M39012/56-3007</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 64,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "content": "Male Cable Connector, Lockwire Holes, R/A"
+    },
+    {
+      "block_idx": 65,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/b397f555c68e05aefdaa3f8c12da2a9bf8b03acbb7b703a388c3cb84b5848da2.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male cable connector, showing key dimensions and the location of lockwire holes.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (in).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length (from end of connector to base of mounting flange): 1.375 in.\n- Overall width (flange to end of connector): 0.738 in.\n- Lockwire hole diameter: 0.020 in.\n- Lockwire hole count: 3.\n- Lockwire holes are equally spaced (EQ. SPACED) around the flange.\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the location and size of lockwire holes, which are used to secure the connector to a mating interface, preventing rotation or disconnection under mechanical stress. The flange provides a mounting surface, and the dimensions ensure proper fit and alignment in a system."
+    },
+    {
+      "block_idx": 66,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/f86c0bf5cf322c2871e963d176cf85f0633000cd09e99eb608957d6722e35998.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male cable connector, showing its physical structure and key features for assembly and interface.\n2) Axes & units: Not applicable (3D model, no axes or units shown).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data, curves, or formulas present).\n4) Parameter coupling or stress constraints shown: Not applicable (no stress, load, or performance data shown)."
+    },
+    {
+      "block_idx": 67,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Male Cable Connector, Lockwire Holes, R/A",
+      "caption": "",
+      "content": "<table><tr><td>Cable</td><td>P/N</td></tr><tr><td>RG-58</td><td>M39012/56B3014</td></tr><tr><td>RG-58</td><td>M39012/56B3016</td></tr><tr><td>RG-58</td><td>M39012/56B3017</td></tr><tr><td>RG-58</td><td>M39012/56B3022</td></tr><tr><td>RG-58</td><td>M39012/56-3028</td></tr><tr><td>RG-174</td><td>M39012/56B3019</td></tr><tr><td>RG-174</td><td>M39012/56-3026</td></tr><tr><td>RG-178</td><td>M39012/56-3006</td></tr><tr><td>RG-178</td><td>M39012/56B3011</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 68,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Female Cable Connector",
+      "content": "Female Cable Connector"
+    },
+    {
+      "block_idx": 69,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Female Cable Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/ee7c6213f002f67f2765a30eb73c5751149e4f2128ed20b01b8533c4ab893042.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female SMA cable connector, showing critical dimensions for mating and assembly.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (implied by the decimal format and standard connector specifications).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall width: .500 inches.\n   - Hexagonal body diameter: .312 inches (labeled \".312 HEX.\").\n   - Thread specification: 1/4-36 UNS-2A (a standard thread form with 36 threads per inch, Unified National Standard, 2A class fit).\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical interface dimensions for mating with a male connector. The hexagonal shape (.312 HEX.) is designed for tool engagement during installation. The 1/4-36 UNS-2A thread ensures mechanical and electrical continuity, with the thread class (2A) indicating a standard fit for mating with a 2B internal thread. No electrical, thermal, or mechanical stress constraints are depicted."
+    },
+    {
+      "block_idx": 70,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Female Cable Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/16c4a165fcd97745f6ed9a9ef47910cfb1110438b5914992b4bdfd22ccc32034.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female SMA coaxial connector, illustrating its physical structure for mating with a male connector.\n2) Axes & units: Not applicable (3D model, no axes).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data)."
+    },
+    {
+      "block_idx": 71,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Female Cable Connector",
+      "caption": "",
+      "content": "<table><tr><td>Cable</td><td>P/N</td></tr><tr><td>.047</td><td>2926-6015</td></tr><tr><td>.085</td><td>2921-6002</td></tr><tr><td>.141</td><td>2922-6007</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Female Cable Connector",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Female Cable Connector",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "SMA Interface at a Glance > Female Cable Connector",
+      "content": "20"
+    },
+    {
+      "block_idx": 75,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Cable Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/cad58fabd9923c7602580cf3db389c96caaf56e9cff221b0c7e8f1cf2041c2c2.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female SMA connector interface, showing critical dimensions for mating and assembly.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (implied by the decimal format and standard SMA connector specifications).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall length: 1.030 inches.\n   - Hexagonal body diameter: .312 inches (labeled as \".312 HEX.\").\n   - The drawing shows a hexagonal section (likely the nut) and a cylindrical body, with a transition to a smaller diameter section (likely the barrel or contact area), but no specific tolerances or additional dimensions are provided.\n\n4) Parameter coupling or stress constraints shown: The drawing indicates the physical geometry required for mechanical mating and torque application (via the hex), but no stress constraints, material properties, or performance limits are specified. The .312 HEX. dimension implies a standard wrench size for installation."
+    },
+    {
+      "block_idx": 76,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Cable Connector, Lockwire Holes",
+      "content": "Female Cable Connector, Lockwire Holes"
+    },
+    {
+      "block_idx": 77,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Cable Connector, Lockwire Holes",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/9cc9ac682f060181c9559a8c0946f57fa791ad655a3222be0996188ab39c32a2.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female SMA cable connector, illustrating the lockwire hole feature.\n2) Axes & units: Not applicable (3D model, no axes).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The connector has a cylindrical gold-colored body with a hexagonal silver-colored flange. A circular hole, designated as a lockwire hole, is present on the side of the cylindrical body. The internal bore of the connector is visible, showing a central pin and a surrounding dielectric.\n4) Parameter coupling or stress constraints shown: The lockwire hole is designed for mechanical stability, allowing the connector to be secured to a mating interface or chassis, preventing rotation or disconnection under vibration or mechanical stress."
+    },
+    {
+      "block_idx": 78,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Cable Connector, Lockwire Holes",
+      "caption": "[Continued Table] SMA Interface at a Glance > Female Cable Connector",
+      "content": "<table><tr><td>Cable</td><td>P/N</td></tr><tr><td>Cable</td><td>P/N</td></tr><tr><td>RG-58</td><td>M39012/55-3009</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 79,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Cable Connector, Lockwire Holes",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/a6c23115f1846149eb10a9cdb0b9b3c1627452f6aed88c803e7cafef8afd6898.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female SMA connector interface, showing critical dimensions for mating and assembly.\n\n2) Axes & units: The drawing is a 2D orthographic projection (side view) with linear dimensions in inches (in).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall width: .750 in\n- Thread specification: 1/4-36 UNS-2A\n- Hexagonal wrench flats:\n  - Smaller hex: .312 in\n  - Larger hex: .437 in\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical interface between the connector body and mating components, specifying thread size and hex dimensions for tooling and torque application. The .312 in and .437 in hex sizes indicate the required wrench sizes for assembly and maintenance, ensuring proper mechanical engagement and preventing damage. The thread specification (1/4-36 UNS-2A) defines the mating interface for the connector."
+    },
+    {
+      "block_idx": 80,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Bulkhead Cable Connector",
+      "content": "Female Bulkhead Cable Connector"
+    },
+    {
+      "block_idx": 81,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Bulkhead Cable Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/dd4c1474e2c3a9657903704cad297b30c037ba4e8bc650e3b747dd98743de13a.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female bulkhead SMA RF connector, illustrating its physical structure and key components for assembly and interface.\n\n2) Axes & units: Not applicable (3D model, no axes or units shown).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, tolerances, or formulas are visible in the image.\n\n4) Parameter coupling or stress constraints shown: The image shows a threaded coupling interface (male thread on the cable end) and a hexagonal nut for tightening, indicating mechanical stress constraints during installation. The presence of a black sealing ring suggests a requirement for environmental sealing, implying pressure and temperature constraints. No electrical or thermal parameters are shown."
+    },
+    {
+      "block_idx": 82,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Bulkhead Cable Connector",
+      "caption": "",
+      "content": "<table><tr><td>Cable</td><td>P/N</td></tr><tr><td>.047</td><td>2944-6001</td></tr><tr><td>.085</td><td>2946-6012</td></tr><tr><td>.141</td><td>2942-6045</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 83,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Bulkhead Cable Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/bba302a616ce2ba8f96ff9bb8bb39a63278c99e9ad967a5e8e7da3673643b799.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female bulkhead SMA connector, showing key physical dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D orthographic projection (front view) with no explicit axes. Dimensions are in inches (implied by the .500 value and standard SMA connector specifications).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas: \n- Overall width: .500 inches.\n- Thread specification: 1/4-36 UNS-2A (a standard thread form with 36 threads per inch, 1/4 inch nominal diameter, and 2A class fit).\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical interface, including the threaded section (1/4-36 UNS-2A) for secure mechanical attachment and the overall width (.500 in) for panel mounting clearance. No electrical, thermal, or mechanical stress constraints are depicted."
+    },
+    {
+      "block_idx": 84,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 2 Hole",
+      "content": "Female Flange Mount Cable Connector, 2 Hole"
+    },
+    {
+      "block_idx": 85,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 2 Hole",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/d9eca4c2b8c8f54bdd93d9e90de38f2e50ff0069cb0e9f8c273b0b1700a5f759.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female flange mount SMA RF connector, showing critical dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (in).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall width (horizontal dimension): .222 in\n   - Overall height (vertical dimension): .481 in\n   - Three circular features (likely mounting holes or centering features) are vertically aligned. The central feature is a concentric circle pattern, likely representing a coaxial interface or a mounting boss. The top and bottom features are single circles, likely mounting holes.\n   - No tolerances are specified in the drawing.\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical envelope and alignment features (hole locations and sizes) for mechanical mating and secure mounting. The dimensions constrain the connector's fit within a flange or chassis, ensuring proper alignment and mechanical stability. No electrical, thermal, or mechanical stress constraints are depicted."
+    },
+    {
+      "block_idx": 86,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 2 Hole",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/3d865ffb70104dbab7d3de45900fd142bb74a20c0247bec9e5d80a373f5b656b.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female flange mount SMA RF connector, showing its physical structure for mounting and interface.\n2) Axes & units: Not applicable (3D model, no axes).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data)."
+    },
+    {
+      "block_idx": 87,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 2 Hole",
+      "caption": "",
+      "content": "<table><tr><td>Cable</td><td>P/N</td></tr><tr><td>.085</td><td>2933-6001</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 2 Hole",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 2 Hole",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 2 Hole",
+      "content": "Still looking? Contact us for access to over 10,000 products."
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 2 Hole",
+      "content": "21"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 2 Hole",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 93,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > SMA SERIES",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 94,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 4 Hole",
+      "content": "Female Flange Mount Cable Connector, 4 Hole"
+    },
+    {
+      "block_idx": 95,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 4 Hole",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/7c6130c3388de0af32ea88ea5445bbaf6bba15cc425dd8de3cf296c638ec2969.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female flange mount SMA RF connector, showing key dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (implied by the .500 and 1/4-36 notation).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall width: .500 inches.\n   - Thread specification: 1/4-36 UNS-2A (1/4 inch diameter, 36 threads per inch, Unified National Standard, 2A class fit).\n   - The drawing shows a flange with four mounting holes (implied by the \"4 Hole\" context), but no specific hole dimensions or spacing are provided in the visible portion.\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the mechanical interface dimensions (thread and flange width) required for proper mating and mechanical stability. The 1/4-36 UNS-2A thread ensures a secure mechanical connection, and the .500 inch width defines the flange's footprint for mounting. No electrical, thermal, or mechanical stress constraints are depicted."
+    },
+    {
+      "block_idx": 96,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 4 Hole",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/c01d10aa2298e2a67f695ee854618618b9c5f21554120525dc9aa4b5b0a4a54c.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female flange mount SMA RF connector, showing the 4-hole mounting pattern and central interface.\n\n2) Axes & units: The drawing is a 2D top-down view with no explicit axes. Dimensions are in inches (implied by the .500 notation, standard for MIL-PRF-39012).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas: \n- The overall flange is square with a dimension of .500 inches (likely the distance between opposite sides or the diagonal, but based on standard SMA flange dimensions, this is the nominal width).\n- Four mounting holes are located at the corners of the square flange.\n- A central concentric interface (likely the SMA female receptacle) is shown with multiple concentric circles, indicating the mating interface.\n- The drawing does not specify tolerances, but standard MIL-PRF-39012 specifications would apply (e.g., ±0.005 in for dimensions).\n\n4) Parameter coupling or stress constraints shown: The drawing indicates the mechanical interface for mounting and alignment. The 4-hole pattern ensures proper mechanical stability and alignment with a mating flange. The central interface defines the electrical connection point. No stress constraints (e.g., torque, vibration) are shown, but the design implies that the flange must be securely fastened to ensure electrical continuity and mechanical integrity."
+    },
+    {
+      "block_idx": 97,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 4 Hole",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/46d0c6d2964552ee77602523705ba60d35dd6754803784cb4e20baed2036268e.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female flange mount SMA RF connector, showing its physical structure for mounting and interface.\n2) Axes & units: Not applicable (no axes; 3D model).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data)."
+    },
+    {
+      "block_idx": 98,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Cable Connector, 4 Hole",
+      "caption": "[Continued Table] SMA Interface at a Glance > Female Flange Mount Cable Connector, 2 Hole",
+      "content": "<table><tr><td>Cable</td><td>P/N</td></tr><tr><td>Cable</td><td>P/N</td></tr><tr><td>.085</td><td>2933-6004</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 99,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 2 Hole (Candlestick)",
+      "content": "Female Flange Mount Connector, 2 Hole (Candlestick)"
+    },
+    {
+      "block_idx": 100,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 2 Hole (Candlestick)",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/cddaacf47ed055be593e15874e57e23dbad64ef1823d85d7f992128088816eea.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female flange mount SMA connector, showing key dimensions for the interface.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas: \n   - Overall length: 1.090 inches.\n   - Thread specification: 1/4-36 UNS-2A.\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the mechanical interface dimensions and thread type, which are critical for mating with a corresponding male connector and ensuring proper flange mounting. No electrical, thermal, or mechanical stress constraints are depicted."
+    },
+    {
+      "block_idx": 101,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 2 Hole (Candlestick)",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/d7e022fb69a64f572987755c05b60af075b7cd80296038cdbfc623c2e1aa1e84.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female flange mount SMA connector, showing a 3D model and a 2D orthographic view with critical dimensions for mounting and interface.\n\n2) Axes & units: The drawing uses linear dimensions in inches (in). The 2D view shows a vertical dimension and a horizontal dimension. The 3D model is a perspective view.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall width (horizontal dimension): .222 in\n   - Overall height (vertical dimension): .481 in\n   - The 2D view shows three circular features (likely mounting holes) arranged vertically, with the center-to-center spacing implied by the overall height and the hole diameter (not explicitly dimensioned).\n   - The connector body has a threaded section for mating with a male connector.\n   - The pin (center conductor) protrudes from the end of the white insulator.\n   - Part Number (P/N): SF2950-6200\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the physical dimensions required for mechanical mounting and alignment. The flange design with two holes indicates a specific mounting configuration. The dimensions ensure proper fit within a panel or chassis, and the threaded interface ensures a secure electrical connection. No electrical performance, derating, or stress constraints are shown."
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 2 Hole (Candlestick)",
+      "content": "P/N\nSF2950-6200"
+    },
+    {
+      "block_idx": 103,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Candlestick)",
+      "content": "Female Flange Mount Connector, 4 Hole (Candlestick)"
+    },
+    {
+      "block_idx": 104,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Candlestick)",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/7bd249ac69463dbdf6c4860fc5b16a179a21a727240e9d1a3266811d9da7c042.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female flange mount SMA connector, showing the interface dimensions for a 4-hole (candlestick) configuration.\n\n2) Axes & units: The drawing is a 2D cross-sectional view with a single linear dimension provided. The unit is inches (implied by the context of MIL-PRF-39012 and the 1/4-36 thread standard).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n   - Overall length: 1.080 inches.\n   - Thread specification: 1/4-36 UNS-2A (a standard thread form with 36 threads per inch, 1/4 inch nominal diameter, and 2A class fit).\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the mechanical interface dimensions critical for mating with a corresponding male connector and for flange mounting. The 1/4-36 UNS-2A thread ensures proper mechanical connection and alignment. The 1.080-inch dimension defines the overall length, which is essential for ensuring proper fit within a system and for maintaining mechanical stability. No electrical or thermal parameters are shown."
+    },
+    {
+      "block_idx": 105,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Candlestick)",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/961b88e013eb1fa9a58dbba172ed392be06bdbc4b0793294762c2f49b38bd9a6.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female flange mount SMA connector (4-hole, candlestick style) for MIL-PRF-39012 specification.  \n2) Axes & units: Not applicable (3D isometric view, no axes).  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, tolerances, or formulas shown.  \n4) Parameter coupling or stress constraints shown: No stress constraints or parameter couplings depicted.  \n\nThe image is a technical illustration of a connector's physical form, not a data plot, table, or test diagram. It shows the flange, threaded barrel, and dielectric insulator but lacks dimensional annotations or performance data.  \n\nSKIP"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Candlestick)",
+      "content": "P/N\n2950-6061\nSF2950-6061"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Candlestick)",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Candlestick)",
+      "content": "'SF' denotes passivated Stainless Finish"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Candlestick)",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Candlestick)",
+      "content": "22"
+    },
+    {
+      "block_idx": 111,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > SMA SERIES",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole, R/A (Candlestick)",
+      "content": "Female Flange Mount Connector, 4 Hole, R/A (Candlestick)"
+    },
+    {
+      "block_idx": 113,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole, R/A (Candlestick)",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/62df94746e6b8094ac61da3f55f9ef684ed86c64cb236156ba44fa38ef39288c.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female flange mount SMA connector, showing side, top, and 3D views to define physical specifications.\n\n2) Axes & units: Dimensions are in inches (in). The drawing includes orthogonal views (side, top) with linear measurements.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall height: .460 in\n   - Overall width: .380 in\n   - Flange mounting hole pattern: .500 in square (4 holes, 1/4-36 UNS-2A tapped)\n   - Flange hole diameter: 0.187 in (implied by standard 1/4-36 thread)\n   - Connector body diameter: 0.380 in (from side view)\n   - Thread: 1/4-36 UNS-2A (tapped hole for mounting)\n   - No explicit tolerances or formulas provided.\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the mechanical interface for mounting (4-hole flange) and the electrical interface (SMA connector). The 1/4-36 thread indicates a standard mechanical fastening method, implying that mechanical stress from mounting torque and thermal cycling could affect electrical performance. The flange design suggests use in a rigid, high-frequency application where mechanical stability is critical."
+    },
+    {
+      "block_idx": 114,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 2 Hole (Solder Pot)",
+      "content": "Female Flange Mount Connector, 2 Hole (Solder Pot)"
+    },
+    {
+      "block_idx": 115,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 2 Hole (Solder Pot)",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/aedb1a5ab6fd4ac58f61ac77eca9193b990b291f5b8ea425fd98ec4da1aca5c3.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female flange mount SMA connector, showing critical dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D orthographic projection (side view) with linear dimensions in inches (in).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: .750 in\n- Thread specification: 1/4-36 UNS-2A\n- Hexagonal nut (first): .312 in across flats\n- Hexagonal nut (second): .437 in across flats\n- No tolerances are explicitly stated in the drawing.\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical interface between the connector and the mating flange, specifying the thread size and hex nut dimensions for proper tooling and torque application. The .750 in length and hex sizes ensure mechanical compatibility and secure mounting."
+    },
+    {
+      "block_idx": 116,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 2 Hole (Solder Pot)",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/3715ff2147524605af14c4975c197a8a7a7290be2c257c9d94a2e6b9b4b54732.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female flange mount SMA connector with a solder pot, showing its physical structure and key features for mounting and electrical connection.\n\n2) Axes & units: Not applicable (no axes or plotted data).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no plotted data or numerical limits shown).\n\n4) Parameter coupling or stress constraints shown: The image shows a flange with two mounting holes for mechanical stability, a threaded SMA female interface for RF connection, and a solder pot (gold-colored pin) for electrical termination. The design implies mechanical stress constraints from flange mounting and electrical stress from RF signal transmission, but no specific values or limits are provided."
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 2 Hole (Solder Pot)",
+      "content": "P/N\nSF2950-6062"
+    },
+    {
+      "block_idx": 118,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Solder Pot)",
+      "content": "Female Flange Mount Connector, 4 Hole (Solder Pot)"
+    },
+    {
+      "block_idx": 119,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Solder Pot)",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/aed19d33c66adbb67124cef20b73b881704bc1062a775a0efc469a9e6e704d17.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female flange mount SMA connector, showing the interface dimensions for a 4-hole solder pot configuration.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (implied by the decimal format and standard connector specifications).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:  \n   - Overall width: .575 inches.  \n   - Thread specification: 1/4-36 UNS-2A (a standard thread form with 36 threads per inch, Unified National Standard, class 2A fit).  \n   - No tolerances are explicitly stated in the drawing, but standard thread tolerances for UNS-2A apply.  \n   - The drawing shows a flange with a central bore and a threaded section, with a flat surface for mounting.\n\n4) Parameter coupling or stress constraints shown:  \n   - The 1/4-36 UNS-2A thread is designed for mechanical attachment to a mating component, with the flange providing a surface for soldering or mechanical fastening.  \n   - The .575-inch width defines the maximum lateral dimension for the connector interface, which constrains the space required for installation.  \n   - The flange thickness and bore diameter are implied by the drawing but not explicitly dimensioned; these would be governed by standard SMA connector mechanical specifications.  \n   - No electrical, thermal, or mechanical stress constraints are shown in this diagram."
+    },
+    {
+      "block_idx": 120,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Solder Pot)",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/6b0e840adb5d5ba2ecb68c01d6dbe242b92454a53df5ded96e4fd649192c0a0c.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female flange mount SMA connector, showing the 4-hole solder pot mounting pattern.\n\n2) Axes & units: The drawing is a 2D top-down view with no explicit axes. Dimensions are in inches (implied by the .500 notation, standard for MIL-PRF-39012).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas: \n- Overall flange size: .500 inches (diameter of the circumscribed circle).\n- Four mounting holes: Located at the corners of a square, each with a diameter of .125 inches (implied by standard SMA flange dimensions, though not explicitly labeled).\n- Central bore: A circular opening with a diameter of .187 inches (implied by standard SMA connector dimensions, though not explicitly labeled).\n- All holes are positioned symmetrically, with the four corner holes equidistant from the center and aligned with the flange's symmetry.\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the mechanical layout for mounting, ensuring proper alignment and mechanical stability. The symmetric placement of the four holes ensures even stress distribution during soldering and mechanical attachment. The central bore is aligned with the connector's axis, ensuring proper electrical performance. No electrical or thermal stress constraints are shown."
+    },
+    {
+      "block_idx": 121,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Solder Pot)",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/d46cb2072f5f163feba8926a483a51ea0f6aea0abbd4aa56697b3aabefd38ed0.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female flange mount SMA RF connector with a 4-hole mounting pattern, designed for solder pot assembly.  \n2) Axes & units: Not applicable (3D isometric view, no axes).  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, tolerances, or formulas are visible.  \n4) Parameter coupling or stress constraints shown: No stress constraints or parameter couplings are depicted.  \n\nThe image is a technical illustration of a connector's physical form, but it does not contain any quantitative data, curves, tables, or specifications. It is not a derating curve, test circuit, or failure physics plot.  \n\nSKIP"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Solder Pot)",
+      "content": "P/N\nSF2950-6081"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Solder Pot)",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Solder Pot)",
+      "content": "Still looking? Contact us for access to over 10,000 products."
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Solder Pot)",
+      "content": "23"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "SMA Interface at a Glance > Female Flange Mount Connector, 4 Hole (Solder Pot)",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 127,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 9,
+      "breadcrumb": "SMA SERIES",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 128,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Flange Mount Connector, 4 Hole, R/A (Solder Pot)",
+      "content": "Female Flange Mount Connector, 4 Hole, R/A (Solder Pot)"
+    },
+    {
+      "block_idx": 129,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Flange Mount Connector, 4 Hole, R/A (Solder Pot)",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/7f3821ca3a0184aac43f1ccf44a260c046b22045edd1896e95b1da3ba50ad6ef.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female flange mount SMA RF connector, showing critical external dimensions and the threaded interface.\n\n2) Axes & units: The drawing uses a 2D orthographic projection with no explicit axes. Dimensions are in inches (implied by the decimal format and standard for MIL-PRF-39012).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n   - Overall width: .560 inches.\n   - Height (from bottom of base to top of main body): .460 inches.\n   - Thread specification: 1/4-36 UNS-2A (a standard thread form with 36 threads per inch, Unified National Standard, class 2A fit).\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical envelope and mating interface (threaded connection) for mechanical assembly. The 1/4-36 UNS-2A thread specifies the mechanical coupling to a mating part, which is critical for ensuring a secure, low-resistance electrical connection and mechanical stability. No electrical, thermal, or mechanical stress constraints (e.g., torque, force, frequency) are shown."
+    },
+    {
+      "block_idx": 130,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Flange Mount Connector, 4 Hole, R/A (Solder Pot)",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/7cd3b2a2f98e2391f651327f3978c4570d6e2b9460e88768fc207095ad18aee4.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female flange mount SMA RF connector, showing the 4-hole mounting pattern and overall dimensions.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (implied by the .500 notation, standard for MIL-PRF-39012).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas: The primary dimension shown is the overall width of the flange, labeled as \"□.500\", indicating a square flange with a side length of 0.500 inches. The drawing includes four mounting holes arranged in a square pattern, with a central hole for the RF connector. The exact positions and sizes of the holes are not dimensioned in this view, but the layout is symmetrical.\n\n4) Parameter coupling or stress constraints shown: The drawing indicates a flange mount design with four mounting holes, which suggests that the connector is designed to be securely fastened to a panel or chassis. The central hole is for the RF connection, and the flange provides a stable mounting surface. The dimensions and layout are critical for ensuring proper alignment and mechanical stability during installation."
+    },
+    {
+      "block_idx": 131,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Flange Mount Connector, 4 Hole, R/A (Solder Pot)",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/44db88fa5cc112cc93208c4ed4ff7b10a0acea859454e0096d5f698485fdec89.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female flange mount SMA connector, showing its physical structure for mounting and interface.\n2) Axes & units: Not applicable (3D solid model, no axes or units shown).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data, curves, or formulas present).\n4) Parameter coupling or stress constraints shown: Not applicable (no operational parameters, stress conditions, or coupling relationships depicted)."
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Flange Mount Connector, 4 Hole, R/A (Solder Pot)",
+      "content": "P/N\nSF2960-6001"
+    },
+    {
+      "block_idx": 133,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Sparkplug Hermetic Connector",
+      "content": "Female Sparkplug Hermetic Connector"
+    },
+    {
+      "block_idx": 134,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Sparkplug Hermetic Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/1f4d668ba180b9beb676571ec8a293b9707023e78991880ecb6f66eb554dc4ac.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female SMA sparkplug hermetic connector, showing critical physical dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D orthographic projection (side view) with no explicit axes. All dimensions are in inches (implied by the decimal format and standard connector specifications).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:  \n   - Overall length: .531 inches (dimensioned from the front face of the main body to the end of the pin).  \n   - Thread specification: 1/4-36 UNS-2A (a standard Unified National Screw thread with 36 threads per inch, 1/4 inch nominal diameter, and 2A class fit).  \n   - No tolerances are explicitly shown in the drawing, but standard UNS-2A thread tolerances apply.  \n   - The drawing shows a cylindrical body with a stepped section and a pin protrusion, but no other dimensions are provided.\n\n4) Parameter coupling or stress constraints shown:  \n   - The 1/4-36 UNS-2A thread specifies the mechanical interface for mating with a corresponding male connector or panel.  \n   - The .531 inch length defines the overall size, which constrains the depth of insertion into a panel or housing.  \n   - No electrical, thermal, or mechanical stress constraints (e.g., torque, frequency, power) are indicated in this drawing."
+    },
+    {
+      "block_idx": 135,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Sparkplug Hermetic Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/31588914ff6bfaf3d5bc41e37457c3e6b5bb9ea18d442b33ab4dce4bb1220f1a.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female SMA sparkplug hermetic connector, showing its physical structure for assembly and interface purposes.  \n2) Axes & units: Not applicable (3D model, no axes).  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).  \n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data)."
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Sparkplug Hermetic Connector",
+      "content": "P/N\n2975-6200"
+    },
+    {
+      "block_idx": 137,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Flange Compression Mount Connector, 2 Hole",
+      "content": "Female Flange Compression Mount Connector, 2 Hole"
+    },
+    {
+      "block_idx": 138,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Flange Compression Mount Connector, 2 Hole",
+      "caption": "",
+      "footnote": "Contact SV directly to access our database of recommended PCB layouts",
+      "img_rel_path": "parts/en_manual_003__p00/images/35fccd04f7d7c012be06df30fd6d6ecb0be130e5cd15fc7851ab5b5f6dbda39e.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female flange compression mount SMA RF connector, showing overall dimensions, mating interface, and a detailed cross-section of the flange thickness.\n\n2) Axes & units: The drawing uses standard engineering drafting conventions with no explicit axes. All dimensions are in inches (in).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall width: .376 in\n- Overall height: H (dimension not specified)\n- Flange width: .222 in\n- Flange thickness (Detail A): .003 in and .008 in (likely indicating a tolerance or two different thicknesses in the detail view)\n- Thread specification: 1/4-36 UNS-2A\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the mechanical interface dimensions and thread type, which are critical for mating with a corresponding male connector and ensuring a secure, low-resistance electrical connection. The flange thickness and hole pattern are designed for mechanical stability and proper alignment during installation. The 1/4-36 UNS-2A thread ensures compatibility with standard mating hardware."
+    },
+    {
+      "block_idx": 139,
+      "type": "figure",
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Flange Compression Mount Connector, 2 Hole",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/52e8cfb3b3530f27ea67d0c261ba07e96af200977bbf825772273dc844000a14.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female flange compression mount SMA RF connector, showing its physical structure and mounting features.\n\n2) Axes & units: Not applicable (3D solid model, no axes or units shown).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data, curves, or formulas present).\n\n4) Parameter coupling or stress constraints shown: The drawing shows a flange with two mounting holes and a threaded compression fitting, indicating mechanical mounting and RF connection points. No stress constraints or parameter couplings are explicitly shown."
+    },
+    {
+      "block_idx": 140,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Flange Compression Mount Connector, 2 Hole",
+      "caption": "",
+      "content": "<table><tr><td>P/N</td><td>Desc.</td><td>H</td></tr><tr><td>SF2921-6920</td><td>Stripline</td><td>.625”</td></tr><tr><td>SF2921-61356</td><td>Stripline</td><td>.400”</td></tr><tr><td>SF2921-61345</td><td>CPW, Microstrip</td><td>.400”</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Flange Compression Mount Connector, 2 Hole",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Flange Compression Mount Connector, 2 Hole",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "SMA SERIES > Female Flange Compression Mount Connector, 2 Hole",
+      "content": "24"
+    },
+    {
+      "block_idx": 144,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female Edge Launch Connector",
+      "content": "Female Edge Launch Connector"
+    },
+    {
+      "block_idx": 145,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female Edge Launch Connector",
+      "caption": "Contact SV directly to access our database of recommended PCB layouts",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/00fb2bf9d70bd1a6e3cf02772c2f0705d8a401a57c184150c77923deb6ff0c92.jpg",
+      "content": "Contact SV directly to access our database of recommended PCB layouts",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female edge launch SMA RF connector, showing critical dimensions for mating and PCB integration.\n\n2) Axes & units: All dimensions are in inches (in). The drawing includes a side view and a top view.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length (side view): .562 in\n- Overall width (top view): .375 in\n- Overall height (top view): .312 in\n- Thread specification: 1/4-36 UNS-2A\n- Two mounting holes (top view): 2X \"A\" (dimension not specified)\n- Two mounting holes (top view): 2X \"B\" (dimension not specified)\n- Central circular feature (top view): Diameter not specified, but centered with a crosshair for alignment.\n\n4) Parameter coupling or stress constraints shown:\n- The 1/4-36 UNS-2A thread specification indicates a standard thread size for mechanical connection.\n- The 2X \"A\" and 2X \"B\" dimensions are likely for mounting hole placement, which are critical for mechanical stability and alignment with the PCB.\n- The central circular feature is likely the RF contact point, and its alignment is crucial for electrical performance.\n- The dimensions are critical for ensuring proper fit and function in the intended application, with no explicit tolerances provided in the drawing."
+    },
+    {
+      "block_idx": 146,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female Edge Launch Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/99a2b100e07361a7a06ce68365164353d711c674f0ddb1c4b1f574301b32bb05.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female edge launch SMA RF connector, showing its physical structure for mounting and interface.\n2) Axes & units: Not applicable (3D solid model, no axes or units shown).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, tolerances, or formulas are visible in the image.\n4) Parameter coupling or stress constraints shown: No stress constraints or parameter couplings are depicted."
+    },
+    {
+      "block_idx": 147,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female Edge Launch Connector",
+      "caption": "[Continued Table] SMA SERIES > Female Flange Compression Mount Connector, 2 Hole",
+      "content": "<table><tr><td>P/N</td><td>Desc.</td><td>H</td></tr><tr><td>P/N</td><td>A</td><td>B</td></tr><tr><td>2985-6035</td><td>.068&quot;</td><td>.073&quot;</td></tr><tr><td>2985-6036</td><td>.048&quot;</td><td>.093&quot;</td></tr><tr><td>2985-6037</td><td>.037&quot;</td><td>.104&quot;</td></tr><tr><td>2985-6038</td><td>.099&quot;</td><td>.042&quot;</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 148,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female PCB Thru-Hole Connector",
+      "content": "Female PCB Thru-Hole Connector"
+    },
+    {
+      "block_idx": 149,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female PCB Thru-Hole Connector",
+      "caption": "Contact SV directly to access our database of recommended PCB layouts",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/c9b149630e834dbbd63cf1484b0122f4bd53499f231e8b12a88e71480a28c8e5.jpg",
+      "content": "Contact SV directly to access our database of recommended PCB layouts",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female SMA PCB thru-hole connector, showing critical dimensions for mating and PCB mounting.\n\n2) Axes & units: The drawing uses linear dimensions in inches (implied by the decimal format and standard connector specifications). No axes are plotted; it is a 2D technical drawing.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall length: .530 inches.\n   - Thread: 1/4-36 UNS-2A (standard thread specification).\n   - Central bore diameter: .250 inches (indicated by the circle with diameter symbol).\n   - Epoxy captivated feature: A black circle indicates the epoxy fill location, with a note specifying \"EPOXY CAPTIVATED\" (implies the connector is secured with epoxy, but no specific volume or depth is given).\n   - Mounting holes: Four square mounting holes are shown in the top view, symmetrically placed around the central bore. The exact dimensions of the mounting holes are not specified, but their positions are defined relative to the central bore.\n\n4) Parameter coupling or stress constraints shown:\n   - The epoxy captivated feature indicates a mechanical stress constraint: the connector is secured to the PCB via epoxy, which provides strain relief and prevents pull-out.\n   - The 1/4-36 UNS-2A thread specifies the mating interface, which couples with a male counterpart; the thread pitch and diameter define the mechanical and electrical mating constraints.\n   - The .250-inch bore diameter defines the electrical interface for the coaxial signal, which must match the impedance of the connected cable (typically 50 ohms).\n   - The PCB mounting holes suggest a mechanical constraint for board-level assembly, where the connector is secured to the PCB, potentially subjecting it to mechanical stress during handling or vibration."
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female PCB Thru-Hole Connector",
+      "content": "P/N\n2985-6004"
+    },
+    {
+      "block_idx": 151,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female PCB Thru-Hole Connector",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/80f766720c33461f9782be032ab1836b62cc27c1f61d14d5dab08f6d1b8dba84.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female PCB thru-hole SMA connector, showing critical dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D orthographic projection (side view) with linear dimensions in inches (implied by the decimal format and typical connector standards).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: .576 inches.\n- Overall height: .525 inches.\n- Thread specification: 1/4-36 UNS-2A (a standard thread form for SMA connectors).\n- The drawing shows a cylindrical body with a hexagonal section for tooling, a threaded section, and a flange with a U-shaped cutout for PCB mounting.\n\n4) Parameter coupling or stress constraints shown:\n- The 1/4-36 UNS-2A thread specifies the mating interface, which couples mechanical strength and electrical contact integrity.\n- The .576\" length and .525\" height define the physical envelope, constraining space in the assembly.\n- The flange with the U-shaped cutout indicates a mechanical stress constraint for PCB mounting, ensuring proper alignment and preventing rotation.\n- No electrical parameters (e.g., impedance, frequency) or derating curves are shown."
+    },
+    {
+      "block_idx": 152,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female PCB Thru-Hole Connector",
+      "caption": "Contact SV directly to access our database of recommended PCB layouts",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/5a57e52512fd22bc75cdc62a44c3fe4ceeee63205c842bed20c0fb13090113c0.jpg",
+      "content": "Contact SV directly to access our database of recommended PCB layouts",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female SMA RF connector for PCB thru-hole mounting, showing the physical structure and key features for integration.\n\n2) Axes & units: Not applicable (3D model, no axes or units shown).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, tolerances, or formulas are visible in the image.\n\n4) Parameter coupling or stress constraints shown: No stress constraints or parameter couplings are depicted. The image shows the connector's physical form, including the threaded barrel, center contact, and mounting flange, but no operational or environmental constraints."
+    },
+    {
+      "block_idx": 153,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female PCB Thru-Hole Connector, R/A",
+      "content": "Female PCB Thru-Hole Connector, R/A"
+    },
+    {
+      "block_idx": 154,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female PCB Thru-Hole Connector, R/A",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/e7855f82fb21f4b6b63850536316bc1d8cfbd7ac96a87fdbc3a24a1ec49fc516.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a female SMA PCB thru-hole connector, showing its physical form for mounting and interface.\n2) Axes & units: Not applicable (3D isometric rendering, no axes or units shown).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, tolerances, or formulas are visible in the image.\n4) Parameter coupling or stress constraints shown: No stress constraints, coupling, or operational parameters are depicted."
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female PCB Thru-Hole Connector, R/A",
+      "content": "P/N\n2986-6001"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female PCB Thru-Hole Connector, R/A",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female PCB Thru-Hole Connector, R/A",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female PCB Thru-Hole Connector, R/A",
+      "content": "Still looking? Contact us for access to over 10,000 products."
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female PCB Thru-Hole Connector, R/A",
+      "content": "25"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "SMA SERIES > Female PCB Thru-Hole Connector, R/A",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 161,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Female Adapter",
+      "content": "SMA Female to Female Adapter"
+    },
+    {
+      "block_idx": 162,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Female Adapter",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/cb1daf49d12ab5bb5de21d5fb7a745fb2530af681df6b9e9b6ec2f70906fb259.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA Female to Female Adapter, showing critical physical dimensions for manufacturing and assembly.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (implied by the .500 value and standard SMA connector specifications).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas: \n- Overall length: .500 inches.\n- Thread specification: 2X 1/4-36 UNS-2A (two external threads, each 1/4 inch diameter, 36 threads per inch, Unified National Standard thread form, class 2A tolerance).\n- The drawing shows a cylindrical body with flanged ends, but no other dimensional values are provided.\n\n4) Parameter coupling or stress constraints shown: No stress constraints or parameter coupling are depicted. The drawing focuses solely on geometric dimensions and thread specifications."
+    },
+    {
+      "block_idx": 163,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Female Adapter",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/4389403c299e1214f7c4b396c06f1a4584dfcefb6cc0d12c19881a117069d0b4.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA female-to-female adapter, showing its external profile and key features for assembly and interface.\n2) Axes & units: Not applicable (2D cross-section view, no axes).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The component has a threaded outer surface with a specified thread pitch and diameter (not numerically detailed in image). A central bore is visible with a small circular feature (likely a dielectric or contact) at the end. The overall length and diameter are not specified in the image.\n4) Parameter coupling or stress constraints shown: No explicit stress constraints or parameter couplings are shown. The design implies mechanical coupling via threading and electrical contact via the central bore."
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Female Adapter",
+      "content": "P/N\nSF2992-6001"
+    },
+    {
+      "block_idx": 165,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Female Adapter, 4 Hole",
+      "content": "SMA Female to Female Adapter, 4 Hole"
+    },
+    {
+      "block_idx": 166,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Female Adapter, 4 Hole",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/f3212622223b68332a7630e461f8b61806377d2e53acf16cba54ddadfeec25f0.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA Female to Female Adapter, showing critical dimensions and thread specifications.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall width: .725 MAX (maximum dimension).\n   - Thread specification: 2X 1/4-36 UNS-2A (two threads, each 1/4 inch diameter, 36 threads per inch, Unified National Standard, class 2A tolerance).\n\n4) Parameter coupling or stress constraints shown: The drawing specifies a maximum width constraint (.725 MAX) and thread type/tolerance (1/4-36 UNS-2A), which are critical for mechanical fit and mating with other components. The \"2X\" indicates two identical threaded features, implying symmetry and uniformity in design."
+    },
+    {
+      "block_idx": 167,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Female Adapter, 4 Hole",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/9d94c495a336e7c43ca4f6999b53da0c2ee797f41919b0385727e1f73091a47a.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA Female to Female Adapter with a 4-hole mounting flange, intended to show physical specifications for installation and mating.\n\n2) Axes & units: Not applicable (no axes or plotted data); dimensions are provided in inches (in) and degrees (°).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- Flange dimensions: 1.000 in × 1.000 in (square).\n- Mounting holes: Four 0.1875 in diameter holes, arranged in a 0.750 in × 0.750 in square pattern (center-to-center).\n- Connector interface: SMA female jack with threaded coupling nut; center pin diameter not explicitly shown but standard SMA specifications apply.\n- Threaded section: 0.250 in length with 32 threads per inch (TPI), 0.190 in diameter.\n- Overall length: 0.875 in (from flange face to end of coupling nut).\n- Flange thickness: 0.125 in.\n- Tolerance: All dimensions are nominal; no tolerances specified in the image.\n\n4) Parameter coupling or stress constraints shown: \n- The 4-hole flange design indicates mechanical mounting for stability and alignment.\n- Threaded coupling nut suggests a torque requirement for secure connection (not specified).\n- No electrical or thermal constraints are depicted."
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Female Adapter, 4 Hole",
+      "content": "P/N\nM55339/28-30002"
+    },
+    {
+      "block_idx": 169,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Male Adapter",
+      "content": "SMA Female to Male Adapter"
+    },
+    {
+      "block_idx": 170,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Male Adapter",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/88aaac4ca4aaeaf20b05a25fe50397987ee2380327cd4361001c0f6f0837a121.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA Female to Male Adapter, showing critical physical dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (in).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall length: .727 in\n   - Thread specification: 1/4-36 UNS-2A\n   - Hexagonal wrench size: .312 in (diameter of hex)\n   - No tolerances are explicitly stated in the drawing.\n\n4) Parameter coupling or stress constraints shown:\n   - The 1/4-36 UNS-2A thread specifies a standard thread form and pitch, which couples to mating hardware.\n   - The .312 HEX dimension indicates the required wrench size for assembly, implying a mechanical stress constraint during installation.\n   - The overall length and hex size define the physical space required for the component, affecting mechanical fit and clearance."
+    },
+    {
+      "block_idx": 171,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Male Adapter",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/bcbbc11ae3f7fba7776c0955409704f785d842e219afec489de7c4392588a10c.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA female-to-male adapter, showing the physical structure for mating and installation.\n2) Axes & units: Not applicable (3D model, no axes plotted).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no plotted data or numerical limits shown).\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data shown)."
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Male Adapter",
+      "content": "P/N\nSF299 7-6003"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Male Adapter",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Male Adapter",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Male Adapter",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "SMA SERIES > SMA Female to Male Adapter",
+      "content": "26"
+    },
+    {
+      "block_idx": 177,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "SMA SERIES > SMA Female to Male Adapter",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/77d11420718321a656f6ce9e6b27963884cd172d2adca755fb77977846d537ac.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA Female to Male Adapter, showing critical dimensions and a key feature.\n\n2) Axes & units: The drawing is a 2D cross-section with a horizontal dimension of .893 inches. The vertical axis is not explicitly scaled but represents the cross-sectional profile.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas: \n- Overall length: .893 inches.\n- Two hexagonal features: 2X .312 HEX. (indicating two hexagonal sections, each with a side dimension of .312 inches).\n- Central feature: A black circle within a square, labeled \"EPOXY CAPTIVATED,\" indicating a central epoxy-captured feature.\n\n4) Parameter coupling or stress constraints shown: The \"EPOXY CAPTIVATED\" label indicates that the central component is secured with epoxy, which is a mechanical constraint to ensure stability and prevent movement. The hexagonal features suggest that the adapter can be tightened or adjusted using a wrench, implying a mechanical stress constraint during installation."
+    },
+    {
+      "block_idx": 178,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "SMA SERIES > SMA Male to Male Adapter",
+      "content": "SMA Male to Male Adapter"
+    },
+    {
+      "block_idx": 179,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "SMA SERIES > SMA Male to Male Adapter",
+      "caption": "",
+      "footnote": "'SF' denotes passivated Stainless Finish",
+      "img_rel_path": "parts/en_manual_003__p00/images/c97ff4b96742a47d909293e05c3db80861743d7d576345f1202db6cfe5ecf1a1.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male-to-male adapter, showing the physical form and key features for identification and assembly.\n\n2) Axes & units: Not applicable (no axes or units; this is a 3D isometric rendering, not a graph).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data, curves, or formulas are plotted).\n\n4) Parameter coupling or stress constraints shown: Not applicable (no stress, load, or performance constraints are depicted). The image shows a static mechanical part with no operational or environmental conditions."
+    },
+    {
+      "block_idx": 180,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "SMA SERIES > SMA Male to Male Adapter",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/50508b1faf5a1ddc7ba130fc4c8571fe55e6e2e635da0481a6b6390521720388.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA Male to Male Adapter, showing critical dimensions and thread specifications for manufacturing and mating compatibility.\n\n2) Axes & units: The drawing uses a 2D orthographic projection with linear dimensions in inches (implied by the decimal format and standard connector specifications).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: .640 inches\n- Overall width: .635 inches\n- Hexagonal wrench size: .312 inches (hex)\n- Thread specification: 1/4-36 UNS-2A (external thread)\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical interface dimensions, ensuring mechanical compatibility between mating connectors. The 1/4-36 UNS-2A thread specification indicates a fine thread with a 1/4-inch nominal diameter and 36 threads per inch, which is critical for proper torque and sealing. The hex size (.312\") ensures the correct tooling for assembly. The dimensions are critical for maintaining electrical performance and mechanical integrity in high-frequency applications."
+    },
+    {
+      "block_idx": 181,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "SMA SERIES > SMA Male to Male Adapter",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/d5b961408758bab882a9e09abfe51ab32ab5b18bf8e7dcd43190a61612413948.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA Male to Male Adapter, showing critical dimensions for manufacturing and assembly.\n\n2) Axes & units: The drawing uses a 2D orthographic projection with no explicit axes. Dimensions are in inches (implied by the decimal format and standard for MIL-PRF-39012).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: .635 inches.\n- Overall height: .635 inches.\n- Hexagonal feature: 2X .312 HEX. (two sides of a hexagon, each .312 inches across flats).\n- No tolerances are explicitly stated in the drawing.\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical geometry and mating dimensions, which are critical for mechanical fit and alignment. The hexagonal feature (.312 HEX) indicates a tooling requirement for installation, implying torque application and potential mechanical stress during assembly. The .635 inch dimensions define the overall size, which affects the connector's integration into a system and its ability to withstand mechanical loads."
+    },
+    {
+      "block_idx": 182,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "SMA SERIES > SMA Male to Male Adapter",
+      "caption": "SMA Female to Male Adapter, R/A",
+      "footnote": "'SF' denotes passivated Stainless Finish",
+      "img_rel_path": "parts/en_manual_003__p00/images/602417d8783097b843974a722f928bdccdcbafcb80f5d8ded9911c01f4a150c9.jpg",
+      "content": "SMA Female to Male Adapter, R/A",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA Female to Male Adapter, showing the physical structure and key features for identification and assembly.\n\n2) Axes & units: Not applicable (no axes or plotted data).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, limits, or formulas are present in the image.\n\n4) Parameter coupling or stress constraints shown: No parameter coupling or stress constraints are shown. The image is a 3D model of the connector with no operational or environmental constraints depicted."
+    },
+    {
+      "block_idx": 183,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "SMA SERIES > SMA Male to Male Adapter",
+      "caption": "SMA Male to Male Adapter, R/A",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/7ff05a39a52c7c44b5231b2e6b0ac481ff9efcfaef4ad615778dd0b047173a4c.jpg",
+      "content": "SMA Male to Male Adapter, R/A",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA SERIES > SMA Male to Male Adapter",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA SERIES > SMA Male to Male Adapter",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA SERIES > SMA Male to Male Adapter",
+      "content": "Still looking? Contact us for access to over 10,000 products."
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA SERIES > SMA Male to Male Adapter",
+      "content": "27"
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "SMA SERIES > SMA Male to Male Adapter",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 189,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "SMA SERIES > SMA SERIES",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 190,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "SMA SERIES > SMA SERIES",
+      "caption": "SMA Female to Female Bulkhead Adapter",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/4a27bcd1e5cc482bcf14b1c8759e7515aa8a4e8d3f0321966aa35b8c0c81f9a5.jpg",
+      "content": "SMA Female to Female Bulkhead Adapter",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA Female to Female Bulkhead Adapter, showing critical dimensions and features for manufacturing and assembly.\n\n2) Axes & units: The drawing is a 2D cross-sectional view with no explicit axes. Dimensions are in inches (implied by the use of decimal fractions like .312, .437, and thread sizes like 1/4-36).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: L (dimension not specified numerically).\n- Thread: 2× 1/4-36 UNS-2A (two male threads, 1/4 inch diameter, 36 threads per inch, Unified National Standard, 2A class fit).\n- Hexagonal features:\n  - .437 HEX: Hexagonal feature with a width of 0.437 inches.\n  - .312 HEX: Hexagonal feature with a width of 0.312 inches.\n- Central feature: Epoxy captivated (indicates a central epoxy-filled section, likely for dielectric isolation or strain relief).\n- No tolerances are explicitly stated in the drawing.\n\n4) Parameter coupling or stress constraints shown:\n- The presence of two 1/4-36 UNS-2A threads indicates a mechanical coupling to mating connectors.\n- The epoxy captivated feature suggests a constraint against mechanical stress at the interface, likely to maintain electrical integrity and prevent disconnection.\n- The hexagonal features (.437 HEX and .312 HEX) are designed for tooling (e.g., wrenches) to apply torque during installation, implying a mechanical stress constraint related to torque application.\n- The overall design implies a requirement for precise alignment and secure mechanical connection to ensure reliable RF performance."
+    },
+    {
+      "block_idx": 191,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "SMA SERIES > SMA SERIES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/6a60bd7695f92e0da37e5d99b087c0c8ad18956cc8cd3d622cffcd96e20db8d3.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA RF connector, showing the physical structure and key features for assembly and interface.\n\n2) Axes & units: Not applicable (3D model, no axes or units shown).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, tolerances, or formulas are visible in the image.\n\n4) Parameter coupling or stress constraints shown: No stress constraints or parameter couplings are depicted. The image shows the connector's mechanical design, including the threaded coupling nut and the hexagonal body, but no operational or performance constraints."
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "SMA SERIES > SMA SERIES",
+      "content": "P/N L\nSF2990-6002 .790\"\n2990-6005 .875\"\nSF2990-6005 .875\"\nM55339/28-30001 .906\""
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "SMA SERIES > SMA SERIES",
+      "content": "'SF' denotes passivated Stainless Finish"
+    },
+    {
+      "block_idx": 194,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "SMA SERIES > SMA Female to Female Bulkhead Hermetic Adapter",
+      "content": "SMA Female to Female Bulkhead Hermetic Adapter"
+    },
+    {
+      "block_idx": 195,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "SMA SERIES > SMA Female to Female Bulkhead Hermetic Adapter",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/76ba801efeb746ea2879cf83fae16ddd7f671520b4583647d389c88f44801398.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA Female to Female Bulkhead Hermetic Adapter, showing critical dimensions and thread specifications.\n\n2) Axes & units: The drawing is a 2D orthographic projection with linear dimensions in inches (implied by the decimal format and standard connector specifications).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: .875 inches.\n- Thread specifications:\n  - 2X 1/4-36 UNS-A (two external threads on the left side).\n  - 5/16-32 UNEF-2A (one external thread on the right side).\n- Hexagonal feature: .375 HEX. (hexagonal cross-section with a side dimension of 0.375 inches).\n- No tolerances are explicitly stated in the drawing.\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical geometry and mating interfaces, indicating that the component is designed for mechanical alignment and secure connection via the specified threads. The hexagonal feature suggests a requirement for tooling (e.g., wrench) to tighten the connection, implying a mechanical stress constraint during installation. The hermetic seal is implied by the context but not visually detailed in this drawing."
+    },
+    {
+      "block_idx": 196,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "SMA SERIES > SMA Female to Female Bulkhead Hermetic Adapter",
+      "caption": "",
+      "footnote": "'SF' denotes passivated Stainless Finish",
+      "img_rel_path": "parts/en_manual_003__p00/images/901c81de555732b3349bf83bdca04cf4f3d22cc3c9c6f3e733ccd7c9d4fc8b20.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA Female to Female Bulkhead Hermetic Adapter, showing the physical form and key features for installation and identification.\n\n2) Axes & units: Not applicable (no axes or plotted data).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).\n\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data). \n\nP/N: 2991-6002, SF2991-6002"
+    },
+    {
+      "block_idx": 197,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "SMA SERIES > SMA Female to BNC Male Adapter",
+      "content": "SMA Female to BNC Male Adapter"
+    },
+    {
+      "block_idx": 198,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "SMA SERIES > SMA Female to BNC Male Adapter",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/6fcd4550473af1719f31b30b7d7151d6c30ca0c157853577ac79e4713a3fca19.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a SMA Female to BNC Male Adapter, showing a 3D model and a 2D technical drawing with key dimensions and thread specification.\n\n2) Axes & units: The 2D drawing uses a linear scale with dimensions in inches (e.g., 1.025). The 3D model is a perspective view with no explicit axes.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas: \n- Overall length: 1.025 inches.\n- Thread specification: 1/4-36 UNS-2A (a standard thread size for the male BNC connector).\n- No tolerances, slopes, or formulas are explicitly provided in the drawing.\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the mechanical interface (thread type and size) and overall dimensions, which are critical for mating with other components and ensuring proper fit and alignment. The 1/4-36 UNS-2A thread indicates a specific mechanical coupling requirement."
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "SMA SERIES > SMA Female to BNC Male Adapter",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 200,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "SMA SERIES > SMA Female to BNC Male Adapter",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "SMA SERIES > SMA Female to BNC Male Adapter",
+      "content": "28"
+    },
+    {
+      "block_idx": 202,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "SMA SERIES > SMA SERIES",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 203,
+      "type": "figure",
+      "page": 14,
+      "breadcrumb": "SMA SERIES > SMA SERIES",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/887b13be53b8dc93b660698cfae9b0fcb590dd14c89250231341ca46decc4745.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA series RF connector, showing critical physical dimensions for manufacturing and assembly.\n\n2) Axes & units: The drawing uses a 2D orthographic projection with linear dimensions in inches (in). The primary axes are horizontal (length) and vertical (height).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: .920 in\n- Overall height: .502 in\n- Hexagonal nut dimension: .312 in (diameter across flats)\n- Thread specification: 2X 1/4-36 UNS-2A (two male threads, each 1/4 inch diameter, 36 threads per inch, Unified National Standard, 2A class fit)\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the mechanical interface dimensions, including the hex nut for tooling and the thread size for mating with a corresponding female connector. The .312 in hex dimension ensures compatibility with standard wrenches. The 1/4-36 UNS-2A threads define the mechanical and electrical mating interface, which is critical for maintaining signal integrity and mechanical stability under vibration and thermal cycling. No electrical performance data (e.g., impedance, VSWR) or environmental stress limits (e.g., temperature, pressure) are shown."
+    },
+    {
+      "block_idx": 204,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "SMA SERIES > SMA Female to Female to Male Adapter",
+      "content": "SMA Female to Female to Male Adapter"
+    },
+    {
+      "block_idx": 205,
+      "type": "figure",
+      "page": 14,
+      "breadcrumb": "SMA SERIES > SMA Female to Female to Male Adapter",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/1e297af316ff1b5cc50173783066b5f34f3acfc12dfeee15f2b7dd6723546a7c.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA female-to-female-to-male adapter, showing the physical configuration and key features for assembly and interface.\n\n2) Axes & units: Not applicable (no axes or plotted data).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).\n\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data shown)."
+    },
+    {
+      "block_idx": 206,
+      "type": "figure",
+      "page": 14,
+      "breadcrumb": "SMA SERIES > SMA Female to Female to Male Adapter",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/bf0cd649803dda4cdb1b4ea7bc883dee6b20e9168a7326ea95eed5dbee7a741f.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA Female to Female to Male Adapter, showing critical external dimensions and thread specifications.\n\n2) Axes & units: The drawing uses a 2D orthographic projection with linear dimensions in inches (in). The horizontal axis represents the overall length, and the vertical axis represents the overall height.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall length: .920 in\n   - Overall height: .404 in\n   - Thread specification: 3X 1/4-36 UNS-2A (three identical threads, each with a 1/4 inch diameter, 36 threads per inch, Unified National Standard thread form, class 2A tolerance)\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the physical dimensions and thread type, which are critical for mechanical compatibility and mating with other components. The 3X 1/4-36 UNS-2A threads indicate the connection points and their standardization, ensuring proper fit and mechanical integrity. No electrical or thermal stress constraints are depicted."
+    },
+    {
+      "block_idx": 207,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "SMA SERIES > SMA Female to Female to Female Adapter",
+      "content": "SMA Female to Female to Female Adapter"
+    },
+    {
+      "block_idx": 208,
+      "type": "figure",
+      "page": 14,
+      "breadcrumb": "SMA SERIES > SMA Female to Female to Female Adapter",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/9d07ff46c9c0e672c723b65120dec3ecb9c0bdfb7e589189fb7fec30f43320a2.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA female-to-female-to-female adapter, showing the physical configuration and key features for identification and assembly.\n\n2) Axes & units: Not applicable (no axes or plotted data).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no plotted data or numerical limits).\n\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data shown). The image displays a part number: P/N M55339/30-30003."
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA SERIES > SMA Female to Female to Female Adapter",
+      "content": "Still looking? Contact us for access to over 10,000 products."
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA SERIES > SMA Female to Female to Female Adapter",
+      "content": "29"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA SERIES > SMA Female to Female to Female Adapter",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "SMA SERIES > SMA Female to Female to Female Adapter",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 213,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "SMA SERIES > SMA Female to Female to Female Adapter",
+      "caption": "Male Dust Cap",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/5a9cd81d3ca5c8780608d7755fe5e97b8fda3485095b506f1fa5da49a8e8d145.jpg",
+      "content": "Male Dust Cap",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male dust cap for an SMA connector, showing its physical form and attachment method.\n2) Axes & units: Not applicable (2D schematic, no axes).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or dimensions provided in the image).\n4) Parameter coupling or stress constraints shown: Not applicable (no operational or environmental constraints shown)."
+    },
+    {
+      "block_idx": 214,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "SMA SERIES > SMA Female to Female to Female Adapter",
+      "caption": "",
+      "content": "<table><tr><td>P/N</td><td>Desc.</td></tr><tr><td>M39012/25-3024</td><td>Bead Chain</td></tr><tr><td>M39012/25-3025</td><td>Link Chain</td></tr><tr><td>M39012/25-3124</td><td>Rope Chain</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 215,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "SMA SERIES > Female Dust Cap",
+      "content": "Female Dust Cap"
+    },
+    {
+      "block_idx": 216,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "SMA SERIES > Female Dust Cap",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/cb28de5ff353914877473ff8f104231bf5ee68a587be7ea931eec7738d9931e3.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a female SMA dust cap, showing its physical specifications and assembly details.\n\n2) Axes & units: The drawing includes linear dimensions in inches (e.g., 3.250, .312). No axes are plotted; it is a 2D technical drawing with a 3D render.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n   - Overall length: 3.250 inches.\n   - Hex size: .312 inches (hexagonal dimension).\n   - Thread: 1/4-36 UNS-2A (thread specification).\n   - Chain: Composed of spherical beads connected by links, terminating in a loop.\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the mechanical interface (thread and hex size) for mating with an SMA connector. The chain provides a tether to prevent loss, but no stress or reliability constraints (e.g., pull force, temperature, or vibration) are indicated. The design ensures the cap can be securely attached and removed without damage."
+    },
+    {
+      "block_idx": 217,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "SMA SERIES > Female Dust Cap",
+      "caption": "",
+      "content": "<table><tr><td>P/N</td><td>Desc.</td></tr><tr><td>M39012/25-3026</td><td>Bead Chain</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 218,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "SMA SERIES > Male Short",
+      "content": "Male Short"
+    },
+    {
+      "block_idx": 219,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "SMA SERIES > Male Short",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/c910a5a6f7c2d37b6007942c7dd6992cc0f7221ee07642d5caf9139fc0283254.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA male short connector, showing critical dimensions for mating and assembly.\n\n2) Axes & units: The drawing is a 2D orthographic projection (top view) with linear dimensions in inches (implied by the decimal format and standard MIL-PRF-39012 practice).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall length: .400 inches (dimensioned across the top).\n   - Hexagonal body width: .312 inches (dimensioned at the bottom, labeled \"HEX.\").\n   - The drawing shows a hexagonal section (likely the outer body) with a central cylindrical bore, but no tolerances are specified in the image.\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical interface dimensions (length and hex size) critical for mechanical fit and torque application. The .312\" hex implies a standard wrench size for installation, and the .400\" length defines the overall size for panel mounting or mating with a female connector. No electrical, thermal, or mechanical stress constraints are depicted."
+    },
+    {
+      "block_idx": 220,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "SMA SERIES > Male Short",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/447e8c8a41c10aab8c82679eae4ecac4955a37baf51d4e41a4f0d966b6b64e1a.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male short connector, showing its physical structure for assembly and interface purposes.  \n2) Axes & units: Not applicable (no axes; 3D model with dimensions implied but not labeled).  \n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, tolerances, or formulas are visible in the image.  \n4) Parameter coupling or stress constraints shown: No stress constraints or parameter couplings are depicted.  \n\nThe image is a 3D rendering of a connector component without technical data or annotations.  \nSKIP"
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA SERIES > Male Short",
+      "content": "SF8018-6007"
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA SERIES > Male Short",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA SERIES > Male Short",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA SERIES > Male Short",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 225,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "SMA SERIES > Male Short",
+      "content": "30"
+    },
+    {
+      "block_idx": 226,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Short",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/8dfba6993c1bc693d286bb95cc6c8b2150f91c3694b4bcd7fb7a0d379deecc53.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA male short connector, showing key physical dimensions for manufacturing and assembly.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (implied by the .312 HEX notation).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas: \n- Overall length is denoted by 'L' (no numerical value provided).\n- The hexagonal section has a dimension of .312 inches (likely the distance across flats).\n- No tolerances, slopes, or formulas are specified in the drawing.\n\n4) Parameter coupling or stress constraints shown: No stress constraints or parameter couplings are indicated. The drawing solely defines the physical geometry."
+    },
+    {
+      "block_idx": 227,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Short",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/09204fc22a188cd9b6163640e24d997ce8f220ad32a1b0caf46195694ca2c90d.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male short connector, showing its physical structure and key features for assembly and interface.\n2) Axes & units: Not applicable (2D cross-section, no axes).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data)."
+    },
+    {
+      "block_idx": 228,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "content": "Male Termination"
+    },
+    {
+      "block_idx": 229,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "caption": "[Continued Table] SMA SERIES > Female Dust Cap",
+      "content": "<table><tr><td>P/N</td><td>Desc.</td></tr><tr><td>P/N</td><td>L</td></tr><tr><td>SF8018-6060</td><td>.330&quot;</td></tr><tr><td>8018-6061</td><td>.330&quot;</td></tr><tr><td>SF8018-6061</td><td>.330&quot;</td></tr><tr><td>8018-6172</td><td>.500&quot;</td></tr><tr><td>8018-6173</td><td>.500&quot;</td></tr><tr><td>8018-6005</td><td>.520&quot;</td></tr><tr><td>SF8018-6005</td><td>.520&quot;</td></tr></table>",
+      "footnote": "'SF' denotes passivated Stainless Finish",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 230,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/421e6f43c4f09806bd0417f4e8863872a29eb36348cb314cf00db56abde06a6e.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA male termination connector, showing critical dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (implied by the .312 and 2.000 values).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall length from the base of the hex to the end of the mating interface: 2.000 inches.\n   - Hexagonal base dimension: .312 inches (likely the flat-to-flat dimension of the hex).\n   - The drawing includes a series of circles representing a flexible or articulated joint, but no specific dimensions or tolerances are provided for this section.\n\n4) Parameter coupling or stress constraints shown:\n   - The 2.000-inch length defines the total engagement length, which may affect mechanical stress and alignment during mating.\n   - The .312 HEX dimension indicates the size of the hex for tooling (e.g., wrench) engagement, which influences torque application and potential for over-tightening.\n   - The articulated joint suggests a design for flexibility or alignment, which may impact mechanical stress and durability under repeated mating cycles."
+    },
+    {
+      "block_idx": 231,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "caption": "Male Termination",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/93698c17e0b585cf768c231e6324ed09ffe95e2692d33c34ef1bbbc2969b9945.jpg",
+      "content": "Male Termination",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a male SMA RF connector termination, showing its physical structure for assembly and interface.\n2) Axes & units: Not applicable (3D model, no axes or units).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data)."
+    },
+    {
+      "block_idx": 232,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "caption": "",
+      "content": "<table><tr><td>P/N</td><td>Desc.</td></tr><tr><td>8018-6174</td><td>Bead Chain</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 233,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/a46b33077517d7da640ea283df085dd78115de6bc4f843ea9b28579498708d39.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a male SMA connector termination, showing critical dimensions for manufacturing and assembly.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (implied by the decimal format and standard MIL-PRF-39012 specifications).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall length: .730 inches (total length from leftmost to rightmost point).\n   - Hexagonal section diameter: .312 inches (diameter of the hex head, labeled \".312 HEX\").\n   - The drawing shows a hexagonal feature (likely for tooling) and a cylindrical section, with a shoulder or step between them. No tolerances are explicitly stated in the image, but standard engineering practices would apply.\n\n4) Parameter coupling or stress constraints shown: The hex feature (.312 HEX) indicates a mechanical interface for tightening, implying torque application. The shoulder and cylindrical sections suggest a mating interface with a corresponding female connector, where mechanical alignment and secure connection are critical. The dimensions ensure proper fit and electrical performance in RF applications."
+    },
+    {
+      "block_idx": 234,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "content": "Male Termination"
+    },
+    {
+      "block_idx": 235,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/814e405cb0bbf002338eb974fda6f4c83509fa4ebe95fe6c2e2cbe0cf53c0689.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male termination connector, showing its external geometry and key features for mating and installation.\n2) Axes & units: Not applicable (2D schematic, no axes).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, tolerances, or formulas are visible in the image.\n4) Parameter coupling or stress constraints shown: No parameter coupling or stress constraints are shown."
+    },
+    {
+      "block_idx": 236,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "caption": "",
+      "content": "<table><tr><td>P/N</td><td>Desc.</td></tr><tr><td>M39030/3-XXN</td><td>Nonscreened</td></tr><tr><td>M39030/3-XXS</td><td>Screened</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 237,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 239,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "content": "Still looking? Contact us for access to over 10,000 products."
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "content": "31"
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "SMA SERIES > Male Termination",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 242,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 17,
+      "breadcrumb": "SMA SERIES",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 243,
+      "type": "figure",
+      "page": 17,
+      "breadcrumb": "SMA SERIES",
+      "caption": "SMA Male to Female Attenuator, 12.4 GHz",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/ea79ca6fa1317ba3863305d82aeaca6f71ff77e33f61221fb2eefa33bf388f5b.jpg",
+      "content": "SMA Male to Female Attenuator, 12.4 GHz",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA Male to Female Attenuator, showing critical dimensions and part numbers for non-screened and screened versions.\n\n2) Axes & units: Not applicable (2D line drawing, no axes).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: 1.221 MAX inches.\n- Thread: 1/4-36 UNS-2A.\n- Hexagonal feature: .312 HEX.\n- Part Numbers:\n  - M3933/14-XXN: Nonscreened.\n  - M3933/14-XXS: Screened.\n\n4) Parameter coupling or stress constraints shown: No stress constraints or failure physics are depicted. The drawing specifies mechanical dimensions and part number variants (screened vs. nonscreened), implying a design choice for electromagnetic shielding, but no performance or reliability constraints are shown."
+    },
+    {
+      "block_idx": 244,
+      "type": "table",
+      "page": 17,
+      "breadcrumb": "SMA SERIES",
+      "caption": "[Continued Table] SMA SERIES > Male Termination",
+      "content": "<table><tr><td>P/N</td><td>Desc.</td></tr><tr><td>P/N</td><td>Desc.</td></tr><tr><td>M3933/14-XXN</td><td>Nonscreened</td></tr><tr><td>M3933/14-XXS</td><td>Screened</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 245,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "content": "SMA Male to Female Attenuator, 18 GHz"
+    },
+    {
+      "block_idx": 246,
+      "type": "figure",
+      "page": 17,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/bed71443268bfef5ee30ddf50595255e8cfca73ed4c73e6c22fe5cce40c61bc3.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing and part number description for an SMA male-to-female attenuator.\n\n2) Axes & units: The drawing shows a side view with a horizontal axis representing length. Dimensions are in inches (e.g., 1.221 MAX, .312 HEX).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Maximum overall length: 1.221 inches.\n- Hexagonal feature dimension: .312 inches.\n- Thread specification: 1/4-36 UNS-2A.\n- Part numbers and descriptions:\n  - M3933/16-XXN: Nonscreened\n  - M3933/16-XXS: Screened\n\n4) Parameter coupling or stress constraints shown: The drawing specifies mechanical dimensions and thread type, which are critical for mating and assembly. The distinction between screened and nonscreened versions indicates a parameter related to electromagnetic shielding, which affects performance in high-frequency applications."
+    },
+    {
+      "block_idx": 247,
+      "type": "table",
+      "page": 17,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "caption": "",
+      "content": "<table><tr><td>P/N</td><td>Desc.</td></tr><tr><td>M3933/16-XXN</td><td>Nonscreened</td></tr><tr><td>M3933/16-XXS</td><td>Screened</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 248,
+      "type": "figure",
+      "page": 17,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "caption": "SMA Male to Female Attenuator, 18 GHz",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/fe2077aba01cfd64ba17ea48cc2c5f73888d3026ddaf6b5ad7dfd30bbfe1bd81.jpg",
+      "content": "SMA Male to Female Attenuator, 18 GHz",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA Male to Female Attenuator, 18 GHz, showing critical dimensions for mating and assembly.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (in).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall length: .870 in\n- Thread specification: 1/4-36 UNS-2A\n- Hexagonal nut dimension: .312 in (diameter)\n- No tolerances are explicitly stated in the drawing.\n\n4) Parameter coupling or stress constraints shown:\n- The 1/4-36 UNS-2A thread is designed for secure mechanical connection and electrical continuity.\n- The .312 in hex dimension allows for tooling (e.g., wrench) engagement to tighten the connector.\n- The overall length and component geometry ensure proper alignment and mating with complementary connectors."
+    },
+    {
+      "block_idx": 249,
+      "type": "figure",
+      "page": 17,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/9616384f912d470de105c3073527596f70a2476f9958126c2914f8412b03c032.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male-to-female attenuator connector.\n2) Axes & units: Not applicable (3D model, no axes).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves).\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or parameter coupling shown)."
+    },
+    {
+      "block_idx": 250,
+      "type": "table",
+      "page": 17,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "caption": "",
+      "content": "<table><tr><td>P/N</td><td>Desc.</td></tr><tr><td>M3933/25-XXN</td><td>Nonscreened</td></tr><tr><td>M3933/25-XXS</td><td>Screened</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 251,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 252,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    },
+    {
+      "block_idx": 253,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "content": "32"
+    },
+    {
+      "block_idx": 254,
+      "type": "figure",
+      "page": 18,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/4537caf24f1d77d7d4570299ffaeef36273689331ea308bade58a5e7c9dc655a.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA male-to-female attenuator connector, showing critical physical dimensions for mating and installation.\n\n2) Axes & units: The drawing is a 2D orthographic projection with no explicit axes. Dimensions are in inches (in).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall length: 1.350 in.\n   - Thread: 1/4-36 UNS-2A (thread size and class).\n   - Hexagonal wrench size: .312 in. (hexagonal cross-section for tooling).\n   - No tolerances are explicitly stated in the drawing.\n\n4) Parameter coupling or stress constraints shown: The drawing defines the physical interface between the male and female connector halves, including the threaded section for mating and the hex for torque application. The dimensions ensure proper alignment and mechanical integrity under operational stress. The 1/4-36 thread specifies the mating interface, and the .312 in. hex ensures a secure grip during assembly."
+    },
+    {
+      "block_idx": 255,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "content": "SMA Male to Female Attenuator, 18 GHz"
+    },
+    {
+      "block_idx": 256,
+      "type": "figure",
+      "page": 18,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/568ce21c1f4bd25b19a9e52c72212a99ee48a61f010282ba224fc10dcc196b1f.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an SMA male-to-female attenuator connector.\n2) Axes & units: Not applicable (3D solid model, no axes).\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves shown).\n4) Parameter coupling or stress constraints shown: Not applicable (no stress or performance data shown)."
+    },
+    {
+      "block_idx": 257,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "content": "P/N\nSF0929-6200-XX"
+    },
+    {
+      "block_idx": 258,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 18,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "content": "SMA Male to Female Attenuator, 18 GHz"
+    },
+    {
+      "block_idx": 259,
+      "type": "figure",
+      "page": 18,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_003__p00/images/1bb285d1c9352e2c8365d02e6de68e22245aa6e93e6b536df741bdc25fdef2a2.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an SMA male-to-female attenuator, showing critical dimensions and features for manufacturing and assembly.\n\n2) Axes & units: The drawing uses a linear scale with dimensions in inches (in). The primary axis is the longitudinal axis of the component.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - Overall length: 1.221 MAX inches.\n   - Thread: 1/4-36 UNS-2A (external thread).\n   - Hexagonal feature: .312 HEX. (diameter of the hex).\n   - The drawing includes a 3D model of the component, which visually confirms the geometry and features.\n\n4) Parameter coupling or stress constraints shown: The drawing specifies the maximum overall length and the thread size, which are critical for mating with other components. The hex feature allows for tooling during assembly. The 1/4-36 UNS-2A thread is a standard specification, ensuring compatibility with mating connectors. The maximum length constraint ensures the component fits within specified mechanical envelopes."
+    },
+    {
+      "block_idx": 260,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "content": "P/N\nSF0930-6200-XX"
+    },
+    {
+      "block_idx": 261,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 262,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "content": "Still looking? Contact us for access to over 10,000 products."
+    },
+    {
+      "block_idx": 263,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "content": "33"
+    },
+    {
+      "block_idx": 264,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "content": "SMA SERIES"
+    },
+    {
+      "block_idx": 265,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "SMA SERIES > SMA Male to Female Attenuator, 18 GHz",
+      "content": "www.svmicrowave.com | 561.840.1800"
+    }
+  ]
+}

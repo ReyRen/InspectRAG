@@ -1,0 +1,1031 @@
+{
+  "doc_id": "zh_spec_005",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "CA44-H-50V-15μF-M+中国振华(集团)新云电子元器件有限责任公司(国营第四三二六厂)+详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/CA44-H-50V-15μF-M+中国振华(集团)新云电子元器件有限责任公司(国营第四三二六厂)+详细规范.pdf",
+  "total_pages": 16,
+  "num_parts": 1,
+  "size_bytes": 7005948,
+  "sha256": "ba808a1deb675b2ea0bd60c8431b10a2c9e04cedee63ff565f9e49d5e5a52aa4",
+  "num_blocks": 122,
+  "num_vlm_transcribed": 0,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "国营第四三二六厂企业标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "电子元器件"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "CA44型模压固体电解质钽电容器"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "详细规范"
+    },
+    {
+      "block_idx": 5,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_005__p00/images/c1b97322a307265048cf440b325e2f6802578ff5f5a55fc360932e1dc9c4840d.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "评定水平E"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "(可供认证用)"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "1993-11-10发布"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "国营第四三二六厂"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "1993-11-30实施"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "批准"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "0287\n93.11"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "发放单位 技术部\n发放编号 1993-11-06"
+    },
+    {
+      "block_idx": 14,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "国营第四三二六厂企业标准"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "提出单位："
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "拟制：金秋凤 93.11."
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "审核：刘燕芳"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "会签：李燕"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "标准化检查：表其号"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业标准",
+      "content": "总工程师或技术厂长：冷时铭 93.11"
+    },
+    {
+      "block_idx": 22,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 3,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "content": "CA44型模压固体电解质钽电容器详细规范 评定水平E"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "content": "本标准适用于CA44型模压固体电解质钽电容器，它是根据GB7214 IEC384-15-3 QC300201《电子设备用固定电容器 第十五部分：空白详细规范 固体电解质和多孔阳极钽电容器 评定水平E》制定的。符合GB2693 IEC384-1《电子设备用固定电容器 第一部分：总规范》和GB7213 IEC384-15《电子设备用固定电容器 第十五部分：分规范 固体或非固体电解质钽电容器》的要求。"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "content": "中国电子元器件质量认证委员会标准 机构是中国电子技术标准化研究所。"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "content": "国营第四三二六厂 1993-11-10发布"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "content": "1993-11-30实施"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "content": "国营第四三二六厂企业标准"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "content": "1"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "content": "0287"
+    },
+    {
+      "block_idx": 31,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "caption": "",
+      "content": "<table><tr><td>国营第四三二六厂企业标准</td><td>Q/MM33-93</td></tr><tr><td>GB2693按IEC384-1评定质量的电子元件QC300000</td><td>GB7214IEC384-15-3QC300201</td></tr><tr><td rowspan=\"3\">外形尺寸:mm<img src=\"images/8b3710ce6079304fdbdf8e84af7200b476cb2432ab39842cf2ebef5310e47a43.jpg\"/>(产品标志中正极符号(+)所对应的引线为正极引线)</td><td>CA44型模压固体电解质固定钽电容器</td></tr><tr><td>电容器的阳极为多孔状钽阳极,以五氧化二钽作介质,二氧化锰作阴极,同向引出,整个电容器的外部用树脂模压包封。</td></tr><tr><td>评定水平:E性能等级:普通级。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "content": "0287"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "content": "1. 1392. 0202.5 羊角"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E",
+      "content": "2"
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1、一般数据",
+      "content": "1、一般数据"
+    },
+    {
+      "block_idx": 37,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.1 推荐的安装方法",
+      "content": "1.1 推荐的安装方法"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.1 推荐的安装方法",
+      "content": "见 GB7213 第 1.4.2 条，电容器在使用时直插安装。在做振动、碰撞试验时，应固定本体和引线，其引线的固定点距电容器本体（6±1）mm 处。"
+    },
+    {
+      "block_idx": 39,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.2 外形尺寸、最大重量见表Ⅰ。",
+      "content": "1.2 外形尺寸、最大重量见表Ⅰ。"
+    },
+    {
+      "block_idx": 40,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.2 外形尺寸、最大重量见表Ⅰ。",
+      "caption": "表Ⅰ 外形尺寸、最大重量",
+      "content": "<table><tr><td rowspan=\"2\">外壳号</td><td colspan=\"4\">外形尺寸 mm</td><td rowspan=\"2\">最大重量 g</td></tr><tr><td>H</td><td>L</td><td>B</td><td>S</td></tr><tr><td>B</td><td>4.2</td><td>3.1</td><td>1.8</td><td>2.0</td><td>0.4</td></tr><tr><td>C</td><td>5.7</td><td>4.7</td><td>1.9</td><td>2.54</td><td>0.6</td></tr><tr><td>D</td><td>7.4</td><td>5.6</td><td>2.8</td><td>2.54</td><td>0.8</td></tr><tr><td>E</td><td>7.9</td><td>5.8</td><td>3.3</td><td>2.54</td><td>1.0</td></tr><tr><td>F</td><td>10</td><td>9.5</td><td>4.5</td><td>5.08</td><td>2.0</td></tr><tr><td>H</td><td>10</td><td>9.5</td><td>5.8</td><td>5.08</td><td>3.0</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "1.3 额定值和特性"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "标称电容量：见表Ⅱ；"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "标称电容量允许偏差：±10%、±20%;"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "额定电压（ $\\mathrm{U}_{\\mathrm{R}}$ ）：见表II；"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "类别电压（ $\\mathrm{U_C}$ ）：见表II；"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "气候类别：-55℃～125℃；"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "额定温度：85℃；"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "上限类别温度：125℃（>85℃时施加类别电压）；"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "损耗角正切：见表III；"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "漏电流：见表III。"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "1. 1392. 2002.5 辛秀均"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "0287"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "3"
+    },
+    {
+      "block_idx": 55,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "caption": "表Ⅱ 额定电压、类别电压、标称电容量",
+      "content": "<table><tr><td>额定电压V</td><td>4</td><td>6.3(6)</td><td>10</td><td>16(15)</td><td>20</td><td>25</td><td>35(32)</td><td>40</td><td>50</td><td>63</td></tr><tr><td>类别电压V</td><td>2.5</td><td>4</td><td>6.3</td><td>10</td><td>13</td><td>16</td><td>20</td><td>25</td><td>32</td><td>40</td></tr><tr><td>外壳代号</td><td colspan=\"10\">标称电容量 μF</td></tr><tr><td rowspan=\"7\">B</td><td>1.5</td><td>1.0</td><td>0.68</td><td>0.47</td><td>0.33</td><td>0.22</td><td>0.15</td><td>0.1</td><td>0.068</td><td>0.047</td></tr><tr><td>2.2</td><td>1.5</td><td>1.0</td><td>0.68</td><td>0.47</td><td>0.33</td><td>0.22</td><td>0.15</td><td>0.1</td><td>0.068</td></tr><tr><td>3.3</td><td>2.2</td><td>1.5</td><td>1.0</td><td>0.68</td><td>0.47</td><td>0.33</td><td>0.22</td><td>0.15</td><td>0.1</td></tr><tr><td>4.7</td><td>3.3</td><td>2.2</td><td>1.5</td><td>1.0</td><td>0.68</td><td>0.47</td><td>0.33</td><td>0.22</td><td>0.15</td></tr><tr><td>6.8*</td><td>4.7*</td><td>3.3*</td><td>2.2*</td><td>1.5*</td><td>1.0*</td><td></td><td></td><td></td><td></td></tr><tr><td>10*</td><td>6.8*</td><td>4.7*</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>15*</td><td>10*</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"5\">C</td><td>6.8</td><td>4.7</td><td>3.3</td><td>2.2</td><td>1.5</td><td>1.0</td><td>0.68</td><td>0.47</td><td>0.33</td><td>0.22</td></tr><tr><td>10</td><td>6.8</td><td>4.7</td><td>3.3</td><td>2.2</td><td>1.5</td><td>1.0</td><td>0.68</td><td>0.47</td><td>0.33</td></tr><tr><td>15</td><td>10</td><td>6.8</td><td>4.7</td><td>3.3</td><td>2.2</td><td>1.5</td><td>1.0</td><td>0.68</td><td>0.47</td></tr><tr><td>22*</td><td>15*</td><td>10*</td><td>6.8*</td><td>4.7*</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>33*</td><td>22*</td><td>15*</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"4\">D</td><td>22</td><td>15</td><td>10</td><td>6.8</td><td>4.7</td><td>3.3</td><td>2.2</td><td>1.5</td><td>1.0</td><td>0.68</td></tr><tr><td>33</td><td>22</td><td>15</td><td>10</td><td>6.8</td><td>4.7</td><td>3.3</td><td>2.2</td><td>1.5</td><td>1.0</td></tr><tr><td>47*</td><td>33*</td><td>22*</td><td>15*</td><td>10*</td><td>6.8*</td><td>4.7*</td><td></td><td></td><td></td></tr><tr><td>68*</td><td>47*</td><td>33*</td><td>22*</td><td>15*</td><td>10*</td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"5\">E</td><td>47</td><td>33</td><td>22</td><td>15</td><td>10</td><td>6.8</td><td>4.7</td><td>3.3</td><td>2.2</td><td>1.5</td></tr><tr><td>68</td><td>47</td><td>33</td><td>22</td><td>15</td><td>10</td><td>6.8</td><td>4.7</td><td>3.3</td><td>2.2</td></tr><tr><td>100*</td><td>68*</td><td>47*</td><td>33*</td><td>22*</td><td>15*</td><td>10*</td><td></td><td></td><td></td></tr><tr><td>150*</td><td>100*</td><td>68*</td><td>47*</td><td>33*</td><td>22*</td><td></td><td></td><td></td><td></td></tr><tr><td>220*</td><td>150*</td><td>100*</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"6\">F</td><td>100</td><td>68</td><td>47</td><td>33</td><td>22</td><td>15</td><td>10</td><td>6.8</td><td>4.7</td><td>3.3</td></tr><tr><td>150</td><td>100</td><td>68</td><td>47</td><td>33</td><td>22</td><td>15</td><td>10</td><td>6.8</td><td>4.7</td></tr><tr><td>220</td><td>150</td><td>100</td><td>68</td><td>47</td><td>33</td><td>22</td><td>15</td><td>10</td><td>6.8</td></tr><tr><td>330*</td><td>220*</td><td>150*</td><td>100*</td><td>68*</td><td>47*</td><td>33*</td><td></td><td></td><td></td></tr><tr><td>470*</td><td>330*</td><td>220*</td><td>150*</td><td>100*</td><td>68*</td><td></td><td></td><td></td><td></td></tr><tr><td>680*</td><td>470*</td><td>330*</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"4\">H</td><td>330</td><td>220</td><td>150</td><td>100</td><td>68</td><td>47</td><td>33</td><td>22</td><td>15</td><td>10</td></tr><tr><td>470</td><td>330</td><td>220</td><td>150</td><td>100</td><td>68</td><td>47</td><td></td><td></td><td></td></tr><tr><td>680</td><td>470</td><td>330</td><td>220</td><td>150</td><td>100</td><td></td><td></td><td></td><td></td></tr><tr><td>1000</td><td>680</td><td>470</td><td></td><td>220</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"11\">注:带“*”号的产品为扩展系列。</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 56,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "caption": "表Ⅲ 高低温特性",
+      "content": "<table><tr><td rowspan=\"3\">标称电容量(CR)μF</td><td rowspan=\"2\" colspan=\"3\">电容量变化范围%</td><td colspan=\"7\">最大值</td></tr><tr><td colspan=\"4\">损耗角正切%</td><td colspan=\"3\">漏电流μA</td></tr><tr><td>-55°C</td><td>85°C</td><td>125°C</td><td>-55°C</td><td>25°C</td><td>85°C</td><td>125°C</td><td>25°C</td><td>85°C</td><td>125°C</td></tr><tr><td>≤4.7</td><td rowspan=\"5\">±10</td><td rowspan=\"5\">±10</td><td rowspan=\"5\">±15</td><td>6</td><td>3</td><td>5</td><td>6</td><td rowspan=\"5\">I0</td><td rowspan=\"5\">8I0</td><td rowspan=\"5\">10I0</td></tr><tr><td>6.8~68</td><td>7</td><td>5</td><td>5</td><td>6</td></tr><tr><td>100~220</td><td>8</td><td>7</td><td>7</td><td>8</td></tr><tr><td>330~470</td><td>10</td><td>10</td><td>10</td><td>10</td></tr><tr><td>680~1000</td><td>15</td><td>12</td><td>15</td><td>15</td></tr><tr><td colspan=\"11\">注:室温漏电流:I0≤0.01CpUR(μA)或0.5μA(取大者)</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "1.1.1863.耿启美.2005.9"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.3 额定值和特性",
+      "content": "0287"
+    },
+    {
+      "block_idx": 60,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.4 有关文件",
+      "content": "1.4 有关文件"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.4 有关文件",
+      "content": "GB2693\nIEC384-1 《电子设备用固定电容器 第一部分 总规范》；\nQC300000"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.4 有关文件",
+      "content": "GB7213\nIEC384-15 《电子设备用固定电容器 第十五部分 分规范 固体\nQC300200 或非固体电解质钽电容器》。"
+    },
+    {
+      "block_idx": 63,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.5 标志",
+      "content": "1.5 标志"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.5 标志",
+      "content": "电容器上应标出额定电压、标称电容量和正极符号(+)。\n电容器的包装上应注明：\na. 制造厂商标；\nb. 电容器的型号；\nc. 额定电压；\nd. 标称电容量及其允许偏差；\ne. 气候类别；\nf. 数量；\ng. 制造日期，\nh. 本标准代号。"
+    },
+    {
+      "block_idx": 65,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.6 订货资料",
+      "content": "1.6 订货资料"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 1.6 订货资料",
+      "content": "订购本详细规范包括的电容器的订单应用一般文字或代码的形式列出下列数据：\na. 标称电容量；\nb. 电容量 允许偏差；\nc. 额定电压。\nd. 详细规范的代号和型号。"
+    },
+    {
+      "block_idx": 67,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 2 检验要求",
+      "content": "2 检验要求"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 2 检验要求",
+      "content": "2.1 程序"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 2 检验要求",
+      "content": "2.1.1 鉴定批准程序应符合GB7213分规范第3.4条。"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 2 检验要求",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 2 检验要求",
+      "content": "5"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 2 检验要求",
+      "content": "2.1.2 质量一致性检验的试验一览表(表IV)包括抽样数、周期、严酷度和要求。分规范第3.5.1条规定了检验批的组成。"
+    },
+    {
+      "block_idx": 73,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "表 IV"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "注：①试验项目及性能要求的条款号引自GB7213分规范和本规范第一章。"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "② 检查水平(1L)和合格质量水平(AQL)选自IEC410 计数检查抽样方案和程序。"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "③ 表中："
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "GB/T2828.1-2003/ISO2859-1:1999"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "P —— 周期(月数)"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "n —— 样本大小"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "C —— 合格判定数(允许的不合格品数)"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "D —— 破坏性的"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "ND —— 非破坏性的"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "IL —— 检查水平"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "AQL —— 合格质量水平 GB/T2828.1-2003/ISO2859-1:1999"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "GB2828-2829=87 $^{⑨}$ IEC410"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "b. 2. 1834. 联系共. 2005.8"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "9.2.1470. 平等价. 202.10"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 89,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "caption": "续表IV",
+      "content": "<table><tr><td rowspan=\"2\">条款号和试验项目(见注4)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td>IL</td><td>AQL</td><td rowspan=\"2\">性能要求(见注1)</td></tr><tr><td colspan=\"2\">(见注2)</td></tr><tr><td>A组检验(逐批)A1分组4.1外观检查4.2外形尺寸(用量规检查)</td><td>ND</td><td></td><td>S-4</td><td>2.5%</td><td>按4.1条,标志清晰,并按本规范1.5条规定按本规范表I的规定</td></tr><tr><td>A2分组4.2.1漏电流4.2.2电容量4.2.3损耗角正切</td><td>ND</td><td>保护电阻:1000±100Ω频率:100Hz频率:100Hz</td><td>II</td><td>1.0%</td><td>不超过表III规定在规定的偏差范围内不超过表III的规定</td></tr><tr><td>B组检验(逐批)B1分组4.5可焊性</td><td>D</td><td>无老化试验Ta,方法1</td><td>S-3</td><td>2.5%</td><td>浸润引出蜡的焊锡自由流动,以证明包锡良好</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 表 IV",
+      "content": "7"
+    },
+    {
+      "block_idx": 92,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "续表IV"
+    },
+    {
+      "block_idx": 93,
+      "type": "table",
+      "page": 10,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "caption": "[Continued Table] 续表IV",
+      "content": "<table><tr><td rowspan=\"2\">条款号和试验项目(见注4)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td>IL</td><td>AQL</td><td rowspan=\"2\">性能要求(见注1)</td></tr><tr><td rowspan=\"2\">条款号和试验项目(见注1)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td colspan=\"3\">样本大小和合格判据(见注5)</td><td rowspan=\"2\">性能要求(见注1)</td></tr><tr><td>ρ</td><td>n</td><td>c</td></tr><tr><td>C组检验(周期)</td><td></td><td></td><td></td><td></td><td></td><td rowspan=\"3\">无可见损伤无可见损伤,标志清晰</td></tr><tr><td rowspan=\"2\">C1A分组C1分组样本中的部分样本4.3.1初始测量4.3引出端强度4.4耐焊接热4.4.2最终测量</td><td rowspan=\"2\">D</td><td></td><td>6</td><td>9</td><td>1</td></tr><tr><td>电容量外观检查不预先干燥试验Tb,方法1A外观检查</td><td></td><td></td><td></td></tr><tr><td rowspan=\"2\">C1B分组C1分组样本中的其它样品4.6.1初始测量4.6.2温度快速变化4.6.3最终测量4.7振动</td><td rowspan=\"2\">D</td><td></td><td>6</td><td>10</td><td>1</td><td rowspan=\"2\">不超过初始极限值△C/C不超过4.6.1条测量值±10%不超过初始极限值</td></tr><tr><td>电容量4级:-58-125°CII级:-57-85°C循环五次持续时间:t=30min恢复时间:16h漏电流电容量损耗角正切固定方法:见本规范1.1条</td><td></td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "9. 1392. 单季月2002.5"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "8"
+    },
+    {
+      "block_idx": 97,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "续表IV"
+    },
+    {
+      "block_idx": 98,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "caption": "[Continued Table] [Continued Table] 续表IV",
+      "content": "<table><tr><td rowspan=\"2\">条款号和试验项目(见注4)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td>IL</td><td>AQL</td><td rowspan=\"2\">性能要求(见注1)</td></tr><tr><td rowspan=\"2\">条款号和试验项目(见注1)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td colspan=\"3\">样本大小和合格判据(见注3)</td><td rowspan=\"2\">性能要求(见注4)</td></tr><tr><td>p</td><td>n</td><td>c</td></tr><tr><td>4.7.2最终测量4.8碰撞4.9.2最终测量</td><td></td><td>程序B4频率范围:10~55Hz振幅0.35mm或加速度49m/s2(取二者中严酷度较低者)持续时间:3×0.5h外观检查固定方法:见本规范1.1条碰撞次数:1000次加速度:39μm/s2脉冲持续时间:6ms外观检查</td><td></td><td></td><td></td><td>无可见损伤无可见损伤</td></tr><tr><td rowspan=\"2\">C1分组C1A分组和C1B分组的样品合并组成样本4.10气候顺序4.10.1初始测量4.10.2干热4.10.3循环湿热</td><td rowspan=\"2\">D</td><td></td><td rowspan=\"2\">6</td><td rowspan=\"2\">27</td><td rowspan=\"2\">1</td><td rowspan=\"2\">无可见损伤</td></tr><tr><td>电容量温度:一级:125°CII级:85°C持续时间:16h外观检查</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "9.1392. 禹用2000.5"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "9"
+    },
+    {
+      "block_idx": 102,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > Q/MM33-93",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 103,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "续表IV"
+    },
+    {
+      "block_idx": 104,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] 续表IV",
+      "content": "<table><tr><td rowspan=\"2\">条款号和试验项目(见注4)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td>IL</td><td>AQL</td><td rowspan=\"2\">性能要求(见注1)</td></tr><tr><td rowspan=\"2\">条款号和试验项目(见注1)</td><td rowspan=\"2\">D或NO</td><td rowspan=\"2\">试验条件(见注1)</td><td colspan=\"3\">样本大小和合格判据(见注3)</td><td rowspan=\"2\">性能要求(见注4)</td></tr><tr><td>p</td><td>n</td><td>c</td></tr><tr><td rowspan=\"6\">试验Db第一循环4.10.4寒冷4.10.5低气压4.10.5.3中间测量4.10.6循环湿热试验Db其余循环4.10.8最终测量</td><td rowspan=\"6\">D</td><td>温度:-55°C持续时间:2h外观检查气压:8.5kPa(85mbar)外观检查</td><td></td><td></td><td></td><td rowspan=\"6\">无可见损伤无击穿、飞弧或有害的变形无可见损伤,标志清晰不超过初始极限值△C/C不超过4.10.1条测量值的±12%不超过初始极限值</td></tr><tr><td>外观检查</td><td></td><td></td><td></td></tr><tr><td>外观检查</td><td></td><td></td><td></td></tr><tr><td>测电流</td><td></td><td></td><td></td></tr><tr><td>电容量</td><td></td><td></td><td></td></tr><tr><td>损耗角正切</td><td></td><td></td><td></td></tr><tr><td rowspan=\"5\">C2分组4.11稳态湿热4.11.1初始测量4.11.2最后测量</td><td rowspan=\"5\">D</td><td></td><td>6</td><td>9</td><td>1</td><td rowspan=\"2\"></td></tr><tr><td>时间:10d不加负荷电容量</td><td></td><td></td><td></td></tr><tr><td>外观检查</td><td></td><td></td><td></td><td rowspan=\"3\">无可见损伤,标志清晰不超过初始极限值△C/C不超过4.11.1条</td></tr><tr><td>漏电流</td><td></td><td></td><td></td></tr><tr><td>电容量</td><td></td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 105,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "续表IV"
+    },
+    {
+      "block_idx": 106,
+      "type": "table",
+      "page": 13,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] 续表IV",
+      "content": "<table><tr><td rowspan=\"2\">条款号和试验项目(见注4)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td>IL</td><td>AQL</td><td rowspan=\"2\">性能要求(见注1)</td></tr><tr><td rowspan=\"2\">条款号和试验项目(见注1)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td colspan=\"3\">样本大小和合格判据(见注5)</td><td rowspan=\"2\">性能要求(见注7)</td></tr><tr><td>p</td><td>n</td><td>c</td></tr><tr><td></td><td></td><td>损耗角正切</td><td></td><td></td><td></td><td>测量值的±12%不超过初始极限值</td></tr><tr><td>C3分组4.12耐久性</td><td rowspan=\"2\">D</td><td rowspan=\"2\">持续时间:1000h环境温度:12支样品在85°C下施加额定电压12支样品在125°C下施加类别电压持续时间:1000h环境温度:45°C下施加额定电压恢复时间:16h电容量外观检查漏电流电容量损耗角正切</td><td rowspan=\"2\">6</td><td rowspan=\"2\">24</td><td rowspan=\"2\">1</td><td></td></tr><tr><td>4.12.1初始测量4.12.3最终测量</td><td>无可见损伤,标志清晰不超过初始极限值的1.25倍△C/C不超过4.12.1条测量值的±10%不超过初始极限值</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "a.2.1392.年七月2002.5"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "11"
+    },
+    {
+      "block_idx": 110,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "续表IV"
+    },
+    {
+      "block_idx": 111,
+      "type": "table",
+      "page": 14,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] 续表IV",
+      "content": "<table><tr><td rowspan=\"2\">条款号和试验项目(见注4)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td>IL</td><td>AQL</td><td rowspan=\"2\">性能要求(见注1)</td></tr><tr><td rowspan=\"2\">条款号和试验项目(见注1)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td colspan=\"3\">样本大小和合格判据(见注2)</td><td rowspan=\"2\">性能要求(见注3)</td></tr><tr><td>p</td><td>n</td><td>c</td></tr><tr><td>C4分组4.13浪涌4.13.1初始测量4.13.3最终测量</td><td>D</td><td>循环次数:1000次温度:85°C施加电压:1.15Ua保护电阻:1000Ω±10%充电时间:30s放电时间:5min30s电容量漏电流电容量损耗角正切</td><td>12</td><td>6</td><td>1</td><td>不超过初始极限值△C/C不超过4.13.1条测量值的±10%不超过初始极限值</td></tr><tr><td>C5分组4.15高、低温特性</td><td>D</td><td>在每个温度阶段下,电容器部要进行测量第一阶段:20°C漏电流电容量损耗角正切第二阶段:-55°C电容量损耗角正切第三阶段:85°C漏电流</td><td>6</td><td>15</td><td>1</td><td>作基准值△C/C不超过表III规定不超过表III规定不超过表III规定</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 续表IV",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 113,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 铁衣IV",
+      "content": "铁衣IV"
+    },
+    {
+      "block_idx": 114,
+      "type": "table",
+      "page": 15,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 铁衣IV",
+      "caption": "[Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] [Continued Table] 续表IV",
+      "content": "<table><tr><td rowspan=\"2\">条款号和试验项目(见注4)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td>IL</td><td>AQL</td><td rowspan=\"2\">性能要求(见注1)</td></tr><tr><td rowspan=\"2\">条款号和试验项目(见注1)</td><td rowspan=\"2\">D或ND</td><td rowspan=\"2\">试验条件(见注1)</td><td colspan=\"3\">样本大小和合格判据(见注3)</td><td rowspan=\"2\">性能要求(见注4)</td></tr><tr><td>p</td><td>n</td><td>c</td></tr><tr><td></td><td></td><td>电容量损耗角正切第四阶段:125°C(II级不适用)漏电流电容量损耗角正切</td><td></td><td></td><td></td><td>△C/C不超过表III规定不超过表III规定不超过表III规定△C/C不超过表III规定不超过表III规定</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 铁衣IV",
+      "content": "Q M133-93"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 铁衣IV",
+      "content": "13"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 铁衣IV",
+      "content": "附录："
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 铁衣IV",
+      "content": "质量一致性检验代表组划分见表1。"
+    },
+    {
+      "block_idx": 119,
+      "type": "table",
+      "page": 16,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 铁衣IV",
+      "caption": "表 1",
+      "content": "<table><tr><td>代表组序号</td><td>代表范围</td></tr><tr><td>1</td><td>4~25V</td></tr><tr><td>2</td><td>32~63V</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 铁衣IV",
+      "content": "Q/MM33-93"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "CA44型模压固体电解质钽电容器详细规范 评定水平E > 铁衣IV",
+      "content": "0287"
+    }
+  ]
+}

@@ -1,0 +1,1485 @@
+{
+  "doc_id": "en_mech_002",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "NASA_Accelerated_Reliability_Testing_and_Risk_Analysis_for_Electronics_Packaging.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/NASA_Accelerated_Reliability_Testing_and_Risk_Analysis_for_Electronics_Packaging.pdf",
+  "total_pages": 22,
+  "num_parts": 1,
+  "size_bytes": 6496510,
+  "sha256": "74b7d9461fa16e3da5bfb84c3a3aa99cec4636b5b320ab190aa3749350be84fd",
+  "num_blocks": 177,
+  "num_vlm_transcribed": 9,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging",
+      "content": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging",
+      "content": "\\*Reza Ghaffarian, Ph.D., \\*\\*John W. Evans, Ph.D.  \nJet Propulsion Laboratory, California Institute of Technology  \n\\*\\* NASA HQ, Office of Safety and Mission Assurance, Washington, D.C.  \nTel: (818) 354-2059, Reza.Ghaffarian@JPL.NASA.gov  \nTel: (202-358-0937), John.w.Evans@NASA.gov"
+    },
+    {
+      "block_idx": 2,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ABSTRACT",
+      "content": "ABSTRACT"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ABSTRACT",
+      "content": "For five decades, the semiconductor industry has distinguished itself by the rapid pace of improvement in miniaturization of electronics products—Moore's Law. Now, scaling hits a brick wall, a paradigm shift. The industry roadmaps recognized the scaling limitation and project that packaging technologies will meet further miniaturization needs or a.k.a \"More than Moore\". This paper presents packaging technology trends and accelerated reliability testing methods currently being practiced. Then, it presents industry status on key advanced electronic packages, factors affecting accelerated solder joint reliability of area array packages, and IPC/JEDEC/Mil specifications for characterizations of assemblies under accelerated thermal and mechanical loading."
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ABSTRACT",
+      "content": "Finally, it presents an examples demonstrating how Accelerated Testing and Analysis have been effectively employed in the development of complex spacecraft thereby reducing risk. Quantitative assessments necessarily involve the mathematics of probability and statistics. In addition, accelerated tests need to be designed which consider the desired risk posture and schedule for particular project. Such assessments relieve risks without imposing additional costs and constraints that are not value added for a particular mission. Furthermore, in the course of development of complex systems, variances and defects will inevitably present themselves and require a decision concerning their disposition, necessitating quantitative assessments. In summary, this paper presents a comprehensive view point, from technology to systems, including the benefits and impact of accelerated testing in offsetting risk."
+    },
+    {
+      "block_idx": 5,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ELECTRONICS PACKAGING TREND",
+      "content": "ELECTRONICS PACKAGING TREND"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ELECTRONICS PACKAGING TREND",
+      "content": "As with many advancements in the Electronics Industry, consumer electronics is driving the trends for electronic packaging technologies toward reducing size and increasing functionality. In the past, there was always a ceramic version of a plastic package, including the plastic ball-grid-array (PBGA) which has the analogous ceramic ball-grid-array (and column-grid-array) (CBGA & CCGA). Today, there are few, if any, ceramic (high reliability) versions of the latest technologies. In fact, as with the BGA packages, ceramic packaging may not always be the most reliable choice when taking into account the board mounting process. Solder joint reliability has become an integral part of the Electronic Packaging equation for overall reliability [1-10]."
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ELECTRONICS PACKAGING TREND",
+      "content": "Microelectronics are meeting the technology needs for higher performance, reduced power consumption and size, and off-the-shelf availability. Due to the breadth of work being performed in the area of microelectronics packaging, this paper presents only a few key packaging technologies detailed in three industry roadmaps for conventional microelectronics [11-13]. The three key industry roadmaps and current revisions of roadmaps are: (1) the 2012 reports of the international technology research society (ITRS), (2) the 2013 roadmap reports of the international manufacturing initiative (iNEMI), and (3) the 2013 roadmap of association connecting electronics industries (IPC). The objectives of each roadmap society are summarized in Figure 1, showing their emphasis on each stage of technological development, industry, and pull/push styles of implementation."
+    },
+    {
+      "block_idx": 8,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ELECTRONICS PACKAGING TREND",
+      "caption": "Figure 1. ITRI, iNEMi, and iPC roadmap focus and development Styles.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/6288465457ef0d959a8acfdda0d6991d6d0e6601bcd8291787be58e8c3634b20.jpg",
+      "content": "Figure 1. ITRI, iNEMi, and iPC roadmap focus and development Styles.",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ELECTRONICS PACKAGING TREND",
+      "content": "Moore's Law also sometimes called scaling, predicts significant trend in decreasing cost-per-function, which has led to substantial improvements in economic productivity and overall quality of life through proliferation of computers, communication, and other industrial and consumer electronics. To help guide these R&D programs in scaling, the Semiconductor Industry Association (SIA) met with corresponding industry associations in Europe, Japan, Korea, and Taiwan to participate in a 1998 update of its roadmap and to begin work toward the first ITRS, published in 1999. Since then, the ITRS has been updated in even years and fully revised in between years. The latest 2012 update is available on the ITRS website [11]. Figure 2 shows the ITRS roadmap for printed CMOS Moore's Law, and beyond which is later called \"More than Moore\" or its abbreviation, MtM."
+    },
+    {
+      "block_idx": 10,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ELECTRONICS PACKAGING TREND",
+      "caption": "Figure 2. ITRS Roadmap for printed CMOS Moore's Law and beyond, MtM [11].",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/8f138569fb7a88ac1b795fca24ea60466e65224798118c8e0256b74671c8adb0.jpg",
+      "content": "Figure 2. ITRS Roadmap for printed CMOS Moore's Law and beyond, MtM [11].",
+      "vlm_transcription": "1) Figure type & purpose: This is a technology roadmap diagram illustrating the evolution of semiconductor scaling beyond traditional Moore's Law, specifically the \"More than Moore\" (MtM) paradigm. It shows the transition from scaling CMOS logic to integrating diverse functions and systems in advanced packaging.\n\n2) Axes & units:\n- Vertical axis: \"Baseline CMOS: CPU Memory, Logic\" with technology node sizes in nanometers (nm): 130nm, 90nm, 65nm, 45nm, 32nm, 22nm, 16nm.\n- Horizontal axis: Represents the progression of technology, with a general trend from left to right, indicating advancement in integration and system complexity.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- The roadmap shows a progression of CMOS technology nodes: 130nm, 90nm, 65nm, 45nm, 32nm, 22nm, 16nm.\n- The \"More than Moore\" concept is shown as a shift from scaling CMOS to integrating various functions.\n- The diagram indicates a transition from \"Information Processing\" (digital content system on chip, SoC) to \"Combining SoC and SiP\" (System in Package) and then to \"Non-digital content system in package (SiP)\".\n- The \"More than Moore\" section includes components like \"analog,\" \"power,\" \"RF,\" \"Sensors,\" \"Actuators,\" and \"MEMS.\"\n\n4) Parameter coupling or stress constraints shown:\n- The diagram shows a coupling between scaling CMOS technology (reducing feature size) and the integration of diverse functions (analog, power, RF, sensors, actuators, MEMS) in advanced packaging.\n- It highlights the shift from scaling individual transistors to integrating multiple functions in a single package, which is a key aspect of the \"More than Moore\" approach.\n- The \"Interacting with people and environment\" suggests a focus on system-level integration and functionality beyond traditional digital processing."
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ELECTRONICS PACKAGING TREND",
+      "content": "The ITRS projects that by 2020–2025, many physical dimensions are expected to be crossing the 10 nm threshold. As dimensions approach the 5–7 nm range, it will be difficult to operate any transistor structure that is utilizing CMOS physics as its basic principle of operation. It is projected that the new devices such as tunnel transistors could provide a smooth transition from traditional CMOS to this class of devices to reach the levels of required further miniaturization. However, it is becoming clear that fundamental geometrical limits are reached in the timeframe. By fully utilizing the vertical dimension, it is possible to stack layers of transistors on top of each other. The 3D transistor approach continues to increase the number of components per mm $^{2}$ even when horizontal physical dimensions are no longer be amenable to any further reduction."
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ELECTRONICS PACKAGING TREND",
+      "content": "ITRS recognized the limitations of Moore's law (i.e., linear scaling) and proposed a methodology to identify those MtM technologies for which a roadmapping effort is feasible and desirable. The semiconductor community needs to depart from the traditional scaling “technology push” approach and involve new constituencies in its activities. ITRS materialized this new approach in 2011, when it added a MEMS chapter to the roadmap; it also aligned it with the iNEMI roadmap. The MEMS chapter aligns its effort towards those MEMS technologies associated with “mobile internet devices,” a driving application broad enough to incorporate many existing and emerging MEMS technologies."
+    },
+    {
+      "block_idx": 13,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Single Chip Microelectronics Packaging Trend",
+      "content": "Single Chip Microelectronics Packaging Trend"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Single Chip Microelectronics Packaging Trend",
+      "content": "The trend in single packaging technology is illustrated in Figure 3. Single-chip microelectronic packaging technologies are categorized into three key technologies: (1) plastic ball grid arrays (PBGAs), (2) ceramic column grid arrays (CGAs), and (3) and smaller foot prints such as quad-flat no-lead (QFN) and wafer level packages. There are numerous variation of packages in each category. Single chip packages including BGAs and chip scale packages (CSPs) are now widely used for many electronic applications including portable and telecommunication products. The BGA version has now considered for high reliability applications with generally much harsher thermal and mechanical cycling requirements than those for commercial use. Technical challenges for BGA/CSP packages include the behavior of solder joints under thermal and mechanical loading have become moving target to meet development in higher density die with associate continuously increasing in pin counts (I/Os), decreasing in pitches, and newly introduced packaging styles."
+    },
+    {
+      "block_idx": 15,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Single Chip Microelectronics Packaging Trend",
+      "caption": "Single Chip Packaging Roadmap Figure 3. Microelectronic trends for single packaging technologies.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/e79943103b2d7a288423c3df4dad6bad63d8fbc19eab21b7909814eceb1964e9.jpg",
+      "content": "Single Chip Packaging Roadmap Figure 3. Microelectronic trends for single packaging technologies.",
+      "vlm_transcription": "1) Figure type & purpose: This is a technology roadmap illustrating the evolution of single-chip microelectronic packaging, showing the progression from low-density, conventional packages to high-density, advanced packaging technologies. Its purpose is to depict the trend in packaging density and technical capability.\n\n2) Axes & units: \n   - Horizontal axis: \"Current/Low Density\" to \"Small/High Density\" (dimensionless, qualitative scale).\n   - Vertical axis: \"Increasing Technical Capability\" (dimensionless, qualitative scale).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n   - No numerical values, slopes, or formulas are provided. The graph is qualitative, showing a general trend without specific data points or mathematical relationships.\n\n4) Parameter coupling or stress constraints shown: \n   - The diagram shows a progression from older technologies (e.g., OPN, BGA, CPGA) to newer, more advanced technologies (e.g., Flip-chip BGA, Flip-chip CPGA, High Density Packages).\n   - The trend indicates that as packaging density increases, technical capability also increases.\n   - The technologies are arranged in a path that suggests a transition from larger, less dense packages to smaller, more complex, and higher-density packages, implying a coupling between size, density, and technical capability."
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Single Chip Microelectronics Packaging Trend",
+      "content": "For high reliability applications, there is a continuous need to understand behavior under thermal stresses as the I/O of CGA packages increase and become more complex with using non-hermetic flip-chip die and added passives (see Figure 4). Thermal stress due to column attachment for LGA and/or reworked CGA packages affects reliability. Assembly of LGA directly onto board using conductive adhesive may become a viable option in a near future possibly using adhesive with nanoparticulates or other approaches. Thermal characterization of early version of high I/O PBGAs with wire bond and advanced higher I/O version with flip chip die are critical for use in harsher environmental applications."
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Single Chip Microelectronics Packaging Trend",
+      "content": "Evaluation of CSPs including wafer level CSP (WLCSP) should be selective at this time since packaging technologies are yet to show thermal resistance robustness required for high reliability applications. With commercial industry mostly implemented Pb-free solders that added currently additional challenge for high reliability applications. The options left for use of tin-lead solders are either to continue to use tin-lead solder with Pb-free columns/solder balls (backward compatibility), replace Pb-free balls/columns with tin-lead, and accommodate Pb-free in a near future with understanding associated risks and development of mitigation approaches."
+    },
+    {
+      "block_idx": 18,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Single Chip Microelectronics Packaging Trend",
+      "caption": "Figure 4. Surface mount (SMT) electronics packaging, from ceramic quad flat pack (CQFP) to ball grid array (BGA) and ceramic column grid array (CCGA/CGA) and chip scale package (CSP).",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/cb955ed3af5988f4558ac2087b6d054db2813d64884f69ec8351daacd83e4f53.jpg",
+      "content": "Figure 4. Surface mount (SMT) electronics packaging, from ceramic quad flat pack (CQFP) to ball grid array (BGA) and ceramic column grid array (CCGA/CGA) and chip scale package (CSP).",
+      "vlm_transcription": "1) Figure type & purpose: Comparative visual of surface mount (SMT) electronics packaging technologies, illustrating the evolution from larger packages (CQFP) to smaller, more advanced packages (BGA, CGA) with increasing I/O density. Purpose is to show packaging trends and size reduction.\n\n2) Axes & units: Not applicable. This is a comparative visual, not a graph. No axes or units are present.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable. No numerical data, curves, or formulas are shown.\n\n4) Parameter coupling or stress constraints shown: Not applicable. The image does not depict stress, failure physics, or operational constraints. It only shows physical packaging types and relative sizes."
+    },
+    {
+      "block_idx": 19,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Ball Grid Array (BGA)",
+      "content": "Ball Grid Array (BGA)"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Ball Grid Array (BGA)",
+      "content": "Ball grid arrays with 1.27-mm pitch (distance between adjacent ball centers) and finer pitch versions with 1- and 0.8-mm pitches, are the only choice for packages with higher than 300 I/O counts, replacing leaded packages such as the quad flat pack (QFP). Figure 5 shows schematically a typical low I/O plastic BGA with internal wire-bond and its higher I/O version with flip-chip die (FC-BGA) package configurations. BGAs provide improved electrical and thermal performance, more effective manufacturing, and ease-of-handling compared to conventional surface mount (SMT) leaded parts. Finer pitch area array packages (FPBGA), a.k.a CSPs, are further miniaturized versions of BGAs, or smaller configurations of leaded and leadless packages with pitches generally less than 0.8 mm."
+    },
+    {
+      "block_idx": 21,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Advantages of BGAs",
+      "content": "Advantages of BGAs"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Advantages of BGAs",
+      "content": "BGA packages offer several distinct advantages over fine-pitch surface mount components having gull wing leads, including:"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Advantages of BGAs",
+      "content": "\\- High-I/O capability (100s to approximately 3000 balls can be built and manufactured, but gull-wing leads are limited to less than 300 I/Os.)"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Advantages of BGAs",
+      "content": "\\- Higher packaging densities (This is achievable since the limit imposed by package periphery for the gull wing leads is not applicable in the case of area array packages because area rather than periphery is used; hence, it is possible to mount more packages per the same board area.)"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Advantages of BGAs",
+      "content": "\\- Faster circuitry speed than gull wing surface mount components (SMCs) because the terminations are much shorter and therefore less inductive and resistive"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Advantages of BGAs",
+      "content": "\\- Better heat dissipation because of more connections with shorter paths"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Advantages of BGAs",
+      "content": "\\- Conventional SMT manufacturing and assembly technologies such as stencil printing and package mounting"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Advantages of BGAs",
+      "content": "These packages are also robust in processing. This stems from their higher pitch (typically, 0.8–1.27 mm), better lead rigidity, and self-alignment characteristics during reflow processing. This latter feature, self-alignment during reflow (attachment by heat), is very beneficial and opens the process window considerably."
+    },
+    {
+      "block_idx": 29,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Disadvantages of BGAs",
+      "content": "Disadvantages of BGAs"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Disadvantages of BGAs",
+      "content": "Area array packages, however, are not compatible with multiple solder processing methods, and individual solder joints cannot be inspected and reworked using conventional methods. In low volume SMT assembly applications, the ability to inspect the solder joints visually has been a standard inspection requirement and is a key factor for providing confidence in the solder joint reliability. Advanced inspection techniques, including X-ray, need development to provide such confidence for BGA and FPBGAs."
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Disadvantages of BGAs",
+      "content": "The four chief drawbacks of area array packages are:"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Disadvantages of BGAs",
+      "content": "\\- Lack of direct visual inspection capability"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Disadvantages of BGAs",
+      "content": "\\- Lack of individual solder joint re-workability"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Disadvantages of BGAs",
+      "content": "• Interconnect routing between the chip and the PWB requiring a multilayer PWB"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Disadvantages of BGAs",
+      "content": "\\- Reduced resistance to thermal cycling due to use of rigid balls/columns"
+    },
+    {
+      "block_idx": 36,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "content": "Column Grid Array (CGA)"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "content": "For high reliability applications, surface mount leaded packages, such as ceramic quad flat packs (CQFPs), are now being replaced with CGAs with a 1.27-mm pitch (distance between adjacent column centers) or lower. Replacement is especially appropriate for packages with higher than 300 I/O counts, where CQFP pitches become fine, making them extremely difficult to handle and assemble. In addition to size reduction, CGAs also provide improved electrical and thermal performance; however, their solder columns are prone to damage, and it is almost impossible to rework defective solder joints. Rework, re-column, and reassembly may be required to address solder defects due to processing or column damage prior to assembly due to shipping and mishandling, potentially adding cost."
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "content": "CGA packages are preferred to CBGA (see Figure 6) since they show better thermal solder joint reliability than their CBGA counterparts. Superior reliability is achieved for larger packages and for higher than 300 I/Os when resistance to thermal cycling is further reduced with increasing package size. All ceramic packages with more than 1,000 I/Os generally come in the CCGA style with 1-mm pitch or lower in order to limit growth of the package size."
+    },
+    {
+      "block_idx": 39,
+      "type": "figure",
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "caption": "Figure 6. Examples of ceramic column grid array (CCGA) and ceramic ball grid array (CBGA) package configurations.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/781130db935775fdc5cabd91cc274da6cd216c7727131549a710d56dea0e2b89.jpg",
+      "content": "Figure 6. Examples of ceramic column grid array (CCGA) and ceramic ball grid array (CBGA) package configurations.",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram comparing two advanced electronic packaging configurations—Ceramic Ball Grid Array (CBGA) and Column Grid Array (CCGA)—to illustrate the differences in their interconnect materials and structures, particularly focusing on the solder joint composition and the use of a high-melt solder in the CCGA design.\n\n2) Axes & units: Not applicable; this is a schematic diagram, not a plot with axes.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: \n- CBGA: Uses a 90Pb/10Sn high-melt solder with I/O < 600.\n- CCGA: Uses a 63Sn/37Pb eutectic solder and a 90Pb/10Sn high-melt solder.\n- The CCGA configuration includes a column structure (column grid array) between the flip chip and the PWB, whereas the CBGA uses a ball structure (ball grid array).\n\n4) Parameter coupling or stress constraints shown:\n- The diagram highlights the use of a high-melt solder (90Pb/10Sn) in both configurations, which is likely used to withstand higher thermal stresses.\n- The CCGA design uses a eutectic solder (63Sn/37Pb) in the column, which has a lower melting point compared to the high-melt solder, potentially allowing for different thermal cycling performance.\n- The CCGA configuration is designed to handle higher I/O counts and potentially higher thermal and mechanical stresses due to the column structure, which can provide better mechanical support and thermal management compared to the ball grid array.\n- The flip chip is mounted on top of the column or ball structure, indicating a direct connection to the PWB through the solder joints."
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "content": "Key recent trends in electronic packages for high reliability applications are as follows:"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "content": "• Ceramic quad flat pack (CQFP) to area array packages"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "content": "• CBGA to CCGA/CGA (>500 I/Os) and land grid array (LGA)"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "content": "• Wire-bond to flip-chip die within a package"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "content": "• Hermetic to non-hermetic packages (>1000 I/Os)"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "content": "• High-lead solder columns to columns with Cu wrap"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "content": "• Pb-Sn to Pb-free, including potential use of a Cu column"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "content": "\\- Land grid with conductive interconnects rather than Pb-free solder"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "content": "The key drawback of CGAs remains the same as area array packages: individual column reworkability and inspection capability for interconnection integrity is poor (e.g., cracks and cold solder). Implementation of process controls is critical to achieving quality solder joints, which consequently achieves optimum assembly reliability. Visual inspection of peripheral columns, when they are not blocked, can be performed by optical microscopy to ensure solder quality as another process indicator. Although progress has been made in improving the resolution of X-ray for better inspection, the issue of inspection remains partially unresolved."
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Column Grid Array (CGA)",
+      "content": "CGAs are often commercial-off-the-shelf (COTS) packages; their high reliability package versions go through a more stringent screening with added cost and long-time delay in delivery schedule. The issues with CGA COTS packages are essentially the same as other COTS issues and include package die source and materials variations from lot to lot, availability of packages with radiation-hard die, outgassing for materials, etc. Assembly, inspection, and lack of individual solder reworkability issues are additional key aspects of such implementation."
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACCELERATED THERMAL STRESS FOR MICROELECTRONICS SYSTEM",
+      "content": "ACCELERATED THERMAL STRESS FOR MICROELECTRONICS SYSTEM"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACCELERATED THERMAL STRESS FOR MICROELECTRONICS SYSTEM",
+      "content": "Reliability under thermal stress for package and assembly depends on the reliability of constituent elements and global/local interfaces (attachments) [14]. Solders in surface mount are unique since they provide both electrical interconnection and mechanical load-bearing element for attachment of package on PCB and often function as a critical heat conduit too. A solder joint in isolation is neither reliable nor unreliable; reliability has meaning only in the context of interconnections either within package or outside of package on PCB when the PCB assembly is deployed."
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACCELERATED THERMAL STRESS FOR MICROELECTRONICS SYSTEM",
+      "content": "Solder joints are a key interface element for BGA/CBGA/CGA package and assembly on PCB. As schematically shown in Figure 7, three elements play key roles in defining reliability for CGA, global, local, and solder alloy. In CGA, solder columns also act as load carrying element between package and boards similar to metallic leads such as those for CQFP. The characteristics of these three elements — package (e.g., die, substrate, solder joint, underfill), PCB (e.g., polymer, Cu, plated through hole, microvia), solder joints (e.g., via balls, columns) — together with the use conditions, the design life, and acceptance failure probability for the electronic assembly determine the reliability of BGA/CBGA/CGA assemblies."
+    },
+    {
+      "block_idx": 53,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACCELERATED THERMAL STRESS FOR MICROELECTRONICS SYSTEM",
+      "caption": "Figure 7. Three key elements defines reliability under thermal stress are due to global, local, and solder alloy coefficient of thermal (CTE) mismatches.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/6bf51de9be126060a6388964e8a08cbfbb3acdebb01128df103db15eb9a61395.jpg",
+      "content": "Figure 7. Three key elements defines reliability under thermal stress are due to global, local, and solder alloy coefficient of thermal (CTE) mismatches.",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram illustrating the three primary sources of mechanical stress in electronic packaging due to thermal cycling, specifically focusing on coefficient of thermal expansion (CTE) mismatches. Its purpose is to explain the physical origins of reliability issues in microelectronics systems under thermal stress.\n\n2) Axes & units: The diagram does not contain traditional axes or units. It is a conceptual schematic with labeled dimensions: '2Ld' (length), 'H' (height), and 'α' (thermal expansion coefficient). The formula includes 'Tc' (temperature) and 'T0' (reference temperature), which are in degrees Celsius (°C).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The diagram includes the following formula:\n   γ = (αc - αs)(Tc - T0) Ld / H\n   Where:\n   - γ represents the strain or displacement due to CTE mismatch.\n   - αc is the coefficient of thermal expansion of the component.\n   - αs is the coefficient of thermal expansion of the substrate.\n   - Tc is the operating temperature.\n   - T0 is the reference temperature (e.g., assembly temperature).\n   - Ld is the length of the component.\n   - H is the height (or thickness) of the interface.\n\n4) Parameter coupling or stress constraints shown:\n   - Global CTE Mismatch: Caused by the difference in CTE between the component (e.g., chip) and the substrate (e.g., PCB), leading to warping or bending of the entire assembly.\n   - Local CTE Mismatch: Caused by CTE differences at the interface between the component and the solder joint, leading to localized stress and potential cracking.\n   - Solder Alloy CTE Mismatch: Caused by the difference in CTE between the solder alloy and the adjacent materials (component and substrate), leading to stress in the solder joint itself.\n   The diagram shows that the total strain (γ) is directly proportional to the CTE difference, the temperature difference, and the length of the component, while inversely proportional to the height of the interface. This highlights the mechanical stress constraints and the coupling between thermal, material, and geometric parameters."
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACCELERATED THERMAL STRESS FOR MICROELECTRONICS SYSTEM",
+      "content": "In other words, acceptable reliability is the ability of a system (here microelectronics) to function as expected under the anticipated operating conditions for an expected time period without exceeding the expected probability of failure. However, reliability is threatened by infant mortality due to workmanship defect and lack of sound manufacturing, and reliability design. Designs for manufacturability (DfM), design for assembly (DfA), design for testability (DfT), and so on, are prerequisites to assure the reliability of the product. Only a design for reliability (DfR) can assure that manufactured to quality will be reliable. The elements of the system reliability is schematically shown in Figure 8 which are comprised of device/package/PCB and interconnections and also includes consideration of design for reliability prior to assembly and subsequent manufacturing and quality assurance implementation."
+    },
+    {
+      "block_idx": 55,
+      "type": "figure",
+      "page": 7,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACCELERATED THERMAL STRESS FOR MICROELECTRONICS SYSTEM",
+      "caption": "Figure 8. System reliability achieved through design for reliability (DfR), sound manufacturing, and quality to packaging/device/PCB and interconnections.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/d871c6cfcf168b4c97a6e9f2697856b50b21b51c63cc06787f31431916962792.jpg",
+      "content": "Figure 8. System reliability achieved through design for reliability (DfR), sound manufacturing, and quality to packaging/device/PCB and interconnections.",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 56,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for Packaging",
+      "content": "Accelerated Thermal Stress for Packaging"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for Packaging",
+      "content": "Typical packaging build steps are schematically shown in Figure 9. After wafer processing and testing, the wafer is generally sawed into die, which are then packaged or used as chip-on-board flip chip direct attachment. In WLP, protection and testing are first performed on the wafer and then dicing in preparation for SMA. There is a great contrast between processing at the chip and package levels, including the defects created and the reliability implications involved. Materials and process steps involved may need to be modified in order to achieve reliable package for application in a harsher environment including cold or hot environment for high reliability applications."
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for Packaging",
+      "content": "Packaging materials and structures are chosen to meet the demands of device use in conventional environments. Thus, metals are selected according to how well they conduct current into and out of chips, and encapsulants on their ability to encase and protect the die over commercial temperature ranges. In addition to their electrical conduction function, metals are used in packaging as mechanical supports, to conduct heat away (heat sinks), and to seal the contents. Ceramics like alumina also serve as containers for chips and often the substrates for mounting semiconductor devices. Polymers are used to hermetically encase the chips and are employed in printed circuit boards for mounting the packages."
+    },
+    {
+      "block_idx": 59,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for Packaging",
+      "caption": "Figure 9. Microelectronic packaging steps.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/ba1206d23141e92af3b82582e716c07b7b3b4e7806af191d6a339f4e0f9a39c5.jpg",
+      "content": "Figure 9. Microelectronic packaging steps.",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for Packaging",
+      "content": "Silicon of chip in package degrades under thermal stresses. Many Si device degradation mechanisms are thermally activated and the device reliability is a strong function of temperature and operating voltage. The higher the temperature, the greater are degradation mechanisms such as inter-diffusion through interconnection, latch-up, noise, and heat. For thermally activated failure mechanisms, the relative improvement in mean-time-to-failure (MTTF) with reduction in temperature is proportional to a temperature dependent term expressed by the Arrhenius relation"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for Packaging",
+      "content": "注："
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for Packaging",
+      "content": "Where $E_{a}$ is the activation energy of a given thermal process, T is absolute temperature, and K is Boltzman's constant. $E_{a}$ will typically range between 0.3-1.2 eV. A lower value of $E_{a}$ implies that the temperature effect is less significant for a failure mechanism than the one with higher $E_{a}$ . If a value of 0.5 eV is assumed, the relative change in MTTF can be seen graphically in Figure 10."
+    },
+    {
+      "block_idx": 63,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for SMT Assembly",
+      "content": "Accelerated Thermal Stress for SMT Assembly"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for SMT Assembly",
+      "content": "Majority of fatigue failures of solder joints in surface mount assemblies are due to global CTE mismatch induced damage while early premature failure may be due to workmanship anomalies and local interfacial integrity deficiencies [8]. The global expansion mismatches result from differential thermal expansions of a package and the PCB assembly. These thermal expansion differences stem from differences in the coefficients of thermal expansion (CTEs) and thermal gradients as the result of heat dissipation from functional die within package. Global CTE-mismatches typically range from $\\Delta\\alpha\\sim2$ ppm/°C (2x10 $^{-6}$ ) for CTE-tailored high reliability assemblies to $\\Delta\\alpha\\sim14$ ppm/°C for ceramic packages (e.g., CBGA/CGA) on FR-4 PCBs. The shear strain representative of the global CTE mismatch due to thermal excursion is given as the following."
+    },
+    {
+      "block_idx": 65,
+      "type": "equation",
+      "page": 9,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for SMT Assembly",
+      "content": "$$\n\\gamma = \\left(\\alpha_ {\\mathrm{C}} - \\alpha_ {\\mathrm{S}}\\right) \\left(\\mathrm{T} _ {\\mathrm{c}} - \\mathrm{T} _ {0}\\right) \\mathrm{L} / \\mathrm{H} = (\\Delta \\alpha) (\\Delta \\mathrm{T}) \\mathrm{L} _ {\\mathrm{D}} / \\mathrm{H}\\tag{2}\n$$"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for SMT Assembly",
+      "content": "Global CTE mismatches typically are the largest, since all three parameters determining the thermal expansion mismatch, i.e., the CTE-mismatch ( $\\Delta\\alpha$ ), the temperature swing ( $\\Delta T$ ), and the largest acting package length ( $L_{D}$ ), a.k.a., distance to neutral point (DNP), can be large. In thermal cycling, this global expansion mismatch will cyclically stressed, and thus fatigue, the solder joints. The cumulative fatigue damage will ultimately cause the failure of one of the solder joints, typically a corner joint in CBGA/CGA, causing permanent functional electrical failure that initially may be intermittent. The shear strain representing damage in each cycle is proportional to $\\Delta\\alpha$ , $\\Delta T$ , and $L_{D}$ , and inversely proportional to the package /PCB separation height (H). For this reason CGAs are selected for higher package sizes and I/Os since thermal strain is lower for higher column height (H) than their CBGA counterparts; therefore, it is expected to show better thermal cycling fatigue life."
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for SMT Assembly",
+      "content": "MTTF \\~ exp ( $E_{a} / K T$ )"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for SMT Assembly",
+      "content": "(1)"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for SMT Assembly",
+      "content": "The local expansion mismatch results from differential thermal expansions of the solder and the base material of the package or PCB assembly. These thermal expansion differences result from differences in the CTE of the solder and those of the base materials together with thermal excursions. Local CTE-mismatches typically range from $\\Delta\\alpha\\sim7$ ppm/ $^{\\circ}$ C with copper to $\\sim18$ ppm/ $^{\\circ}$ C with ceramic. Local thermal expansion mismatches typically are smaller than the global expansion mismatches, since the acting distance, the maximum wetted area dimension, is much smaller in the order of tens of mils, e.g., 20 mils for a typical column diameter."
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for SMT Assembly",
+      "content": "Solder alloy CTE mismatch cover microstructural changes due to solder alloy being a mixture of two or more elements. The grain structure of tin-lead solder is inherently unstable. The grains will grow in size over time as the grain structure reduces the internal energy of a fine-grained structure. This grain growth process is enhanced by exposures at elevated temperatures as well as strain energy input during cyclic loading. The grain growth process is thus an indication of the accumulating fatigue damage. Figure 11 illustrated grain growth near cracks for a CGA assembly after two hundred thermal cycles in the range of $-55^{\\circ}\\mathrm{C}$ to $100^{\\circ}\\mathrm{C}$ . For tin-lead solder, an internal CTE-mismatch of $\\sim 6$ ppm/ $^{\\circ}\\mathrm{C}$ results from the different CTEs of the Sn-rich and Pb-rich phases of solder. Internal thermal expansion mismatches typically are the smallest, since the acting distance, the size of the grain structure, is much smaller than either the wetted length or the component dimension, in the order of mils."
+    },
+    {
+      "block_idx": 71,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Stress for SMT Assembly",
+      "caption": "Figure 11. Tin-lead solder alloy phases and grain growth in CGA after thermal cycling.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/605aab8f8875e6f7bf5f255ff376babf850a0de7a0ff720a8b8c5c0e9f3c0bc1.jpg",
+      "content": "Figure 11. Tin-lead solder alloy phases and grain growth in CGA after thermal cycling.",
+      "vlm_transcription": "1) Figure type & purpose: This is a failure physics micrograph from an accelerated reliability test, showing the microstructural evolution of a tin-lead solder alloy in a Chip Scale Package (CSP) after thermal cycling. Its purpose is to illustrate the formation of intermetallic compounds (IMCs) and grain growth in the solder joint, which are key mechanisms of failure in electronic packaging.\n\n2) Axes & units: The image is a grayscale micrograph with no explicit axes. The scale bar at the bottom indicates a length of 200 µm.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The image includes a scale bar (200 µm) and text at the bottom indicating test conditions: \"Sling = 100 K\", \"Wd = 64 mm\", \"Time: 13:38:47\". The red circles highlight regions of interest within the solder joint, showing the formation of IMC layers at the interface between the solder and the substrate.\n\n4) Parameter coupling or stress constraints shown: The test conditions indicate a thermal cycling stress with a temperature swing (Sling) of 100 K. The width (Wd) of the sample is 64 mm. The image shows the resulting microstructural changes, including the growth of IMC layers and grain structure in the solder, which are direct consequences of the thermal cycling stress."
+    },
+    {
+      "block_idx": 72,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly",
+      "content": "Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly",
+      "content": "Predicting solder joint fatigue failure under thermal cycling stress has been one of the challenging problems for microelectronic packaging and assembly. Early solder joint fatigue models were developed based on experimental thermal cycling tests using strain gauges, therefore, mostly correlated to strains. As size of package, decreased, finite element analyses (FEA) become a more popular approach for estimating strains in PBGA/CBGA/CGA assemblies. The Coffin-Manson relationship perhaps the best known and most widely used was developed for aerospace metals and was considered for tin-lead solder. The model relates the total number of cycles to failure (CTF) to the plastic strain amplitude and the fatigue ductility coefficient and exponential."
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly",
+      "content": "17.4.23"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly",
+      "content": "Many fatigue models are based on modification of the Coffin-Manson relationship. One of the long-standing models used in solder fatigue analysis is the Norris and Landzberg model [24]. This relationship has been applied to project thermal cycles to failures (CTFs) for a number of conventional and advanced packaging assemblies based on accelerated test data. It is one of many numerous parametric modeling analysis methods that have been proposed and used by industry to project CTFs from one thermal cycle condition to a field application. A number of models for life extrapolation of tin-lead solder-joint attachments are listed in Table 1[7]."
+    },
+    {
+      "block_idx": 76,
+      "type": "table",
+      "page": 11,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly",
+      "caption": "Table 1: Summary of various life models developed for plastic and ceramic grid array packages.",
+      "content": "<table><tr><td>Model</td><td colspan=\"2\">Life-Prediction Representation</td></tr><tr><td rowspan=\"6\">Coffin-Manson</td><td> $N_f = 2.277 \\times 10^{-3} (\\text{Max } \\varepsilon_{\\text{eqv}})^{-1.61}$ </td><td>:J.H.Lau</td></tr><tr><td> $N_f = 1.2938 (\\Delta \\varepsilon_{\\text{eqv}})^{-1.96}$ </td><td>:B.Z.Hong</td></tr><tr><td> $N_f = 0.4405 (\\Delta \\varepsilon^{\\text{eqv}})^{-1.96}$ </td><td>:K.N.Chiang,etal</td></tr><tr><td> $N_f = K(\\varepsilon_p^{-2})$ </td><td>:M.Farooq,etal.</td></tr><tr><td> $N_f = 0.5 (\\Delta \\gamma / 2 \\varepsilon'_t)^{1/\\tau}$ </td><td>:Howieson,M.,etal</td></tr><tr><td> $N_f = 82.4 (D e_{in})^{-0.863}$ </td><td>:Perkins,A.,etal</td></tr><tr><td>Engelmaier</td><td colspan=\"2\"> $N_f(x\\%) = \\frac{1}{2} \\left[ \\frac{2\\varepsilon'_f}{F} \\frac{h}{L_D \\Delta \\alpha \\Delta T_c} \\right]^{-1/c} \\left[ \\frac{\\ln(1-0.01x)}{\\ln(0.5)} \\right]^{1/\\beta}$ </td></tr><tr><td rowspan=\"7\">Norris-Landzberg</td><td colspan=\"2\"> $AF = \\frac{N_p}{N_t} = \\left( \\frac{\\Delta T_t}{\\Delta T_p} \\right)^{1.5} \\left( \\frac{f_p}{f_t} \\right)^{1.3} e^{i4A \\left( \\frac{1}{T_m - c} - \\frac{1}{T_m + c} \\right)}$ </td></tr><tr><td colspan=\"2\">:S.Y.Teng</td></tr><tr><td colspan=\"2\"> $N_{so n-} = \\left( \\frac{100}{\\Delta T} \\right)^{1.9} \\left( \\frac{f}{2} \\right) e^{3414 \\left( \\frac{1}{T_m} - \\frac{1}{373} \\right)} (G)$ </td></tr><tr><td colspan=\"2\">G=(12439-70.1A-434B-1301C-930D-272E+302CD);</td></tr><tr><td colspan=\"2\">A:Substrate size,B:Board &amp; Substrate CTE mismatch</td></tr><tr><td colspan=\"2\">C:Substrate thickness,D:Board thickness,E:Ball pitch</td></tr><tr><td colspan=\"2\">:A.Perkins,etal</td></tr><tr><td rowspan=\"2\">Darveaux</td><td colspan=\"2\"> $N_{init} = C_1 (\\Delta W_{ave})^{C_2}, \\quad da/dN = C_3 (\\Delta W_{ave})^{C_4}$ </td></tr><tr><td colspan=\"2\"> $C_1 = 13173, C_2 = -1.38 \\text{ to } -1.45, C_3 = 1.72 \\text{ to } 3.92, C_4 = 1.12 \\text{ to } 1.15$ </td></tr><tr><td rowspan=\"4\">SRS</td><td> $N_{63.2\\%} / A = C_1 (\\Delta W_{in})^{C_2}$ </td><td>C2=-1</td></tr><tr><td colspan=\"2\">:J.Clech</td></tr><tr><td> $N_f = (\\Delta W)^{1.51} \\left( \\frac{A_t}{A_D} \\right)$ </td><td> $A_D=5.9 \\times 10^{-3} \\text{ mm}^2$ </td></tr><tr><td colspan=\"2\">:Wong,T.E.,etal</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly",
+      "content": "In the Coffin-Manson relationship, CTF is inversely proportional to the creep strain. Its modified version includes the effects of frequency as well as the maximum temperature. The Norris Landzberg relationship is given by:"
+    },
+    {
+      "block_idx": 78,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly",
+      "content": "$$\n\\left(\\mathrm{N} _ {1} / \\mathrm{N} _ {2}\\right) \\propto \\left(\\Delta \\gamma_ {2} / \\Delta \\gamma_ {1}\\right) ^ {\\theta} \\left(\\mathrm{f} _ {1} / \\mathrm{f} _ {2}\\right) ^ {\\kappa} \\exp \\{(1 4 1 4 (1 / \\mathrm{T} _ {1} - 1 / \\mathrm{T} _ {2}) \\}\\tag{3}\n$$"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly",
+      "content": "$N_{1}$ and $N_{2}$ represent cycles to failure under two plastic strain conditions. $\\theta$ is the fatigue exponential and is generally assumed equal to 1.9 [19, 24]."
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly",
+      "content": "\\- $\\Delta \\gamma$ is proportional to $(DNP / h)$ $\\Delta \\alpha$ $\\Delta T$ , where $DNP$ is the distance from the neutral point at the center of the package, $h$ is equal to the solder joint height, $\\Delta \\alpha$ is the difference in the coefficient of thermal expansion of the package and PCB, and $\\Delta T$ is the cycling temperature range, as described in equation 2."
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly",
+      "content": "\\- $f_1$ and $f_2$ are fatigue frequencies. $\\kappa$ is the frequency exponential varying from 0 to 1, with value 0 for no frequency effect and 1 for the maximum effect depending on the materials and testing conditions. A value equal to 1/3 is commonly used to extrapolate the laboratory accelerated thermal cycles-to-failure data with short duration (high frequency) to on/off field operating cycles with long duration (low frequency), i.e., a shorter field cycles-to-failure projection."
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly",
+      "content": "\\- $T_{1}$ and $T_{2}$ are maximum temperatures (in degrees K) under the two cycling conditions such as field and use conditions."
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly",
+      "content": "\\- The Norris-Landzberg model was developed for controlled collapse connections from thermal cycling data over a variety of temperature ranges for alloys consisting of high Pb content solder."
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Accelerated Thermal Cycle Fatigue Prediction Models for SMT Assembly",
+      "content": "Acceleration factor models can be derived from any of the expressions in Table 1. It may be useful to compare more than one model in projecting accelerated data to field conditions."
+    },
+    {
+      "block_idx": 85,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACCELERATED DYNAMIC LOADING FOR PACKAGING/SYSTEM",
+      "content": "ACCELERATED DYNAMIC LOADING FOR PACKAGING/SYSTEM"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACCELERATED DYNAMIC LOADING FOR PACKAGING/SYSTEM",
+      "content": "Mechanical methods such as shock and vibration at the package, assembly, and system levels have been an integral part of evaluation for use of microelectronics in high-reliability applications. Aerospace users have numerous specifications that address approaches on evaluating resistance to mechanical loading at various load levels for conventional packages such as leaded components. In addition, workmanship requirements to meet harsher mechanical environment are in place. For example, one of the workmanship requirement during inspection is to verify that “adhesive bonding/staking materials has been applied...for parts in excess of 7 grams (0.25 oz) per lead.” Testing applicability or similar workmanship requirements are needed to be defined for advanced area array electronics both single and stack packaging technologies. Figure 12 shows an example of failure of a ceramic quad-flat package (CQFP) due to lack of sufficient mechanical support [15]."
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACCELERATED DYNAMIC LOADING FOR PACKAGING/SYSTEM",
+      "content": "Figure 13 shows key reliability parameters under thermal and mechanical loading—creep does not play much a role in shock and vibration. The figure specifically shows details of failure mechanisms under mechanical loading for area array package and assembly. Reliability investigation of array assemblies' behavior under mechanical loading become extremely important with emergence of advanced field programmable gate arrays (FPGA) and their use in high-reliability applications. The high input/output (I/O) versions of these microelectronic devices are now come in non-hermetic underfilled flip-chip ball grid array (FCBGA) or flip-chip column grid array (CGA). Exposure of brittle die and fragile columns are two aspects that further necessitate understanding characterization of these types of packages under mechanical loading as well as conventional thermal cycling. Since commercial industries are leading these technologies, especially those that are used in portable electronics, extensive data are available. The mechanical data generated based on industry's specifications, generally using fatigue bending and drop testing rather than under shock and vibration testing as commonly performed for high-reliability application."
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACCELERATED DYNAMIC LOADING FOR PACKAGING/SYSTEM",
+      "content": "下"
+    },
+    {
+      "block_idx": 89,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACCELERATED DYNAMIC LOADING FOR PACKAGING/SYSTEM",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/45f60db9090936770a5510ac6b115cabaf49b349359fcf75d242030b6e504f90.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Failure physics micrograph showing staking material at the corner of a ceramic quad pack device, illustrating a potential failure mechanism in advanced electronics packaging.\n\n2) Axes & units: Not applicable (micrograph, no axes).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no quantitative data or curves).\n\n4) Parameter coupling or stress constraints shown: The image highlights staking material at the corner of a COPO (Ceramic Quad Pack Device with Staking Material at Each Corner), indicating a potential stress concentration point. The staking material is used to secure the package, and its location at the corner suggests it may be a site for mechanical stress or thermal mismatch-induced failure. The red circle in the bottom image emphasizes a region of interest, likely a crack or delamination, which could be related to the staking material's performance under dynamic loading."
+    },
+    {
+      "block_idx": 90,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACCELERATED DYNAMIC LOADING FOR PACKAGING/SYSTEM",
+      "caption": "Figure 12. Lead failure for a CQFP under vibration loading due insufficient corner staking materials. (NASA Workmanship 8739.1, paragraph 4.4-3b]. Figure 13. Thermal and mechanical reliability parameters, specifically showing failure mechanisms of advanced area array package assembly under mechanical loading including shock and vibration.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/6f3fe4110d567fdda2c4ae0f349df4021833137acd179c91a6d6f3cb64c8ea18.jpg",
+      "content": "Figure 12. Lead failure for a CQFP under vibration loading due insufficient corner staking materials. (NASA Workmanship 8739.1, paragraph 4.4-3b]. Figure 13. Thermal and mechanical reliability parameters, specifically showing failure mechanisms of advanced area array package assembly under mechanical loading including shock and vibration.",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram illustrating the thermal and mechanical reliability parameters and failure mechanisms in advanced area array package assemblies under mechanical loading (shock and vibration). Its purpose is to show how various stresses lead to specific failure modes.\n\n2) Axes & units: The diagram does not contain traditional axes or units. It is a conceptual schematic with labeled components and stress pathways.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: No numerical data, inflection points, slopes, or formulas are provided in the diagram.\n\n4) Parameter coupling or stress constraints shown: The diagram shows the coupling between thermal and mechanical stresses and their impact on reliability. Thermal stresses (thermal cycling, thermal shock) and mechanical stresses (vibration, shock, bending) are shown to lead to specific failure mechanisms. These include:\n- Thermal stresses causing \"Thermal Fatigue\" and \"Thermal Cycle Damage\" in the \"Thermal Pig/PCB Level.\"\n- Mechanical stresses causing \"Mechanical-Fatigue\" and \"Tension/Shear/Crimp Load\" in the \"Mechanical Vibration/Shock/Bend\" region.\n- Failure mechanisms include \"Pig Crack,\" \"Pad Cratering PCB or Pig,\" and \"Ball Deformation/Failure.\"\n- The diagram indicates that these stresses and failure mechanisms are interconnected and contribute to overall \"Reliability.\""
+    },
+    {
+      "block_idx": 91,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Specification on Mechanical Testing",
+      "content": "Specification on Mechanical Testing"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Specification on Mechanical Testing",
+      "content": "Figure 14 lists a number of specifications generated in recent years by commercial industry particularly IPC [16] and JEDEC [17] in response to increasing demand to area array package and their miniaturized versions and stack technologies. It also include the key military specification [18] that recently in 2008 was updated."
+    },
+    {
+      "block_idx": 93,
+      "type": "figure",
+      "page": 14,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Specification on Mechanical Testing",
+      "caption": "Figure 14. Key Commercial and Military specifications for mechanical testing including those for bending, drop, vibration, and shocks behavior of microelectronics and specifically advanced area array packages and 3D packaging technologies.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/440ee07b9c1dc6d89f038b0a9e61bfe354a1213cb0b51f0e7e37ff3bd3190ec6.jpg",
+      "content": "Figure 14. Key Commercial and Military specifications for mechanical testing including those for bending, drop, vibration, and shocks behavior of microelectronics and specifically advanced area array packages and 3D packaging technologies.",
+      "vlm_transcription": "1) Figure type & purpose: Flowchart illustrating the hierarchy and relationships between key commercial (IPC & JEDEC) and military (Mil-STD) specifications for mechanical testing of microelectronics, particularly advanced packaging technologies.\n\n2) Axes & units: Not applicable (not a graph).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (not a graph or table with numerical data).\n\n4) Parameter coupling or stress constraints shown: The diagram shows that \"Specifications Mechanical Testing\" is the overarching category, which branches into three main standards bodies: IPC & JEDEC, JEDEC, and Military. Under IPC & JEDEC, specific standards are listed: IPC/JEDEC-9702 (Mechanical Bend Characterization of Board-Level Interconnects), IPC/JEDEC-9701 (Mechanical Stress Test guidelines for solder joint reliability), IPC/JEDEC-9704 (Printed Wiring Board Strain Gauge Test Guidelines), IPC/JEDEC-9707 (Spherical Bend Test Method for Characterization of Board Level Interconnects), and IPC-9708 (Test Methods for Characterization of Printed Board Assembly and Packaging). Under JEDEC, the standards are JESD12-B111 (Board Level Drop Test Method of Components for Hand Held Electronic Products) and JESD22-B110A (Subassembly Mechanical Shock). The Military standard is Mil-STD-810F, which includes Vibration/Shock Methods 514/516. The flowchart indicates that these standards are used for testing mechanical behavior such as bending, drop, vibration, and shock."
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Specification on Mechanical Testing",
+      "content": "The key specifications that relevant to this BOK are as follows."
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Specification on Mechanical Testing",
+      "content": "\\- IPC/JEDEC 9702 Provide cover basic mechanical bend testing characterization and strain to failure using four points bend test method commonly used also by other industry. Specific strain gage attachment delineated in IPC/JEDEC-9704."
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Specification on Mechanical Testing",
+      "content": "\\- IPC/JEDEC 9707 covers a new test method that better applicable for area array packages, using spherical loading at points rather than loading through cylindrical as used in four point bend testing defined in 9702. The standard supplements existing standards for mechanical shock during shipping, handling, or field operation as well as fill the gap for IPC/JEDEC 9702 to better characterizes maximum strain levels. The two specifications provide a common method of establishing the fracture resistance of board-level package interconnects to flexural/point loading during PCB assembly and test operations. No pass/fail qualification requirements provided since each package/assembly considered to be unique."
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Specification on Mechanical Testing",
+      "content": "\\- IPC 9703 cover generic guidelines for mechanical drop and shock testing since requirement for each industry is different. The scope of document includes 1) methods to define mechanical shock use-conditions, 2) methods to define system level, system board level component test board level testing that correlate to the use-conditions, and 3) guidance on the use of experimental metrologies for mechanical shock tests."
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Specification on Mechanical Testing",
+      "content": "\\- IPC 9708 is generated in response to newly failure of board observed (pad cratering) due to move to Pb-free solder alloy implementation. Pb-free solders are generally stiffer than tin-lead solders; they can transfer more of the applied global strain to the assembly. Pb-free requires higher reflow temperatures induce higher residual stress/strains in the assembly. Pb-free typically assembled with phenolic-cured PCB materials are more brittle than conventional dicy-cured FR4 materials. These strains could eventually relax over time, but if mechanical strain is applied shortly after reflow, pad cratering could occur at lower mechanical strain levels."
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Specification on Mechanical Testing",
+      "content": "\\- JEDEC JESD-B111 developed for portable electronics in response to need to define resistance to repeated drops required for mobile applications. Shock pulse requirement to PCB assembly is defined based on JESD22-B110 condition B Table 1 (or JESD22-B104-B Table 1) with 1500 Gs, 0.5 millisecond duration, and half-sine pulse. This specification is widely used by industry and data are of valuable for high-reliability applications. JESD-B210A defines resistance to mechanical shock."
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Specification on Mechanical Testing",
+      "content": "\\- Mil-STD-810F covers many aspects of environmental testing including mechanical vibration and shock and is well established for conventional microelectronics for high-reliability applications."
+    },
+    {
+      "block_idx": 101,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > AND RISK ANALYSIS AND MITIGATION: THERMAL CYCLING EXAMPLE",
+      "content": "AND RISK ANALYSIS AND MITIGATION: THERMAL CYCLING EXAMPLE"
+    },
+    {
+      "block_idx": 102,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 15,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Risk Informed Systems Qualification (RISQ)",
+      "content": "Risk Informed Systems Qualification (RISQ)"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Risk Informed Systems Qualification (RISQ)",
+      "content": "RISQ can provide a cost effective approach to maximizing the information obtained from testing system packaging designs and for qualification, as well addressing potential process variations and defects that might arise in a given assembly process. The approach for the RISQ analysis is outlined in Figure 15."
+    },
+    {
+      "block_idx": 104,
+      "type": "figure",
+      "page": 15,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Risk Informed Systems Qualification (RISQ)",
+      "caption": "Figure 15. Risk Informed System Qualification (RISQ) Analysis process for developing accelerated testing for packaging.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/d7e489902570dc5eac4266a449370a2c3ed1c6973c6495724af4afe9ca6f8815.jpg",
+      "content": "Figure 15. Risk Informed System Qualification (RISQ) Analysis process for developing accelerated testing for packaging.",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 15,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Risk Informed Systems Qualification (RISQ)",
+      "content": "RISQ can use many aspects of packaging and interconnections at different levels. As discussed in previous sections, area array packages and multiple interconnections allow effective use of the continuously improving packaging technology. As shown, there are varieties of accelerated test regimes that can be used to evaluate these packaging technologies, but these can be narrowed with consideration of the system environment. Reliable and cost effective implementation of the advanced packaging schemes is needed for most systems applications, particularly for the many challenges faced in low volume and high reliability applications. High reliability applications require adequate testing and qualification strategies that can assure acceptable risks. Testing and qualification must be completed within schedule constraints to provide the necessary benefit during development."
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Risk Informed Systems Qualification (RISQ)",
+      "content": "For the space applications of microelectronics packaging systems, the environments faced by spacecraft can impose a wide range of thermal, mechanical, and shock loading on packaging and electronics assemblies. After launch, missions may serve in low earth orbit (LEO), in which a power-on and thermal cycles can occur every 90 minutes, with each orbit. Geosynchronous earth orbit (GEO), deep space, and planetary surface environments will impose a variety of thermal and mechanical challenges. The environments imposed by each of these types of missions, must be addressed in the design and then qualification, to assure mission success. RISQ method will not only maximize information obtained from the system packaging designs and qualification testing in a cost effective approach, but it also addresses potential process variations and defects that might arise in a given assembly process."
+    },
+    {
+      "block_idx": 107,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 16,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Selection of Projection Model for RISQ",
+      "content": "Selection of Projection Model for RISQ"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Selection of Projection Model for RISQ",
+      "content": "System environments and selected architectures are inputs to the RISQ analysis. The environment encountered by the mission will govern the appropriate selection of test conditions and models needed to develop acceleration factors appropriate to the test design. The architectures selected are important, as materials systems and potential defect types are also important considerations in testing and test condition selection. For example, in selecting projection models for thermal cycling, a judicious evaluation of the life models shown in Table 1 is warranted. The model must be suitable to project test conditions to spaceflight use conditions for the materials and packaging configurations employed in the design."
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Selection of Projection Model for RISQ",
+      "content": "The conditions in which an assembly will be used depend upon several design factors of the system, as well as the external environment. Under the hood automotive environment is substantially different from the cabin environment. For spacecraft, relevant system factors may include the position in which the assembly is located on an orbiting vehicle, the size of the spacecraft, or the potential use of thermal controls, including heaters."
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 16,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Selection of Projection Model for RISQ",
+      "content": "Environments vary dramatically for different spacecraft (see Figure 16). The diurnal external environment encountered by Opportunity on the Martian surface has ranged from about $-85^{\\circ}\\mathrm{C}$ to $+21^{\\circ}\\mathrm{C}$ for a single Sol [19]. Opportunity is still operating accumulating 3744 Sols of mission time by August 5, 2014 [20]. In contrast, the internal computing environment of Landsat Data Continuity Mission, commissioned as Landsat-8 on May 30, 2013[21], has an approximate internal operating temperature range in one of the key instruments of about $+25^{\\circ}\\mathrm{C}$ to $+35^{\\circ}\\mathrm{C}$ , including temperature rise due to power dissipation. This temperature range will be encountered with each 90 minute orbit over the 5 year mission life."
+    },
+    {
+      "block_idx": 111,
+      "type": "figure",
+      "page": 16,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Selection of Projection Model for RISQ",
+      "caption": "Figure 16. Opportunity rover (left) and Landsat-8 (right) representing a range of mission environments from planetary surface to low Earth orbit.",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/5421de28b07b0e0dfae9e50de9ce916eae191c30eb345f03f78d9fbed4cc0c7d.jpg",
+      "content": "Figure 16. Opportunity rover (left) and Landsat-8 (right) representing a range of mission environments from planetary surface to low Earth orbit.",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Selection of Projection Model for RISQ",
+      "content": "Test conditions selected for a specific system qualification should envelope the expected environment. Standard accelerated environments are useful in developing appropriate test conditions as indicated in this paper. Figure 14 shows several useful standards for mechanical test development. IPC 9701 is a useful document for selecting accelerated thermal cycling test conditions, given thermal cycling expected in use [22]. Test conditions for a sensor on the external elements of a rover may need a custom test environment. However, 0-100 °C may serve well as a test conditions for the internal computing environment of a LEO mission. It is important to note that increasing the level of acceleration often increases the complexity of estimating an acceleration factor and decreases the accuracy of interpretations of the test result. For soldered assemblies this is particularly true given the difficulties in the changing properties of the alloy and the creep component of the deformation [23]."
+    },
+    {
+      "block_idx": 113,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 17,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "Life Projection and Risk for Solder Joint Interconnections"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "As stated, the acceleration factor determinations are of prime importance in developing accelerated test designs. In the case of test conditions for solder joints in the range of 0-100°C, the Engelmaier modification of the Coffin-Manson fatigue relationship, shown in Table 1, may be useful for thermal cycling environments. For greater temperature ranges, the Norris-Lanzberg modification shown in Equation 3, can be conservatively used for some types of soldered structures, since larger thermal cycling temperature ranges were incorporated into the development of the Norris-Lanzberg model [24, 25]. Strain energy models are also appropriate to large temperature ranges."
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "Following from equation 3, the derivation of an acceleration factor (AF) begins with the following expression comparing test and use conditions:"
+    },
+    {
+      "block_idx": 116,
+      "type": "equation",
+      "page": 17,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "$$\nA F = \\frac {N _ {\\text { test }}}{N _ {\\text { use }}}\\tag{4}\n$$"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "The life models shown in Table 1 can then be applied to determine the appropriate AF expression. In the case of the Engelmaier Model shown in Table 1, the AF expression becomes:"
+    },
+    {
+      "block_idx": 118,
+      "type": "equation",
+      "page": 17,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "$$\nA F = \\frac {\\Delta T _ {t e s t} ^ {- 1 / c _ {t e s t}}}{\\Delta T _ {u s e} ^ {- 1 / c _ {u s e}}}\\tag{5}\n$$"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "Where, c; accounts for creep:"
+    },
+    {
+      "block_idx": 120,
+      "type": "equation",
+      "page": 17,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "$$\nc = - 0. 4 4 2 - 6 x 1 0 ^ {- 4} \\bar {T} + 1. 7 4 x 1 0 ^ {- 2} \\ln \\left[ 1 + \\frac {3 6 0}{t _ {d}} \\right]\\tag{6}\n$$"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "In the above expressions, $\\Delta T$ is the temperature range, $\\bar{T}$ is the mean cycle temperature and $t_{d}$ is the cyclic hold time [14]. Equations (4), (5) and (6) will be revisited in an example."
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 17,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "Qualification testing often cannot be run in a reasonable time duration to demonstrate actual desired reliabilities of devices. However, tests may be run to a set of risk preferences for a given project. Risk preferences for a given system design are held by the decision maker. However, these may be influenced by standardized organizational risk preferences. An example of risk likelihood classifications is shown in Table 2 for unmanned spacecraft."
+    },
+    {
+      "block_idx": 123,
+      "type": "table",
+      "page": 18,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "caption": "Table 2. Risk Likelihood Classifications Used in GSFC-STD-0002 [26].",
+      "content": "<table><tr><td>Likelihood</td><td>Safety(Estimated likelihood of safety event occurrence)</td><td>Technical(Estimated likelihood of not meeting performance requirements)</td></tr><tr><td>5 Very High</td><td> $(P_{\\text{EE}} > 10^{-1})$ </td><td> $(P_T > 50\\%)$ </td></tr><tr><td>4 High</td><td> $(10^{-2} < P_{\\text{EE}} \\leq 10^{-1})$ </td><td> $(25\\% < P_T \\leq 50\\%)$ </td></tr><tr><td>3 Moderate</td><td> $(10^{-3} < P_{\\text{EE}} \\leq 10^{-2})$ </td><td> $(15\\% < P_T \\leq 25\\%)$ </td></tr><tr><td>2 Low</td><td> $(10^{-4} < P_{\\text{EE}} \\leq 10^{-3})$ </td><td> $(2\\% < P_T \\leq 15\\%)$ </td></tr><tr><td>1 Very Low</td><td> $(P_{\\text{EE}} \\leq 10^{-6})$ </td><td> $(0.1\\% < P_T \\leq 2\\%)$ </td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "Using standardized risk preferences for qualification test design can inform quickly inform projects concerning the impact of using new and advanced packaging technologies. Risk preferences will also include the desired confidence limit for the qualification test. Risk criteria in the form of the desired probability of failure to be demonstrated, the confidence level desired can then be traded off against sample size and test time to provide for a test which meets schedule and cost constraints [27]. These parameters are traded off using equations (7) and (8)."
+    },
+    {
+      "block_idx": 125,
+      "type": "equation",
+      "page": 18,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "$$\n\\begin{array}{l} 1 - \\mathrm{CL} = \\sum_ {k = 0} ^ {r} \\binom {n} {k} \\left[ 1 - e ^ {\\left(N t e s t / \\eta\\right) ^ {\\beta}} \\right] ^ {k} \\left[ e ^ {\\left(N t e s t / \\eta\\right) ^ {\\beta}} \\right] ^ {n - k} \\\\ \\eta = \\frac {N _ {D e m o}}{\\left(- \\ln R (N) _ {D e m o}\\right) ^ {\\frac {1}{p}}} \\end{array} \\tag {8}\\tag{7}\n$$"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "In the above model, known as Binomial Parametric test design [28], CL=confidence limit, n= number of samples, r=allowable failures, $N_{test}$ is the number of cycles to be executed in test without acceleration, $\\beta=$ Weibull shape factor, $N_{demo}$ is the desired number of cycles to be demonstrated on a component as used, $R(N)_{Demo}$ is the reliability of the component to be demonstrated in the test in, consideration of risk preferences, where $R(N)=1-F(N)$ , given a preferred risk of failure to be below $F(N)$ ."
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "In some cases, certain technologies can present variances or defects. In this case defects should be taken into consideration in test designs. Voids in solder joints are an example of a variance which has the potential to reduce the lifetime of an assembly in thermal cycling. Void defects for area array packages are defined in IPC 7095 [29]. In evaluating such defects with a RISQ, based qualification means such defect content as arising in the process must be represented within the qualification test articles."
+    },
+    {
+      "block_idx": 128,
+      "type": "figure",
+      "page": 18,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/4a8167d38b58f93d97e9dad17cbd4e29534176ba2288d1b246b9ac394baf1ba0.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 129,
+      "type": "figure",
+      "page": 18,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "caption": "Figure 17. Device package for example RISQ analysis",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_002__p00/images/da2bcfc8524e6f856ff2e201b4a8ef7c2b60bf524d2106ffa83aa7450780fa08.jpg",
+      "content": "Figure 17. Device package for example RISQ analysis",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 18,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Life Projection and Risk for Solder Joint Interconnections",
+      "content": "(二) 2017"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 19,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Example of RiSQ for LEO Application",
+      "content": "Example of RiSQ for LEO Application"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Example of RiSQ for LEO Application",
+      "content": "An example RISQ test design for a LEO mission advanced package is shown below. This example exercises the process shown in Figure 20. The system will be designed to meet a 5 year life. For a LEO orbit this will require the spacecraft to encounter 26816 diurnal cycles based on a 98 minute orbit. Power on cycles will be required with each orbit. The thermal analysis exercised on the system reflects a minimum temperature of $20^{\\circ}$ C on the cool side to the orbit reaching a maximum of $35^{\\circ}$ C on the hot side of the orbit with 5 watts dissipated by the devices. The system requires 3 fully function devices over the life of the spacecraft."
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Example of RiSQ for LEO Application",
+      "content": "The type of device to be qualified is a 337 pin ASIC device employing a CGA package. The device outline and column configuration is shown in Figure 17. It is expected under small strains that lead stiffness will result in shear failure in the 63-37 SnPb attachment, similar to Figure 11."
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Example of RiSQ for LEO Application",
+      "content": "In this example, the IPC 9701 test condition 1 (TC1) temperature ranges were selected with a 30 minute dwell time to more closely represent the on orbit conditions. The orbit and test conditions are summarized in Table 3."
+    },
+    {
+      "block_idx": 135,
+      "type": "table",
+      "page": 19,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Example of RiSQ for LEO Application",
+      "caption": "Table 3. Test and Use Conditions of a LEO RISQ Analysis",
+      "content": "<table><tr><td>Engelmaier Fatigue Exponent Test</td><td>Values</td></tr><tr><td>Average Temperature</td><td>50 °C</td></tr><tr><td>Cycle Hold Time</td><td>30 minutes</td></tr><tr><td> $c_t$ </td><td>-0.43</td></tr><tr><td> $1/c_t$ </td><td>-2.34</td></tr><tr><td>Engelmaier Fatigue Exponent On Orbit</td><td></td></tr><tr><td>Average Temperature</td><td>30 °C</td></tr><tr><td>Cycle Hold Time</td><td>45 minutes</td></tr><tr><td> $c_o$ </td><td>-0.42</td></tr><tr><td> $1/c_o$ </td><td>-2.37</td></tr><tr><td>Orbit Conditions</td><td></td></tr><tr><td>Min Temp On Orbit</td><td>20 °C</td></tr><tr><td>Max Temp on Orbit</td><td>35 °C</td></tr><tr><td>Temp Range on Orbit</td><td>15</td></tr><tr><td>Test Conditions</td><td></td></tr><tr><td>Min Temp On Test</td><td>0</td></tr><tr><td>Max Temp on Test</td><td>100 °C</td></tr><tr><td>Temp Range on Test</td><td>100 °C</td></tr><tr><td>Test Acceleration Factor</td><td>78</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Example of RiSQ for LEO Application",
+      "content": "The risk preferences for the test require that the loss of performance from an open circuit in the system be less than 0.1% for the three required devices in the circuit, at a confidence level of 95%. The individual device failure probability necessary for the test design, given three required devices can be estimated from the following:"
+    },
+    {
+      "block_idx": 137,
+      "type": "equation",
+      "page": 19,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Example of RiSQ for LEO Application",
+      "content": "$$\nR (N d e m o) = R _ {s y s} ^ {1 / 3}\\tag{9}\n$$"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 19,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Example of RiSQ for LEO Application",
+      "content": "Equation (9) considers the devices to be in series in the system, with each device required to perform its functions. With a desired failure probability of 0.1% at the system level, each device will be required to have a required failure reliability to be demonstrated by the test, to be 0.03%, to meet the desired system risk preference for the devices."
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Example of RiSQ for LEO Application",
+      "content": "Table 4 summarizes the results of the analysis. Given the results in Table 4, n=10 units can be assembled and run in test for 2500 cycles to meet the desired risk preference for the LEO systems, considering a whole device to be the item under test. Note that careful consideration must be given to selection of the Weibull shape parameter, $\\beta$ . Larger global strains tend to provide larger values of $\\beta$ , which may not be representative of actual use conditions [23]."
+    },
+    {
+      "block_idx": 140,
+      "type": "table",
+      "page": 20,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > Example of RiSQ for LEO Application",
+      "caption": "Table 4. Trade off Study for Various Sample Sizes Given the Risk Preferences and Acceleration Factor from Table 3.",
+      "content": "<table><tr><td colspan=\"5\">Failure Mode: Open Circuit</td></tr><tr><td>Sample Size n</td><td>10</td><td>12</td><td>15</td><td>33</td></tr><tr><td>Allowed Failures, rf</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Weibull Shape Parameter β</td><td>3.5</td><td>3.5</td><td>3.5</td><td>3.5</td></tr><tr><td>Confidence Level CL</td><td>0.95</td><td>0.95</td><td>0.95</td><td>0.95</td></tr><tr><td>Probability of Failure F(N)</td><td>0.03%</td><td>0.03%</td><td>0.03%</td><td>0.03%</td></tr><tr><td>Life on Orbit (Cycles)</td><td>26816</td><td>26816</td><td>26816</td><td>26816</td></tr><tr><td>Failure Free Test Time (No Acceleration)</td><td>192904</td><td>183113</td><td>171803</td><td>137150</td></tr><tr><td>Failure Free Test Time (Under Acceleration)</td><td>2473</td><td>2348</td><td>2203</td><td>1758</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 141,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > SUMMARY",
+      "content": "SUMMARY"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > SUMMARY",
+      "content": "This paper presented an overview of microelectronics packaging trends and roadmaps in a graphical style and description projected by the ITR Roadmap. The single-die packaging technologies with emphasis on ball grid array and column grid arrays were discussed in detail revealing the technologies that rapidly dominating packaging today. Accelerated reliability approaches under thermal and mechanical stresses for packages and assemblies were shown and are key to effective assessment of these technologies. Models that are necessary for projecting thermal cycle life from the thermal cycle testing were presented along with key accelerated thermal and mechanical reliability test specifications. These tools are useful for developing and designing accelerated test conditions and interpreting the results."
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > SUMMARY",
+      "content": "A unique analysis methodology that addresses risk from design to implementation, Risk Informed Systems Qualification, has been described. An example as how the RISQ analysis is used and how it has effectively addressed risk for a LEO spacecraft environment has been shown. Acceleration thermal and mechanical testing combined with risk informed systems qualification and analysis are key enablers for insertion of advanced microelectronics packages in various systems. These evaluations are aimed at providing a baseline for the industry and user community to better understand use of very dense and newly available advanced electronic packages including area array packages with known reliability and risks, allowing greater processing power in a smaller board footprint and lower system weight."
+    },
+    {
+      "block_idx": 144,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 20,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACKNOWLEDGMENTS",
+      "content": "ACKNOWLEDGMENTS"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACKNOWLEDGMENTS",
+      "content": "The research described in this publication is being conducted at the Jet Propulsion Laboratory, California Institute of Technology, under a contract with the National Aeronautics and Space Administration (NASA). Copyright 2014. All rights reserved."
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 20,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > ACKNOWLEDGMENTS",
+      "content": "Reza Ghaffarian would like to acknowledge various supports at JPL and NASA Headquarters, Office of Safety and Mission Assurance (OSMA). Furthermore, the authors extend their appreciation to program managers of the NASA Electronics Parts and Packaging (NEPP) Program, including Michael Sampson, Ken Label, Dr. Charles Barnes, and Dr. Douglas Sheldon, for their continuous support and encouragement. Special thanks to Dr. Jean-Paul Clech and Dr. Jillian Y. Evans for their useful comments."
+    },
+    {
+      "block_idx": 147,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "REFERENCES"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[1] Ghaffarian, R., \"Reliability of Column/Board CCGA Attachment,\" IEEE InterSociety Thermal Conference (ITherm), San Diego, CA May 31–June 2, 2012."
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[2] Ghaffarian, R., \"Assembly and Reliability of 1704 I/O FCBGA and FPBGA,\" in Proceedings of IPC/APEX, San Diego, CA, Feb.28–March 1, 2012."
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[3] Ghaffarian, R. \"Thermal Cycle and Vibration/Drop Reliability of Area Array Package Assemblies,\" Chapter 22 in Structural Dynamics of Electronics and Photonic Systems, eds. E. Suhir, E. Connally, and D. Steinberg (Wiley 2011)."
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[4] Ghaffarian, R., “Thermal Cycle Reliability and Failure Mechanisms of CCGA and PBGA Assemblies with and without Corner Staking,” IEEE Transactions on Components and Packaging Technologies, June 2008, Vol. 31, Issue 2."
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[5] Ghaffarian, R., \"Area Array Technology for High Reliability Applications,\" Chapter 16 in Micro-and Opto-Electronic Materials and Structures: Physics, Mechanics, Design, Reliability, Packaging, ed. E. Suhir (Springer, 2006)."
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[6] Ghaffarian, R. \"CCGA Packages for Space Applications,\" Microelectronics Reliability 46 (2006) 2006-2024."
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[7] Tasooji, A., Ghaffarian, R., Rinaldi, A. \"Design Parameters Influencing Reliability of CCGA Assembly and Sensitivity Analysis,\" Proceedings of ITherm, San Diego, CA (May 30-June 2, 2006."
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[8] Ghaffarian, R., “Characterization and Failure Analyses of Lead-Free Solder Defects,” Chapter 10 in Lead-Free Solder Interconnect Reliability Book, ed. D. Shangguan (ASM International, 2005"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[9] Fjelstad, J., Ghaffarian, R., and Kim, Y.G., Chip Scale Packaging for Modern Electronics (Electrochemical Publications, 2002)."
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[10] Ghaffarian, R., \"Chip Scale Package Assembly Reliability,\" Chapter 23 in Area Array Interconnection Handbook, Karl Puttlitz, Paul A. Totta, Kluwer (Academic Publishers, 2001)"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[11] ITRS, International Technology Roadmap for Semiconductors, http://www.itrs.net/, accessed July 2014"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[12] INEMI, International Electronics Manufacturing Initiatives, http://www.inemi.org/2013-roadmap, accessed July 2014"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[13] IPC, Association Connecting Electronics Industry, http://www.ipc.org, accessed July, 2013"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[14] Engelmaier, W., \"Solder Joint Reliability, Accelerated Testing and Result Evaluation,\" chapter in Solder Joint Reliability: Theory and Applications, John Lau, ed., Van Nostrand Reinhold, New York, 1990."
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[15] NEPP, NASA Electronics Parts and Packaging Program, https://nepp.nasa.gov/"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[16] IPC, Association Connecting Electronics Industry, http://www.ipc.org/4.0\\_Knowledge/4.1\\_Standards/SpecTree.pdf., accessed July, 2014"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[17] JEDEC, http://www.jedec.org/, accessed July, 2014"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 21,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[18] DLA Land and Maritime, http://www.landandmaritime.dla.mil/Programs/MilSpec/DocSearch.aspx. accessed July, 2014"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[19] Spanovich, N. Smith, M.D. Smith, P.H. Wolff, M.J. Christensen, P.R. Squyres, S.W Surface and near-surface atmospheric temperatures for the Mars Exploration Rover landing sites, Icarus 180 (2006) 314–320."
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[20 http://mars.jpl.nasa.gov/mer/gallery/all/opportunity.html"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[21 http://www.nasa.gov/mission\\_pages/landsat/main"
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[22] IPC 9701, Performance Test Methods and Qualification Requirements for Surface Mount Solder Attachments, IPC, Chicago, IL, 2002."
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[23] Evans, J.W., Kwon, D., Evans, J.Y., W. Engelmaier (edt.), A Guide to Pb Free Solders, Springer-Verlag, London, 2007."
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[24] Norris, K.C. and Landzberg, Reliability of Controlled Collapse Interconnections, IBM Journal of Research and Development, Volume 13, Number 3, Page 266 (1969)."
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[25] Osterman, M., Effect of Temperature Cycling Parameters (Dwell and Mean Temperature) on the Durability of Pb-free solders, IMAPS Chesapeake-area Winter Technical Symposium, January 27, 2010."
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[26] GSFC-STD-0002, Risk Management Reporting, May, 2009."
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[27] Evans, J.W., Barto, A., Gallagher, B., Finley, P., Samuel, M. Burke, J., Analysis and Life testing for Design of Cryogenic Bearing Assemblies on the James Webb Space Telescope Optical Telescope Element, Proceedings of the ASME 2013 International Mechanical Engineering Congress & Exposition, IMECE2013, November 15-21, 2013, San Diego, California, USA"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[28] Kececioglu, D., Reliability and Life Testing Handbook, Volume 1, Prentice hall, NJ, 1993."
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 22,
+      "breadcrumb": "Enabling More than Moore: Accelerated Reliability Testing and Risk Analysis for Advanced Electronics Packaging > REFERENCES",
+      "content": "[29] IPC 7095, Design and Assembly Process Implementation for BGAs, IPC, Chicago, IL, 2008."
+    }
+  ]
+}

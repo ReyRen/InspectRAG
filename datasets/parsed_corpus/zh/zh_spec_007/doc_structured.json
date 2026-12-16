@@ -1,0 +1,115 @@
+{
+  "doc_id": "zh_spec_007",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "CAK-2-35V-10μF-K+中国振华(集团)新云电子元器件有限责任公司(国营第四三二六厂)+详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/CAK-2-35V-10μF-K+中国振华(集团)新云电子元器件有限责任公司(国营第四三二六厂)+详细规范.pdf",
+  "total_pages": 1,
+  "num_parts": 1,
+  "size_bytes": 175182,
+  "sha256": "662436fb358a1acd618fec84a72785ea5efc8f4b97fb5aba16a725d2d150c611",
+  "num_blocks": 12,
+  "num_vlm_transcribed": 0,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "中华人民共和国国家军用标准",
+      "content": "中华人民共和国国家军用标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中华人民共和国国家军用标准",
+      "content": "FL 5910"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "中华人民共和国国家军用标准",
+      "content": "GJB 63A/1A-91"
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "有可靠性指标的 CAK 型固体电解质钽电容器详细规范",
+      "content": "有可靠性指标的 CAK 型固体电解质钽电容器详细规范"
+    },
+    {
+      "block_idx": 4,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Capacitors, electrolytic (solid electrolyte), tantalum, established reliability, type JCAK detail specification for",
+      "content": "Capacitors, electrolytic (solid electrolyte), tantalum, established reliability, type JCAK detail specification for"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Capacitors, electrolytic (solid electrolyte), tantalum, established reliability, type JCAK detail specification for",
+      "content": "1991-12-23 发布"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Capacitors, electrolytic (solid electrolyte), tantalum, established reliability, type JCAK detail specification for",
+      "content": "1992-09-01 实施"
+    },
+    {
+      "block_idx": 7,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Capacitors, electrolytic (solid electrolyte), tantalum, established reliability, type JCAK detail specification for",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_007__p00/images/6efea084138b0d5c9546629ffd569b3a696d25f334ab45ca32a58e2e0e55e796.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Capacitors, electrolytic (solid electrolyte), tantalum, established reliability, type JCAK detail specification for",
+      "content": "国防科学技术工业委员会 批准"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Capacitors, electrolytic (solid electrolyte), tantalum, established reliability, type JCAK detail specification for",
+      "content": "GJB"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Capacitors, electrolytic (solid electrolyte), tantalum, established reliability, type JCAK detail specification for",
+      "content": "The image provided is a QR code. It does not contain any text, mathematical formulas, tables, or figures that can be processed according to the OCR instructions. Therefore, no textual content can be extracted from this image."
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Capacitors, electrolytic (solid electrolyte), tantalum, established reliability, type JCAK detail specification for",
+      "content": "扫描全能王 创建"
+    }
+  ]
+}

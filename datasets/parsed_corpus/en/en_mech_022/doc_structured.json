@@ -1,0 +1,1120 @@
+{
+  "doc_id": "en_mech_022",
+  "lang": "en",
+  "space": "mechanistic_knowledge",
+  "subdir": "reliability_knowledge",
+  "filename": "TI_Calculating_Useful_Lifetimes_and_Accelerated_Derating_for_Semiconductors.pdf",
+  "rel_path": "datasets/english_open/reliability_knowledge/TI_Calculating_Useful_Lifetimes_and_Accelerated_Derating_for_Semiconductors.pdf",
+  "total_pages": 8,
+  "num_parts": 1,
+  "size_bytes": 779515,
+  "sha256": "6dfc700791d4d373c8c529395fd7b21a0c42544dfc2a8e2e48aca9940c50151e",
+  "num_blocks": 137,
+  "num_vlm_transcribed": 0,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors",
+      "content": "Application Note Calculating Useful Lifetimes of Embedded Processors"
+    },
+    {
+      "block_idx": 1,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_mech_022__p00/images/571c2366dec010188b862a3c1e0073d7922edd6360b2712e1613c2d8dc869bab.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors",
+      "content": "TEXAS INSTRUMENTS"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors",
+      "content": "Allan Webber"
+    },
+    {
+      "block_idx": 4,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Abstract",
+      "content": "Abstract"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Abstract",
+      "content": "This application report provides a methodology for calculating the useful lifetime of TI embedded processors (EP) under power when used in electronic systems. It is aimed at general engineers who wish to determine if the reliability of the TI EP meets the end system reliability requirement. Electro-migration is the primary failure mechanism being modeled."
+    },
+    {
+      "block_idx": 6,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Table of Contents",
+      "content": "Table of Contents"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Table of Contents",
+      "content": "1 Introduction....2   \n2 Stages of Reliability and Useful Life Period....2   \n3 CMOS Wear Out Mechanisms and IC Design....3   \n4 Effect of Temperature on Electro-Migration....3   \n4.1 Operating Below $105^{\\circ}\\mathrm{C}T_{\\mathrm{J}}$ ....4   \n4.2 Operating Above $105^{\\circ}\\mathrm{C}T_{\\mathrm{J}}$ ....5   \n5 Electro-Migration Analysis of a System Mission Profile....5   \n6 Useful Life and MTTF Values....6   \n7 Limitations of This Document....6   \n8 Revision History....7"
+    },
+    {
+      "block_idx": 8,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > List of Figures",
+      "content": "List of Figures"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > List of Figures",
+      "content": "Figure 2-1. Bathtub Curve Showing Different Stages of Reliability....2\nFigure 4-1. Impact of Electro-Migration on a TI Embedded Processor Over Temperature....3\nFigure 4-2. Arrhenius Equation....4\nFigure 4-3. Acceleration Factor (AF) From 105°C....4\nFigure 5-1. Example of Assessing a System Level Mission Profile and Component Reliability....6"
+    },
+    {
+      "block_idx": 10,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > List of Tables",
+      "content": "List of Tables"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > List of Tables",
+      "content": "Table 4-1. De-Rating Above ${105}^{ \\circ  }\\mathrm{C}{\\mathrm{T}}_{\\mathrm{J}}$ ...... 5"
+    },
+    {
+      "block_idx": 12,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Trademarks",
+      "content": "Trademarks"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Trademarks",
+      "content": "All trademarks are the property of their respective owners."
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Trademarks",
+      "content": "SPRABX4C – NOVEMBER 2014 – REVISED OCTOBER 2026\nSubmit Document Feedback"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Trademarks",
+      "content": "Calculating Useful Lifetimes of Embedded Processors"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Trademarks",
+      "content": "1"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Trademarks",
+      "content": "Copyright © 2026 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 18,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 1 Introduction",
+      "content": "1 Introduction"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 1 Introduction",
+      "content": "This document introduces the three stages of reliability and shows the current generation of TI industrial grade EP product is designed to support a useful lifetime of 10 year operating at $105^{\\circ}$ C junction temperature ( $T_{J}$ )."
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 1 Introduction",
+      "content": "Based on the physics of failure approach, it shows useful life scales with temperature and decreasing the effective temperature below $105^{\\circ}$ C $T_{J}$ , can extend the useful lifetime of the silicon beyond 10 years. Similarly, increasing the effective temperature above the $105^{\\circ}$ C $T_{J}$ will shorten lifetime."
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 1 Introduction",
+      "content": "Using a case study of an actual system level mission profile, it shows how to calculate if the EP will be operating within its target useful lifetime for which it was designed."
+    },
+    {
+      "block_idx": 22,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "2 Stages of Reliability and Useful Life Period"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "When considering ‘reliability’, three phases of lifetimes are considered:"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "\\- Early life – declining failure rate where failures are due to random defects."
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "\\- Useful life – the steady state period where failure rate is relatively constant."
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "\\- Wear-out – stage where end of life mechanisms start to occur and failure rate increases."
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "Figure 2-1 illustrates this as a “bathtub curve” profile where the edges of the curves reflect the shape of a bath."
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "The focus of electronics reliability is the useful life period and also referred to as steady-state period where it is expressed in Failure in Time (FIT): # of failures/ $10^{9}$ hours."
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "Many industrial systems require useful lifetimes of 10 years or less but recent examples of reliability profiles modeled by TI that go above that include:"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "• Telecommunication equipment: 15 years continuous operation"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "• Industrial controllers in factory electrical supply system: 15 years continuous operation"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "• Solar invertor: 15 years continuous operation"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "• Water meter: 15 years continuous operation"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "• Electronic Meter: 20 years continuous operation"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "Introduction"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "TEXAS INSTRUMENTS\nwww.ti.com"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "Copyright © 2026 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "2"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "Calculating Useful Lifetimes of Embedded Processors"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 2 Stages of Reliability and Useful Life Period",
+      "content": "SPRABX4C – NOVEMBER 2014 – REVISED OCTOBER 2026\nSubmit Document Feedback"
+    },
+    {
+      "block_idx": 41,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 3 CMOS Wear Out Mechanisms and IC Design",
+      "content": "3 CMOS Wear Out Mechanisms and IC Design"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 3 CMOS Wear Out Mechanisms and IC Design",
+      "content": "The current generation of TI industrial grade embedded processor products is designed to support a useful lifetime of 10 year operating at $105^{\\circ}$ C junction temperature $T_{J}$ ."
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 3 CMOS Wear Out Mechanisms and IC Design",
+      "content": "The 10 year lifetime assumes a worst case situation of 100% powered on and run at a constant $105^{\\circ}$ C T $_{J}$ temperature."
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 3 CMOS Wear Out Mechanisms and IC Design",
+      "content": "TI EP products are designed for reliability so that the onset of the wear out mechanisms occurs beyond the useful life period. This is illustrated in Figure 2-1."
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 3 CMOS Wear Out Mechanisms and IC Design",
+      "content": "Robustness to prominent silicon wear-out mechanisms that are designed for include:"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 3 CMOS Wear Out Mechanisms and IC Design",
+      "content": "• Gate oxide integrity (GOI)"
+    },
+    {
+      "block_idx": 47,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 3 CMOS Wear Out Mechanisms and IC Design",
+      "content": "• Electro-migration (EM)"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 3 CMOS Wear Out Mechanisms and IC Design",
+      "content": "• Time dependent di-electric breakdown (TDDB)"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 3 CMOS Wear Out Mechanisms and IC Design",
+      "content": "In addition, mechanisms that cause parametric shift over lifetime, such as Negative Bias Temperature Instability (NBTI) and Channel Hot Carriers (CHC), are also considered within the product design."
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 3 CMOS Wear Out Mechanisms and IC Design",
+      "content": "For most silicon technologies, the critical wear out mechanism is EM."
+    },
+    {
+      "block_idx": 51,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4 Effect of Temperature on Electro-Migration",
+      "content": "4 Effect of Temperature on Electro-Migration"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4 Effect of Temperature on Electro-Migration",
+      "content": "Electro-migration is one the dominant wearout mechanisms in semiconductors. The most important variable with respect to electro-migration is the junction temperature ( $T_{J}$ ) of the silicon. Assuming the device is operating within the specified data sheet voltage, the critical variable influencing silicon lifetime under electrical bias is the junction temperature ( $T_{J}$ ) of the silicon."
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4 Effect of Temperature on Electro-Migration",
+      "content": "Figure 4-1 shows how the onset of EM changes with $T_{J}$ on a TI proprietary silicon node. Note that EM performance may differ per technology but the principle of fail rate vs temperature will apply: running at temperature extremes for long durations above $105^{\\circ}C$ will shorten the lifetime."
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4 Effect of Temperature on Electro-Migration",
+      "content": "An often quoted rule of thumb in electronics reliability for capacitors is that every $10^{\\circ}$ C increase, the lifetime approximately halves. For semiconductors, it is a similar change but there is slippage at higher temperatures. Because of this, it is recommended looking at two situations of power on conditions: at or below $105^{\\circ}$ C and above $105^{\\circ}$ C."
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4 Effect of Temperature on Electro-Migration",
+      "content": "Copyright © 2026 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4 Effect of Temperature on Electro-Migration",
+      "content": "TEXAS INSTRUMENTS\nwww.ti.com"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4 Effect of Temperature on Electro-Migration",
+      "content": "CMOS Wear Out Mechanisms and IC Design"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4 Effect of Temperature on Electro-Migration",
+      "content": "SPRABX4C – NOVEMBER 2014 – REVISED OCTOBER 2026\nSubmit Document Feedback"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4 Effect of Temperature on Electro-Migration",
+      "content": "Calculating Useful Lifetimes of Embedded Processors"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4 Effect of Temperature on Electro-Migration",
+      "content": "3"
+    },
+    {
+      "block_idx": 61,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "4.1 Operating Below 105°C T $_{J}$"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "When operating at $105^{\\circ}$ C $T_{J}$ or below, apply the Arrhenius equation to determine the accelerating factor (AF) (see Figure 4-2)."
+    },
+    {
+      "block_idx": 63,
+      "type": "equation",
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "$$\nA F = \\exp \\left(\\frac {E a}{k} \\left(\\frac {1}{T _ {u s e}} - \\frac {1}{T _ {s t r e s s}}\\right)\\right)\n$$"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "Figure 4-2. Arrhenius Equation"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "Where,"
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "AF = Acceleration factor"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "Ea = Activation energy in eV"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "k = Boltzmann's constant (8.63 x 10-5 eV/K)"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "Tuse = Use temperature in K (C + 273)"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "Tstress = Stress temperature in K (C+273)"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "Figure 4-3 plots the AFs for every 5°C below 105°C using a thermal activation energy Ea of 0.7eV (a common Ea for assessing silicon reliability)."
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "It shows that if the processor runs at $90^{\\circ}$ C effective temperature instead of the $105^{\\circ}$ C, x2 increase is useful lifetime can be projected. In other words, a 20 year useful lifetime of the silicon can be achieved provided the application manages the thermal performance to be at an ‘effective’ $T_{J}$ of $90^{\\circ}$ C or below."
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "Copyright © 2026 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "Effect of Temperature on Electro-Migration"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "TEXAS INSTRUMENTS\nwww.ti.com"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "4"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "Calculating Useful Lifetimes of Embedded Processors"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.1 Operating Below 105°C T $_{J}$",
+      "content": "SPRABX4C – NOVEMBER 2014 – REVISED OCTOBER 2026\nSubmit Document Feedback"
+    },
+    {
+      "block_idx": 79,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.2 Operating Above 105°C T $_{J}$",
+      "content": "4.2 Operating Above 105°C T $_{J}$"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.2 Operating Above 105°C T $_{J}$",
+      "content": "For extended temperature devices rated above $105^{\\circ}$ C T $_{J}$ , Figure 4-1 showed that running hotter temperatures shortens lifetime."
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.2 Operating Above 105°C T $_{J}$",
+      "content": "To facilitate a high-level calculation that does not involve a complex calculation of wear out mechanisms, Table 4-1 shows a guard banded AF for situations $105^{\\circ}$ C."
+    },
+    {
+      "block_idx": 82,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 4.2 Operating Above 105°C T $_{J}$",
+      "caption": "Table 4-1. De-Rating Above 105°C T $_{J}$ Table 4-1 shows that if the embedded processor designed to 10 years and $105^{\\circ}$ C $T_{J}$ is instead operated continuously at $125^{\\circ}$ C $T_{J}$ , then 2 years useful life should be its reliability budget.",
+      "content": "<table><tr><td>Temperature</td><td>Acceleration Factor</td></tr><tr><td>105°C</td><td>1.00</td></tr><tr><td>110°C</td><td>0.50</td></tr><tr><td>115°C</td><td>0.40</td></tr><tr><td>120°C</td><td>0.30</td></tr><tr><td>125°C</td><td>0.20</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 83,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Note",
+      "content": "Note"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Note",
+      "content": "The guard banded AF is sufficient to satisfy for most applications. If more precise modeling is required for extended temperature applications, contact TI for reliability assistance."
+    },
+    {
+      "block_idx": 85,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Note",
+      "content": "Note"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Note",
+      "content": "For automotive grade products that are specified above $105^{\\circ}$ C $T_{J}$ , their reliability mission profile is targeted for an AEC-Q100 mission profile of 15 years on with $\\sim12\\%$ duty cycle. The total time at $T_{max}$ is usually a small subset of their total power on time."
+    },
+    {
+      "block_idx": 87,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 5 Electro-Migration Analysis of a System Mission Profile",
+      "content": "5 Electro-Migration Analysis of a System Mission Profile"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 5 Electro-Migration Analysis of a System Mission Profile",
+      "content": "It is rare that an application runs 100% at one temperature. More practical situations run at a distributed temperature ranges over its lifetime. The mapping of Temperature vs time for an application is known as a mission profile."
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 5 Electro-Migration Analysis of a System Mission Profile",
+      "content": "In most cases, the mission profile imparts a time on vs time off, known as a duty cycle. The duty cycle has importance in that power off stops the clock for the reliability mechanisms that require bias (traditional CMOS wear out)."
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 5 Electro-Migration Analysis of a System Mission Profile",
+      "content": "Figure 5-1 shows a real life example of a mission profile for a solar inverter application which required a 15 year useful lifetime with 100% on time. In this example, the delta between $T_{A}$ and $T_{J}$ was 20°C. To calculate the Junction temperature from ambient or case temperatures, see the device-specific data sheet."
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 5 Electro-Migration Analysis of a System Mission Profile",
+      "content": "The end result showed that the mission profile would subject the EP to be running at an equivalent to 3.4 years @ 105°C T $_{J}$ and comfortably within the 10 years @ 105°C T $_{J}$ that it was designed for."
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 5 Electro-Migration Analysis of a System Mission Profile",
+      "content": "Copyright © 2026 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 5 Electro-Migration Analysis of a System Mission Profile",
+      "content": "TEXAS INSTRUMENTS"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 5 Electro-Migration Analysis of a System Mission Profile",
+      "content": "www.ti.com"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 5 Electro-Migration Analysis of a System Mission Profile",
+      "content": "Effect of Temperature on Electro-Migration"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 5 Electro-Migration Analysis of a System Mission Profile",
+      "content": "SPRABX4C – NOVEMBER 2014 – REVISED OCTOBER 2026\nSubmit Document Feedback"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 5 Electro-Migration Analysis of a System Mission Profile",
+      "content": "Calculating Useful Lifetimes of Embedded Processors"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 5 Electro-Migration Analysis of a System Mission Profile",
+      "content": "5"
+    },
+    {
+      "block_idx": 99,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 5 Electro-Migration Analysis of a System Mission Profile",
+      "caption": "Figure 5-1. Example of Assessing a System Level Mission Profile and Component Reliability",
+      "content": "<table><tr><td colspan=\"3\">Solar Invertor Profile</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td colspan=\"4\">1. Convert days to Power on Hours/ year</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td colspan=\"3\">2. PoH/year x years x duty cycle</td><td></td><td></td><td></td></tr><tr><td colspan=\"2\">CUSTOMER MISSION PROFILE</td><td></td><td></td><td colspan=\"5\">3. convert Ta -&gt; Tj (+20C in this example but will vary per device)</td></tr><tr><td>LIFETIME</td><td>15 YEARS</td><td></td><td></td><td></td><td colspan=\"4\">4. Derating from 105C Tj to actual Tj - see table below</td></tr><tr><td colspan=\"2\">DUTY CYCLE : 100% ON</td><td></td><td></td><td></td><td></td><td colspan=\"3\">5. Calculate PoH per Tj interval x AF</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Days/year</td><td>Ambient temperature</td><td>PoH / yr</td><td>Total PoH</td><td>Tj</td><td>AF from 105C *</td><td colspan=\"2\">Equiv to 105C Tj hrs</td><td></td></tr><tr><td>15</td><td>+30°C</td><td>360</td><td>5400</td><td>50</td><td>38.84</td><td>139</td><td></td><td></td></tr><tr><td>25</td><td>+45°C</td><td>600</td><td>9000</td><td>65</td><td>12.72</td><td>708</td><td></td><td></td></tr><tr><td>90</td><td>+55°C</td><td>2160</td><td>32400</td><td>75</td><td>6.38</td><td>5,078</td><td></td><td></td></tr><tr><td>185</td><td>+60°C</td><td>4440</td><td>66600</td><td>80</td><td>4.58</td><td>14,541</td><td></td><td></td></tr><tr><td>35</td><td>+70°C</td><td>840</td><td>12600</td><td>90</td><td>2.43</td><td>5,185</td><td></td><td></td></tr><tr><td>15</td><td>+80°C</td><td>360</td><td>5400</td><td>100</td><td>1.33</td><td>4,060</td><td></td><td></td></tr><tr><td></td><td></td><td>8,760</td><td colspan=\"2\">131,400 hrs</td><td></td><td>29,712</td><td>hours</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"3\">*Derating 105C to lower temperatures</td><td></td><td></td><td></td><td colspan=\"2\">3.4 Years</td><td></td></tr><tr><td>Temperature</td><td colspan=\"2\">Acceleration Factor using 0.7eV</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>45</td><td>57.68</td><td></td><td></td><td></td><td></td><td rowspan=\"9\" colspan=\"2\">Summary: The customer profile is equivalent to 3.4 years @ 105C Tj.Since it was designed to have 10 years @ 105C Tj lifetime, It will still be operating within its useful lifetime (ie/it has only consumed 34% of it&#x27;s useful lifetime).</td><td></td></tr><tr><td>50</td><td>38.84</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>55</td><td>26.47</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>60</td><td>18.25</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>65</td><td>12.72</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>70</td><td>8.96</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>75</td><td>6.38</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>80</td><td>4.58</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>85</td><td>3.32</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>90</td><td>2.43</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>95</td><td>1.79</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>100</td><td>1.33</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>105</td><td>1.00</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 100,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 6 Useful Life and MTTF Values",
+      "content": "6 Useful Life and MTTF Values"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 6 Useful Life and MTTF Values",
+      "content": "There may be confusion in useful lifetime and mean time to failure (MTTF) values, but they refer to different aspects of reliability."
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 6 Useful Life and MTTF Values",
+      "content": "The useful life calculations shown here assess if the component will outlast the system reliability requirement. With respect to end industries, the longest requirement for system useful life TI modeled was 20 years useful life for metering applications. (In such outdoor applications, the ambient temperatures assisted in lowering the effective temperatures.)"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 6 Useful Life and MTTF Values",
+      "content": "MTTF on the other hand, is a projection of when the arithmetic mean time between failures of the whole population where it is an inverse of the FIT rate. The MTTF is orders of magnitudes higher than the useful life."
+    },
+    {
+      "block_idx": 104,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 7 Limitations of This Document",
+      "content": "7 Limitations of This Document"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 7 Limitations of This Document",
+      "content": "\\- Not all TI's embedded products support a 10 year and $105^{\\circ}\\mathrm{C}$ $\\mathsf{T}_{\\mathsf{J}}$ useful life. Devices with limited POH/useful life will specify this in their device-specific data sheets."
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 7 Limitations of This Document",
+      "content": "\\- The reliability discussed in this document is limited to semiconductor reliability under power on conditions only (silicon lifetime). It does not include assessment of package reliability conditions, which needs separate reliability assessments."
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 7 Limitations of This Document",
+      "content": "\\- Data retention periods of non-volatile memory are not considered in this application report. For more information regarding these values, see the device-specific data sheets."
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 7 Limitations of This Document",
+      "content": "\\- For devices using 28 nm and newer process technologies, there are additional use case conditions that must be factored into the POH assessments beyond what is included in the published data sheet. For more information, contact your local TI representative."
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 7 Limitations of This Document",
+      "content": "Useful Life and MTTF Values"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 7 Limitations of This Document",
+      "content": "TEXAS INSTRUMENTS\nwww.ti.com"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 7 Limitations of This Document",
+      "content": "6"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 7 Limitations of This Document",
+      "content": "Calculating Useful Lifetimes of Embedded Processors"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 7 Limitations of This Document",
+      "content": "SPRABX4C – NOVEMBER 2014 – REVISED OCTOBER 2026"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 7 Limitations of This Document",
+      "content": "Copyright © 2026 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 7 Limitations of This Document",
+      "content": "Submit Document Feedback"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 7 Limitations of This Document",
+      "content": "\\- Update was made in Section 2....2"
+    },
+    {
+      "block_idx": 117,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 8 Revision History",
+      "content": "8 Revision History"
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > 8 Revision History",
+      "content": "NOTE: Page numbers for previous revisions may differ from page numbers in the current version."
+    },
+    {
+      "block_idx": 119,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "Changes from Revision B (March 2020) to Revision C (October 2026)"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "Page"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "\\- Updated the numbering format for tables, figures, and cross-references throughout the document .... 1"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "Page"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "TEXAS INSTRUMENTS\nwww.ti.com"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "Revision History"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "Copyright © 2026 Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "SPRABX4C – NOVEMBER 2014 – REVISED OCTOBER 2026\nSubmit Document Feedback"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "Calculating Useful Lifetimes of Embedded Processors"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "7"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "IMPORTANT NOTICE AND DISCLAIMER"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "TI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATASHEETS), DESIGN RESOURCES (INCLUDING REFERENCE DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES \"AS IS\" AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD PARTY INTELLECTUAL PROPERTY RIGHTS."
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "These resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable standards, and any other safety, security, regulatory or other requirements."
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "These resources are subject to change without notice. TI grants you permission to use these resources only for development of an application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you fully indemnify TI and its representatives against any claims, damages, costs, losses, and liabilities arising out of your use of these resources."
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "TI's products are provided subject to TI's Terms of Sale, TI's General Quality Guidelines, or other applicable terms available either on ti.com or provided in conjunction with such TI products. TI's provision of these resources does not expand or otherwise alter TI's applicable warranties or warranty disclaimers for TI products. Unless TI explicitly designates a product as custom or customer-specified, TI products are standard, catalog, general purpose devices."
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "TI objects to and rejects any additional or different terms you may propose."
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "Copyright © 2026, Texas Instruments Incorporated"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Application Note Calculating Useful Lifetimes of Embedded Processors > Changes from Revision B (March 2020) to Revision C (October 2026)",
+      "content": "Last updated 10/2025"
+    }
+  ]
+}

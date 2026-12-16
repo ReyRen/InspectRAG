@@ -1,0 +1,2014 @@
+{
+  "doc_id": "en_manual_016",
+  "lang": "en",
+  "space": "normative_datasheet",
+  "subdir": "datasheets",
+  "filename": "Vishay_Optocoupler_Parameters_and_Datasheet_Guide.pdf",
+  "rel_path": "datasets/english_open/datasheets/Vishay_Optocoupler_Parameters_and_Datasheet_Guide.pdf",
+  "total_pages": 13,
+  "num_parts": 1,
+  "size_bytes": 258078,
+  "sha256": "ecfe21433352abcdba2baf13983876142f6b5e872ce71e9388255741c30f9944",
+  "num_blocks": 243,
+  "num_vlm_transcribed": 10,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Guidelines for Reading an Optocoupler Datasheet"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "By Markus Appel and Achim M. Kruck"
+    },
+    {
+      "block_idx": 2,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > INTRODUCTION",
+      "content": "INTRODUCTION"
+    },
+    {
+      "block_idx": 3,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > INTRODUCTION",
+      "content": "Optocouplers, also known as opto-isolators, are components that transfer electrical signals between two isolated circuits by using infrared light. As an isolator, an optocoupler can prevent high voltages from affecting the side of the circuit receiving the signal. Transferring signals over a light barrier by using an infrared light-emitting diode and a light-sensitive product, such as a phototransistor, is the main structure of an optocoupler. On the first page, datasheets provide the main product description, its features, suggested areas of applications, ordering information, and agency approvals, as shown in figure 1 for the VO617A optocoupler with phototransistor output. Following pages provide key technical specifications, operating conditions, and graphs showing the behavior of the product."
+    },
+    {
+      "block_idx": 4,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > INTRODUCTION",
+      "caption": "Fig. 1 - First Page of VO617A Datasheet",
+      "footnote": "Revision: 01-Apr-15",
+      "img_rel_path": "parts/en_manual_016__p00/images/7b287a67509e6fc5f6e31c3d3f63cf8d77b1ea27b33f07a83d92f4ad2522cb06.jpg",
+      "content": "Fig. 1 - First Page of VO617A Datasheet",
+      "vlm_transcription": "1) Figure type & purpose: This is a product datasheet for the Vishay VO617A optocoupler, providing technical specifications, application information, and ordering details.\n\n2) Axes & units: Not applicable (no graph).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n- Operating temperature: -55 °C to +110 °C\n- Isolation test voltage: 5300 V_RMS\n- High collector emitter voltage (V_CE0): 80 V\n- Low saturation voltage: 0.1 V\n- Fast switching times: 1.5 µs (turn-on), 1.5 µs (turn-off)\n- Low CTR degradation\n- Temperature stable\n- Low coupling capacitance\n- End stackable: 0.100\" (2.54 mm) spacing\n- High common mode interference immunity\n- Creepage and clearance distances: > 8.0 mm\n- Operation voltage: 400 V_RMS or DC\n- CTR (%): 5 mA\n- Package options: DIP-4, SMD-4, VDE, SMD-4, option 6, option 7, option 8\n- Agency certifications: UL, cUL, BSI, FIMKO\n- Compliance standards: DIN EN 60747-5-5 (VDE 0884-5), IEC 60065, FIMKO EN 60065, EN 60950-1, CQC GB8898-2011\n\n4) Parameter coupling or stress constraints shown:\n- The optocoupler is designed for signal transmission between two electrically separated circuits.\n- The coupling devices are end-stackable with 2.54 mm spacing.\n- The device complies with IEC 60950 (DIN VDE 0805) for reinforced insulation up to an operation voltage of 400 V_RMS or DC.\n- The CTR is specified at 5 mA.\n- The device is suitable for applications such as AC adapters, SMPS, PLC, factory automation, and game consoles."
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > INTRODUCTION",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > INTRODUCTION",
+      "content": "VISHAY SEMICONDUCTORS"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > INTRODUCTION",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > INTRODUCTION",
+      "content": "Optocouplers"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > INTRODUCTION",
+      "content": "Application Note 01"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > INTRODUCTION",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > INTRODUCTION",
+      "content": "1"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > INTRODUCTION",
+      "content": "Document Number: 84256"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > INTRODUCTION",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > INTRODUCTION",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 15,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Guidelines for Reading an Optocoupler Datasheet"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Datasheets generally begin with a header stating the product's name, which is followed by a graphic representation of the package and symbol. Key features follow, with a list of the most popular applications and available safety agency approvals. An example has been given in figure 1, which shows the introduction page for the VO617A. In general, all datasheets contain the following information:"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "\\- Description"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "\\- Features"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "\\- Applications"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "\\- Agency approvals"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "\\- Ordering information"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "• Absolute maximum ratings"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "• Electrical characteristics"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "\\- Current transfer ratio (CTR)"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "\\- Switching characteristics"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "\\- Safety and insulation ratings"
+    },
+    {
+      "block_idx": 27,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "\\- Typical static graphs"
+    },
+    {
+      "block_idx": 28,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "• Typical dynamic graphs"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "\\- Packaging dimensions, markings, and packaging"
+    },
+    {
+      "block_idx": 30,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "content": "DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "content": "The description will introduce the product, the main product category, the technology used, and its features. Special specifications such as high operating temperature, high current transfer ratio, and low coupling capacitance are identified to give an overview. The application section introduces the most common applications using the component. The agency approvals section provides an overview of the product's approvals to different standards and agencies. Above the description, a symbol and selection of package types are shown. Optocouplers are available in many different packages and configurations. One typical symbol that can be found - an infrared diode and a phototransistor together in a 4-pin package - is shown in figure 2. Figure 2 also highlights the different packages in which the VO617A is available. The first is the DIP 4 (dual in-line package), which is connected through the PCB. The others are SMD packages with different bending options to the pins. They are populated on the top of the PCB."
+    },
+    {
+      "block_idx": 32,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_016__p00/images/e89d2d3e7413a49a9990fda35e291ea0ff4d8850567256656bb35cfc370dcfb3.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 33,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_016__p00/images/310f13031a7fe5e5161df8acdd5ff0c16c26178ba1b72cb817d140654843d4a0.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of an optocoupler in a surface-mount package (likely SMD-4 or similar), showing the physical form factor and pin configuration for assembly and design integration.\n\n2) Axes & units: Not applicable (no axes or plotted data); the image is a 3D isometric representation of a component.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no numerical data or curves are present).\n\n4) Parameter coupling or stress constraints shown: Not applicable (no electrical, thermal, or mechanical constraints are depicted)."
+    },
+    {
+      "block_idx": 34,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "caption": "Fig. 2 - Typical Packages and Symbols",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_016__p00/images/a318417261e83cbd92e0464e91e1d0fd5ee283f902f36f5c28f818e7f5707997.jpg",
+      "content": "Fig. 2 - Typical Packages and Symbols",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 35,
+      "type": "figure",
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_016__p00/images/73329aae9f330a5071a966021914b3a059b378fffff5bd47202342514565d318.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: This is a schematic diagram of an optocoupler, illustrating the internal electrical connections and the optical coupling between the input and output sides.\n\n2) Axes & units: Not applicable; this is a schematic diagram, not a plot.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable; this is a schematic diagram, not a plot.\n\n4) Parameter coupling or stress constraints shown: The diagram shows that the input side (terminals 1 and 2) is connected to an LED, and the output side (terminals 3 and 4) is connected to a phototransistor. The optical path (indicated by the arrows) couples the LED to the phototransistor, allowing signal transmission without electrical connection. The terminals are labeled as follows: A (terminal 1), C (terminal 2), C (terminal 4), and E (terminal 3). The LED is connected between terminals 1 and 2, and the phototransistor is connected between terminals 3 and 4, with the emitter (E) at terminal 3 and the collector (C) at terminal 4."
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "content": "Application Note 01"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "content": "Revision: 01-Apr-15"
+    },
+    {
+      "block_idx": 43,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "content": "2"
+    },
+    {
+      "block_idx": 44,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "content": "Document Number: 84256"
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESCRIPTION, FEATURES, APPLICATIONS, AND AGENCY APPROVAL INFORMATION",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 46,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Guidelines for Reading an Optocoupler Datasheet"
+    },
+    {
+      "block_idx": 47,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ORDERING INFORMATION",
+      "content": "ORDERING INFORMATION"
+    },
+    {
+      "block_idx": 48,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ORDERING INFORMATION",
+      "content": "Intended to provide precise ordering information, the ordering information table indicates the basic part number and the nomenclature of available options that will complete a product part number. In figure 3 the part numbering of the VO617A is shown."
+    },
+    {
+      "block_idx": 49,
+      "type": "figure",
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ORDERING INFORMATION",
+      "caption": "Fig. 3 - Product Ordering Information Table",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_016__p00/images/36b3bd56a059d0670f789c9196e8977ed1abb1e4d81abb4494dcef509e9cc004.jpg",
+      "content": "Fig. 3 - Product Ordering Information Table",
+      "vlm_transcription": "1) Figure type & purpose: This is an ordering information table for a Vishay optocoupler, designed to guide users in selecting the correct part number based on agency certification, package type, and current transfer ratio (CTR) specifications.\n\n2) Axes & units: The table has no traditional axes. It is a matrix with:\n   - Rows: Agency certifications (UL, cUL, BSI, FIMKO) and package types (DIP-4, SMD-4, etc.).\n   - Columns: CTR (%) ranges (50 to 600, 40 to 80, ..., 200 to 400) and a fixed CTR value of 5 mA.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n   - The part number format is: V O 6 1 7 A - # X 0 # # T.\n     - PART NUMBER: V O 6 1 7 A\n     - CTR BIN: # (e.g., 1, 2, 3, 4, 5, 6, 7, 8, 9)\n     - PACKAGE OPTION: X 0 # # (e.g., 3X006, 3X007T, 3X016, 3X017T, 3X018T)\n     - TAPE AND REEL: T\n   - CTR (%) ranges: 50 to 600, 40 to 80, 63 to 125, 100 to 200, 160 to 320, 80 to 160, 130 to 260, 200 to 400.\n   - Specific part numbers:\n     - For CTR 160 to 320 and SMD-4, option 7: VO617A-4X007T.\n     - For CTR 160 to 320 and SMD-4, option 7, VDE, UL, cUL, BSI, FIMKO: VO617A-4X017T.\n   - Package dimensions:\n     - DIP-4: 7.62 mm.\n     - Option 6: 1"
+    },
+    {
+      "block_idx": 50,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ORDERING INFORMATION",
+      "content": "The complete part number is determined by the selection of several options. As an example, the table in figure 3 shows the part VO617A-4X007T, which comprises the 160 % to 320 % CTR group (also referred to as a “bin,” which is selected in numbered groups). CTR is one of the main parameters of the device and will be described in a later section. Also shown are the safety agency certification options, package types (e.g. DIP and SMD), and lead bending options that are available for this particular product. The type and number of available options vary according to the product group category and are thus specific to a device."
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ORDERING INFORMATION",
+      "content": "Our detailed optocoupler options nomenclature is available at www.vishay.com/doc?83713."
+    },
+    {
+      "block_idx": 52,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ABSOLUTE MAXIMUM RATINGS",
+      "content": "ABSOLUTE MAXIMUM RATINGS"
+    },
+    {
+      "block_idx": 53,
+      "type": "table",
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ABSOLUTE MAXIMUM RATINGS",
+      "caption": "Fig. 4 - Absolute Maximum Ratings",
+      "content": "<table><tr><td colspan=\"5\">ABSOLUTE MAXIMUM RATINGS ( $T_{amb}=25°C$ , unless otherwise specified)</td></tr><tr><td>PARAMETER</td><td>TEST CONDITION</td><td>SYMBOL</td><td>VALUE</td><td>UNIT</td></tr><tr><td colspan=\"5\">INPUT</td></tr><tr><td>Reverse voltage</td><td></td><td> $V_R$ </td><td>6</td><td>V</td></tr><tr><td>Forward current</td><td></td><td> $I_F$ </td><td>60</td><td>mA</td></tr><tr><td>Forward surge current</td><td> $t_p≤10 μs$ </td><td> $I_{FSM}$ </td><td>1.5</td><td>A</td></tr><tr><td>LED power dissipation</td><td></td><td> $P_{diss}$ </td><td>70</td><td>mW</td></tr><tr><td colspan=\"5\">OUTPUT</td></tr><tr><td>Collector emitter voltage</td><td></td><td> $V_{CEO}$ </td><td>80</td><td>V</td></tr><tr><td>Emitter collector voltage</td><td></td><td> $V_{ECO}$ </td><td>7</td><td>V</td></tr><tr><td>Collector current</td><td></td><td> $I_C$ </td><td>50</td><td>mA</td></tr><tr><td>Collector peak current</td><td> $t_p/T=0.5, t_p≤10 ms$ </td><td> $I_{CM}$ </td><td>100</td><td>mA</td></tr><tr><td>Output power dissipation</td><td></td><td> $P_{diss}$ </td><td>150</td><td>mW</td></tr><tr><td colspan=\"5\">COUPLER</td></tr><tr><td>Isolation test voltage (RMS)</td><td>t = 1 min</td><td> $V_{ISO}$ </td><td>5300</td><td> $V_{RMS}$ </td></tr><tr><td>Total power dissipation</td><td></td><td> $P_{tot}$ </td><td>200</td><td>mW</td></tr><tr><td>Operation temperature</td><td></td><td> $T_{amb}$ </td><td>-55 to +110</td><td>°C</td></tr><tr><td>Storage temperature range</td><td></td><td> $T_{stg}$ </td><td>-55 to +150</td><td>°C</td></tr><tr><td>Soldering temperature (1)</td><td>2 mm from case, ≤ 10 s</td><td> $T_{sld}$ </td><td>260</td><td>°C</td></tr></table>",
+      "footnote": "Revision: 01-Apr-15",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ABSOLUTE MAXIMUM RATINGS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ABSOLUTE MAXIMUM RATINGS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ABSOLUTE MAXIMUM RATINGS",
+      "content": "Application Note 01"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ABSOLUTE MAXIMUM RATINGS",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ABSOLUTE MAXIMUM RATINGS",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ABSOLUTE MAXIMUM RATINGS",
+      "content": "3"
+    },
+    {
+      "block_idx": 60,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ABSOLUTE MAXIMUM RATINGS",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ABSOLUTE MAXIMUM RATINGS",
+      "content": "Document Number: 84256"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ABSOLUTE MAXIMUM RATINGS",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 63,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Guidelines for Reading an Optocoupler Datasheet"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "The maximum operating ratings represent parameters that must not be exceeded. The table in figure 4 comprises key parameters for input (emitter side), output (phototransistor), and the combination of both (coupler). These maximum ratings values are used together with available graphs to apply the necessary corrections to an application's foreseeable maximum ambient temperature $(\\mathrm{T}_{\\mathrm{amb}})$ . An application that needs to withstand an ambient temperature fluctuation, especially to the lowest and / or highest temperatures, requires a precise design that takes into consideration how the maximum ratings for all devices in a circuit will influence or affect one another within the entire application. On the input side, the infrared emitting diode has a maximum forward current $(\\mathrm{I_F})$ rating and allowed reverse voltage $(\\mathrm{V_R})$ . Therefore, the emitter should be driven from a constant current source and the design-in for this product needs to make sure that negative $\\mathrm{V_R}$ bias is not exceeded."
+    },
+    {
+      "block_idx": 65,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ELECTRICAL CHARACTERISTICS",
+      "content": "ELECTRICAL CHARACTERISTICS"
+    },
+    {
+      "block_idx": 66,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > ELECTRICAL CHARACTERISTICS",
+      "caption": "Fig. 5 - Electrical Characteristics The electrical characteristics table in figure 5 provides information on key parameters for the input side, the output side, and the coupling itself. It provides the minimum, typical, and maximum values for a given parameter at a specific bias test condition and ambient temperature of $25\\ °C$ . The minimum and maximum values are tested during production. While the typical values served as distributed median values, they are provided by test engineering on the basis of product samples for characterization data.",
+      "content": "<table><tr><td colspan=\"8\">ELECTRICAL CHARACTERISTICS (Tamb = 25 °C, unless otherwise specified)</td></tr><tr><td>PARAMETER</td><td>TEST CONDITION</td><td>PART</td><td>SYMBOL</td><td>MIN.</td><td>TYP.</td><td>MAX.</td><td>UNIT</td></tr><tr><td colspan=\"8\">INPUT</td></tr><tr><td>Forward voltage</td><td>IF=60 mA</td><td></td><td>VF</td><td>1</td><td>1.35</td><td>1.65</td><td>V</td></tr><tr><td>Reverse current</td><td>VR=6 V</td><td></td><td>IR</td><td></td><td>0.01</td><td>10</td><td>μA</td></tr><tr><td>Junction capacitance</td><td>VR=0 V, f=1 MHz</td><td></td><td>Cj</td><td></td><td>13</td><td></td><td>pF</td></tr><tr><td colspan=\"8\">OUTPUT</td></tr><tr><td rowspan=\"7\">Collector emitter leakage current</td><td rowspan=\"7\">VCE=10 V</td><td>VO617A-1</td><td rowspan=\"7\">ICEO</td><td></td><td>2</td><td>50</td><td rowspan=\"7\">nA</td></tr><tr><td>VO617A-2</td><td></td><td>2</td><td>50</td></tr><tr><td>VO617A-3</td><td></td><td>5</td><td>100</td></tr><tr><td>VO617A-4</td><td></td><td>5</td><td>100</td></tr><tr><td>VO617A-7</td><td></td><td>5</td><td>100</td></tr><tr><td>VO617A-8</td><td></td><td>5</td><td>100</td></tr><tr><td>VO617A-9</td><td></td><td>5</td><td>100</td></tr><tr><td>Collector emitter capacitance</td><td>VCE=5 V, f=1 MHz</td><td></td><td>CCE</td><td></td><td>5.2</td><td></td><td>pF</td></tr><tr><td>Collector emitter breakdown voltage</td><td>IC=1 mA</td><td></td><td>BVCEO</td><td>80</td><td></td><td></td><td>V</td></tr><tr><td>Emitter collector breakdown voltage</td><td>IE=100 μA</td><td></td><td>BVECO</td><td>7</td><td></td><td></td><td>V</td></tr><tr><td colspan=\"8\">COUPLER</td></tr><tr><td>Collector emitter saturation voltage</td><td>IF=5 mA, IC=1.0 mA</td><td></td><td>VCEsat</td><td></td><td>0.25</td><td>0.4</td><td>V</td></tr><tr><td>Coupling capacitance</td><td>f=1 MHz</td><td></td><td>CC</td><td></td><td>0.4</td><td></td><td>pF</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 67,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > CURRENT TRANSFER RATIO",
+      "content": "CURRENT TRANSFER RATIO"
+    },
+    {
+      "block_idx": 68,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > CURRENT TRANSFER RATIO",
+      "caption": "Fig. 6 - Current Transfer Ratio",
+      "content": "<table><tr><td colspan=\"8\">CURRENT TRANSFER RATIO ( $T_{amb}$ =25°C, unless otherwise specified)</td></tr><tr><td>PARAMETER</td><td>TEST CONDITION</td><td>PART</td><td>SYMBOL</td><td>MIN.</td><td>TYP.</td><td>MAX.</td><td>UNIT</td></tr><tr><td rowspan=\"8\"> $I_C/I_F$ </td><td rowspan=\"8\"> $I_F$ =5 mA,  $V_{CE}$ =5 V</td><td>VO617A</td><td>CTR</td><td>50</td><td></td><td>600</td><td>%</td></tr><tr><td>VO617A-1</td><td>CTR</td><td>40</td><td></td><td>80</td><td>%</td></tr><tr><td>VO617A-2</td><td>CTR</td><td>63</td><td></td><td>125</td><td>%</td></tr><tr><td>VO617A-3</td><td>CTR</td><td>100</td><td></td><td>200</td><td>%</td></tr><tr><td>VO617A-4</td><td>CTR</td><td>160</td><td></td><td>320</td><td>%</td></tr><tr><td>VO617A-7</td><td>CTR</td><td>80</td><td></td><td>160</td><td>%</td></tr><tr><td>VO617A-8</td><td>CTR</td><td>130</td><td></td><td>260</td><td>%</td></tr><tr><td>VO617A-9</td><td>CTR</td><td>200</td><td></td><td>400</td><td>%</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > CURRENT TRANSFER RATIO",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > CURRENT TRANSFER RATIO",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > CURRENT TRANSFER RATIO",
+      "content": "Application Note 01"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > CURRENT TRANSFER RATIO",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > CURRENT TRANSFER RATIO",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > CURRENT TRANSFER RATIO",
+      "content": "Revision: 01-Apr-15"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > CURRENT TRANSFER RATIO",
+      "content": "4"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > CURRENT TRANSFER RATIO",
+      "content": "Document Number: 84256"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > CURRENT TRANSFER RATIO",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > CURRENT TRANSFER RATIO",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 79,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Guidelines for Reading an Optocoupler Datasheet"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "CTR is very much like a gain value for transistors. The CTR describes the ratio between the input current of the infrared diode ( $I_{F}$ ) and the current on the output transistor through the collector-emitter ( $I_{CE}$ ). Figure 6 gives a detailed overview for the binning groups available, providing their minimum to maximum CTR range within a specific emitter current ( $I_{F}$ ) and collector-emitter voltage ( $V_{CE}$ ) at 25 °C ambient temperature. Each CTR group number, e.g. -2 to -9, is marked and placed adjacent to the device's main product number."
+    },
+    {
+      "block_idx": 81,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "content": "SWITCHING CHARACTERISTICS"
+    },
+    {
+      "block_idx": 82,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "caption": "Fig. 7 - Switching Characteristics",
+      "content": "<table><tr><td colspan=\"8\">SWITCHING CHARACTERISTICS ( $T_{amb}$ =25°C, unless otherwise specified)</td></tr><tr><td>PARAMETER</td><td>TEST CONDITION</td><td>CTR BIN</td><td>SYMBOL</td><td>MIN.</td><td>TYP.</td><td>MAX.</td><td>UNIT</td></tr><tr><td colspan=\"8\">NON-SATURATED</td></tr><tr><td>Rise and fall time</td><td> $I_F$ =5 mA,  $V_{CC}$ =5 V,  $R_L$ =75 Ω</td><td></td><td> $t_r$ ,  $t_f$ </td><td></td><td>2</td><td></td><td>μs</td></tr><tr><td>Turn-on time</td><td rowspan=\"2\"> $I_F$ =5 mA,  $V_{CC}$ =5 V,  $R_L$ =75 Ω</td><td></td><td> $t_{on}$ </td><td></td><td>3</td><td></td><td>μs</td></tr><tr><td>Turn-off time</td><td></td><td> $t_{off}$ </td><td></td><td>2.3</td><td></td><td>μs</td></tr><tr><td>Cut-off frequency</td><td> $I_F$ =5 mA,  $V_{CC}$ =5 V,  $R_L$ =75 Ω</td><td></td><td> $f_{ctr}$ </td><td></td><td>190</td><td></td><td>kHz</td></tr><tr><td colspan=\"8\">SATURATED</td></tr><tr><td>Turn-on time</td><td> $I_F$ =5 mA</td><td></td><td> $t_{on}$ </td><td></td><td>6</td><td></td><td>μs</td></tr><tr><td>Turn-off time</td><td> $I_F$ =5 mA</td><td></td><td> $t_{off}$ </td><td></td><td>25</td><td></td><td>μs</td></tr><tr><td>Rise time</td><td> $I_F$ =5 mA</td><td></td><td> $t_r$ </td><td></td><td>4.6</td><td></td><td>μs</td></tr><tr><td>Fall time</td><td> $I_F$ =5 mA</td><td></td><td> $t_f$ </td><td></td><td>15</td><td></td><td>μs</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "content": "The switching characteristics table provides the typical signal switching times in the microsecond range. It provides these values at a specific bias for the emitter ( $I_{F}$ ) and the detector ( $V_{CC}$ ), as well as the load resistor ( $R_{L}$ ). It serves as a quick look-up table to compare switching times when the transistor is used in saturated or non-saturated configurations."
+    },
+    {
+      "block_idx": 84,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_016__p00/images/97f0a466b086b7b43325aa2f69c473f043578a03a35e0437e6f1aa8733c430b1.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Test circuit for optocoupler switching characteristics, showing the configuration for measuring output response to an input signal.\n\n2) Axes & units: Not applicable (no graph; this is a circuit diagram).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:  \n- Input side: LED with anode and cathode terminals.  \n- Output side: NPN transistor with collector connected to V_CC via resistor R_L, emitter grounded.  \n- V_CC = 5 V (supply voltage).  \n- R_L is a load resistor (value not specified in diagram).  \n- V_OUT is the output voltage measured at the collector of the transistor.  \n- The circuit is used to test switching behavior (e.g., turn-on/turn-off times) of the optocoupler.\n\n4) Parameter coupling or stress constraints shown:  \n- The circuit demonstrates the electrical coupling between the input (LED) and output (transistor) via optical isolation.  \n- The output voltage V_OUT is dependent on the current through the LED (I_F) and the transistor's current gain (h_FE).  \n- The load resistor R_L determines the output voltage swing and affects switching speed.  \n- The supply voltage V_CC (5 V) is a constraint for the output stage.  \n- The circuit implies that the optocoupler's switching performance (e.g., rise/fall time) is measured under these conditions."
+    },
+    {
+      "block_idx": 85,
+      "type": "figure",
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "caption": "Fig. 8 - Test Circuit and Switching Waveforms",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_016__p00/images/7060e41cece87cb6e2854b80cefe17c82336501b90a48675befb2fbcc2b1928a.jpg",
+      "content": "Fig. 8 - Test Circuit and Switching Waveforms",
+      "vlm_transcription": "1) Figure type & purpose: This is a switching waveform diagram illustrating the timing characteristics of an optocoupler's response to an input pulse, used to define key performance parameters in a datasheet.\n\n2) Axes & units: The vertical axis represents signal level (normalized to 10% and 90% of the pulse amplitude), and the horizontal axis represents time in seconds (s), with specific time intervals labeled.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas:\n   - Input pulse: A square wave with a high level and a low level.\n   - Output pulse: A delayed and distorted version of the input pulse.\n   - t_on: Turn-on time, measured from the 10% point of the input pulse to the 90% point of the output pulse.\n   - t_r: Rise time, measured from the 10% to 90% point of the output pulse.\n   - t_f: Fall time, measured from the 90% to 10% point of the output pulse.\n   - t_off: Turn-off time, measured from the 90% point of the input pulse to the 10% point of the output pulse.\n   - The 10% and 90% levels are reference points for measuring rise and fall times and turn-on/turn-off times.\n\n4) Parameter coupling or stress constraints shown: The diagram shows the relationship between input and output pulses, highlighting the delay and distortion due to the optocoupler's switching characteristics. The parameters t_on, t_r, t_f, and t_off are interdependent and are influenced by the optocoupler's internal components and operating conditions."
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "content": "When dynamic types of parameter values are given, and especially when they need to be compared, it is important for the test circuit to be known and, as figure 8 shows, for the measurement points within the waveforms to be indicated properly. Notice that on an inverted output as shown in figure 8, the “ $t_{r}$ ” is on the falling edge of the $t_{on}$ pulse and “ $t_{f}$ ” on the rise edge of the $t_{off}$ side of the pulse. Refer to www.vishay.com/doc?83590."
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "content": "Application Note 01"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "content": "Revision: 01-Apr-15"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "content": "5"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "content": "Document Number: 84256"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SWITCHING CHARACTERISTICS",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 97,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Guidelines for Reading an Optocoupler Datasheet"
+    },
+    {
+      "block_idx": 98,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "SAFETY AND INSULATION RATINGS"
+    },
+    {
+      "block_idx": 99,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "caption": "Fig. 9 - Safety and Insulation Ratings",
+      "content": "<table><tr><td colspan=\"5\">SAFETY AND INSULATION RATINGS</td></tr><tr><td colspan=\"2\">PARAMETER</td><td>SYMBOL</td><td>VALUE</td><td>UNIT</td></tr><tr><td colspan=\"5\">MAXIMUM SAFETY RATINGS</td></tr><tr><td colspan=\"2\">Output safety power</td><td> $P_{SO}$ </td><td>265</td><td>mW</td></tr><tr><td colspan=\"2\">Input safety current</td><td> $I_{si}$ </td><td>130</td><td>mA</td></tr><tr><td colspan=\"2\">Safety temperature</td><td> $T_S$ </td><td>150</td><td>°C</td></tr><tr><td colspan=\"2\">Comparative tracking index</td><td>CTI</td><td>175</td><td></td></tr><tr><td colspan=\"5\">INSULATION RATED PARAMETERS</td></tr><tr><td colspan=\"2\">Maximum withstanding isolation voltage</td><td> $V_{ISO}$ </td><td>5300</td><td> $V_{RMS}$ </td></tr><tr><td colspan=\"2\">Maximum transient isolation voltage</td><td> $V_{IOTM}$ </td><td>8000</td><td> $V_{peak}$ </td></tr><tr><td colspan=\"2\">Maximum repetitive peak isolation voltage</td><td> $V_{IORM}$ </td><td>890</td><td> $V_{peak}$ </td></tr><tr><td>Insulation resistance</td><td> $T_{amb}=25°C, V_{DC}=500 V$ </td><td> $R_{IO}$ </td><td> $\\geq 10^{12}$ </td><td>Ω</td></tr><tr><td>Isolation resistance</td><td> $T_{amb}=100°C, V_{DC}=500 V$ </td><td> $R_{IO}$ </td><td> $\\geq 10^{11}$ </td><td>Ω</td></tr><tr><td colspan=\"2\">Climatic classification (according to IEC 68 part 1)</td><td></td><td>55/110/21</td><td></td></tr><tr><td colspan=\"2\">Environment (pollution degree in accordance to DIN VDE 0109)</td><td></td><td>2</td><td></td></tr><tr><td rowspan=\"4\">Internal and external creepage</td><td>DIP-4</td><td></td><td> $\\geq 7$ </td><td>mm</td></tr><tr><td>SMD-4 (option 7)</td><td></td><td> $\\geq 7$ </td><td>mm</td></tr><tr><td>DIP-4, 400 mil (option 6)</td><td></td><td> $\\geq 8$ </td><td>mm</td></tr><tr><td>SMD-4, 400 mil (option 8)</td><td></td><td> $\\geq 8$ </td><td>mm</td></tr><tr><td rowspan=\"4\">Clearance</td><td>DIP-4</td><td></td><td> $\\geq 7$ </td><td>mm</td></tr><tr><td>SMD-4 (option 7)</td><td></td><td> $\\geq 7$ </td><td>mm</td></tr><tr><td>DIP-4, 400 mil (option 6)</td><td></td><td> $\\geq 8$ </td><td>mm</td></tr><tr><td>SMD-4, 400 mil (option 8)</td><td></td><td> $\\geq 8$ </td><td> $mm$ </td></tr><tr><td colspan=\"2\">Insulation thickness</td><td>DTI</td><td>0.4</td><td>mm</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 100,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "Optocoupler devices are renowned for their high reliability in the areas of isolation and safety. The safety and insulation ratings table serves as a quick reference for all key parameters the device is qualified for. The number of safety agency approvals may vary from product to product, even according to available product options. All agency certificates are available on our website at the specific product page."
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "Typical agency approvals are:"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "\\- UL1577, file no. E52744"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "• DIN EN 60747-5-5 (VDE 0884-5)"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "• CQC GB4943.1-2011 & GB8898-2011"
+    },
+    {
+      "block_idx": 105,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "• FIMKO EN 60065, EN 60950-1"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "• cUL"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "The concise data in the figure 9 table refers to specific safety norms and standards for which a separate document may be needed to fully understand the mandatory safety requirements for the intended application: www.vishay.com/optocouplers/related/#agycer"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "Application Note 01"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "Revision: 01-Apr-15"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "6"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "Document Number: 84256"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > SAFETY AND INSULATION RATINGS",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 118,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Guidelines for Reading an Optocoupler Datasheet"
+    },
+    {
+      "block_idx": 119,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "TYPICAL STATIC GRAPHS"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "Certain characteristics are best shown graphically within a parameter range. These graphs provide a quick reference to estimate variables or trends for any specific condition."
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "For the emitter side, the diagram in figure 10 provides the most relevant curves for the infrared diode and shows its I-V characteristics as a function of forward voltage at different temperatures. Ideally, the emitter is driven with constant current to maintain a steady forward current across the rated ambient temperature."
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "On the output side, figure 11 shows a typical collector-emitter voltage ( $V_{CE}$ ) sweep, similar to a bipolar NPN or PNP transistor output curve. It consists of collector-emitter voltage ( $V_{CE}$ ) and collector current ( $I_{C}$ ) as a function of the base current ( $I_{B}$ ). With optocouplers, the emitter forward current ( $I_{F}$ ) is approximately equivalent to the transistor's base current ( $I_{B}$ ) and is plotted as forward current ( $I_{F}$ ) in various steps. The higher the forward current ( $I_{F}$ ), the higher are the base current ( $I_{B}$ ) and collector current ( $I_{C}$ ) for a given collector-emitter voltage ( $V_{CE}$ )."
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "Application Note 01"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "Revision: 01-Apr-15"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "7"
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL STATIC GRAPHS",
+      "content": "Document Number: 84256"
+    },
+    {
+      "block_idx": 133,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Guidelines for Reading an Optocoupler Datasheet"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "The phototransistor in full-saturated state, also known as full-switched, has a collector-emitter voltage ( $V_{CE}$ ) of 0.4 V or lower, as shown in figure 12. Comparing to bipolar transistors, the different curves are defined with the forward current ( $I_{F}$ ) of the emitting diode instead of the base current ( $I_{B}$ ). With optocouplers, the phototransistor base is the photocurrent as the product of the forward current on the emitter side, and it is plotted in various steps."
+    },
+    {
+      "block_idx": 135,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Basically, there are two operating modes for phototransistor optocouplers: linear mode (non-saturated) and logic mode (saturated)."
+    },
+    {
+      "block_idx": 136,
+      "type": "figure",
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "caption": "Fig. 13 - Optocoupler in Common Collector C-C (left) and Common Emitter C-E (right) Configurations",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_016__p00/images/c2c55a4b35aded5ad4c6e5205141bc05bc3d865513afdfc331c85e88db6a1471.jpg",
+      "content": "Fig. 13 - Optocoupler in Common Collector C-C (left) and Common Emitter C-E (right) Configurations",
+      "vlm_transcription": "1) Figure type & purpose: Test circuit diagrams for optocoupler configurations, illustrating the electrical connections for Common Collector (left) and Common Emitter (right) output stages.\n\n2) Axes & units: Not applicable (no graph; schematic diagrams).\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: Not applicable (no curves or numerical data).\n\n4) Parameter coupling or stress constraints shown:  \n- Left (Common Collector): Output voltage (Vout) is taken from the emitter, with the collector connected to VCC2. The LED current (IF) flows through RLED. The output voltage is approximately VCC2 minus the base-emitter voltage (VBE) of the phototransistor.  \n- Right (Common Emitter): Output voltage (Vout) is taken from the collector, with the emitter grounded. The LED current (IF) flows through RLED. The output voltage is VCC2 minus the voltage drop across RL (IL × RL), where IL ≈ IC.  \n- Both configurations show the phototransistor's base driven by the LED's emitted light, with the output current (IC) proportional to the input current (IF) via the current transfer ratio (CTR).  \n- RLED limits the LED forward current (IF).  \n- RL sets the output load and affects the output voltage swing.  \n- VCC1 and VCC2 are separate power supplies for the input (LED) and output (transistor) sides, respectively.  \n- The circuits demonstrate the two primary output configurations for optocouplers, with the Common Emitter providing voltage gain and inversion, while the Common Collector provides voltage buffering with near-unity gain."
+    },
+    {
+      "block_idx": 137,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "In logic mode the output signal is either logic high ( $\\sim V_{CC2}$ ) or logic low ( $\\sim$ ground potential). Logic high is represented by the same voltage as the supply rails and logic low is represented by approximately the same voltage as ground, 0 V. In linear (non-saturated) mode the output voltage can be set to a fraction of $V_{CC2}$ . In addition to selecting if the phototransistor needs to be in saturated or non-saturated mode, its signal reproduction between input and output, the emitter ( $V_{CC1}$ with current limit resistor) and detector with $R_{L}$ , pull-up or pull-down, can be made inverting or non-inverting. Figure 13 shows these two possible arrangements. For silicon-based phototransistors, the saturation voltage between the collector and emitter (C-E) would be 0.4 V or less. For applications where current drive is not the main criteria, but instead a low current drive with a small emitter forward current is desired, the non-saturated or linear mode is frequently the best approach where AC signal transmission performance is of importance. The collector current ( $I_{C}$ ) and the forward current ( $I_{F}$ ) are adjusted so that the transistor output in the active state would provide enough AC amplitude as needed at a specific DC bias point."
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "For more information on optocouplers in IC logic designs, refer to www.vishay.com/doc?83741."
+    },
+    {
+      "block_idx": 139,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Optocouplers can be stacked in parallel so that a single controlled signal, driving the infrared emitter side, may provide two separated and isolated output types. When stacking multiple couplers, the current sharing needs some consideration. The emitter infrared diode has a negative temperature coefficient, thus even when the ambient temperature is equal for all emitters, any emitter with a slightly higher junction temperature will be drawing more current than the rest. When multiple optocouplers are required in a stacked configuration, a constant current source should be considered to provide a constant forward current."
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 143,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Application Note 01"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Revision: 01-Apr-15"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "8"
+    },
+    {
+      "block_idx": 148,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Document Number: 84256"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 150,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Guidelines for Reading an Optocoupler Datasheet"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "CTR is a ratio comparable to the gain ( $\\beta$ ) of a standard transistor, except that it is expressed as a ratio of the collector current ( $I_{C}$ ) divided by the forward current ( $I_{F}$ ) and multiplied by 100 %. Thus, $CTR = I_{C}/I_{F} \\times 100 \\%$ . Furthermore, the CTR is affected by the forward current ( $I_{F}$ ), the collector-emitter voltage ( $V_{CE}$ ), and the ambient temperature ( $T_{amb}$ )."
+    },
+    {
+      "block_idx": 152,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "The normalized form of the CTR graph in figure 14 provides a reference for a quick estimation on the variation of the CTR at a given forward current ( $I_{F}$ ) and at ambient temperatures ranging from -55 °C to +100 °C."
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Because optocouplers are provided in a large selection of CTR groups (binning), it is advantageous to have a method for establishing a factor that can provide a quick cross comparison between all available CTR groups. We use normalization scaling to accomplish just that. Normalization is the scaling of data to a nominal condition and it is mostly done at 25 °C and the coupler-specific forward current, as the graph in figure 15 shows ( $N_{CTR}$ at $T_{amb} = 25\\ ^{\\circ}C$ and $I_{F} = 5\\ mA$ is 1.0)."
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "For a more detailed description regarding normalized curves, please read our application note AN45, available at www.vishay.com/doc?83706."
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 156,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Application Note 01"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Revision: 01-Apr-15"
+    },
+    {
+      "block_idx": 162,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "9"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Document Number: 84256"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 165,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Guidelines for Reading an Optocoupler Datasheet"
+    },
+    {
+      "block_idx": 166,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "TYPICAL DYNAMIC GRAPHS"
+    },
+    {
+      "block_idx": 167,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "This group of graphs provides information on the AC characteristics of the optocoupler."
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "The frequency cut-off graph of figure 15 provides information regarding the highest effective frequency of a small AC signal that can be transmitted through the optocoupler. It is actually the frequency at which the output signal reaches half the amplitude, which is defined at -3 dB. The different curves show different load resistances."
+    },
+    {
+      "block_idx": 169,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "The phase-angle sweep across the operating frequency for a given collector-emitter voltage ( $V_{CE}$ ) and load resistance ( $R_{L}$ ) provides a quick phase-angle reference for popular optocoupler applications such as SMPS (switched mode power supply), which transfers power from a source switching between low-dissipation states and minimizes the wasted energy, where the optocoupler is generally used for the isolated feedback loop. The impedance of a capacitor is inversely proportional to the frequency and capacitance, and since the phototransistor $C_{out}$ is very small, it is a high impedance at moderated low frequencies. However, as we design for higher frequencies the high impedance will drop, and thus the presence of parasitic capacitance has a significant effect on the voltage gain and phase. The phase shift as a function of frequency (figure 17) at different load resistance ( $R_{L}$ ) can be estimated from the above graph."
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 173,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "Application Note 01"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 175,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 176,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "Revision: 01-Apr-15"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "10"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 179,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > TYPICAL DYNAMIC GRAPHS",
+      "content": "Document Number: 84256"
+    },
+    {
+      "block_idx": 180,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Guidelines for Reading an Optocoupler Datasheet"
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Datasheets also provide dynamic characteristic information, as is the case with phototransistor switching under specific conditions such as collector current ( $I_{C}$ ) and collector-emitter voltage ( $V_{CE}$ ), providing a sweep across load resistance ( $R_{L}$ ). The graph in figure 18 provides a quick reference for the tendencies of turn-on ( $t_{on}$ ) and turn-off ( $t_{off}$ ) switching time in microsecond units. This information, together with the data in the figure 7 table, can provide a more accurate estimate on total switching times. If a base connection is available in the optocoupler, it can be used to adjust the switching time performance. For detailed information on improving switching time, see application note AN41, available at www.vishay.com/doc?83590."
+    },
+    {
+      "block_idx": 182,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "PACKAGING INFORMATION"
+    },
+    {
+      "block_idx": 183,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "The packaging information consists of a detailed drawing of the packages that are available, with a recommended footprint. Further, marking is shown that is applied to every component for recognition."
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "PACKAGE DIMENSIONS in millimeters"
+    },
+    {
+      "block_idx": 185,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_016__p00/images/8b57c19d4b433a54b0ffae13211bfd9b3484481b7c339809264c1c4ffe2eff59.jpg",
+      "content": "",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for an optocoupler package, showing three different package options (Option 6, 7, 8) and a detailed view of the lead configuration. The purpose is to specify the physical dimensions and tolerances for manufacturing and assembly.\n\n2) Axes & units: The drawing uses a 2D Cartesian coordinate system with dimensions in millimeters (mm). All measurements are linear, with no explicit axes labeled.\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Overall height: 6.5 ± 0.5 mm\n- Overall width: 4.58 ± 0.5 mm\n- Pin 1 identifier: 1.2 ± 0.1 mm from top edge, 0.85 ± 0.1 mm from side edge\n- Lead length: 2.54 ± 0.25 mm\n- Lead spacing: 3.5 ± 0.3 mm\n- Lead thickness: 0.5 ± 0.1 mm\n- Lead width: 1.2 ± 0.1 mm\n- Lead height: 2.8 ± 0.5 mm\n- Lead tip thickness: 0.5 typ.\n- Lead tip width: 3.3 ± 0.5 mm\n- Option 6: 7.62 typ. width, 3.5 ± 0.3 mm height, 2.7 min. lead length, 10.16 typ. overall length\n- Option 7: 7.62 typ. width, 3.5 ± 0.3 mm height, 8 min. lead length, 10.16 ± 0.3 mm overall length, 0.6 min. lead tip width, 0.35 +0.28/-0.03 mm lead tip thickness\n- Option 8: 7.62 typ. width, 3.5 ± 0.3 mm height, 9.27 min. lead length, 12.1 max. overall length, 0.25 ± 0.1 mm lead tip thickness\n- Additional details: R 0.25 mm radius, 0.76 mm lead tip width, 1.52 mm lead tip height, 8 min. lead length, 11.05 mm"
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "\\- The VDE logo is only marked on option 1 parts. Option information is not marked on the part."
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "\\- Tape and reel suffix (T) is not part of the package marking."
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 190,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 192,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "Application Note 01"
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 194,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "Revision: 01-Apr-15"
+    },
+    {
+      "block_idx": 195,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "11"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > PACKAGING INFORMATION",
+      "content": "Document Number: 84256"
+    },
+    {
+      "block_idx": 198,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Guidelines for Reading an Optocoupler Datasheet"
+    },
+    {
+      "block_idx": 199,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "caption": "PACKING INFORMATION",
+      "content": "<table><tr><td colspan=\"4\">DEVICE PER TUBE</td></tr><tr><td>TYPE</td><td>UNITS/TUBE</td><td>TUBES/BOX</td><td>UNITS/BOX</td></tr><tr><td>DIP-4</td><td>100</td><td>40</td><td>4000</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 200,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "caption": "Fig. 17 - Tape and Reel Shipping Medium",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_016__p00/images/cc483cc26cbdcf3bf88bfb5986efaa63ae98b70b38b5302b658294f0b9b25981.jpg",
+      "content": "Fig. 17 - Tape and Reel Shipping Medium",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing of a tape and reel shipping medium for an optocoupler, showing the physical layout and key features for handling and identification.\n\n2) Axes & units: The drawing includes a vertical dimension labeled \"13\"\", indicating the diameter of the reel in inches.\n\n3) Exact inflection points, numerical limits, slopes, tolerances, or formulas: The reel has a diameter of 13 inches. It features a central core with a \"Tape slot in core\" for mounting. A label area is present on the top surface, which can be a \"Regular, special, or bar code label\" for identification.\n\n4) Parameter coupling or stress constraints shown: The diagram indicates the physical constraints for the tape and reel packaging, including the diameter and the central core slot for tape placement. The label area is for identification, which may be relevant for traceability and inventory management."
+    },
+    {
+      "block_idx": 201,
+      "type": "figure",
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "caption": "Fig. 18 - Tape and Packing for Option 7 (1000 units per reel)",
+      "footnote": "",
+      "img_rel_path": "parts/en_manual_016__p00/images/300dfb0391aa72a55267346128ca02adf82f4481a734cde99171f815ff31d5b8.jpg",
+      "content": "Fig. 18 - Tape and Packing for Option 7 (1000 units per reel)",
+      "vlm_transcription": "1) Figure type & purpose: Mechanical dimension drawing for a tape and reel packaging system for optocouplers, specifically for Option 7 (1000 units per reel). It shows the physical layout and critical dimensions for the tape, including component placement, hole spacing, and reel dimensions.\n\n2) Axes & units: The drawing is a 2D schematic with no explicit axes. Dimensions are given in millimeters (mm).\n\n3) Exact inflection points, numerical limits, tolerances, or formulas:\n- Component hole diameter: Ø1.55 ± 0.05 mm\n- Center-to-center spacing between component holes: 2 ± 0.1 mm\n- Center-to-center spacing between mounting holes: 4 ± 0.1 mm\n- Distance from component hole to edge of tape: 1.75 ± 0.1 mm\n- Distance from mounting hole to edge of tape: 7.5 ± 0.1 mm\n- Total tape width: 16 ± 0.3 mm\n- Component placement spacing: 12 ± 0.1 mm\n- Tape thickness: 0.3 ± 0.05 mm\n\n4) Parameter coupling or stress constraints shown: The drawing defines the mechanical constraints for automated handling and assembly. The tight tolerances (e.g., ±0.1 mm) ensure proper alignment with pick-and-place machinery. The spacing between component holes and mounting holes is critical for securing the tape to the reel and for accurate component placement during manufacturing. The tape thickness and hole dimensions are designed to withstand the mechanical stresses of the tape and reel system without deformation."
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "As a second overview, there is information about the quantities in a tube, box, or tape-and-reel, together with a drawing of the delivered form."
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > Guidelines for Reading an Optocoupler Datasheet",
+      "content": "For detailed information about the packaging see www.vishay.com/doc?83714."
+    },
+    {
+      "block_idx": 204,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "DESIGN-IN CONSIDERATIONS"
+    },
+    {
+      "block_idx": 205,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "When designing with optocouplers, there are some CTR dependencies worth considering. To build a robust application, all foreseeable factors that can influence performance must be considered."
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "There are four basic considerations summarized below:"
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "1. Saturated and non-saturated CTR"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "A datasheet provides detailed graphs for non-saturated as well as saturated curves for logic applications."
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "2. Change in forward current"
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "Based on datasheet graphs and depending on the device type, $I_{F}$ needs to be adjusted."
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "3. Adjustment for temperature deviation"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "The graphs from the datasheet cover the entire ambient temperature range, providing easy correlation for CTR estimates."
+    },
+    {
+      "block_idx": 213,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "4. Degradation factor / lifetime"
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "For optocouplers, the lifetime is primarily affected by ambient temperature and forward current. The expected lifetime is generally defined to when a device has reached a 50 % CTR reduction from its original value."
+    },
+    {
+      "block_idx": 215,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 217,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "Application Note 01"
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 219,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "Revision: 01-Apr-15"
+    },
+    {
+      "block_idx": 220,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "12"
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "THIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 222,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "Document Number: 84256"
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "APPLICATION NOTE"
+    },
+    {
+      "block_idx": 224,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > DESIGN-IN CONSIDERATIONS",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com"
+    },
+    {
+      "block_idx": 225,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet",
+      "content": "Guidelines for Reading an Optocoupler Datasheet"
+    },
+    {
+      "block_idx": 226,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "USEFUL LINKS"
+    },
+    {
+      "block_idx": 227,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "To access our comprehensive library of optocoupler application notes, please visit:"
+    },
+    {
+      "block_idx": 228,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "www.vishay.com/doc?83713 (product options),"
+    },
+    {
+      "block_idx": 229,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "www.vishay.com/optocouplers/related/#appnot (application notes),"
+    },
+    {
+      "block_idx": 230,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "www.vishay.com/optocouplers/related/#agycer (safety agency certificates),"
+    },
+    {
+      "block_idx": 231,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "www.vishay.com/optocouplers/related/#promat (application literature),"
+    },
+    {
+      "block_idx": 232,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "and www.vishay.com/optocouplers/related/#spice (PSpice models)."
+    },
+    {
+      "block_idx": 233,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "Due to the continuous need for product improvements, datasheets are intended to provide the most accurate data at the time of publishing. However, our continuous improvement program also means that product data and specifications are subject to change without notice. Please refer to our disclaimer document, available at www.vishay.com/doc?91000."
+    },
+    {
+      "block_idx": 234,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "VISHAY®"
+    },
+    {
+      "block_idx": 235,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "www.vishay.com"
+    },
+    {
+      "block_idx": 236,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "Application Note 01"
+    },
+    {
+      "block_idx": 237,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "Vishay Semiconductors"
+    },
+    {
+      "block_idx": 238,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "Revision: 01-Apr-15"
+    },
+    {
+      "block_idx": 239,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "13"
+    },
+    {
+      "block_idx": 240,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "Document Number: 84256"
+    },
+    {
+      "block_idx": 241,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "For technical questions, contact: optocoupleranswers@vishay.com\nTHIS DOCUMENT IS SUBJECT TO CHANGE WITHOUT NOTICE. THE PRODUCTS DESCRIBED HEREIN AND THIS DOCUMENT ARE SUBJECT TO SPECIFIC DISCLAIMERS, SET FORTH AT www.vishay.com/doc?91000"
+    },
+    {
+      "block_idx": 242,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "Guidelines for Reading an Optocoupler Datasheet > USEFUL LINKS",
+      "content": "APPLICATION NOTE"
+    }
+  ]
+}

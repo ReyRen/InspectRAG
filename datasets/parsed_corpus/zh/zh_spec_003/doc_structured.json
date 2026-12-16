@@ -1,0 +1,1886 @@
+{
+  "doc_id": "zh_spec_003",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "BSJ37-0.1W-50Ω-F-3dB-±0.05dB_四川永星电子有限公司_详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/BSJ37-0.1W-50Ω-F-3dB-±0.05dB_四川永星电子有限公司_详细规范.pdf",
+  "total_pages": 14,
+  "num_parts": 1,
+  "size_bytes": 277059,
+  "sha256": "5bbeae2ab9e8de0a08a0011e28851e04b5e43c0ce6771f66df7e5aaa0f96b035",
+  "num_blocks": 230,
+  "num_vlm_transcribed": 5,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "BSJ37-0.1W-50Ω-F-3dB-±0.05dB_四川永星电子有限公司_详细规范.pdf",
+      "content": "版本: 第 C 版"
+    },
+    {
+      "block_idx": 1,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "四川永星电子有限公司企业标准",
+      "content": "四川永星电子有限公司企业标准"
+    },
+    {
+      "block_idx": 2,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "四川永星电子有限公司企业标准",
+      "content": "Q/RU 327-2014"
+    },
+    {
+      "block_idx": 3,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "BSJ型衰减器详细规范",
+      "content": "BSJ型衰减器详细规范"
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "BSJ型衰减器详细规范",
+      "content": "拟制：姜永科"
+    },
+    {
+      "block_idx": 5,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "BSJ型衰减器详细规范",
+      "content": "审核：王元宇"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "BSJ型衰减器详细规范",
+      "content": "会签：陈雷，陈其侠，刘宇"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "BSJ型衰减器详细规范",
+      "content": "标准化： 李孟鲜"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "BSJ型衰减器详细规范",
+      "content": "审批：陈雷"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "BSJ型衰减器详细规范",
+      "content": "总工程师： 王华昌"
+    },
+    {
+      "block_idx": 10,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "BSJ型衰减器详细规范",
+      "content": "2020-12-01 发布"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "BSJ型衰减器详细规范",
+      "content": "2020-12-31 实施"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "BSJ型衰减器详细规范",
+      "content": "四川永星电子有限公司批准"
+    },
+    {
+      "block_idx": 13,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "前言"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "本规范是根据 GB/T 1.1-2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》制定的。"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "本规范参照了 GB/T 5729-2003《电子设备用固定电阻器 第1部分：总规范》的技术要求。"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "本规范所代替的标准为：Q/RU 327-2014，本规范与 Q/RU 327-2014 相比，主要有下列变化："
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "a) 产品名称中删除“薄膜”两字；"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "b) 产品材料中按照厚膜印刷工艺使用材料进行编辑；"
+    },
+    {
+      "block_idx": 19,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "c) 删除反射参数表格;"
+    },
+    {
+      "block_idx": 20,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "d) 仅保留 BSJ37、BSJ19 两个型号，外观尺寸中 8.5mm 变更至 9.5mm；"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "e) 将原 BSJ19A 偏离项目增加至本规范中；"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "f) 周期检验改为：每 12 个月进行一次，在停产六个月以上又恢复生产时，都应进行周期检验；"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "g) 更新产品型号说明。"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "本规范起草单位：四川永星电子有限公司。"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "本规范主要起草人：张琳琪、姜永科。"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "BSJ型衰减器详细规范 > 前言",
+      "content": "I"
+    },
+    {
+      "block_idx": 27,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > BSJ型衰减器详细规范",
+      "content": "BSJ型衰减器详细规范"
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 1 范围",
+      "content": "本规范规定了 BSJ 型衰减器（以下简称电阻器）的详细要求。"
+    },
+    {
+      "block_idx": 30,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 1 范围",
+      "content": "本规范适用于 BSJ 型衰减器。"
+    },
+    {
+      "block_idx": 31,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 32,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 2 引用文件",
+      "content": "下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件，不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 2 引用文件",
+      "content": "GB/T 191-2008 包装储运图示标志"
+    },
+    {
+      "block_idx": 34,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 2 引用文件",
+      "content": "GB/T 2423.2-2008 电工电子产品环境试验 第二部分：试验方法 B：高温"
+    },
+    {
+      "block_idx": 35,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 2 引用文件",
+      "content": "GB/T 2423.3-2006 电工电子产品环境试验 第二部分：试验方法 试验 Cab: 恒定湿热试验"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 2 引用文件",
+      "content": "GB/T 2423.6-1995 电工电子产品环境试验 第二部分：试验方法 试验 Eb 和导则：碰撞"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 2 引用文件",
+      "content": "GB/T 2423.10-2008 电工电子产品环境试验 第二部分：试验方法 试验Fc：振动（正弦）"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 2 引用文件",
+      "content": "GB/T 2423.15-2008 电工电子产品环境试验 第二部分: 试验方法试验Ga和导则: 稳态加速度"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 2 引用文件",
+      "content": "GB/T 2423.22-2012 电工电子产品环境试验 第二部分：试验方法试验 N：温度变化"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 2 引用文件",
+      "content": "GB/T 2423.60-2008 电工电子产品环境试验 第二部分：试验方法试验 Ub：弯曲试验"
+    },
+    {
+      "block_idx": 41,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 2 引用文件",
+      "content": "GB/T 2828.1-2012 计数抽样检查程序第 1 部分: 按接收质量限 (AQL) 检索的逐批检验抽样计划"
+    },
+    {
+      "block_idx": 42,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 2 引用文件",
+      "content": "GB/T 5729-2003 电子设备用固定电阻器 第1部分：总规范"
+    },
+    {
+      "block_idx": 43,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 44,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.1 结构和外形",
+      "content": "3.1 结构和外形"
+    },
+    {
+      "block_idx": 45,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.1.1 结构",
+      "content": "3.1.1 结构"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.1.1 结构",
+      "content": "BSJ 型衰减器为带引出线形式，其外形结构见图 1，引出线根部环氧包封材料超出产品边缘的尺寸应小于或者等于 3mm。圆引出线优选直径 0.56mm（亦可按用户要确定)，其中SW-1型衰减器第1引出线比其他引出线长度短（ $3 \\pm 1$ ） $\\mathrm{mm}$ 。"
+    },
+    {
+      "block_idx": 47,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.1.1 结构",
+      "caption": "图 1 外形结构图",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_003__p00/images/dc4b9898877bd0f07bb885ea2160f41ab734cf79f362bb939022f9f08d3ddf98.jpg",
+      "content": "图 1 外形结构图",
+      "vlm_transcription": "1) 图表类型与物理含义：  \n   该图为BSJ型衰减器的两种封装外形结构示意图，分别表示SW-1（双端口封装）和SL-1（四端口封装）的引脚布局与物理结构。\n\n2) 坐标轴名称与单位：  \n   无坐标轴，为二维平面示意图。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - SW-1：矩形封装，引脚编号为1、2、3、4，其中1和2为上侧引脚，3和4为下侧引脚，呈对称布局。  \n   - SL-1：矩形封装，引脚编号为1、2、3、4，从左至右依次排列，呈线性布局。  \n   未提供具体尺寸数值或公差信息。\n\n4) 体现的参数耦合或应力限制关系：  \n   无明确参数耦合或应力限制关系，仅展示封装结构与引脚配置。"
+    },
+    {
+      "block_idx": 48,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.1.2 电路形式",
+      "content": "3.1.2 电路形式"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.1.2 电路形式",
+      "content": "BSJ型衰减器电路形式为 $\\pi$ 型，见图2。"
+    },
+    {
+      "block_idx": 50,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.1.2 电路形式",
+      "caption": "图 2 电路形式",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_003__p00/images/eb4bf0319ab8a514ed2828cdfd097113f2c95f638118ba859d2351ca80304f99.jpg",
+      "content": "图 2 电路形式",
+      "vlm_transcription": "1) 图表类型与物理含义：该图为π型（Pi型）电阻衰减器的电路原理图，用于实现信号的衰减功能，常见于射频和微波系统中。\n\n2) 坐标轴名称与单位：无坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：图中包含三个电阻元件，分别标记为R1、R2和R3。具体参数未在图中直接标注，但根据文档标题“BSJ37-0.1W-50Ω-F-3dB-±0.05dB”，可推断该衰减器的特性阻抗为50Ω，衰减量为3dB，精度为±0.05dB。电阻R1、R2和R3的具体阻值需根据π型衰减器的设计公式计算得出。\n\n4) 体现的参数耦合或应力限制关系：π型衰减器的电阻值与特性阻抗和衰减量相关。具体关系为：R1 = Z0 * (10^(A/10) + 1) / (10^(A/10) - 1)，R2 = R3 = Z0 * (10^(A/10) - 1) / (10^(A/10) + 1)，其中Z0为特性阻抗（50Ω），A为衰减量（3dB）。这些参数确保了在50Ω系统中实现精确的3dB衰减。"
+    },
+    {
+      "block_idx": 51,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.2 材料",
+      "content": "3.2 材料"
+    },
+    {
+      "block_idx": 52,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.2 材料",
+      "content": "衰减器由衰减片、引出线等组成，衰减片是玻璃釉电阻浆料印刷在氧化铝或铍陶陶瓷基片上经高温烧结而成，使用镀锡铜线作为引出线焊接在衰减片，最后使用环氧包封料进行包封。"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.2 材料",
+      "content": "衰减器材料应符合本规范的规定，但当未指明确定的材料时，应使用已经过证明同样适用且能使衰减器满足本规范性能的原材料。任何一种材料的验收或者批准，都不能代替产品的验收。"
+    },
+    {
+      "block_idx": 54,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.3 主要技术指标",
+      "content": "3.3 主要技术指标"
+    },
+    {
+      "block_idx": 55,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.3.1 特性阻抗和允许偏差",
+      "content": "3.3.1 特性阻抗和允许偏差"
+    },
+    {
+      "block_idx": 56,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.3.1 特性阻抗和允许偏差",
+      "content": "衰减器特性阻抗为 $50 \\Omega$ 。阻抗允许偏差为 $\\pm 1\\%$ 和 $\\pm 2\\%$ ，其余规格特性阻抗和允许偏差可以双方协商供货。"
+    },
+    {
+      "block_idx": 57,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 4,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.3.2 衰减值及允许偏差",
+      "content": "3.3.2 衰减值及允许偏差"
+    },
+    {
+      "block_idx": 58,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.3.2 衰减值及允许偏差",
+      "content": "标称衰减值见表 1，其余规格可以双方协商供货。"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.3.2 衰减值及允许偏差",
+      "content": "4"
+    },
+    {
+      "block_idx": 60,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.3.2 衰减值及允许偏差",
+      "caption": "表 1 衰减值",
+      "content": "<table><tr><td>型号</td><td>标称衰减值(dB)</td></tr><tr><td>BSJ37、BSJ19</td><td>1~40</td></tr><tr><td>BSJ19A</td><td>1~30</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.3.2 衰减值及允许偏差",
+      "content": "衰减值的允许偏差为 $\\pm 0.1\\sqrt{0.1b}$ ，生产厂一律为直流测试，“b”为标称衰减值（单位dB）。对于（1～2）dB的衰减器，其衰减值精度规定为该精度对应的允许偏差再加上 $\\pm 0.02\\mathrm{dB}$ ，小于（0.1～1）dB的衰减器，其衰减值精度规定为 $\\pm 0.02\\mathrm{dB}$ 。"
+    },
+    {
+      "block_idx": 62,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.4 降功率曲线",
+      "content": "3.4 降功率曲线"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.4 降功率曲线",
+      "content": "衰减器应按图 3 所示的曲线降功耗使用。"
+    },
+    {
+      "block_idx": 64,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.5 额定功率与大气压力的关系",
+      "content": "3.5 额定功率与大气压力的关系"
+    },
+    {
+      "block_idx": 65,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.5 额定功率与大气压力的关系",
+      "content": "衰减器的额定功率与大气压力的关系应符合图 4 的规定。"
+    },
+    {
+      "block_idx": 66,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 5,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.6 使用条件",
+      "content": "3.6 使用条件"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.6 使用条件",
+      "content": "环境温度: $(-55 \\sim 125) ^{\\circ} \\mathrm{C}$ ;"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 5,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.6 使用条件",
+      "content": "5"
+    },
+    {
+      "block_idx": 69,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.6 使用条件",
+      "content": "相对湿度: (40±2) ℃时达 (93±3) %;"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.6 使用条件",
+      "content": "大气压力：(1～106)kPa;"
+    },
+    {
+      "block_idx": 71,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.6 使用条件",
+      "content": "振动频率（10～500）Hz，加速度为 $150 \\, m/s^{2}$"
+    },
+    {
+      "block_idx": 72,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.7 外形尺寸",
+      "content": "3.7 外形尺寸"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.7 外形尺寸",
+      "content": "当衰减器按本规范 4.5.2 条规定测试时，应符合本规范 3.1.1 条中结构和表 2 的尺寸规定。"
+    },
+    {
+      "block_idx": 74,
+      "type": "table",
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.7 外形尺寸",
+      "caption": "表 2 主要技术指标",
+      "content": "<table><tr><td>型号</td><td>特性阻抗(Ω)</td><td>衰减值范围(dB)</td><td>工作频率(MHz)</td><td>额定功率(W)</td><td>外形尺寸(mm)</td><td>外形结构形式</td><td>电路形式</td></tr><tr><td>BSJ37</td><td>50</td><td>1~40</td><td>≤100</td><td>0.1</td><td>9.5×11×3</td><td>SL-1</td><td>π型</td></tr><tr><td>BSJ19</td><td>50</td><td>1~40</td><td>≤100</td><td>0.2</td><td>9.5×11×3</td><td>SW-1</td><td>π型</td></tr><tr><td>BSJ19A</td><td>50</td><td>1~30</td><td>≤500</td><td>2</td><td>9.5×11×3</td><td>SW-1</td><td>π型</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 75,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.8 表面质量",
+      "content": "3.8 表面质量"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.8 表面质量",
+      "content": "对于带引出线的衰减器应包封环氧树脂保护层或其他涂覆保护层，保护层不应有裂纹或者明显的外来杂质，引出线距离衰减器本体 3mm 外不应有保护层，引出线上不应露出铜的明显伤痕。"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.8 表面质量",
+      "content": "衰减器的外观质量应符合外观样品要求，样品由制造厂主管部门批准。"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.8 表面质量",
+      "content": "当衰减器按本规范 4.5.3 条规定试验时，标志清晰可辨，涂覆层表面应无裂纹、无明显损伤、气泡。衰减器上至少应标出制造厂的产品型号、标称衰减值，标志在所有试验结束后应可辨认。"
+    },
+    {
+      "block_idx": 79,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.9 特性阻抗及允许偏差",
+      "content": "3.9 特性阻抗及允许偏差"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.9 特性阻抗及允许偏差",
+      "content": "当衰减器按本规范 4.5.4 条规定测试时，实际阻抗与标称阻抗之间允许偏差应符合 3.3.1 条的规定。"
+    },
+    {
+      "block_idx": 81,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.10 衰减值及允许偏差",
+      "content": "3.10 衰减值及允许偏差"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.10 衰减值及允许偏差",
+      "content": "当衰减器按本规范 4.5.5 条规定测试时，实际衰减值与标称衰减值之间允许偏差应符合 3.3.2 条和具体产品标准规定。"
+    },
+    {
+      "block_idx": 83,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.11 高温性能",
+      "content": "3.11 高温性能"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.11 高温性能",
+      "content": "当衰减器按本规范 4.5.6 条规定试验时，衰减器在 $(100 \\pm 3)$ ℃ 工作温度下，其衰减的变化与他对应允许偏差值比不大于 2。"
+    },
+    {
+      "block_idx": 85,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.12 弯曲",
+      "content": "3.12 弯曲"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.12 弯曲",
+      "content": "当衰减器按本规范 4.5.7 条规定试验时，试品的引出线应能承受两次同方向折"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.12 弯曲",
+      "content": "6"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.12 弯曲",
+      "content": "弯作用无裂纹和断裂现象。"
+    },
+    {
+      "block_idx": 89,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.13 机械负荷",
+      "content": "3.13 机械负荷"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.13 机械负荷",
+      "content": "当衰减器按本规范 4.5.8 条规定试验时，试品应能承受下列机械负荷作用而无机械损伤，其特性阻抗和衰减值的变化与它们对应的允许偏差之比不大于 1.5。"
+    },
+    {
+      "block_idx": 91,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.14 温度变化",
+      "content": "3.14 温度变化"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.14 温度变化",
+      "content": "当衰减器按本规范 4.5.9 条规定试验时，试品在 $(-55 \\sim +125)$ ℃ 温度下连续循环三次后，其表面不应有机械损伤，衰减值的变化与它们对应的允许偏差值之比不大于 2。"
+    },
+    {
+      "block_idx": 93,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.15 恒定湿热",
+      "content": "3.15 恒定湿热"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.15 恒定湿热",
+      "content": "当衰减器按本规范 4.5.10 条规定试验时，试品在温度为 $(40 \\pm 2)$ ℃，相对湿度为 $93_{-3}^{+2}\\%$ 的条件下，经过 96h 后，其特性阻抗和衰减值的变化与它们相对应的允许偏差之比不大于 2。"
+    },
+    {
+      "block_idx": 95,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.16 负荷试验",
+      "content": "3.16 负荷试验"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.16 负荷试验",
+      "content": "当衰减器按本规范 4.5.11 条规定试验时，要求试品应在（70±2）℃环境温度下承受额定功率的直流负荷 96h 后，其特性阻抗和衰减值的变化与它们相对应的允许偏差之比不大于 2。"
+    },
+    {
+      "block_idx": 97,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.17 长期连续负荷（仅适用于鉴定试验）",
+      "content": "3.17 长期连续负荷（仅适用于鉴定试验）"
+    },
+    {
+      "block_idx": 98,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 3.17 长期连续负荷（仅适用于鉴定试验）",
+      "content": "当衰减器按本规范 4.5.12 条规定时，要求试品应在（70±2）℃环境温度下承受额定功率的直流负荷 42 天（1000h）后，其特性阻抗和衰减值的变化与它们相对应的允许偏差之比不大于 2。"
+    },
+    {
+      "block_idx": 99,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 100,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.1 检验责任",
+      "content": "4.1 检验责任"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.1 检验责任",
+      "content": "无特殊规定，承制方应负责完成本规范规定的所有检验。必要时，订购方有权对本规范规定的任一检验项目进行检查。"
+    },
+    {
+      "block_idx": 102,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.2 检验分类:",
+      "content": "4.2 检验分类:"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.2 检验分类:",
+      "content": "a）鉴定检验；"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.2 检验分类:",
+      "content": "b) 质量一致性检验。"
+    },
+    {
+      "block_idx": 105,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.3 鉴定检验",
+      "content": "4.3 鉴定检验"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.3 鉴定检验",
+      "content": "在变更结构、变更重要工艺或者主要原材料时应按表 3 进行鉴定检验。"
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.3 鉴定检验",
+      "content": "鉴定检验按表 6 规定进行，鉴定样品由最高、最低衰减值代表组成。样品数 22只，由每种功率的最低衰减值（11 只）和最高衰减值（11 只）组成，抽取 9 只最低衰减值及 9 只最高衰减值进行 I 组成。将 I 组试验合格的 9 只最低衰减值及 9 只最高衰减值样品（I 组试验若产生不合格品，可从剩下的 4 只样品中补充），再进行 II、III、IV 阻试验，每组样品由 3 只最低衰减值和 3 只最高衰减值组成。"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.3 鉴定检验",
+      "content": "7"
+    },
+    {
+      "block_idx": 109,
+      "type": "table",
+      "page": 8,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.3 鉴定检验",
+      "caption": "表 3 鉴定试验",
+      "content": "<table><tr><td>组别</td><td>序列</td><td>试验项目</td><td>要求章条号</td><td>方法章条号</td><td>样品数(只)</td><td>允许失效数(只)</td></tr><tr><td rowspan=\"4\">I</td><td>1</td><td>外观尺寸</td><td>3.7</td><td>4.5.2</td><td rowspan=\"4\">18</td><td rowspan=\"4\">2</td></tr><tr><td>2</td><td>表面质量</td><td>3.8</td><td>4.5.3</td></tr><tr><td>3</td><td>特性阻抗及允许偏差</td><td>3.9</td><td>4.5.4</td></tr><tr><td>4</td><td>衰减值及允许偏差</td><td>3.10</td><td>4.5.5</td></tr><tr><td rowspan=\"3\">II</td><td>1</td><td>高温性能</td><td>3.11</td><td>4.5.6</td><td rowspan=\"3\">6</td><td rowspan=\"3\">1</td></tr><tr><td>2</td><td>负荷试验</td><td>3.16</td><td>4.5.11</td></tr><tr><td>3</td><td>机械负荷</td><td>3.13</td><td>4.5.8</td></tr><tr><td rowspan=\"3\">III</td><td>1</td><td>弯曲</td><td>3.12</td><td>4.5.7</td><td rowspan=\"3\">6</td><td rowspan=\"3\">1</td></tr><tr><td>2</td><td>温度变化</td><td>3.14</td><td>4.5.9</td></tr><tr><td>3</td><td>恒定湿热</td><td>3.15</td><td>4.6.10</td></tr><tr><td>IV</td><td>1</td><td>长期连续负荷</td><td>3.17</td><td>4.5.12</td><td>6</td><td>1</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 110,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4 质量一致性检验",
+      "content": "4.4 质量一致性检验"
+    },
+    {
+      "block_idx": 111,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.1 检验组成",
+      "content": "4.4.1 检验组成"
+    },
+    {
+      "block_idx": 112,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.1 检验组成",
+      "content": "质量一致性检验由 A 组检验（逐批检验）和 C 组检验（周期检验）组成。"
+    },
+    {
+      "block_idx": 113,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.2 A 组检验（逐批检验）",
+      "content": "4.4.2 A 组检验（逐批检验）"
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.2 A 组检验（逐批检验）",
+      "content": "A 组检验按表 4 规定的检验项目和顺序进行，表中的章条号除注明外均为本规范条款，根据 GB/T 2828.1-2012 中一般检查水平为 II 的一次正常检查抽样方案随机抽取所需样品。"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.2 A 组检验（逐批检验）",
+      "content": "产品合格质量水平：特性阻抗、衰减值及允许偏差 AQL=1.5，外形尺寸、表面质量 AQL=2.5。"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.2 A 组检验（逐批检验）",
+      "content": "8"
+    },
+    {
+      "block_idx": 117,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.2 A 组检验（逐批检验）",
+      "caption": "表 4 试验项目与要求",
+      "content": "<table><tr><td>序号</td><td>试验项目</td><td>要求章条号</td><td>方法章条号</td></tr><tr><td>1</td><td>外形尺寸</td><td>3.7</td><td>4.5.2</td></tr><tr><td>2</td><td>表面质量</td><td>3.8</td><td>4.5.3</td></tr><tr><td>3</td><td>特性阻抗及允许偏差</td><td>3.9</td><td>4.5.4</td></tr><tr><td>4</td><td>衰减值及允许偏差</td><td>3.10</td><td>4.5.5</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 118,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.3 A组检验拒收批",
+      "content": "4.4.3 A组检验拒收批"
+    },
+    {
+      "block_idx": 119,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.3 A组检验拒收批",
+      "content": "逐批检验不合格，此时该产品应退回制造单位进行 100% 的检验，剔除不合格，再次进行逐批检验，再次提交批应按照 GB/T 2828.1-2012 加严检验一次抽样方案及表 6 进行加严检验。"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.3 A组检验拒收批",
+      "content": "再次提交产品仍不合格时，该批产品不得再次提交验收。应分析原因，提出改进措施和该批产品的处理方法。"
+    },
+    {
+      "block_idx": 121,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.4 A 组检验样品的处理",
+      "content": "4.4.4 A 组检验样品的处理"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.4 A 组检验样品的处理",
+      "content": "经过逐批检验的样品，可以按合格品交给订货方。"
+    },
+    {
+      "block_idx": 123,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.5 C 组（周期）检验",
+      "content": "4.4.5 C 组（周期）检验"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.5 C 组（周期）检验",
+      "content": "周期检验，每 12 个月进行一次，在停产六个月以上又恢复生产时，都应进行周期检验。"
+    },
+    {
+      "block_idx": 125,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.5 C 组（周期）检验",
+      "content": "根据 GB/T 2829-2002《周期检查技术抽样程序及抽样表》中判别水平为III的二次抽样方案进行，试验所取样品，应按逐批检验项目检查后的合格品。若有不合格品，则应以合格品替换，产品代表提取样品数按表5中规定。"
+    },
+    {
+      "block_idx": 126,
+      "type": "table",
+      "page": 9,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.5 C 组（周期）检验",
+      "caption": "表 5 检验项目与要求",
+      "content": "<table><tr><td rowspan=\"2\">组别</td><td rowspan=\"2\">序号</td><td rowspan=\"2\">试验项目</td><td rowspan=\"2\">要求章条号</td><td rowspan=\"2\">方法章条号</td><td rowspan=\"2\">周期(月)</td><td rowspan=\"2\">样品数量</td><td colspan=\"2\">RQL=40</td></tr><tr><td>Ac</td><td>Re</td></tr><tr><td rowspan=\"3\">I</td><td>1</td><td>高温性能</td><td>3.11</td><td>4.5.6</td><td rowspan=\"3\">6</td><td rowspan=\"3\">6</td><td>0</td><td>2</td></tr><tr><td>2</td><td>负荷试验</td><td>3.16</td><td>4.5.11</td><td>1</td><td>2</td></tr><tr><td>3</td><td>机械负荷</td><td>3.13</td><td>4.5.8</td><td></td><td></td></tr><tr><td rowspan=\"3\">II</td><td>1</td><td>弯曲</td><td>3.12</td><td>4.5.7</td><td rowspan=\"3\">6</td><td rowspan=\"3\">6</td><td>0</td><td>2</td></tr><tr><td>2</td><td>温度变化</td><td>3.14</td><td>4.5.9</td><td>1</td><td>2</td></tr><tr><td>3</td><td>恒定湿热</td><td>3.15</td><td>4.5.10</td><td></td><td></td></tr></table>",
+      "footnote": "注：经周期试验的样品，不能入库或出厂。本周期试验结束前可按上一周期例行试验结果验收产品。",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 127,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.6 C 组检验不合格的处理",
+      "content": "4.4.6 C 组检验不合格的处理"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.6 C 组检验不合格的处理",
+      "content": "9"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.6 C 组检验不合格的处理",
+      "content": "如果样品未通过 C 组检验，承制方应分析原因，制定纠正措施。纠正措施落实后，应该追加的样品重新进行 C 组检验，待 C 组重新检验表明纠正措施是有效的时候才能给予最终的验收与交货。如果重新检验仍不合格，则应将有关不合格的情况和所采取的纠正措施资料提供给鉴定机构。"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.4.6 C 组检验不合格的处理",
+      "content": "本周期检验结束之前，可按上一周期检验结果验收产品。"
+    },
+    {
+      "block_idx": 131,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5 检验和试验方法",
+      "content": "4.5 检验和试验方法"
+    },
+    {
+      "block_idx": 132,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.1 检验准则",
+      "content": "4.5.1 检验准则"
+    },
+    {
+      "block_idx": 133,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.1 检验准则",
+      "content": "若无特殊规定，所有试验均在温度（15～35）℃，相对湿度（45～75）%，大气压为（86～106）kPa的正常气候条件下进行测试。除非另有规定，所有衰减器的测量，均在标准大气压条件下恢复2小时后进行。"
+    },
+    {
+      "block_idx": 134,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.1 检验准则",
+      "content": "试验样品在试验前，应在正常大气压条件下至少存放 24 小时。"
+    },
+    {
+      "block_idx": 135,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.2 外形尺寸",
+      "content": "4.5.2 外形尺寸"
+    },
+    {
+      "block_idx": 136,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.2 外形尺寸",
+      "content": "按 GB/T 5729-2003 中 4.4.2 规定和以下要求进行试验：外形尺寸用精度为 $0.02\\mathrm{mm}$ 的游标卡尺检查。"
+    },
+    {
+      "block_idx": 137,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.3 表面质量",
+      "content": "4.5.3 表面质量"
+    },
+    {
+      "block_idx": 138,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.3 表面质量",
+      "content": "按 GB/T 5729-2003 中 4.4.1 规定和以下要求进行试验：用目测法检查衰减器的标志和表面质量。"
+    },
+    {
+      "block_idx": 139,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.4 特性阻抗及允许偏差",
+      "content": "4.5.4 特性阻抗及允许偏差"
+    },
+    {
+      "block_idx": 140,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.4 特性阻抗及允许偏差",
+      "content": "根据 3.9 条和具体产品的规定进行试验:"
+    },
+    {
+      "block_idx": 141,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.4 特性阻抗及允许偏差",
+      "content": "试验方法:"
+    },
+    {
+      "block_idx": 142,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.4 特性阻抗及允许偏差",
+      "content": "a）将被测衰减器按下图5的方框图进行连接。"
+    },
+    {
+      "block_idx": 143,
+      "type": "figure",
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.4 特性阻抗及允许偏差",
+      "caption": "图5 测试方框图",
+      "footnote": "BSJ-被测衰减器；RCF-精密电桥或者电阻误差分选仪；Rp-精密电阻器；KZX-电阻箱。",
+      "img_rel_path": "parts/zh_spec_003__p00/images/7ef8547792844ae33e9ded2de7c72f926c44944e7902a93a2a72a46771fb6df6.jpg",
+      "content": "图5 测试方框图",
+      "vlm_transcription": "1) 图表类型与物理含义：测试方框图，用于描述BSJ型衰减器的测试连接配置，展示信号源、被测器件（DUT）和测量设备之间的连接关系。\n\n2) 坐标轴名称与单位：无坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：无具体数值、拐点或斜率趋势。\n\n4) 体现的参数耦合或应力限制关系：图中显示信号源（R C F）连接至被测器件（B S J），再连接至测量设备（Rp），表明测试过程中信号的传输路径和连接方式，但未提供具体的参数耦合或应力限制关系。"
+    },
+    {
+      "block_idx": 144,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.4 特性阻抗及允许偏差",
+      "content": "b）按被测衰减器的特性阻抗选好 Rp 的阻值；"
+    },
+    {
+      "block_idx": 145,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.4 特性阻抗及允许偏差",
+      "content": "10"
+    },
+    {
+      "block_idx": 146,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.4 特性阻抗及允许偏差",
+      "content": "c）按 RCF 的使用方法读出电阻数值 R;"
+    },
+    {
+      "block_idx": 147,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.4 特性阻抗及允许偏差",
+      "content": "d) 计算特性阻抗的允许偏差;"
+    },
+    {
+      "block_idx": 148,
+      "type": "equation",
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.4 特性阻抗及允许偏差",
+      "content": "$$\n\\Delta Z = \\frac {Z c - R}{Z c} * 100 \\% \\dots\\dots\\tag{1}\n$$"
+    },
+    {
+      "block_idx": 149,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.4 特性阻抗及允许偏差",
+      "content": "式中："
+    },
+    {
+      "block_idx": 150,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.4 特性阻抗及允许偏差",
+      "content": "Zc—被测衰减器特性阻抗值；"
+    },
+    {
+      "block_idx": 151,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.4 特性阻抗及允许偏差",
+      "content": "R—实测衰减器的阻抗值。"
+    },
+    {
+      "block_idx": 152,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.5 衰减值及允许偏差",
+      "content": "4.5.5 衰减值及允许偏差"
+    },
+    {
+      "block_idx": 153,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.5 衰减值及允许偏差",
+      "content": "根据 3.10 条和具体产品的规定进行试验。"
+    },
+    {
+      "block_idx": 154,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.5 衰减值及允许偏差",
+      "content": "直流衰减值及偏差测试:"
+    },
+    {
+      "block_idx": 155,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.5 衰减值及允许偏差",
+      "content": "a）将衰减器按图6的方框图进行连接。"
+    },
+    {
+      "block_idx": 156,
+      "type": "figure",
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.5 衰减值及允许偏差",
+      "caption": "图6 测试方框图",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_003__p00/images/954db2d4badf45948389530266abb476d75e5755eb39e1dacc274dcb301ca0cc.jpg",
+      "content": "图6 测试方框图",
+      "vlm_transcription": "1) 图表类型与物理含义：测试方框图，用于测量BSJ型衰减器的衰减值及允许偏差。  \n2) 坐标轴名称与单位：无坐标轴。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - 输入：W2  \n   - 输出：Rp  \n   - 被测器件：BSJ  \n   - 电源：Ec  \n   - 可变衰减器：W1  \n   - 参考电压：VSR  \n   - 电压源：VSC  \n   - 开关：K  \n   - 电源：DY  \n4) 体现的参数耦合或应力限制关系：  \n   - Ec为电源，为整个测试电路提供能量。  \n   - W1和W2为可变衰减器，用于调节输入信号的衰减程度。  \n   - BSJ为被测器件，其衰减值通过测量输入和输出信号的电压比来确定。  \n   - VSR为参考电压，用于校准测量系统。  \n   - VSC为电压源，为开关K提供工作电压。  \n   - K为开关，用于控制测试电路的通断。  \n   - DY为电源，为开关K提供工作电压。  \n   - Rp为输出端的负载电阻，用于模拟实际工作条件。"
+    },
+    {
+      "block_idx": 157,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.5 衰减值及允许偏差",
+      "content": "注：BSJ—被测试品；DY—数字电压表；K—双刀双掷开关；Ec—电池组；W1—1KΩ多圈电位器；W2—470Ω多圈电位器；Rp—±0.05%精密电阻器。"
+    },
+    {
+      "block_idx": 158,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.5 衰减值及允许偏差",
+      "content": "b) 把 Rp 接在被衰减器的 VSC 端;"
+    },
+    {
+      "block_idx": 159,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.5 衰减值及允许偏差",
+      "content": "c) 调整好 DY 的零点;"
+    },
+    {
+      "block_idx": 160,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.5 衰减值及允许偏差",
+      "content": "d) 将 K 拨向 VSr 端，测出衰减器输出端电平（调节 W1 和 W2 使其 VSr 为 1V），然后将 K 拨向 VSC 端，测出衰减器输出电平。"
+    },
+    {
+      "block_idx": 161,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.5 衰减值及允许偏差",
+      "content": "注：衰减值 $b = 20\\lg \\frac{VSC}{V_{Sr}}$ 即可求出实测衰减值，再将此值与标称衰减值进行比较，其误差应不大于具体产品标准。"
+    },
+    {
+      "block_idx": 162,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.6 高温性能",
+      "content": "4.5.6 高温性能"
+    },
+    {
+      "block_idx": 163,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.6 高温性能",
+      "content": "根据 3.11 条和以下要求进行试验:"
+    },
+    {
+      "block_idx": 164,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.6 高温性能",
+      "content": "将衰减器规定在专用高温测试夹具上，在常温下测试出衰减值 b1，然后放进 $(100 \\pm 3)$ ℃ 的烘箱内加热，并保温半小时后，依次测出其衰减值 b2。"
+    },
+    {
+      "block_idx": 165,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.6 高温性能",
+      "content": "测试仪器和方法同 4.5.5。"
+    },
+    {
+      "block_idx": 166,
+      "type": "text",
+      "heading_level": null,
+      "page": 11,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.6 高温性能",
+      "content": "11"
+    },
+    {
+      "block_idx": 167,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.7 弯曲",
+      "content": "4.5.7 弯曲"
+    },
+    {
+      "block_idx": 168,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.7 弯曲",
+      "content": "按 GB/T 2423.60-2008 中试验 Ub 条中方法 2 进行。"
+    },
+    {
+      "block_idx": 169,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.8 机械负荷",
+      "content": "4.5.8 机械负荷"
+    },
+    {
+      "block_idx": 170,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.8 机械负荷",
+      "content": "1. 振动：按 GB/T 2423.10-2008 进行试验，要求频率范围为 10～500Hz, 加速度 $150 \\, m/s^{2}$ ，振动在垂直和水平方向各 1 小时。"
+    },
+    {
+      "block_idx": 171,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.8 机械负荷",
+      "content": "2. 碰撞：按 GB/T 2423.6-1995 进行试验，要求峰值加速度为 $250 \\mathrm{~m} / \\mathrm{s}^{2}$ ，水平和垂直两个方向的碰撞各（ $1000 \\pm 10$ ）次。"
+    },
+    {
+      "block_idx": 172,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.8 机械负荷",
+      "content": "3. 稳态加速度：按 GB/T 2423.15-2008 进行试验，要求加速度 $200 \\mathrm{~m} / \\mathrm{s}^{2}$ ，垂直和顺着离心半径两个方向各 10 分钟。"
+    },
+    {
+      "block_idx": 173,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.9 温度变化",
+      "content": "4.5.9 温度变化"
+    },
+    {
+      "block_idx": 174,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.9 温度变化",
+      "content": "按 GB/T 2423.22-2002 中试验 Na 进行，不加负荷，依次按表 6 规定，试验后按 4.5.4, 4.5.5 条对其特性阻抗和衰减值进行测试。"
+    },
+    {
+      "block_idx": 175,
+      "type": "table",
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.9 温度变化",
+      "caption": "表 6 试验时间",
+      "content": "<table><tr><td>温度条件</td><td>保持时间(分)</td></tr><tr><td>负极限温度-55°C</td><td>30</td></tr><tr><td>室温(15~35)°C</td><td>15</td></tr><tr><td>正极限温度+125°C</td><td>30</td></tr><tr><td>室温(15~35)°C</td><td>15</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 176,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.10 恒定湿热",
+      "content": "4.5.10 恒定湿热"
+    },
+    {
+      "block_idx": 177,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.10 恒定湿热",
+      "content": "按 GB/T 2423.3-2006 中规定和以下要求进行试验:"
+    },
+    {
+      "block_idx": 178,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.10 恒定湿热",
+      "content": "试品在温度为（40±2）℃，相对湿度为 $93_{-3}^{+2}\\%$ 的条件下，经过 96 小时后，其特性阻抗和衰减值的变化与它们相对应的允许偏差之比不大于 2。"
+    },
+    {
+      "block_idx": 179,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.11 负荷试验",
+      "content": "4.5.11 负荷试验"
+    },
+    {
+      "block_idx": 180,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.11 负荷试验",
+      "content": "按以下要求进行试验:"
+    },
+    {
+      "block_idx": 181,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.11 负荷试验",
+      "content": "a）将试验品水平位置放置；"
+    },
+    {
+      "block_idx": 182,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.11 负荷试验",
+      "content": "b）试验电压按下式计算；"
+    },
+    {
+      "block_idx": 183,
+      "type": "equation",
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.11 负荷试验",
+      "content": "$$\n\\mathrm{U} = \\sqrt {P _ {H} Z _ {c}} \\dots\\dots\\tag {2}\n$$"
+    },
+    {
+      "block_idx": 184,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.11 负荷试验",
+      "content": "式中："
+    },
+    {
+      "block_idx": 185,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.11 负荷试验",
+      "content": "U—试验电压;"
+    },
+    {
+      "block_idx": 186,
+      "type": "text",
+      "heading_level": null,
+      "page": 12,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.11 负荷试验",
+      "content": "12"
+    },
+    {
+      "block_idx": 187,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.11 负荷试验",
+      "content": "$P_{H}$ —试品的额定功率；"
+    },
+    {
+      "block_idx": 188,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.11 负荷试验",
+      "content": "$Z_{c}$ —试品的特性阻抗。"
+    },
+    {
+      "block_idx": 189,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.11 负荷试验",
+      "content": "c）试验应在专用夹具上进行，每个试品的输出输入端应接入与特性阻抗 $Z_{C}$ 相同的匹配电阻 $R_{P}$ ，如图 7 所示。"
+    },
+    {
+      "block_idx": 190,
+      "type": "figure",
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.11 负荷试验",
+      "caption": "图 7 连接示意图",
+      "footnote": "注：图中 BSJ—被测试品；Rp—匹配电阻器",
+      "img_rel_path": "parts/zh_spec_003__p00/images/19761d9feba73c5aed9e42a9312b6925852e5eeab7620ca69a6c3dbf4ad3d1c9.jpg",
+      "content": "图 7 连接示意图",
+      "vlm_transcription": "1) 图表类型与物理含义：测试电路图，用于BSJ型衰减器的负荷试验，展示信号输入、输出及负载电阻Rp的连接方式。\n\n2) 坐标轴名称与单位：无坐标轴。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：输入端口1和2，输出端口1和2，负载电阻Rp。\n\n4) 体现的参数耦合或应力限制关系：信号从输入端口1和2进入，经过BSJ衰减器，从输出端口1和2输出，连接至负载电阻Rp，形成闭合回路，用于测试衰减器在特定负载条件下的性能。"
+    },
+    {
+      "block_idx": 191,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.11 负荷试验",
+      "content": "d) 试验结束后按4.5.4、4.5.5对其特性阻抗和衰减值进行测试。"
+    },
+    {
+      "block_idx": 192,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.12 长期连续负荷（仅适用于鉴定试验）",
+      "content": "4.5.12 长期连续负荷（仅适用于鉴定试验）"
+    },
+    {
+      "block_idx": 193,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 4.5.12 长期连续负荷（仅适用于鉴定试验）",
+      "content": "按 4.5.11 条试验方法，对产品进行长期连续负荷试验。在 48h、500h、1000h 三点分别对产品参数进行测试。"
+    },
+    {
+      "block_idx": 194,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5 交货准备",
+      "content": "5 交货准备"
+    },
+    {
+      "block_idx": 195,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.1 包装要求",
+      "content": "5.1 包装要求"
+    },
+    {
+      "block_idx": 196,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.1 包装要求",
+      "content": "衰减器应装入塑料袋或塑料板中，在装入硬纸盒内，盒内附有合格证，其上必须有检验员印章或代号，盒内只能装同一功率、同一标称阻值、同一允许偏差的产品，盒上应贴有标签，其上表明："
+    },
+    {
+      "block_idx": 197,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.1 包装要求",
+      "content": "a）制造厂的商标和厂名；"
+    },
+    {
+      "block_idx": 198,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.1 包装要求",
+      "content": "b) 衰减器的名称及型号;"
+    },
+    {
+      "block_idx": 199,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.1 包装要求",
+      "content": "c）额定功率；"
+    },
+    {
+      "block_idx": 200,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.1 包装要求",
+      "content": "d) 标称阻值及允许偏差;"
+    },
+    {
+      "block_idx": 201,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.1 包装要求",
+      "content": "e）数量及包装日期；"
+    },
+    {
+      "block_idx": 202,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.1 包装要求",
+      "content": "f）检验员印章的代号；"
+    },
+    {
+      "block_idx": 203,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.1 包装要求",
+      "content": "g）详细规范代号；"
+    },
+    {
+      "block_idx": 204,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.1 包装要求",
+      "content": "h）订货厂家。"
+    },
+    {
+      "block_idx": 205,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.2 装箱",
+      "content": "5.2 装箱"
+    },
+    {
+      "block_idx": 206,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.2 装箱",
+      "content": "装有衰减器的硬纸盒应放入防潮的箱内，箱与硬纸盒的间隙应以软泡沫等松软物填充，箱子重量不得超过 25Kg，箱内应有装箱单，其上标明："
+    },
+    {
+      "block_idx": 207,
+      "type": "text",
+      "heading_level": null,
+      "page": 13,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.2 装箱",
+      "content": "13"
+    },
+    {
+      "block_idx": 208,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.2 装箱",
+      "content": "a） 制造厂厂名；"
+    },
+    {
+      "block_idx": 209,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.2 装箱",
+      "content": "b）型号、额定功率；"
+    },
+    {
+      "block_idx": 210,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.2 装箱",
+      "content": "c）标称阻值及允许偏差；"
+    },
+    {
+      "block_idx": 211,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.2 装箱",
+      "content": "d) 盒数及总数量;"
+    },
+    {
+      "block_idx": 212,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.2 装箱",
+      "content": "e） 装箱日期；"
+    },
+    {
+      "block_idx": 213,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.2 装箱",
+      "content": "f）检验印章、装箱人员的姓名或者代号；"
+    },
+    {
+      "block_idx": 214,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.2 装箱",
+      "content": "g）装箱的表面应清晰地标明“向上”、“轻放”、“防潮”等字样或者示意标志。"
+    },
+    {
+      "block_idx": 215,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.3 运输",
+      "content": "5.3 运输"
+    },
+    {
+      "block_idx": 216,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.3 运输",
+      "content": "装箱的衰减器可采用任何交通工具运输，但应避免雨、雪的直接淋袭和机械损伤。"
+    },
+    {
+      "block_idx": 217,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.4 贮存",
+      "content": "5.4 贮存"
+    },
+    {
+      "block_idx": 218,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 5.4 贮存",
+      "content": "衰减器的贮存应在温度为（-10～40）℃，相对湿度不大于80%，周围无酸性、碱性等有害气体的库房中，其贮存期规定为2年。"
+    },
+    {
+      "block_idx": 219,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 6 说明事项",
+      "content": "6 说明事项"
+    },
+    {
+      "block_idx": 220,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 6.1 降额",
+      "content": "6.1 降额"
+    },
+    {
+      "block_idx": 221,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 6.1 降额",
+      "content": "衰减器在不超过 $25^{\\circ}$ C 的环境温度下可满负荷工作，当高于 $25^{\\circ}$ C 的环境温度下工作时，就按照本规范图 3 的规定降额。"
+    },
+    {
+      "block_idx": 222,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 6.2 安装",
+      "content": "6.2 安装"
+    },
+    {
+      "block_idx": 223,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 6.2 安装",
+      "content": "衰减器在剧烈的振动、冲击或二者兼有的使用环境中，衰减器的安装应牢固可靠，衰减器与安装件之间不应松动。"
+    },
+    {
+      "block_idx": 224,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 6.3 产品型号说明",
+      "content": "6.3 产品型号说明"
+    },
+    {
+      "block_idx": 225,
+      "type": "equation",
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 6.3 产品型号说明",
+      "content": "$$\n\\begin{array}{c} \\underline {{\\mathrm{BSJ19}}} - \\underline {{0 . 2 \\mathrm{W}}} - \\underline {{5 0 \\Omega}} - \\underline {{\\mathrm{F}}} - \\underline {{1 \\mathrm{dB}}} - \\underline {{\\pm 0 . 0 5 \\mathrm{dB}}} \\\\ (1) \\quad (2) \\quad (3) \\quad (4) \\quad (5) \\quad (6) \\end{array}\n$$"
+    },
+    {
+      "block_idx": 226,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 6.3 产品型号说明",
+      "content": "示例中：(1)型号；(2)功率；(3)特性阻抗；(4)阻抗允许偏差；（5）标称衰减值；（6）衰减值允许偏差"
+    },
+    {
+      "block_idx": 227,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 6.4 注意",
+      "content": "6.4 注意"
+    },
+    {
+      "block_idx": 228,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 6.4 注意",
+      "content": "当衰减器在高于 $150^{\\circ}$ C 的表面温度下工作时，用于制造本规范衰减器的涂料中，某些挥发性材料可能会出现所谓的“排气”过程，设计设备时应考虑到这种现象。"
+    },
+    {
+      "block_idx": 229,
+      "type": "text",
+      "heading_level": null,
+      "page": 14,
+      "breadcrumb": "BSJ型衰减器详细规范 > 6.4 注意",
+      "content": "14"
+    }
+  ]
+}

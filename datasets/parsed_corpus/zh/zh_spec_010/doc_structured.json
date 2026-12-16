@@ -1,0 +1,1103 @@
+{
+  "doc_id": "zh_spec_010",
+  "lang": "zh",
+  "space": "normative_spec",
+  "subdir": "详细规范",
+  "filename": "CAK45-A-35V-0.1μF-K+中国振华(集团)新云电子元器件有限责任公司(国营第四三二六厂)+详细规范.pdf",
+  "rel_path": "datasets/original/详细规范/CAK45-A-35V-0.1μF-K+中国振华(集团)新云电子元器件有限责任公司(国营第四三二六厂)+详细规范.pdf",
+  "total_pages": 10,
+  "num_parts": 1,
+  "size_bytes": 8984490,
+  "sha256": "f61038bfa83ded04e797522ba35e50eed461893f689469cab870351c41c5eae4",
+  "num_blocks": 133,
+  "num_vlm_transcribed": 3,
+  "blocks": [
+    {
+      "block_idx": 0,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "国营第四三二六厂企业军用标准"
+    },
+    {
+      "block_idx": 1,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "Q/MM20047-95\n代替Q/MM20047-94"
+    },
+    {
+      "block_idx": 2,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_010__p00/images/c41aa8389768472efe3428e6cc5c4d0da0fe946ac47a9b5657933c1dd85ae93d.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 3,
+      "type": "figure",
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_010__p00/images/084fcb9832eee8af165a39631b6f8819c88b5966ed18e345135d88c487e80ea1.jpg",
+      "content": "",
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 4,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "CAK45型有可靠性指标的片式固体电解质钽电容器\n详细规范"
+    },
+    {
+      "block_idx": 5,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 1,
+      "breadcrumb": "Capacitors, chip, fixed. electrolytic (solid electrolyte), tantalum, established reliability, style CAK45, detail specif",
+      "content": "Capacitors, chip, fixed. electrolytic (solid electrolyte), tantalum, established reliability, style CAK45, detail specification for"
+    },
+    {
+      "block_idx": 6,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Capacitors, chip, fixed. electrolytic (solid electrolyte), tantalum, established reliability, style CAK45, detail specif",
+      "content": "1995 - 08 - 10 发布"
+    },
+    {
+      "block_idx": 7,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Capacitors, chip, fixed. electrolytic (solid electrolyte), tantalum, established reliability, style CAK45, detail specif",
+      "content": "1995 - 08 - 20 实施"
+    },
+    {
+      "block_idx": 8,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Capacitors, chip, fixed. electrolytic (solid electrolyte), tantalum, established reliability, style CAK45, detail specif",
+      "content": "国营第四三二六厂 批准"
+    },
+    {
+      "block_idx": 9,
+      "type": "text",
+      "heading_level": null,
+      "page": 1,
+      "breadcrumb": "Capacitors, chip, fixed. electrolytic (solid electrolyte), tantalum, established reliability, style CAK45, detail specif",
+      "content": "发放单位 技术部\n发放编号 1995-8-04"
+    },
+    {
+      "block_idx": 10,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "国营第四三二六厂企业军用标准"
+    },
+    {
+      "block_idx": 11,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "Q/MM20047--95"
+    },
+    {
+      "block_idx": 12,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "代替Q/MM20047-94"
+    },
+    {
+      "block_idx": 13,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "拟制：张其号"
+    },
+    {
+      "block_idx": 14,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "审核：张敏"
+    },
+    {
+      "block_idx": 15,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "会签：方"
+    },
+    {
+      "block_idx": 16,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "标准化检查：袁其号"
+    },
+    {
+      "block_idx": 17,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "批准：冷时铭"
+    },
+    {
+      "block_idx": 18,
+      "type": "text",
+      "heading_level": null,
+      "page": 2,
+      "breadcrumb": "国营第四三二六厂企业军用标准",
+      "content": "332"
+    },
+    {
+      "block_idx": 19,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 3,
+      "breadcrumb": "国营第四三二六厂企军用标准",
+      "content": "国营第四三二六厂企军用标准"
+    },
+    {
+      "block_idx": 20,
+      "type": "heading",
+      "heading_level": 1,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器",
+      "content": "CAK45型有可靠性指标的片式固体电解质钽电容器"
+    },
+    {
+      "block_idx": 21,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器",
+      "content": "详细规范"
+    },
+    {
+      "block_idx": 22,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器",
+      "content": "Q/MM20047-95"
+    },
+    {
+      "block_idx": 23,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器",
+      "content": "代替Q/MM20047-94"
+    },
+    {
+      "block_idx": 24,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器",
+      "content": "Capacitors, chip, fixed. electrolytic (solid electrolyte), tantalum,"
+    },
+    {
+      "block_idx": 25,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器",
+      "content": "established reliability, style CAK45, detail specification for"
+    },
+    {
+      "block_idx": 26,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器",
+      "content": "本规范规定的电容器, 其全部要求由本规范和总规范 (GJB2283-95) 作出规定。"
+    },
+    {
+      "block_idx": 27,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 1 范围",
+      "content": "1 范围"
+    },
+    {
+      "block_idx": 28,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 1.1 主题内容",
+      "content": "1.1 主题内容"
+    },
+    {
+      "block_idx": 29,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 1.1 主题内容",
+      "content": "本规范规定了CAK45型有可靠性指标的片式固体电解质钽电容器的外形尺寸、技术要求和试验方法，以补充总规范中没有明确规定的内容。"
+    },
+    {
+      "block_idx": 30,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 1.2 适用范围",
+      "content": "1.2 适用范围"
+    },
+    {
+      "block_idx": 31,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 1.2 适用范围",
+      "content": "本规范适用于模压封装、烧结阳极、极性的CAK45型有可靠性指标的片式固体电解质钽电容器。该电容器适用于波峰焊、浸焊、再流焊、热压焊及其他安装方法。"
+    },
+    {
+      "block_idx": 32,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 2 引用文件",
+      "content": "2 引用文件"
+    },
+    {
+      "block_idx": 33,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 2 引用文件",
+      "content": "GJB2283 — 95 有可靠性指标的片式固体电解质钽电容器 总规范"
+    },
+    {
+      "block_idx": 34,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3 要求",
+      "content": "3 要求"
+    },
+    {
+      "block_idx": 35,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.1 设计和结构",
+      "content": "3.1 设计和结构"
+    },
+    {
+      "block_idx": 36,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.1 设计和结构",
+      "content": "3.1.1 电容器的结构、外形尺寸应符合图1和表1的规定。"
+    },
+    {
+      "block_idx": 37,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.1 设计和结构",
+      "content": "3.1.2 电容器的额定电压、标称电容量、降额电压、浪涌电压应符合表2规定。"
+    },
+    {
+      "block_idx": 38,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.1 设计和结构",
+      "content": "国营第四三二六厂 1995-08-10 发布"
+    },
+    {
+      "block_idx": 39,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.1 设计和结构",
+      "content": "1995-08-20 实施"
+    },
+    {
+      "block_idx": 40,
+      "type": "text",
+      "heading_level": null,
+      "page": 3,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.1 设计和结构",
+      "content": "1"
+    },
+    {
+      "block_idx": 41,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.1 设计和结构",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_010__p00/images/e0c965fcb11a3ceb6f3006eada45263f4de3c340f5f9d34374592dfa78d0cbe6.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，展示CAK45型片式固体电解质钽电容器的外部轮廓和关键尺寸。\n\n2) 坐标轴名称与单位：无坐标轴，为二维平面尺寸标注。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- L：电容器的总长度，单位为毫米（mm）。\n- W：电容器的总宽度，单位为毫米（mm）。\n- W1：电容器的内部有效宽度，单位为毫米（mm）。\n\n4) 体现的参数耦合或应力限制关系：图中未体现参数耦合或应力限制关系。"
+    },
+    {
+      "block_idx": 42,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.1 设计和结构",
+      "caption": "",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_010__p00/images/bdf600e805b1c14f6fb711c59f13e9f55d874d6e166f30b9fe2bc966fe681c27.jpg",
+      "content": "",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，展示CAK45型片式固体电解质钽电容器的端子结构与关键尺寸标注。\n\n2) 坐标轴名称与单位：无坐标轴，为二维平面示意图。\n\n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：\n- L1：端子焊片的长度尺寸，具体数值未在图中给出。\n\n4) 体现的参数耦合或应力限制关系：图中未体现参数耦合或应力限制关系。"
+    },
+    {
+      "block_idx": 43,
+      "type": "figure",
+      "page": 4,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.1 设计和结构",
+      "caption": "注：A、B壳正极引出端无小孔，C、E壳正极引出端有小孔。（以实物为准）",
+      "footnote": "",
+      "img_rel_path": "parts/zh_spec_010__p00/images/89d1e2f1a15046e872f0a00caa4ac940326f5ffc80a2ed31795eaa201b9e616e.jpg",
+      "content": "注：A、B壳正极引出端无小孔，C、E壳正极引出端有小孔。（以实物为准）",
+      "vlm_transcription": "1) 图表类型与物理含义：外形尺寸图，展示CAK45型片式固体电解质钽电容器的封装外形及关键尺寸标注。  \n2) 坐标轴名称与单位：无坐标轴，为二维平面尺寸图，尺寸单位为毫米（mm）。  \n3) 所有关键拐点数值、阈值边界、斜率趋势或尺寸/公式参数：  \n   - H：电容器总高度，标注为H（具体数值未在图中给出，需参考规范文档）。  \n   - M：电容器主体部分高度，标注为M（具体数值未在图中给出，需参考规范文档）。  \n4) 体现的参数耦合或应力限制关系：图中未体现参数耦合或应力限制关系，仅提供外形尺寸信息。"
+    },
+    {
+      "block_idx": 44,
+      "type": "table",
+      "page": 4,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.1 设计和结构",
+      "caption": "图 1 外形图 表 1 电容器的外形尺寸 mm",
+      "content": "<table><tr><td>外壳代号</td><td>L</td><td>W</td><td>H</td><td>L1</td><td>W1</td><td>M</td></tr><tr><td>A</td><td>3.2±0.2</td><td>1.6±0.2</td><td>1.6±0.2</td><td>0.65±0.2</td><td>1.2±0.2</td><td>1.0±0.2</td></tr><tr><td>B</td><td>3.5±0.2</td><td>2.8±0.2</td><td>1.9±0.2</td><td>0.70±0.2</td><td>2.2±0.2</td><td>1.2±0.2</td></tr><tr><td>C</td><td>5.8±0.3</td><td>3.2±0.3</td><td>2.5±0.3</td><td>1.35±0.2</td><td>2.2±0.2</td><td>1.45±0.2</td></tr><tr><td>E</td><td>7.3±0.3</td><td>4.3±0.3</td><td>2.8±0.3</td><td>1.35±0.2</td><td>3.0±0.2</td><td>1.6±0.2</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 45,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.1 设计和结构",
+      "content": "Ⅲ. 1.3466-2. 王林露. 20190808"
+    },
+    {
+      "block_idx": 46,
+      "type": "text",
+      "heading_level": null,
+      "page": 4,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.1 设计和结构",
+      "content": "Q/MM20047-95"
+    },
+    {
+      "block_idx": 47,
+      "type": "table",
+      "page": 5,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.1 设计和结构",
+      "caption": "[Continued Table] 图 1 外形图 表 1 电容器的外形尺寸 mm",
+      "content": "<table><tr><td>外壳代号</td><td>L</td><td>W</td><td>H</td><td>L1</td><td>W1</td><td>M</td></tr><tr><td colspan=\"10\">表2 电容器的额定电压、标称电容量、降额电压、浪涌电压</td></tr><tr><td>额定电压V</td><td>4</td><td>6(6.3)</td><td>10</td><td>15(16)</td><td>20</td><td>25</td><td>(32)35</td><td>(40)</td><td>50</td></tr><tr><td>降额电压V</td><td>2.7</td><td>4</td><td>7</td><td>10</td><td>13</td><td>17</td><td>23</td><td>26</td><td>33</td></tr><tr><td>浪涌电压V</td><td>5</td><td>8</td><td>13</td><td>20</td><td>26</td><td>32</td><td>46</td><td>52</td><td>65</td></tr><tr><td>尺寸代号</td><td colspan=\"9\">标称电容量μF</td></tr><tr><td>A</td><td>2.23.34.7</td><td>1.52.23.3</td><td>1.01.52.2</td><td>0.681.01.5</td><td>0.470.681.0</td><td>0.330.47</td><td>0.100.150.220.33</td><td>0.100.150.22</td><td>0.10</td></tr><tr><td>B</td><td>6.81015</td><td>4.76.010</td><td>3.34.76.8</td><td>2.23.34.7</td><td>1.52.23.3</td><td>0.681.01.5</td><td>0.470.681.0</td><td>0.330.47</td><td>0.150.220.33</td></tr><tr><td>C</td><td>2233</td><td>1522</td><td>101522</td><td>6.81015</td><td>4.76.8</td><td>2.23.34.7</td><td>1.52.23.3</td><td>0.681.01.5</td><td>0.470.681.0</td></tr><tr><td>E</td><td>4768100</td><td>334768</td><td>3347</td><td>2233</td><td>101522</td><td>6.81015</td><td>4.76.810</td><td>2.23.34.76.8</td><td>1.52.23.34.7</td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": true,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 48,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.3 失效率等级",
+      "content": "3.3 失效率等级"
+    },
+    {
+      "block_idx": 49,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.3 失效率等级",
+      "content": "应符合总规范的规定。"
+    },
+    {
+      "block_idx": 50,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.4 直流漏电流",
+      "content": "3.4 直流漏电流"
+    },
+    {
+      "block_idx": 51,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.4 直流漏电流",
+      "content": "电容器在25℃下的直流漏电流应不超过下式计算值："
+    },
+    {
+      "block_idx": 52,
+      "type": "equation",
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.4 直流漏电流",
+      "content": "$$\n\\mathrm{I} _ {0} = 0. 0 1 \\mathrm{C} _ {\\mathrm{R}} \\mathrm{U} _ {\\mathrm{R}} \\text {或} 0. 5 \\mu \\mathrm{A} (\\text {取较大者})\n$$"
+    },
+    {
+      "block_idx": 53,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.4 直流漏电流",
+      "content": "式中： $I_{0}$ —— 直流漏电流（ $\\mu A$ ）；"
+    },
+    {
+      "block_idx": 54,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.4 直流漏电流",
+      "content": "$C_{R}$ —— 标称电容量 ( $\\mu F$ );"
+    },
+    {
+      "block_idx": 55,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.4 直流漏电流",
+      "content": "$U_{R}$ —— 额定电压(V)。"
+    },
+    {
+      "block_idx": 56,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.5 电容量允许偏差",
+      "content": "3.5 电容量允许偏差"
+    },
+    {
+      "block_idx": 57,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.5 电容量允许偏差",
+      "content": "电容器的实际电容量与标称电容量之间的允许偏差为±10%、±20%。"
+    },
+    {
+      "block_idx": 58,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.6 损耗角正切",
+      "content": "3.6 损耗角正切"
+    },
+    {
+      "block_idx": 59,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.6 损耗角正切",
+      "content": "电容器在25℃下的损耗角正切应不超过下列规定：\n当 $C_{R}<1\\mu F$ ， $tg\\delta_{0}<4\\%$ ;\n1. $5 \\leqslant C_{R} \\leqslant 68 \\mu F$ , $tg\\delta_{0} \\leqslant 6\\%$ ; $C_{R}=100\\mu F,$ $tg\\delta_{0}\\leqslant8\\%$ ."
+    },
+    {
+      "block_idx": 60,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.7 等效串联电阻",
+      "content": "3.7 等效串联电阻"
+    },
+    {
+      "block_idx": 61,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.7 等效串联电阻",
+      "content": "电容器在25℃的等效串联电阻应不超过表3规定。"
+    },
+    {
+      "block_idx": 62,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.7 等效串联电阻",
+      "content": "Q/MM20047-95"
+    },
+    {
+      "block_idx": 63,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.7 等效串联电阻",
+      "content": "4"
+    },
+    {
+      "block_idx": 64,
+      "type": "text",
+      "heading_level": null,
+      "page": 6,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.7 等效串联电阻",
+      "content": "332"
+    },
+    {
+      "block_idx": 65,
+      "type": "table",
+      "page": 7,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.7 等效串联电阻",
+      "caption": "表3 电容器在25℃下的等效串联电阻",
+      "content": "<table><tr><td>额定电压V</td><td>4</td><td>6(6.3)</td><td>10</td><td>15(16)</td><td>20</td><td>25</td><td>3235</td><td>40</td><td>50</td></tr><tr><td>标称电容量μF</td><td colspan=\"9\">等效串联电阻 (100KHz)Ω</td></tr><tr><td>0.1</td><td></td><td></td><td></td><td></td><td></td><td></td><td>24.0</td><td>23.0</td><td>22.0</td></tr><tr><td>0.15</td><td></td><td></td><td></td><td></td><td></td><td></td><td>21.0</td><td>19.0</td><td>17.0</td></tr><tr><td>0.22</td><td></td><td></td><td></td><td></td><td></td><td></td><td>18.0</td><td>16.0</td><td>14.0</td></tr><tr><td>0.33</td><td></td><td></td><td></td><td></td><td></td><td>15.0</td><td>15.0</td><td>14.0</td><td>12.0</td></tr><tr><td>0.47</td><td></td><td></td><td></td><td></td><td>14.0</td><td>14.0</td><td>10.0</td><td>9.0</td><td>8.0</td></tr><tr><td>0.68</td><td></td><td></td><td></td><td>12.0</td><td>12.0</td><td>7.5</td><td>8.0</td><td>7.5</td><td>7.0</td></tr><tr><td>1.0</td><td></td><td></td><td>10.0</td><td>10.0</td><td>10.0</td><td>6.5</td><td>6.5</td><td>6.3</td><td>6.0</td></tr><tr><td>1.5</td><td></td><td>8.0</td><td>8.0</td><td>8.0</td><td>6.0</td><td>6.5</td><td>4.5</td><td>4.5</td><td>4.0</td></tr><tr><td>2.2</td><td>8.0</td><td>8.0</td><td>8.0</td><td>5.5</td><td>5.0</td><td>3.5</td><td>3.5</td><td>3.2</td><td>2.5</td></tr><tr><td>3.3</td><td>8.0</td><td>8.0</td><td>5.5</td><td>5.0</td><td>4.0</td><td>3.0</td><td>2.5</td><td>2.4</td><td>2.0</td></tr><tr><td>4.7</td><td>8.0</td><td>5.5</td><td>4.5</td><td>4.0</td><td>3.0</td><td>2.5</td><td>1.5</td><td>1.5</td><td>1.5</td></tr><tr><td>6.8</td><td>5.5</td><td>4.5</td><td>3.5</td><td>3.5</td><td>2.4</td><td>1.4</td><td>1.3</td><td>1.2</td><td></td></tr><tr><td>10</td><td>4.0</td><td>3.5</td><td>3.0</td><td>2.5</td><td>1.8</td><td>1.2</td><td>1.1</td><td></td><td></td></tr><tr><td>15</td><td>3.5</td><td>3.0</td><td>2.5</td><td>1.8</td><td>1.1</td><td>1.0</td><td></td><td></td><td></td></tr><tr><td>22</td><td>3.2</td><td>2.2</td><td>1.8</td><td>1.1</td><td>0.9</td><td></td><td></td><td></td><td></td></tr><tr><td>33</td><td>2.2</td><td>1.6</td><td>1.1</td><td>0.9</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>47</td><td>1.6</td><td>1.1</td><td>0.9</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>68</td><td>1.1</td><td>0.9</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>100</td><td>0.9</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "footnote": "",
+      "stitched_from_prev_page": false,
+      "vlm_transcription": null
+    },
+    {
+      "block_idx": 66,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.7 等效串联电阻",
+      "content": "[Unreadable due to severe pixelation and distortion]"
+    },
+    {
+      "block_idx": 67,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.7 等效串联电阻",
+      "content": "Q/MM20047-95"
+    },
+    {
+      "block_idx": 68,
+      "type": "text",
+      "heading_level": null,
+      "page": 7,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.7 等效串联电阻",
+      "content": "5"
+    },
+    {
+      "block_idx": 69,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.8 电压老化",
+      "content": "3.8 电压老化"
+    },
+    {
+      "block_idx": 70,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.8 电压老化",
+      "content": "直流漏电流：应不超过3.4条的规定值；电容量：应在规定的允许偏差范围内；损耗角正切：应不超过3.6条的规定值；等效串联电阻：应不超过3.7条的规定值。"
+    },
+    {
+      "block_idx": 71,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "3.9 高、低温稳定性"
+    },
+    {
+      "block_idx": 72,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "步骤1(25℃):"
+    },
+    {
+      "block_idx": 73,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "直流漏电流：应不超过3.4条的规定值；"
+    },
+    {
+      "block_idx": 74,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "电容量：应在规定的允许偏差范围内；"
+    },
+    {
+      "block_idx": 75,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "损耗角正切：应不超过3.6条的规定值；"
+    },
+    {
+      "block_idx": 76,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "等效串联电阻：应不超过3.7条的规定值。"
+    },
+    {
+      "block_idx": 77,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "步骤2(-55℃):"
+    },
+    {
+      "block_idx": 78,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "电容量：与步骤1测量值相比，变化量应不超过±10%；损耗角正切：应不超过下列规定值：\n当 $C_{R}<1\\mu F,$ $tg\\delta_{0}<6\\%$ ; $1.5<C_{R}<68\\mu F,$ $tg\\delta_{0}<8\\%$ ; $C_{R}=100\\mu F,$ $tg\\delta_{0}<10\\%$"
+    },
+    {
+      "block_idx": 79,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "步骤3(25℃):"
+    },
+    {
+      "block_idx": 80,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "直流漏电流：应不超过3.4条的规定值；"
+    },
+    {
+      "block_idx": 81,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "电容量：与步骤1测量值相比，变化量应不超过±5%；"
+    },
+    {
+      "block_idx": 82,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "损耗角正切：应不超过3.6条的规定值；"
+    },
+    {
+      "block_idx": 83,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "步骤4(85℃):"
+    },
+    {
+      "block_idx": 84,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "直流漏电流：应不超过3.4条的规定值的10倍；"
+    },
+    {
+      "block_idx": 85,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "电容量：与步骤1测量值相比，变化量应不超过±10%；"
+    },
+    {
+      "block_idx": 86,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "Q/MM20047-95"
+    },
+    {
+      "block_idx": 87,
+      "type": "text",
+      "heading_level": null,
+      "page": 8,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "6"
+    },
+    {
+      "block_idx": 88,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "损耗角正切：应不超过步骤2的规定值；"
+    },
+    {
+      "block_idx": 89,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "步骤5(125℃):"
+    },
+    {
+      "block_idx": 90,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "直流漏电流：应不超过3.4条的规定值的12.5倍；"
+    },
+    {
+      "block_idx": 91,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "电容量：与步骤1测量值相比，变化应不超过±12%；"
+    },
+    {
+      "block_idx": 92,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "损耗角正切：应不超过步骤2的规定值；"
+    },
+    {
+      "block_idx": 93,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "步骤6(25℃):"
+    },
+    {
+      "block_idx": 94,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "直流漏电流：应不超过3.4条的规定值；"
+    },
+    {
+      "block_idx": 95,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "电容量：与步骤1测量值相比，变化应不超过±5%；"
+    },
+    {
+      "block_idx": 96,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "损耗角正切：应不超过3.6条的规定值；"
+    },
+    {
+      "block_idx": 97,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.9 高、低温稳定性",
+      "content": "等效串联电阻：应不超过3.7条的规定值。"
+    },
+    {
+      "block_idx": 98,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.10 浪涌电压",
+      "content": "3.10 浪涌电压"
+    },
+    {
+      "block_idx": 99,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.10 浪涌电压",
+      "content": "直流漏电流：应不超过3.4条的规定值；电容量：与初始测量值相比，变化应不超过±10%；损耗角正切：应不超过3.6条的规定值；等效串联电阻：应不超过3.7条的规定值。"
+    },
+    {
+      "block_idx": 100,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11 寿命",
+      "content": "3.11 寿命"
+    },
+    {
+      "block_idx": 101,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11 寿命",
+      "content": "3.11.1 2000h(鉴定试验85℃)\n25℃下:\n直流漏电流: 应不超过3.4条的规定值;\n电容量: 变化量应不超过试验前测量值的±5%;\n损耗角正切: 应不超过3.6条的规定值;\n等效串联电阻: 应不超过3.7条的规定值。\n85℃下:\n漏电流: 应不超过3.4条规定值的10倍。"
+    },
+    {
+      "block_idx": 102,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11 寿命",
+      "content": "332"
+    },
+    {
+      "block_idx": 103,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11 寿命",
+      "content": "Q/MM20047-95"
+    },
+    {
+      "block_idx": 104,
+      "type": "text",
+      "heading_level": null,
+      "page": 9,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11 寿命",
+      "content": "7"
+    },
+    {
+      "block_idx": 105,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.2 2000h(C组检验和鉴定检验125℃)",
+      "content": "3.11.2 2000h(C组检验和鉴定检验125℃)"
+    },
+    {
+      "block_idx": 106,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.2 2000h(C组检验和鉴定检验125℃)",
+      "content": "${25}^{ \\circ  }\\mathrm{C}$ 下："
+    },
+    {
+      "block_idx": 107,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.2 2000h(C组检验和鉴定检验125℃)",
+      "content": "直流漏电流：应不超过3.4条的规定值；"
+    },
+    {
+      "block_idx": 108,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.2 2000h(C组检验和鉴定检验125℃)",
+      "content": "电容量：与初始测量值相比，变化应不超过±10%；"
+    },
+    {
+      "block_idx": 109,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.2 2000h(C组检验和鉴定检验125℃)",
+      "content": "损耗角正切：应不超过3.6条的规定值；"
+    },
+    {
+      "block_idx": 110,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.2 2000h(C组检验和鉴定检验125℃)",
+      "content": "${125}^{ \\circ  }\\mathrm{C}$ 下："
+    },
+    {
+      "block_idx": 111,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.2 2000h(C组检验和鉴定检验125℃)",
+      "content": "直流漏电流：应不超过3.4条规定值的12.5倍。"
+    },
+    {
+      "block_idx": 112,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.3 10000h(延长寿命试验)",
+      "content": "3.11.3 10000h(延长寿命试验)"
+    },
+    {
+      "block_idx": 113,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.3 10000h(延长寿命试验)",
+      "content": "${25}^{ \\circ  }\\mathrm{C}$ 下："
+    },
+    {
+      "block_idx": 114,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.3 10000h(延长寿命试验)",
+      "content": "直流漏电流：应不超过3.4条规定值的4倍；"
+    },
+    {
+      "block_idx": 115,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.3 10000h(延长寿命试验)",
+      "content": "电容量：与初始测量值相比，变化应不超过±10%；"
+    },
+    {
+      "block_idx": 116,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.3 10000h(延长寿命试验)",
+      "content": "损耗角正切：应不超过3.6条的规定值；"
+    },
+    {
+      "block_idx": 117,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.3 10000h(延长寿命试验)",
+      "content": "${85}^{ \\circ  }\\mathrm{C}$ 下："
+    },
+    {
+      "block_idx": 118,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 3.11.3 10000h(延长寿命试验)",
+      "content": "直流漏电流：应不超过3.11.1条规定值的2倍。"
+    },
+    {
+      "block_idx": 119,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 4 质量保证规定",
+      "content": "4 质量保证规定"
+    },
+    {
+      "block_idx": 120,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 4 质量保证规定",
+      "content": "@→3.12 耐溶剂性"
+    },
+    {
+      "block_idx": 121,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 4 质量保证规定",
+      "content": "电压划分(85℃额定电压)"
+    },
+    {
+      "block_idx": 122,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 4 质量保证规定",
+      "content": "直流漏电流：应不超过3.4的规定值；\n电容量：与初始测量值比较，变化量应不超过±2%；\n损耗角正切：应不超过3.6的规定值；\n等效串联电阻：应不超过3.7的规定值。"
+    },
+    {
+      "block_idx": 123,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 4 质量保证规定",
+      "content": "I : 4\\~25V;"
+    },
+    {
+      "block_idx": 124,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 4 质量保证规定",
+      "content": "II: 35 (32) \\~ 50V。"
+    },
+    {
+      "block_idx": 125,
+      "type": "heading",
+      "heading_level": 2,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 附加说明：",
+      "content": "附加说明："
+    },
+    {
+      "block_idx": 126,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 附加说明：",
+      "content": "本标准由中国电子工业部提出。"
+    },
+    {
+      "block_idx": 127,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 附加说明：",
+      "content": "本标准由中国电子技术标准化研究所归口。"
+    },
+    {
+      "block_idx": 128,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 附加说明：",
+      "content": "本标准的主要起草人：袁其兴，方鸣，李黎。"
+    },
+    {
+      "block_idx": 129,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 附加说明：",
+      "content": "计划项目代号：B42001。"
+    },
+    {
+      "block_idx": 130,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 附加说明：",
+      "content": "a.1.2610. 身火台英. 2012.7.3"
+    },
+    {
+      "block_idx": 131,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 附加说明：",
+      "content": "Q/MM20047-95"
+    },
+    {
+      "block_idx": 132,
+      "type": "text",
+      "heading_level": null,
+      "page": 10,
+      "breadcrumb": "CAK45型有可靠性指标的片式固体电解质钽电容器 > 附加说明：",
+      "content": "8"
+    }
+  ]
+}
