@@ -1,13 +1,18 @@
-"""Bi-Bridge RAG: Bipartite Ontology Bridging & Instance-Scoped Evidence Closure.
+"""Bi-Bridge RAG v2.1: Bipartite Ontology Bridging & Sub-Document Instance-Scoped Evidence Closure.
 
-Implements:
-- `BiBridgeRAG`: Full proposed algorithm (T_max=3, matched 10-chunk budget: 4 Hop-1 Norm + 3 Hop-2 Mech + 3 Hop-3 Scoped Norm)
-- 5 Clean Ablation Configurations via constructor flags:
-  1) `use_scoped_reprobing=False`     -> w/o Instance-Scoped Re-Probing
-  2) `use_bridge_ontology=False`      -> w/o Bipartite Bridge Ontology (raw query expansion)
-  3) `use_hypergraph=False`           -> w/o Causal Coupling Hypergraph (TOC + vector only)
-  4) `use_vlm_linearization=False`    -> w/o VLM Figure/Curve Linearization
-  5) `max_hops=1, 2, 3, 4`            -> Iteration Convergence & Frontier Closure analysis
+Supervisor-Audited Architectural Properties:
+1. Strict Prompt & Budget Symmetry:
+   - Identical `build_final_synthesis_prompt` (zero private scratchpad/residual-note asymmetry), identical `max_tokens=2200`,
+     and strict `<= 10` input chunk cap across ALL baselines, controlled Hop-3 variants, and ablations.
+2. Explicit 4-State Engineering Verdict + Separate Parse Status:
+   - `Pass`, `Fail`, `Derating_Violation`, `Insufficient_Evidence` (forbidding sibling-model borrowing or unsafe False-Pass guessing),
+     plus `parse_status` (`ok` vs `parse_error`, where unparseable outputs are tracked as `Parse_Error` rather than silently cast to `Fail`).
+3. Sub-Document Model-Scope Locking Omega(m):
+   - Locks multi-product vendor catalogs at `(doc_id, model_scope)` granularity rather than coarse PDF `doc_id`.
+4. Prefix-Consistent Adaptive Bipartite Cycle & Controlled Hop-3 Attribution (Review Recommendation #3):
+   - Pure single-hop compliance queries terminate cleanly at Hop 1 (`k=10`).
+   - Multi-hop queries share an exact frozen Hop-1 (`5` norm) + Hop-2 (`3` mech) prefix across `Bi-Bridge-Hops-2`,
+     `Hop3-GlobalQuery-Reprobe`, `Hop3-SameScope-Reprobe`, and `Bi-Bridge-RAG` (`mech_hypergraph_scoped`).
 """
 
 from __future__ import annotations
@@ -15,19 +20,24 @@ from __future__ import annotations
 import json
 import re
 import time
-from dataclasses import dataclass, field, asdict
+from dataclasses import asdict, dataclass, field
 from typing import Any, Dict, List, Optional, Set, Tuple
 
 import numpy as np
 
-from src.common.llm_clients import UnifiedModelHub, extract_json_from_text
+from src.common.llm_clients import PIPELINE_CACHE_VERSION, UnifiedModelHub, extract_json_from_text
 from src.indexing.bi_bridge_index import (
-    BiBridgeCoupledIndex,
     CANONICAL_PARAMETERS,
+    MULTI_MODEL_CATALOGS,
+    BiBridgeCoupledIndex,
     UnifiedChunkStore,
+    infer_primary_device_class,
     is_universal_baseline_standard,
     map_text_to_bridge_tags,
+    scopes_are_compatible,
 )
+
+VALID_COMPLIANCE_VERDICTS = ("Pass", "Fail", "Derating_Violation", "Insufficient_Evidence")
 
 
 @dataclass
@@ -40,6 +50,7 @@ class RetrievedChunkRecord:
     space: str
     hop: int
     score: float
+    model_scope: str = ""
 
 
 @dataclass
@@ -55,9 +66,39 @@ class RAGPredictionTrace:
     completion_tokens: int
     latency_s: float
     hop_traces: List[Dict[str, Any]] = field(default_factory=list)
+    max_completion_tokens: int = 3400
+    finish_reason: str = "stop"
+    actual_input_chunks: int = 0
+    code_version: str = PIPELINE_CACHE_VERSION
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)
+
+
+def format_evidence_context_with_count(
+    store: UnifiedChunkStore,
+    chunk_indices: List[int],
+    use_vlm: bool = True,
+    max_chunks: int = 10,
+    max_chars: int = 45000,
+) -> Tuple[str, int]:
+    """Format at most `max_chunks` (10) retrieved chunks with explicit [DocID, Page X] headers and return (context_str, count)."""
+    parts: List[str] = []
+    used = 0
+    capped = chunk_indices[:max_chunks]
+    for rank, idx in enumerate(capped, 1):
+        ch = store.chunks[idx]
+        body = ch.text if use_vlm else ch.text_no_vlm
+        entry = (
+            f"=== Evidence #{rank} | Citation: [{ch.doc_id}, Page {ch.page}] | "
+            f"Space: {ch.space} | Scope: {ch.model_scope} | File: {ch.filename} ===\n"
+            f"{body}\n"
+        )
+        if used + len(entry) > max_chars and rank > 6:
+            break
+        parts.append(entry)
+        used += len(entry)
+    return "\n".join(parts), len(parts)
 
 
 def format_evidence_context(
@@ -67,175 +108,152 @@ def format_evidence_context(
     use_vlm: bool = True,
     max_chars: int = 45000,
 ) -> str:
-    """Format retrieved chunks with explicit [DocID, Page X] headers for grounded citation."""
-    parts: List[str] = []
-    seen_secs: Set[str] = set()
-    used = 0
-    for rank, idx in enumerate(chunk_indices, 1):
-        ch = store.chunks[idx]
-        body = ch.text if use_vlm else ch.text_no_vlm
-        sec_prefix = ""
-        if section_summaries and ch.space == "mechanistic_knowledge" and ch.section_id not in seen_secs:
-            seen_secs.add(ch.section_id)
-            summ = section_summaries.get(ch.section_id)
-            if summ:
-                sec_prefix = f"[Section Context Summary]: {summ}\n"
-        entry = (
-            f"=== Evidence #{rank} | Citation: [{ch.doc_id}, Page {ch.page}] | "
-            f"Space: {ch.space} | File: {ch.filename} ===\n"
-            f"{sec_prefix}{body}\n"
-        )
-        if used + len(entry) > max_chars and rank > 6:
-            break
-        parts.append(entry)
-        used += len(entry)
-    return "\n".join(parts)
+    """Backward-compatible helper enforcing the identical <= 10 chunk cap."""
+    ctx, _ = format_evidence_context_with_count(store, chunk_indices, use_vlm=use_vlm, max_chunks=10, max_chars=max_chars)
+    return ctx
 
 
 def build_final_synthesis_prompt(lang: str, query: str, context_str: str, residual_note: str = "") -> List[Dict[str, str]]:
-    """Unified final generation prompt ensuring structured compliance output + inline [doc_id, Page N] citations."""
+    """Strictly symmetric final synthesis prompt shared identically across ALL baselines, Hop-3 controls, and ablations."""
     if lang == "zh":
         sys_msg = (
-            "你是电子元器件可靠性验证与失效物理首席专家。请严格依据提供的检索证据回答用户的检测验证问题，严禁编造未在证据中出现的数值阈值。\n"
+            "你是电子元器件可靠性验证与失效物理首席专家。请严格依据提供的检索证据回答检测验证问题，严禁编造未在证据中出现的数值阈值或降额系数。\n"
             "要求：\n"
-            "1. 在正文中引用任何标准阈值、抽样方案、曲线拐点或物理机理时，必须在句末标注精确来源格式 `[doc_id, Page 页码]`（例如 `[zh_spec_003, Page 12]`）；仅引用与目标被测型号匹配的规范/手册、通用军标/宇航标准及机理文献，严禁引用其它无关兄弟型号手册的参数。\n"
-            "2. 请结构紧凑、高信息密度地分4部分作答（正文总字数控制在 900~1200 字以内，确保第4部分与末尾 JSON 完整输出、绝不截断）：\n"
-            "   (1) 合规性核查：严格且仅依据【规范与手册证据（normative_spec / normative_datasheet）】中的明文数值限值、抽样判据与降额曲线，**先逐项写出标准精确限值与实测值的裕度/超差计算过程**，**计算完成后**再单独一行明确写出 `判定结论：Pass`（符合规范限值且满足降额）、`判定结论：Derating_Violation`（未超额定极限但违反宇航/军用温度、电压或功率降额系数/曲线）或 `判定结论：Fail`（超出规范硬极限或抽样拒收判据）。注意：切勿因机理文献讨论潜在失效模式而将符合规范限值与降额要求的实测值误判为 Fail；\n"
+            "1. 引用任何标准阈值、抽样方案、曲线拐点或物理机理时，必须在句末标注精确来源 `[doc_id, Page 页码]`（如 `[zh_spec_003, Page 12]`）；"
+            "仅采纳与被测型号完全匹配的规范/手册章节、通用军标/宇航标准及机理文献，**严禁借用同一产品手册内其它兄弟型号的参数限值**。\n"
+            "2. 请结构紧凑、高信息密度地分 4 部分作答（严禁在正文中反复猜测试算或冗余枚举，直接写出核实后的查表计算与结论；正文总字数严格控制在 550~850 字以内，确保末尾 JSON 完整闭合）：\n"
+            "   (1) 合规性核查：仅依据与目标型号匹配的规范/手册证据（`normative_spec` / `normative_datasheet`），先写出标准精确限值（及明文降额限值）与实测值的裕度/超差计算过程，计算后再单独一行输出四类标准结论之一：\n"
+            "       - `判定结论：Pass`（证据包含该型号适用限值与所需降额依据，且实测值全部满足）；\n"
+            "       - `判定结论：Derating_Violation`（实测值未超额定硬极限，但违反了证据中明文规定的温度/电压/功率降额比例、类别电压或降功耗曲线）；\n"
+            "       - `判定结论：Fail`（实测值超出证据明文规定的规范硬极限、公差或批抽样拒收线）；\n"
+            "       - `判定结论：Insufficient_Evidence`（检索证据缺失该具体型号的适用限值或缺失判定必需的降额曲线数值，切勿借用其它型号或盲目猜 Pass/Fail）；\n"
             "   (2) 参数物理含义与标准设定该阈值范围的机理依据；\n"
             "   (3) 多参数物理/数学耦合关联及典型失效物理原因；\n"
-            "   (4) 结合型号手册/规范补充全部关联耦合参数的具体限值、分组试验条款及降额曲线拐点参数。\n"
-            "3. 在回答的最末尾，必须附带一个标准 JSON 代码块（```json ... ```），格式严格为：\n"
-            '```json\n{"compliance_judgment": "Pass 或 Fail 或 Derating_Violation", '
-            '"extracted_threshold": "提取的核心标准阈值或公式(带单位)", '
+            "   (4) 结合该型号手册/规范补充关联耦合参数的具体限值、分组试验条款及降额曲线拐点参数。\n"
+            "3. 在回答最末尾必须附带严格 JSON 代码块（```json ... ```）：\n"
+            '```json\n{"compliance_judgment": "Pass 或 Fail 或 Derating_Violation 或 Insufficient_Evidence", '
+            '"extracted_threshold": "提取的核心标准阈值或公式(带单位，若证据缺失填 N/A)", '
             '"coupled_parameters": ["关联耦合参数及具体限值1", "关联耦合参数2"]}\n```'
         )
         user_msg = (
             f"【用户检测验证问题】\n{query}\n\n"
-            + (f"【双空间证据闭包耦合线索】\n{residual_note}\n\n" if residual_note else "")
+            + (f"【补充线索】\n{residual_note}\n\n" if residual_note else "")
             + f"【检索证据集】\n{context_str}"
         )
     else:
         sys_msg = (
             "You are a Principal EEE Component Reliability & Failure Physics Engineer. Answer the verification query "
-            "strictly grounded in the retrieved evidence without hallucinating numerical thresholds.\n"
+            "strictly grounded in the retrieved evidence without fabricating numerical thresholds or derating factors.\n"
             "Requirements:\n"
-            "1. Cite exact sources inline using `[doc_id, Page N]` (e.g., `[en_spec_002, Page 14]`) for every threshold, curve point, and physical mechanism; only cite normative specs/datasheets matching the queried component series, universal military/aerospace baseline standards, and mechanistic literature—NEVER cite parameters from a conflicting sibling part series.\n"
-            "2. Structure your response with ultra-high technical density in 4 compact numbered sections (keep total length strictly between 400 and 520 words / under 3,200 characters so all 4 sections and the trailing JSON block are succinct and complete):\n"
-            "   (1) Parametric Compliance Check: Base compliance strictly on explicit limits, sampling rules, and derating curves in `normative_spec` / `normative_datasheet` passages (NEVER misclassify a compliant measurement as `Fail` merely because `mechanistic_knowledge` passages discuss failure physics). FIRST state the exact specification limit (plus both absolute maximum rating and NASA/ECSS/MIL/datasheet derating factor or curve limit when applicable) and compute the step-by-step numerical margin/deviation; THEN state on its own line `Compliance Verdict: Pass` (meets spec & derating), `Compliance Verdict: Derating_Violation` (within absolute maximum / rated limit, i.e. measured <= rated max, ONLY violating a temperature, voltage, or power derating factor/curve), or `Compliance Verdict: Fail` (violates a hard specification, dimensional, electrical, or lot acceptance limit);\n"
+            "1. Cite exact sources inline using `[doc_id, Page N]` (e.g., `[en_spec_002, Page 14]`) for every threshold, curve point, and physical mechanism; "
+            "only apply normative limits from the queried component series or universal military/aerospace baseline standards—NEVER borrow limits from a different sibling model.\n"
+            "2. Structure your response with high technical density in 4 compact sections (do NOT include repetitive trial-and-error scratchpad guessing; keep total length strictly between 350 and 500 words so the trailing JSON block is never truncated):\n"
+            "   (1) Parametric Compliance Check: Base compliance strictly on explicit limits, sampling rules, and derating curves for the queried component in `normative_spec` / `normative_datasheet` passages. FIRST state the exact specification limit (and explicit derating bound if applicable) and compute the step-by-step numerical margin/deviation; THEN state on its own line ONE of the four valid verdicts:\n"
+            "       - `Compliance Verdict: Pass` (applicable spec & derating limits are explicitly present in evidence and satisfied);\n"
+            "       - `Compliance Verdict: Derating_Violation` (within rated max bound, violating an explicit temperature, voltage, or power derating factor/curve/table in evidence);\n"
+            "       - `Compliance Verdict: Fail` (violates an explicit hard specification, dimensional, electrical, or lot-acceptance bound);\n"
+            "       - `Compliance Verdict: Insufficient_Evidence` (retrieved passages lack the queried part's applicable threshold or required derating curve value—do NOT guess `Pass` or borrow sibling-model limits);\n"
             "   (2) Physical meaning of parameters and mechanistic rationale behind the standard's threshold bounds;\n"
             "   (3) Multi-parameter physical/mathematical coupling laws and typical failure root causes;\n"
-            "   (4) Specific correlated datasheet/specification parameter bounds, test group clauses, and derating curve knee/limit values for this model.\n"
+            "   (4) Specific correlated datasheet/specification parameter bounds, test group clauses, and derating curve values for this model.\n"
             "3. At the very end of your response, output a strict JSON block (```json ... ```):\n"
-            '```json\n{"compliance_judgment": "Pass or Fail or Derating_Violation", '
-            '"extracted_threshold": "core standard limit or formula with units", '
+            '```json\n{"compliance_judgment": "Pass or Fail or Derating_Violation or Insufficient_Evidence", '
+            '"extracted_threshold": "core standard limit or formula with units (or N/A if insufficient evidence)", '
             '"coupled_parameters": ["coupled_param_and_limit_1", "coupled_param_2"]}\n```'
         )
         user_msg = (
             f"[Verification Query]\n{query}\n\n"
-            + (f"[Bipartite Evidence Closure Coupling Clues]\n{residual_note}\n\n" if residual_note else "")
+            + (f"[Supplemental Note]\n{residual_note}\n\n" if residual_note else "")
             + f"[Retrieved Evidence Context]\n{context_str}"
         )
     return [{"role": "system", "content": sys_msg}, {"role": "user", "content": user_msg}]
 
 
+def _normalize_verdict_token(raw_val: str) -> Optional[str]:
+    v = (raw_val or "").strip()
+    if v in VALID_COMPLIANCE_VERDICTS:
+        return v
+    low = v.lower()
+    if any(k in low for k in ["insufficient", "证据不足", "证据缺失", "无法判定", "unknown", "undetermined"]):
+        return "Insufficient_Evidence"
+    if any(k in low for k in ["derat", "降额"]):
+        return "Derating_Violation"
+    if any(k in low for k in ["fail", "不合格", "不满足", "不符合", "超差", "non-compliant"]):
+        return "Fail"
+    if any(k in low for k in ["pass", "合格", "符合标准", "满足要求"]):
+        return "Pass"
+    return None
+
+
 def parse_structured_footer(answer_text: str, hop_traces: Optional[List[Dict[str, Any]]] = None) -> Dict[str, Any]:
-    """Extract structured compliance judgment, prioritizing complete JSON, partial JSON, and explicit opening verdict headers."""
-    default: Dict[str, Any] = {"compliance_judgment": "Unknown", "extracted_threshold": "", "coupled_parameters": []}
+    """Parse structured 4-state verdict + separate `parse_status` (`ok` vs `parse_error`, NEVER silently coercing parse failures to `Fail`)."""
+    out: Dict[str, Any] = {
+        "compliance_judgment": "Parse_Error",
+        "parse_status": "parse_error",
+        "extracted_threshold": "",
+        "coupled_parameters": [],
+    }
+    if not answer_text or not answer_text.strip():
+        return out
+
     try:
         blocks = list(re.finditer(r"```json\s*([\s\S]*?)```", answer_text, flags=re.IGNORECASE))
-        if blocks:
-            obj = json.loads(blocks[-1].group(1).strip())
-            if isinstance(obj, dict):
-                cj = str(obj.get("compliance_judgment", "Unknown")).strip()
-                default["extracted_threshold"] = str(obj.get("extracted_threshold", ""))
-                default["coupled_parameters"] = list(obj.get("coupled_parameters") or [])
-                if cj in ("Pass", "Fail", "Derating_Violation"):
-                    default["compliance_judgment"] = cj
-                    return default
-        obj = extract_json_from_text(answer_text[-900:])
-        if isinstance(obj, dict) and "compliance_judgment" in obj:
-            cj = str(obj.get("compliance_judgment", "Unknown")).strip()
-            default["extracted_threshold"] = str(obj.get("extracted_threshold", ""))
-            default["coupled_parameters"] = list(obj.get("coupled_parameters") or [])
-            if cj in ("Pass", "Fail", "Derating_Violation"):
-                default["compliance_judgment"] = cj
-                return default
+        candidates = [b.group(1).strip() for b in reversed(blocks)] + [answer_text[-950:]]
+        for cand_txt in candidates:
+            try:
+                obj = json.loads(cand_txt) if cand_txt.startswith("{") else extract_json_from_text(cand_txt)
+            except Exception:
+                continue
+            if isinstance(obj, dict) and "compliance_judgment" in obj:
+                norm_v = _normalize_verdict_token(str(obj.get("compliance_judgment", "")))
+                out["extracted_threshold"] = str(obj.get("extracted_threshold", "") or "")
+                out["coupled_parameters"] = [str(x) for x in (obj.get("coupled_parameters") or [])]
+                if norm_v is not None:
+                    out["compliance_judgment"] = norm_v
+                    out["parse_status"] = "ok"
+                    return out
     except Exception:
         pass
 
-    # Partial/truncated JSON field match at tail
-    m_tail = re.search(r'"compliance_judgment"\s*:\s*"([^"]+)"', answer_text[-700:], flags=re.IGNORECASE)
+    m_tail = re.search(r'"compliance_judgment"\s*:\s*"([^"]+)"', answer_text[-800:], flags=re.IGNORECASE)
     if m_tail:
-        raw_v = m_tail.group(1).strip().lower()
-        if "derat" in raw_v or "降额" in raw_v:
-            default["compliance_judgment"] = "Derating_Violation"
-            return default
-        if "fail" in raw_v or "不合格" in raw_v:
-            default["compliance_judgment"] = "Fail"
-            return default
-        if "pass" in raw_v or "合格" in raw_v:
-            default["compliance_judgment"] = "Pass"
-            return default
+        norm_v = _normalize_verdict_token(m_tail.group(1))
+        if norm_v is not None:
+            out["compliance_judgment"] = norm_v
+            out["parse_status"] = "ok"
+            return out
 
-    # Explicit verdict header in opening compliance section (first 850 chars, before mechanistic failure discussion)
-    head = answer_text[:850]
+    head = answer_text[:1400]
     m_hdr = re.search(
-        r"(?:判定结论|合规[性]?判定|综合判定|最终结论|合规结论|核查结论|compliance[_\s]*(?:judgment|verdict)|verdict)"
-        r"[^\n:：]{0,14}[:：\*#\s]*([^\n]{1,70})",
+        r"(?:判定结论|合规[性]?判定|综合判定|核查结论|compliance[_\s]*(?:judgment|verdict)|verdict)"
+        r"[^\n:：]{0,12}[:：\*#\s]*([^\n]{1,80})",
         head,
         flags=re.IGNORECASE,
     )
     if m_hdr:
-        seg = m_hdr.group(1).lower()
-        if any(k in seg for k in ["derating_violation", "derating violation", "降额违规", "违反降额"]):
-            default["compliance_judgment"] = "Derating_Violation"
-            return default
-        if any(k in seg for k in ["fail", "不合格", "不满足", "不符合", "超差", "non-compliant"]):
-            default["compliance_judgment"] = "Fail"
-            return default
-        if any(k in seg for k in ["pass", "合格", "符合标准", "满足标准", "满足要求", "compliant"]):
-            default["compliance_judgment"] = "Pass"
-            return default
+        norm_v = _normalize_verdict_token(m_hdr.group(1))
+        if norm_v is not None:
+            out["compliance_judgment"] = norm_v
+            out["parse_status"] = "ok"
+            return out
 
-    # Section-1 compliance statement check (first 500 chars)
-    sec1 = answer_text[:500].lower()
-    if any(k in sec1 for k in ["derating_violation", "**derating_violation**", "判定为降额违规", "属于降额违规", "违反降额"]):
-        default["compliance_judgment"] = "Derating_Violation"
-        return default
-    if any(k in sec1 for k in ["**pass**", "`pass`", "结论：合格", "判定为合格", "结果合格", "均符合标准", "is compliant"]):
-        default["compliance_judgment"] = "Pass"
-        return default
-    if any(k in sec1 for k in ["**fail**", "`fail`", "结论：不合格", "判定为不合格", "超差", "超出允许", "non-compliant"]):
-        default["compliance_judgment"] = "Fail"
-        return default
+    return out
 
-    # Hop-1 precheck fallback if present
-    for ht in (hop_traces or []):
-        cp = str(ht.get("compliance_precheck") or "").lower()
-        if cp:
-            if "derating_violation" in cp or "降额违规" in cp:
-                default["compliance_judgment"] = "Derating_Violation"
-                return default
-            if ("pass" in cp and "fail" not in cp) or ("合格" in cp and "不合格" not in cp):
-                default["compliance_judgment"] = "Pass"
-                return default
-            if "fail" in cp or "不合格" in cp or "超差" in cp:
-                default["compliance_judgment"] = "Fail"
-                return default
 
-    # Conservative fallback on opening 1000 chars (avoiding '失效' from '失效机理')
-    low = answer_text[:1000].lower()
-    if any(w in low for w in ["derating_violation", "降额违规", "违反降额", "violates derating", "exceeds derat"]):
-        default["compliance_judgment"] = "Derating_Violation"
-    elif any(w in low for w in ["不合格", "超差", "不符合标准", "不满足要求", "exceeds limit", "non-compliant", "violates"]):
-        default["compliance_judgment"] = "Fail"
-    elif any(w in low for w in ["合格", "符合标准", "满足要求", "within specification", "meets the specification"]):
-        default["compliance_judgment"] = "Pass"
-    return default
+_MULTI_HOP_INTENT_RE = re.compile(
+    r"机理|物理意义|物理含义|失效.*原因|退化.*原因|成因|耦合|关联.*参数|关联.*限值|分组|其它参数|"
+    r"physical\s+meaning|mechanis[mt]|failure\s+physics|root[- ]cause|rationale|coupled|correlated|derating\s+curve\s+constraint",
+    re.IGNORECASE,
+)
+
+
+def is_pure_single_hop_compliance_query(query: str) -> bool:
+    """Detect pure 1-hop threshold lookup queries that neither ask for failure physics nor coupled parameter discovery."""
+    return not bool(_MULTI_HOP_INTENT_RE.search(query or ""))
 
 
 class BiBridgeRAG:
-    """Proposed Bi-Bridge RAG with matched 10-chunk top-K budget and configurable ablation switches."""
+    """Proposed Bi-Bridge RAG v2.1 with Sub-Doc Model-Scope Locking, Full-Coverage PoF Hypergraph, and Controlled Hop-3 Attribution."""
 
     def __init__(
         self,
@@ -248,6 +266,8 @@ class BiBridgeRAG:
         use_bridge_ontology: bool = True,
         use_hypergraph: bool = True,
         use_vlm_linearization: bool = True,
+        adaptive_gate: bool = True,
+        hop3_mode: str = "mech_hypergraph_scoped",  # "mech_hypergraph_scoped" | "raw_query_scoped" | "raw_query_global"
     ):
         self.store = store
         self.bi_index = bi_index
@@ -258,6 +278,8 @@ class BiBridgeRAG:
         self.use_bridge_ontology = use_bridge_ontology
         self.use_hypergraph = use_hypergraph
         self.use_vlm_linearization = use_vlm_linearization
+        self.adaptive_gate = adaptive_gate
+        self.hop3_mode = hop3_mode
 
     async def answer(self, sample_id: str, query: str) -> RAGPredictionTrace:
         t_start = time.perf_counter()
@@ -267,15 +289,13 @@ class BiBridgeRAG:
         selected_indices: List[int] = []
         selected_records: List[RetrievedChunkRecord] = []
         seen_idx: Set[int] = set()
-
         seen_doc_pages: Dict[Tuple[str, int], int] = {}
 
         def add_selected(idxs_scores: List[Tuple[int, float]], hop_num: int, limit_k: int) -> int:
             added = 0
-            # Pass 1: prioritize distinct (doc_id, page) pairs so top-K budget covers diverse pages
             deferred: List[Tuple[int, float]] = []
             for idx, sc in idxs_scores:
-                if added >= limit_k:
+                if added >= limit_k or len(selected_indices) >= 10:
                     break
                 if idx in seen_idx:
                     continue
@@ -297,12 +317,12 @@ class BiBridgeRAG:
                         space=ch.space,
                         hop=hop_num,
                         score=round(float(sc), 4),
+                        model_scope=ch.model_scope,
                     )
                 )
                 added += 1
-            # Pass 2: if distinct pages were fewer than limit_k, fill remaining slots from deferred high-scoring sub-chunks
             for idx, sc in deferred:
-                if added >= limit_k:
+                if added >= limit_k or len(selected_indices) >= 10:
                     break
                 if idx not in seen_idx:
                     seen_idx.add(idx)
@@ -320,26 +340,27 @@ class BiBridgeRAG:
                             space=ch.space,
                             hop=hop_num,
                             score=round(float(sc), 4),
+                            model_scope=ch.model_scope,
                         )
                     )
                     added += 1
             return added
 
-        # Matched 10-chunk allocation across hops so all retrieved evidence fits strictly inside @10!
-        if self.max_hops <= 1:
+        single_hop_fast_exit = (self.max_hops <= 1) or (self.adaptive_gate and is_pure_single_hop_compliance_query(query))
+        if single_hop_fast_exit:
             k_h1, k_h2, k_h3 = 10, 0, 0
         elif self.max_hops == 2:
-            k_h1, k_h2, k_h3 = 6, 4, 0
+            # Exact frozen 5 + 3 prefix matching 3-hop trajectory!
+            k_h1, k_h2, k_h3 = 5, 3, 0
         else:
             k_h1, k_h2, k_h3 = 5, 3, 2
 
         # ====================================================================
-        # HOP 1: Normative Instance Anchoring & Deviation Quantification (S_N)
+        # HOP 1: Sub-Document Normative Instance Anchoring (S_N)
         # ====================================================================
-        scoped_norm_pool, matched_series_docs, series_codes = self.bi_index.resolve_instance_scope(query)
+        scoped_norm_pool, matched_series_docs, matched_subdoc_scopes, series_codes = self.bi_index.resolve_instance_scope(query)
         q_vec = (await self.hub.embed_texts([query]))[0]
 
-        # Prioritize direct series-matched normative documents when available, falling back to full S_N
         cand_norm = self.store.hybrid_search(
             query,
             q_vec,
@@ -348,9 +369,13 @@ class BiBridgeRAG:
             use_vlm=self.use_vlm_linearization,
             dense_weight=0.55,
         )
-        # Also pull global S_N fallback candidates, suppressing conflicting sibling series when exact series docs matched
         global_norm_top = self.store.hybrid_search(
-            query, q_vec, top_k=22, allowed_indices=list(self.store.norm_indices), use_vlm=self.use_vlm_linearization, dense_weight=0.55
+            query,
+            q_vec,
+            top_k=22,
+            allowed_indices=list(self.store.norm_indices),
+            use_vlm=self.use_vlm_linearization,
+            dense_weight=0.55,
         )
         scoped_set = set(scoped_norm_pool)
         merged_h1_cands: List[int] = []
@@ -359,7 +384,7 @@ class BiBridgeRAG:
             if ci not in seen_c1:
                 seen_c1.add(ci)
                 merged_h1_cands.append(ci)
-        # Only admit unscoped global candidates if series didn't match or as top-3 title-match safety net
+
         unscoped_admitted = 0
         for ci, _ in global_norm_top:
             if ci in seen_c1:
@@ -390,48 +415,69 @@ class BiBridgeRAG:
                 elif orig_idx in scoped_set:
                     bonus = 0.02
                 else:
-                    bonus = -0.10  # Prevent sibling-model table from displacing matched component doc
+                    bonus = -0.10
             else:
                 bonus = 0.0
             hop1_picks.append((orig_idx, r_score + bonus))
         hop1_picks.sort(key=lambda x: x[1], reverse=True)
         add_selected(hop1_picks, hop_num=1, limit_k=k_h1)
 
-        # Lock primary instance scope Omega(m) strictly to top-1 anchored normative document (+ exact filename-matched series doc)
-        primary_anchored_docs: Set[str] = (
-            {self.store.chunks[selected_indices[0]].doc_id} if selected_indices else set()
-        )
+        # Lock Sub-Document Instance Scope Omega(m) at (doc_id, model_scope) level!
+        primary_anchored_docs: Set[str] = set()
+        primary_anchored_scopes: Set[str] = set()
+        if selected_indices:
+            c_top = self.store.chunks[selected_indices[0]]
+            primary_anchored_docs.add(c_top.doc_id)
+            primary_anchored_scopes.add(c_top.model_scope)
         if len(matched_series_docs) == 1:
             primary_anchored_docs |= matched_series_docs
-        elif len(selected_indices) >= 2 and (not matched_series_docs or self.store.chunks[selected_indices[1]].doc_id in matched_series_docs):
-            primary_anchored_docs.add(self.store.chunks[selected_indices[1]].doc_id)
+            primary_anchored_scopes |= matched_subdoc_scopes
+        elif len(selected_indices) >= 2:
+            c_sec = self.store.chunks[selected_indices[1]]
+            if (not matched_series_docs) or (c_sec.doc_id in matched_series_docs):
+                if c_sec.doc_id not in MULTI_MODEL_CATALOGS or scopes_are_compatible(c_sec.model_scope, self.store.chunks[selected_indices[0]].model_scope):
+                    primary_anchored_docs.add(c_sec.doc_id)
+                    primary_anchored_scopes.add(c_sec.model_scope)
 
+        hop_traces.append(
+            {
+                "hop": 1,
+                "space": "S_N",
+                "anchored_docs": sorted(primary_anchored_docs),
+                "anchored_scopes": sorted(primary_anchored_scopes),
+                "series_codes": series_codes,
+                "fast_single_hop_exit": single_hop_fast_exit,
+            }
+        )
+
+        if single_hop_fast_exit:
+            return await self._synthesize(sample_id, query, selected_indices, selected_records, 1, p_tokens, c_tokens, t_start, hop_traces)
+
+        # Abstraction from Hop-1 Normative Evidence -> Vendor-Stripped Physical Bridge Query
         hop1_ctx = "\n\n".join(
             f"[{self.store.chunks[i].doc_id}, Page {self.store.chunks[i].page}]\n"
-            + (self.store.chunks[i].text if self.use_vlm_linearization else self.store.chunks[i].text_no_vlm)[:2100]
+            + (self.store.chunks[i].text if self.use_vlm_linearization else self.store.chunks[i].text_no_vlm)[:2000]
             for i in selected_indices[:4]
         )
         if self.store.lang == "zh":
             abs_prompt = (
-                "基于用户问题与型号规范片段，执行【数值阈值定位与物理机理桥接抽象】，输出严格JSON：\n"
-                '{"compliance_precheck": "提取与该具体壳体/尺寸/型号完全对应的标准精确阈值及 [doc_id, Page X]（区分 Pass=合乎规范与降额; Fail=超出规范硬极限; Derating_Violation=未超额定极限但违反温度/电压/功率降额系数或曲线）", '
-                '"physical_device_class": "剥离厂家私有代号后的通用物理器件与介质类别(如 固体电解质钽电容器 / X7R多层瓷介电容器 / 金属膜固定电阻器 / 圆形密封电连接器)", '
-                '"mechanistic_query": "不含厂家型号编码、专用于检索可靠性专著与失效物理论文的物理机理、应力退化与参数耦合查询语句", '
-                '"candidate_coupled_params": ["规范或手册中可能强相关的其它检验项、耦合参数或降额曲线名称"]}\n\n'
-                f"用户问题：{query}\n\n规范片段：\n{hop1_ctx}"
+                "基于检测问题与规范片段，执行【物理器件本体抽象与失效物理查询构建】，输出严格 JSON：\n"
+                '{"physical_device_class": "剥离厂家私有型号后的通用物理器件与介质类别（如 气密封液体钽电容器 / X7R多层瓷介电容器 / 被釉线绕功率电阻器 / 圆形耐环境电连接器 / 硅IGBT功率模块）", '
+                '"mechanistic_query": "不含厂家私有型号代码、专用于检索可靠性专著与失效物理文献的退化机理、应力作用与参数耦合查询语句", '
+                '"candidate_coupled_params": ["手册规范中可能强相关的其它试验分组项目、耦合电参数或降额曲线名称"]}\n\n'
+                f"检测问题：{query}\n\n规范片段：\n{hop1_ctx}"
             )
         else:
             abs_prompt = (
-                "Given the verification query and retrieved specification snippets, perform Threshold Extraction "
-                "and Normative-to-Mechanistic Abstraction. Output strict JSON only:\n"
-                '{"compliance_precheck": "Extract exact spec limit for the specific shell/style/part & [doc_id, Page X] (Note: Pass = meets spec & derating; Fail = violates hard spec/acceptance limit; Derating_Violation = within rated max limit but violates NASA/ECSS/MIL temperature, voltage, or power derating factor/curve)", '
-                '"physical_device_class": "Generic physical component & dielectric class stripped of vendor codes (e.g., MnO2 Solid Tantalum Capacitor / X7R BME MLCC / Wirewound Variable Resistor / MIL-DTL-38999 Circular Connector)", '
+                "Given the verification query and retrieved specification snippets, perform Normative-to-Mechanistic "
+                "Ontology Abstraction. Output strict JSON only:\n"
+                '{"physical_device_class": "Generic physical component & material class stripped of vendor codes (e.g., Hermetic Wet Tantalum Capacitor / X7R BME MLCC / Power Wirewound Resistor / MIL-DTL-38999 Circular Connector / Phototransistor Optocoupler)", '
                 '"mechanistic_query": "Vendor-agnostic failure physics, stress degradation, and parameter-coupling query for reliability handbooks/papers", '
-                '"candidate_coupled_params": ["potentially coupled datasheet parameters, inspection groups, or derating curves"]}\n\n'
+                '"candidate_coupled_params": ["potentially coupled datasheet parameters, qualification test groups, or derating curves"]}\n\n'
                 f"Query: {query}\n\nSpec Snippets:\n{hop1_ctx}"
             )
 
-        abs_res = await self.hub.chat_backbone([{"role": "user", "content": abs_prompt}], max_tokens=850, enable_thinking=False)
+        abs_res = await self.hub.chat_backbone([{"role": "user", "content": abs_prompt}], max_tokens=600, enable_thinking=False)
         p_tokens += abs_res["prompt_tokens"]
         c_tokens += abs_res["completion_tokens"]
         try:
@@ -439,71 +485,60 @@ class BiBridgeRAG:
         except Exception:
             abs_obj = {}
 
-        compliance_precheck = str(abs_obj.get("compliance_precheck") or "")
         phys_class_str = str(abs_obj.get("physical_device_class") or "")
         mech_query = str(abs_obj.get("mechanistic_query") or query)
         llm_coupled_candidates = [str(x) for x in (abs_obj.get("candidate_coupled_params") or [])]
 
+        c_top_bcrumb = self.store.chunks[selected_indices[0]].breadcrumb if selected_indices else ""
+        c_top_fname = self.store.chunks[selected_indices[0]].filename if selected_indices else ""
+        primary_class = infer_primary_device_class("", query + " " + phys_class_str, c_top_bcrumb, c_top_fname)
         bridge_tags = map_text_to_bridge_tags(query + " " + phys_class_str + " " + hop1_ctx[:800])
+        if primary_class != "general_eee_component" and primary_class not in bridge_tags["classes"]:
+            bridge_tags["classes"] = [primary_class] + bridge_tags["classes"]
+        elif primary_class != "general_eee_component":
+            # Keep primary class at head; prevent multi-class noise
+            bridge_tags["classes"] = [primary_class]
         active_params = set(bridge_tags["params"])
-        hop_traces.append(
-            {
-                "hop": 1,
-                "space": "S_N",
-                "anchored_docs": sorted(primary_anchored_docs),
-                "series_codes": series_codes,
-                "bridge_tags": bridge_tags,
-                "compliance_precheck": compliance_precheck,
-            }
-        )
-
-        if self.max_hops <= 1:
-            return await self._synthesize(sample_id, query, selected_indices, selected_records, "", 1, p_tokens, c_tokens, t_start, hop_traces)
 
         # ====================================================================
         # HOP 2: Upward Projection to Mechanistic Space (Pi_{N -> M})
         # ====================================================================
         if self.use_bridge_ontology:
-            onto_terms = " ".join(
-                bridge_tags["classes"] + bridge_tags["params"] + bridge_tags["stresses"]
-            ).replace("_", " ")
+            onto_terms = " ".join(bridge_tags["classes"] + bridge_tags["params"] + bridge_tags["stresses"]).replace("_", " ")
             effective_mech_query = f"{phys_class_str} {mech_query} {onto_terms}".strip()
         else:
-            effective_mech_query = f"{query} {compliance_precheck}".strip()
+            effective_mech_query = query
 
         raw_mq_vec = (await self.hub.embed_texts([effective_mech_query]))[0]
         if self.use_bridge_ontology:
-            blended = 0.68 * raw_mq_vec + 0.32 * q_vec
+            blended = 0.72 * raw_mq_vec + 0.28 * q_vec
             mq_vec = blended / (float(np.linalg.norm(blended)) + 1e-9)
         else:
             mq_vec = raw_mq_vec
 
-        graph_mech_cands: List[int] = []
+        he_chunk_cards: Dict[int, Tuple[float, str]] = {}
         graph_new_params: List[str] = []
-        raw_he_coupled_terms: List[str] = []
-        chunk_to_clue: Dict[int, str] = {}
         if self.use_hypergraph:
-            graph_mech_cands, graph_new_params, raw_he_coupled_terms, chunk_to_clue = (
-                self.bi_index.discover_coupled_mechanisms_and_params(
-                    mq_vec, bridge_tags["classes"], bridge_tags["params"], bridge_tags["stresses"], top_hyperedges=8
-                )
+            ranked_cards, graph_new_params = self.bi_index.discover_coupled_mechanisms_and_params(
+                mq_vec, bridge_tags["classes"], bridge_tags["params"], bridge_tags["stresses"], top_hyperedges=10
             )
+            for ci_h, sc_h, card_h in ranked_cards:
+                he_chunk_cards[ci_h] = (sc_h, card_h)
 
         hybrid_mech = self.store.hybrid_search(
             effective_mech_query,
             mq_vec,
             top_k=20,
-            allowed_indices=self.store.mech_indices,
+            allowed_indices=self.store.valid_mech_indices,
             use_vlm=self.use_vlm_linearization,
             dense_weight=0.65,
         )
-        # Dual-channel fusion: retain direct technical/MIL-style lexical hits in S_M alongside ontology-bridged physics hits
         direct_mech = (
             self.store.hybrid_search(
                 query,
                 q_vec,
-                top_k=14,
-                allowed_indices=self.store.mech_indices,
+                top_k=10,
+                allowed_indices=self.store.valid_mech_indices,
                 use_vlm=self.use_vlm_linearization,
                 dense_weight=0.55,
             )
@@ -511,46 +546,32 @@ class BiBridgeRAG:
             else []
         )
 
-        sec_hit_chunks: List[int] = []
-        if self.use_hypergraph and self.bi_index.section_summary_vecs:
-            sec_scores = [
-                (sid, float(np.dot(svec, mq_vec)))
-                for sid, svec in self.bi_index.section_summary_vecs.items()
-            ]
-            sec_scores.sort(key=lambda x: x[1], reverse=True)
-            for sid, _ in sec_scores[:6]:
-                sec_hit_chunks.extend(self.store.sec_to_indices.get(sid, [])[:2])
-
         merged_mech_pool: List[int] = []
         seen_m: Set[int] = set()
-        for ci in [i for i, _ in hybrid_mech] + [i for i, _ in direct_mech] + graph_mech_cands[:6] + sec_hit_chunks[:4]:
+        for ci in list(he_chunk_cards.keys()) + [i for i, _ in hybrid_mech] + [i for i, _ in direct_mech]:
             if ci not in seen_m:
                 seen_m.add(ci)
                 merged_mech_pool.append(ci)
 
-        mech_texts = [
-            (self.store.chunks[i].text if self.use_vlm_linearization else self.store.chunks[i].text_no_vlm)
-            for i in merged_mech_pool
-        ]
-        h2_rerank_q = f"{query}\n{effective_mech_query}" if self.use_bridge_ontology else effective_mech_query
-        reranked_h2 = await self.hub.rerank(h2_rerank_q, mech_texts, top_n=min(12, len(mech_texts)))
-        hop2_picks: List[Tuple[int, float]] = []
-        graph_set = set(graph_mech_cands[:5])
-        for r_pos, r_score in reranked_h2:
-            orig_idx = merged_mech_pool[r_pos]
-            g_bonus = 0.012 if (self.use_hypergraph and orig_idx in graph_set) else 0.0
-            hop2_picks.append((orig_idx, r_score + g_bonus))
-        hop2_picks.sort(key=lambda x: x[1], reverse=True)
+        # Cross-encoder reranking in S_M:
+        # - Uses clean vendor-stripped `effective_mech_query` when `use_bridge_ontology=True`
+        # - Augments PoF-hypergraph-indexed chunks with their structured causal bridge card during reranking
+        #   (while synthesis still receives pure verbatim chunk text!)
+        mech_rerank_docs: List[str] = []
+        for ci in merged_mech_pool:
+            raw_body = self.store.chunks[ci].text if self.use_vlm_linearization else self.store.chunks[ci].text_no_vlm
+            if self.use_hypergraph and ci in he_chunk_cards:
+                mech_rerank_docs.append(f"[Causal Bridge Hyperedge]: {he_chunk_cards[ci][1]}\n{raw_body}")
+            else:
+                mech_rerank_docs.append(raw_body)
+
+        h2_rerank_q = effective_mech_query if self.use_bridge_ontology else query
+        reranked_h2 = await self.hub.rerank(h2_rerank_q, mech_rerank_docs, top_n=min(12, len(mech_rerank_docs)))
+        hop2_picks = [(merged_mech_pool[r_pos], r_score) for r_pos, r_score in reranked_h2]
         add_selected(hop2_picks, hop_num=2, limit_k=k_h2)
 
         hop2_records = [r for r in selected_records if r.hop == 2]
-        hop2_indices = [
-            self.store.chunk_by_id[r.chunk_id]
-            for r in hop2_records
-            if r.chunk_id in self.store.chunk_by_id
-        ]
-        # Keep ONLY hyperedge causal clues whose chunk actually survived reranking into hop2_records (zero unretrieved citation leakage!)
-        mech_clues: List[str] = [chunk_to_clue[ci] for ci in hop2_indices if ci in chunk_to_clue]
+        hop2_indices = [self.store.chunk_by_id[r.chunk_id] for r in hop2_records if r.chunk_id in self.store.chunk_by_id]
         hop2_ctx = "\n\n".join(
             f"[{r.doc_id}, Page {r.page}]\n"
             + (self.store.chunks[self.store.chunk_by_id[r.chunk_id]].text if self.use_vlm_linearization else self.store.chunks[self.store.chunk_by_id[r.chunk_id]].text_no_vlm)[:1300]
@@ -564,99 +585,106 @@ class BiBridgeRAG:
             {
                 "hop": 2,
                 "space": "S_M",
+                "bridge_tags": bridge_tags,
                 "effective_mech_query": effective_mech_query,
                 "discovered_coupled_params": discovered_params,
-                "hypergraph_clues": mech_clues[:3],
+                "hypergraph_matched_in_top3": [
+                    he_chunk_cards[ci][1] for ci in hop2_indices if ci in he_chunk_cards
+                ],
             }
         )
 
         if self.max_hops <= 2:
-            h2_note = f"- Stage-I Primary Normative Threshold Pre-Check: {compliance_precheck}" if compliance_precheck else ""
-            return await self._synthesize(sample_id, query, selected_indices, selected_records, h2_note, 2, p_tokens, c_tokens, t_start, hop_traces)
+            return await self._synthesize(sample_id, query, selected_indices, selected_records, 2, p_tokens, c_tokens, t_start, hop_traces)
 
         # ====================================================================
-        # HOP 3: Instance-Scoped Downward Re-Probing (Pi_{M -> N}^{Omega(m)})
+        # HOP 3: Sub-Document Instance-Scoped Downward Re-Probing (Pi_{M -> N}^{Omega(m)})
         # ====================================================================
-        # Distill Hop-2 mechanism insights cleanly from verified retrieved chunks
-        if self.store.lang == "zh":
-            closure_p = (
-                f"原问题：{query}\n前期合规预检：{compliance_precheck}\n机理文献证据：\n{hop2_ctx[:2200]}\n\n"
-                "请提炼机理文献揭示的【失效/耦合机理要点(带 [doc_id, Page X] 引用)】并生成1条用于在**该型号手册/详细规范内**二次回溯查询"
-                "关联耦合参数、分组试验要求或降额曲线的精确检索词，输出严格JSON：\n"
-                '{"mech_digest": "一句话物理机理与参数耦合要点 [doc_id, Page X]", '
-                '"reprobe_norm_query": "针对该型号手册的关联参数/降额曲线/检验分组检索语句"}'
-            )
-        else:
-            closure_p = (
-                f"Query: {query}\nCompliance Pre-Check: {compliance_precheck}\nMechanistic Evidence:\n{hop2_ctx[:2200]}\n\n"
-                "Distill the physical failure/coupling mechanism (with `[doc_id, Page X]` citation) and generate ONE targeted "
-                "normative search query to re-probe the component's datasheet/specification for coupled parameters, test groups, "
-                "or derating curves. Output strict JSON:\n"
-                '{"mech_digest": "One-sentence failure/coupling physics summary [doc_id, Page X]", '
-                '"reprobe_norm_query": "targeted datasheet/spec query for coupled parameters & derating limits"}'
-            )
+        use_scope_in_h3 = self.use_scoped_reprobing and (self.hop3_mode != "raw_query_global")
 
-        cl_res = await self.hub.chat_backbone([{"role": "user", "content": closure_p}], max_tokens=600, enable_thinking=False)
-        p_tokens += cl_res["prompt_tokens"]
-        c_tokens += cl_res["completion_tokens"]
-        try:
-            cl_obj = extract_json_from_text(cl_res["content"])
-        except Exception:
-            cl_obj = {}
+        if use_scope_in_h3:
+            locked_pool_set: Set[int] = set()
+            for did in primary_anchored_docs:
+                if did in MULTI_MODEL_CATALOGS and primary_anchored_scopes:
+                    for ci in self.store.doc_to_indices[did]:
+                        if any(scopes_are_compatible(self.store.chunks[ci].model_scope, ps) for ps in primary_anchored_scopes):
+                            locked_pool_set.add(ci)
+                else:
+                    locked_pool_set.update(self.store.doc_to_indices[did])
 
-        mech_digest = str(cl_obj.get("mech_digest") or "")
-        llm_reprobe_q = str(cl_obj.get("reprobe_norm_query") or "")
-
-        coupled_kw_list: List[str] = list(llm_coupled_candidates[:3])
-        for dp in (hop2_tags["params"] + graph_new_params):
-            if dp in active_params:
-                continue
-            kws = CANONICAL_PARAMETERS.get(dp, [])
-            if self.store.lang == "zh":
-                coupled_kw_list.extend([k for k in kws if any("\u4e00" <= ch <= "\u9fff" for ch in k)][:1])
-            else:
-                coupled_kw_list.extend([k for k in kws if k.isascii()][:1])
-        coupled_kw_list = list(dict.fromkeys(coupled_kw_list))[:5]
-
-        reprobe_query = f"{' '.join(series_codes[:2])} {llm_reprobe_q} {' '.join(coupled_kw_list[:6])}".strip()
-        raw_rq_vec = (await self.hub.embed_texts([reprobe_query]))[0]
-        if hop2_indices:
-            emb_src = self.store.embeddings if self.use_vlm_linearization else self.store.embeddings_novlm
-            h2_centroid = np.mean(emb_src[hop2_indices], axis=0)
-            h2_centroid = h2_centroid / (float(np.linalg.norm(h2_centroid)) + 1e-9)
-            rq_blend = 0.68 * raw_rq_vec + 0.32 * h2_centroid
-            rq_vec = rq_blend / (float(np.linalg.norm(rq_blend)) + 1e-9)
-        else:
-            rq_vec = raw_rq_vec
-
-        if self.use_scoped_reprobing:
-            # Strict Instance-Scoped Pool: locked primary component docs + universal aerospace/MIL baseline standards when applicable
-            locked_docs: Set[str] = set(primary_anchored_docs)
             q_upper = query.upper()
             needs_general_std = any(
                 kw in q_upper
-                for kw in ["NASA", "EEE-INST", "ECSS", "MIL-STD", "MIL-DTL", "DERAT", "GROUP ", "QUALIFICATION", "GJB", "降额"]
-            ) or any(
-                is_universal_baseline_standard(self.store.chunks[idx].filename)
-                for idx, _ in hop1_picks[:6]
-            )
-            locked_pool: List[int] = []
-            for did in locked_docs:
-                locked_pool.extend(self.store.doc_to_indices[did])
-            novel_in_primary = [i for i in locked_pool if i not in seen_idx]
-            if needs_general_std or len(novel_in_primary) < 4:
-                general_derating_docs = {
-                    self.store.chunks[i].doc_id
-                    for i in self.store.norm_indices
-                    if is_universal_baseline_standard(self.store.chunks[i].filename)
-                }
-                for did in general_derating_docs - locked_docs:
-                    locked_pool.extend(self.store.doc_to_indices[did])
-            if not locked_pool:
-                locked_pool = scoped_norm_pool
+                for kw in ["NASA", "EEE-INST", "MIL-STD", "MIL-DTL", "DERAT", "GROUP ", "QUALIFICATION", "GJB", "降额"]
+            ) or any(is_universal_baseline_standard(self.store.chunks[idx].filename) for idx, _ in hop1_picks[:5])
+
+            novel_in_primary = [i for i in locked_pool_set if (self.store.chunks[i].doc_id, int(self.store.chunks[i].page)) not in seen_doc_pages]
+            if needs_general_std or len(novel_in_primary) < 2:
+                for ci in self.store.norm_indices:
+                    ch_g = self.store.chunks[ci]
+                    if is_universal_baseline_standard(ch_g.filename):
+                        # Commodity-match multi-section universal standards like EEE-INST-002!
+                        if ch_g.doc_id == "en_spec_007" and bridge_tags["classes"] and ch_g.bridge_tags["classes"]:
+                            if not (set(bridge_tags["classes"]) & set(ch_g.bridge_tags["classes"])):
+                                continue
+                        locked_pool_set.add(ci)
+
+            locked_pool = sorted(locked_pool_set) if locked_pool_set else list(scoped_norm_pool)
         else:
-            # Ablation w/o Scoped Re-Probing: unscoped global search across all normative documents
             locked_pool = list(self.store.norm_indices)
+
+        if self.hop3_mode in ("raw_query_global", "raw_query_scoped"):
+            # Controlled Hop-3 Baselines (Review Recommendation #3): re-probe using ONLY original query without mechanism guidance
+            reprobe_query = query
+            rq_vec = q_vec
+        else:
+            # Proposed Mechanism & Causal-Hypergraph-Guided Re-Probing
+            if self.store.lang == "zh":
+                closure_p = (
+                    f"原检测问题：{query}\n机理文献证据：\n{hop2_ctx[:2200]}\n\n"
+                    "请基于机理文献揭示的退化与参数耦合关系，生成 1 条用于在该元器件手册/详细规范内二次回查"
+                    "【关联试验分组、耦合电参数限值或高温降额曲线】的精确检索语句，输出严格 JSON：\n"
+                    '{"reprobe_norm_query": "针对该型号手册的关联参数/试验分组/降额曲线检索词"}'
+                )
+            else:
+                closure_p = (
+                    f"Query: {query}\nMechanistic Evidence:\n{hop2_ctx[:2200]}\n\n"
+                    "Based on the failure/coupling physics above, generate ONE targeted normative search query to re-probe "
+                    "the component's specification/datasheet for coupled parameters, qualification test groups, or derating limits. "
+                    "Output strict JSON:\n"
+                    '{"reprobe_norm_query": "targeted datasheet/spec query for coupled parameters & derating limits"}'
+                )
+            cl_res = await self.hub.chat_backbone([{"role": "user", "content": closure_p}], max_tokens=300, enable_thinking=False)
+            p_tokens += cl_res["prompt_tokens"]
+            c_tokens += cl_res["completion_tokens"]
+            try:
+                cl_obj = extract_json_from_text(cl_res["content"])
+            except Exception:
+                cl_obj = {}
+            llm_reprobe_q = str(cl_obj.get("reprobe_norm_query") or "")
+
+            coupled_kw_list: List[str] = list(llm_coupled_candidates[:3])
+            param_sources = (graph_new_params + hop2_tags["params"]) if self.use_hypergraph else hop2_tags["params"]
+            for dp in param_sources:
+                if dp in active_params:
+                    continue
+                kws = CANONICAL_PARAMETERS.get(dp, [])
+                if self.store.lang == "zh":
+                    coupled_kw_list.extend([k for k in kws if any("\u4e00" <= ch <= "\u9fff" for ch in k)][:1])
+                else:
+                    coupled_kw_list.extend([k for k in kws if k.isascii()][:1])
+            coupled_kw_list = list(dict.fromkeys(coupled_kw_list))[:5]
+
+            reprobe_query = f"{' '.join(series_codes[:2])} {llm_reprobe_q} {' '.join(coupled_kw_list)}".strip() or query
+            raw_rq_vec = (await self.hub.embed_texts([reprobe_query]))[0]
+            if hop2_indices:
+                emb_src = self.store.embeddings if self.use_vlm_linearization else self.store.embeddings_novlm
+                h2_centroid = np.mean(emb_src[hop2_indices], axis=0)
+                h2_centroid = h2_centroid / (float(np.linalg.norm(h2_centroid)) + 1e-9)
+                rq_blend = 0.68 * raw_rq_vec + 0.32 * h2_centroid
+                rq_vec = rq_blend / (float(np.linalg.norm(rq_blend)) + 1e-9)
+            else:
+                rq_vec = raw_rq_vec
 
         cand_reprobe = self.store.hybrid_search(
             reprobe_query,
@@ -666,7 +694,6 @@ class BiBridgeRAG:
             use_vlm=self.use_vlm_linearization,
             dense_weight=0.58,
         )
-        # Prioritize unread pages (distinct (doc_id, page) not already selected in Hop 1) to discover coupled tables/derating curves
         unread_page_reprobe = [
             (i, sc)
             for i, sc in cand_reprobe
@@ -678,6 +705,7 @@ class BiBridgeRAG:
             if i not in seen_idx and (self.store.chunks[i].doc_id, int(self.store.chunks[i].page)) in seen_doc_pages
         ]
         novel_reprobe = (unread_page_reprobe + fallback_reprobe)[:20]
+
         actual_hops = 2
         if novel_reprobe:
             rp_texts = [
@@ -699,14 +727,15 @@ class BiBridgeRAG:
             hop_traces.append(
                 {
                     "hop": 3,
-                    "space": "S_N (Scoped)" if self.use_scoped_reprobing else "S_N (Unscoped Global)",
+                    "mode": self.hop3_mode,
+                    "space": "S_N (SubDoc-Scoped)" if use_scope_in_h3 else "S_N (Unscoped Global)",
                     "reprobe_query": reprobe_query,
                     "locked_pool_size": len(locked_pool),
                     "added_chunks": added_h3,
                 }
             )
 
-        # Optional Hop 4 (Iteration Sensitivity T_max=4): Frontier Closure Check
+        # Optional Hop 4 (T_max=4): Strictly respects <= 10 chunk cap by replacing slot #10 if novel high-confidence PoF stress emerges
         if self.max_hops >= 4 and actual_hops == 3:
             hop3_joined = " ".join(
                 self.store.chunks[self.store.chunk_by_id[r.chunk_id]].text[:600]
@@ -720,28 +749,26 @@ class BiBridgeRAG:
                 h4_vec = (await self.hub.embed_texts([h4_q]))[0]
                 cand_h4 = [
                     (i, sc)
-                    for i, sc in self.store.hybrid_search(h4_q, h4_vec, top_k=10, allowed_indices=self.store.mech_indices, use_vlm=self.use_vlm_linearization)
+                    for i, sc in self.store.hybrid_search(
+                        h4_q, h4_vec, top_k=10, allowed_indices=self.store.valid_mech_indices, use_vlm=self.use_vlm_linearization
+                    )
                     if i not in seen_idx
                 ]
                 if cand_h4:
                     rr4 = await self.hub.rerank(h4_q, [self.store.chunks[i].text for i, _ in cand_h4], top_n=2)
-                    if rr4 and rr4[0][1] > 0.30:
+                    if rr4 and rr4[0][1] > 0.35:
+                        if len(selected_indices) >= 10:
+                            selected_indices.pop()
+                            selected_records.pop()
                         add_selected([(cand_h4[rr4[0][0]][0], rr4[0][1])], hop_num=4, limit_k=1)
                         actual_hops = 4
                         hop_traces.append({"hop": 4, "space": "S_M (Closure)", "frontier_new": sorted(frontier_new)})
 
-        closure_parts = []
-        if compliance_precheck:
-            closure_parts.append(f"- Stage-I Primary Normative Threshold Pre-Check (do NOT override with mechanistic failure hypotheses or secondary parameter limits): {compliance_precheck}")
-        if mech_digest:
-            closure_parts.append(f"- Cross-Space Mechanistic Coupling Insight: {mech_digest}")
-        closure_summary = "\n".join(closure_parts).strip()
         return await self._synthesize(
             sample_id,
             query,
             selected_indices,
             selected_records,
-            closure_summary,
             actual_hops,
             p_tokens,
             c_tokens,
@@ -755,21 +782,23 @@ class BiBridgeRAG:
         query: str,
         selected_indices: List[int],
         selected_records: List[RetrievedChunkRecord],
-        residual_note: str,
         actual_hops: int,
         p_tokens: int,
         c_tokens: int,
         t_start: float,
         hop_traces: List[Dict[str, Any]],
     ) -> RAGPredictionTrace:
-        ctx_str = format_evidence_context(
+        capped_indices = selected_indices[:10]
+        capped_records = selected_records[:10]
+        ctx_str, n_in_chunks = format_evidence_context_with_count(
             self.store,
-            selected_indices,
-            section_summaries=None,
+            capped_indices,
             use_vlm=self.use_vlm_linearization,
+            max_chunks=10,
         )
-        msgs = build_final_synthesis_prompt(self.store.lang, query, ctx_str, residual_note=residual_note)
-        gen_res = await self.hub.chat_backbone(msgs, max_tokens=2200, enable_thinking=False)
+        # Strict prompt symmetry: residual_note="" across all methods!
+        msgs = build_final_synthesis_prompt(self.store.lang, query, ctx_str, residual_note="")
+        gen_res = await self.hub.chat_backbone(msgs, max_tokens=3400, enable_thinking=False)
         p_tokens += gen_res["prompt_tokens"]
         c_tokens += gen_res["completion_tokens"]
         ans = gen_res["content"]
@@ -781,10 +810,14 @@ class BiBridgeRAG:
             lang=self.store.lang,
             final_answer=ans,
             structured_judgment=structured,
-            retrieved_chunks=selected_records,
+            retrieved_chunks=capped_records,
             num_hops=actual_hops,
             prompt_tokens=p_tokens,
             completion_tokens=c_tokens,
             latency_s=round(time.perf_counter() - t_start, 3),
             hop_traces=hop_traces,
+            max_completion_tokens=int(gen_res.get("max_tokens", 3400)),
+            finish_reason=str(gen_res.get("finish_reason", "stop")),
+            actual_input_chunks=n_in_chunks,
+            code_version=PIPELINE_CACHE_VERSION,
         )

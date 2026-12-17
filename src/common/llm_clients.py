@@ -23,6 +23,9 @@ import httpx
 import numpy as np
 
 
+PIPELINE_CACHE_VERSION = "v2.1_audited_symmetric"
+
+
 def strip_think_tags(text: str) -> str:
     if not text:
         return ""
@@ -99,13 +102,7 @@ class UnifiedModelHub:
         self.backbone_model = b_cfg["model"]
         self.backbone_sem = asyncio.Semaphore(int(b_cfg.get("max_concurrency", 44)))
 
-        # Ultra-fast non-blocking offline indexing pool (4x A800 80GB high-concurrency instances: 66:19510/19511 + 67:19600)
-        self.fast_index_pool = [
-            ("http://172.18.127.66:19510/v1", self.backbone_key, "Qwen3-4B-Instruct-2507"),
-            ("http://172.18.127.66:19511/v1", self.backbone_key, "Qwen3-4B-Instruct-2507"),
-            ("http://172.18.127.67:19600/v1", "EMPTY", "Qwen3-VL-30B-A3B-Instruct"),
-        ]
-        self._fast_pool_cycle = itertools.cycle(self.fast_index_pool)
+        # Unified Single-Backbone Offline Indexing Pool: 100% Qwen3.8-27B (zero 4B small-model mixing, zero Judge-model leakage)
         self.fast_index_sem = asyncio.Semaphore(56)
 
         j_cfg = cfg["endpoints"]["judge_llm"]
@@ -151,10 +148,12 @@ class UnifiedModelHub:
         """Call Qwen3.8-27B on 172.18.127.66 (:19502/:19503). Returns content, reasoning, prompt_tokens, completion_tokens."""
         key_raw = json.dumps(
             {
+                "ver": PIPELINE_CACHE_VERSION,
                 "m": self.backbone_model,
                 "msgs": messages,
                 "mt": max_tokens,
                 "t": temperature,
+                "seed": 42,
                 "think": enable_thinking,
             },
             ensure_ascii=False,
@@ -191,7 +190,9 @@ class UnifiedModelHub:
                     r = await cli.post(f"{base_url}/chat/completions", json=payload, headers=headers)
                     r.raise_for_status()
                     data = r.json()
-                    msg = data["choices"][0]["message"]
+                    choice0 = data["choices"][0]
+                    msg = choice0["message"]
+                    finish_reason = str(choice0.get("finish_reason") or "stop")
                     raw_content = msg.get("content") or ""
                     reasoning = msg.get("reasoning_content") or msg.get("reasoning") or ""
                     content = strip_think_tags(raw_content)
@@ -204,6 +205,8 @@ class UnifiedModelHub:
                     out = {
                         "content": content,
                         "reasoning": reasoning,
+                        "finish_reason": finish_reason,
+                        "max_tokens": max_tokens,
                         "prompt_tokens": int(usage.get("prompt_tokens", 0)),
                         "completion_tokens": int(usage.get("completion_tokens", 0)),
                         "latency_s": round(time.perf_counter() - t0, 3),
@@ -227,26 +230,40 @@ class UnifiedModelHub:
         messages: List[Dict[str, str]],
         max_tokens: int = 900,
     ) -> Dict[str, Any]:
-        """High-throughput offline KG/summary indexing call load-balanced across 6x A800 GPUs."""
-        key_raw = json.dumps({"fast_idx": True, "msgs": messages, "mt": max_tokens}, ensure_ascii=False, sort_keys=True)
-        ckey = "fi_" + hashlib.sha256(key_raw.encode("utf-8")).hexdigest()
+        """Offline hypergraph/KG indexing call strictly unified onto the same Qwen3.8-27B backbone with least-inflight routing."""
+        key_raw = json.dumps(
+            {
+                "ver": PIPELINE_CACHE_VERSION,
+                "m": self.backbone_model,
+                "fast_idx_27b": True,
+                "msgs": messages,
+                "mt": max_tokens,
+            },
+            ensure_ascii=False,
+            sort_keys=True,
+        )
+        ckey = "fi27b_" + hashlib.sha256(key_raw.encode("utf-8")).hexdigest()
         cached = self.llm_cache.get(ckey)
         if cached is not None:
             return cached
 
         cli = await self.client()
+        headers = {"Authorization": f"Bearer {self.backbone_key}"}
+        payload: Dict[str, Any] = {
+            "model": self.backbone_model,
+            "messages": messages,
+            "temperature": 0.0,
+            "max_tokens": max_tokens,
+            "seed": 42,
+            "chat_template_kwargs": {"enable_thinking": False},
+        }
         async with self.fast_index_sem:
             last_err = None
-            for attempt in range(4):
-                b_url, b_key, b_mod = next(self._fast_pool_cycle)
-                payload: Dict[str, Any] = {
-                    "model": b_mod,
-                    "messages": messages,
-                    "temperature": 0.0,
-                    "max_tokens": max_tokens,
-                    "chat_template_kwargs": {"enable_thinking": False},
-                }
-                headers = {"Authorization": f"Bearer {b_key}"}
+            for attempt in range(6):
+                now = time.time()
+                healthy_urls = [u for u in self.backbone_urls if self._cooldown_until[u] <= now] or list(self.backbone_urls)
+                b_url = min(healthy_urls, key=lambda u: self._inflight[u])
+                self._inflight[b_url] += 1
                 try:
                     r = await cli.post(f"{b_url}/chat/completions", json=payload, headers=headers)
                     r.raise_for_status()
@@ -257,10 +274,15 @@ class UnifiedModelHub:
                     if content:
                         self.llm_cache.set(ckey, out)
                     return out
+                except httpx.ConnectError as exc:
+                    last_err = exc
+                    self._cooldown_until[b_url] = time.time() + 15.0
                 except Exception as exc:
                     last_err = exc
                     await asyncio.sleep(1.0 * (attempt + 1))
-            raise RuntimeError(f"Fast index LLM failed: {last_err}")
+                finally:
+                    self._inflight[b_url] = max(0, self._inflight[b_url] - 1)
+            raise RuntimeError(f"Unified 27B index LLM failed: {last_err}")
 
     async def chat_judge(
         self,
@@ -272,7 +294,14 @@ class UnifiedModelHub:
     ) -> Dict[str, Any]:
         """Call Judge model (deepseek-v4.1-flash-1214 on Aliyun MaaS)."""
         key_raw = json.dumps(
-            {"m": self.judge_model, "msgs": messages, "mt": max_tokens, "t": temperature, "th": enable_thinking},
+            {
+                "ver": PIPELINE_CACHE_VERSION,
+                "m": self.judge_model,
+                "msgs": messages,
+                "mt": max_tokens,
+                "t": temperature,
+                "th": enable_thinking,
+            },
             ensure_ascii=False,
             sort_keys=True,
         )
@@ -300,11 +329,15 @@ class UnifiedModelHub:
                     r = await cli.post(f"{self.judge_url}/chat/completions", json=payload, headers=headers)
                     r.raise_for_status()
                     data = r.json()
-                    msg = data["choices"][0]["message"]
+                    choice0 = data["choices"][0]
+                    msg = choice0["message"]
+                    finish_reason = str(choice0.get("finish_reason") or "stop")
                     content = strip_think_tags(msg.get("content") or "")
                     usage = data.get("usage") or {}
                     out = {
                         "content": content,
+                        "finish_reason": finish_reason,
+                        "max_tokens": max_tokens,
                         "prompt_tokens": int(usage.get("prompt_tokens", 0)),
                         "completion_tokens": int(usage.get("completion_tokens", 0)),
                         "latency_s": round(time.perf_counter() - t0, 3),

@@ -27,20 +27,21 @@ from typing import Any, Dict, List, Optional, Set, Tuple
 import networkx as nx
 import numpy as np
 
-from src.common.llm_clients import UnifiedModelHub, extract_json_from_text
+from src.common.llm_clients import PIPELINE_CACHE_VERSION, UnifiedModelHub, extract_json_from_text
 from src.indexing.bi_bridge_index import UnifiedChunkStore, tokenize_technical
 from src.method.bi_bridge_rag import (
     RAGPredictionTrace,
     RetrievedChunkRecord,
     build_final_synthesis_prompt,
     format_evidence_context,
+    format_evidence_context_with_count,
     parse_structured_footer,
 )
 
 
 def _make_records(store: UnifiedChunkStore, idxs_scores: List[Tuple[int, float]], hop: int = 1) -> List[RetrievedChunkRecord]:
     recs: List[RetrievedChunkRecord] = []
-    for idx, sc in idxs_scores:
+    for idx, sc in idxs_scores[:10]:
         ch = store.chunks[idx]
         recs.append(
             RetrievedChunkRecord(
@@ -52,6 +53,7 @@ def _make_records(store: UnifiedChunkStore, idxs_scores: List[Tuple[int, float]]
                 space=ch.space,
                 hop=hop,
                 score=round(float(sc), 4),
+                model_scope=ch.model_scope,
             )
         )
     return recs
@@ -68,7 +70,10 @@ async def build_shared_chunk_graph_annotations(
 ) -> List[Dict[str, Any]]:
     """Multi-chunk batched extraction (4 chunks/call) of Open-IE triples, n-ary hyperedges, and logical pseudo-queries."""
     if cache_path.exists():
-        return json.loads(cache_path.read_text(encoding="utf-8"))
+        loaded = json.loads(cache_path.read_text(encoding="utf-8"))
+        if isinstance(loaded, list) and len(loaded) == len(store.chunks):
+            return loaded
+        print(f"[GraphAnnot-{store.lang}] Chunk count changed ({len(loaded)} -> {len(store.chunks)}), rebuilding annotations...")
 
     n_total = len(store.chunks)
     print(f"[GraphAnnot-{store.lang}] Extracting triples, hyperedges & pseudo-queries for {n_total} chunks (4x packed)...")
@@ -87,7 +92,7 @@ async def build_shared_chunk_graph_annotations(
     async def _annot_pack(idxs: List[int]) -> List[Dict[str, Any]]:
         pack_blocks = []
         for local_k, ci in enumerate(idxs):
-            pack_blocks.append(f"--- ITEM {local_k} ---\n{store.chunks[ci].text[:1100]}")
+            pack_blocks.append(f"--- ITEM {local_k} ---\n{store.chunks[ci].text[:950]}")
         joined = "\n\n".join(pack_blocks)
 
         if store.lang == "zh":
@@ -153,15 +158,19 @@ async def build_shared_chunk_graph_annotations(
             )
         return out_pack
 
-    packs = [list(range(i, min(i + 4, n_total))) for i in range(0, n_total, 4)]
-    annotations: List[Dict[str, Any]] = []
-    wave_sz = 56
-    for w in range(0, len(packs), wave_sz):
-        wave_packs = packs[w : w + wave_sz]
-        wave_res = await asyncio.gather(*[_annot_pack(pk) for pk in wave_packs])
-        for pk_out in wave_res:
-            annotations.extend(pk_out)
-        print(f"[GraphAnnot-{store.lang}] Progress: {len(annotations)}/{n_total}")
+    packs = [list(range(i, min(i + 6, n_total))) for i in range(0, n_total, 6)]
+    done_chunks = 0
+
+    async def _tracked_pack(pk: List[int]) -> List[Dict[str, Any]]:
+        nonlocal done_chunks
+        out_p = await _annot_pack(pk)
+        done_chunks += len(out_p)
+        if done_chunks % 600 < len(out_p) or done_chunks == n_total:
+            print(f"[GraphAnnot-{store.lang}] Progress (Qwen3.8-27B): {done_chunks}/{n_total}")
+        return out_p
+
+    all_pack_res = await asyncio.gather(*[_tracked_pack(pk) for pk in packs])
+    annotations: List[Dict[str, Any]] = [item for pk_out in all_pack_res for item in pk_out]
 
     cache_path.parent.mkdir(parents=True, exist_ok=True)
     cache_path.write_text(json.dumps(annotations, ensure_ascii=False), encoding="utf-8")
@@ -186,10 +195,10 @@ class DirectLLMBaseline:
                 {
                     "role": "system",
                     "content": (
-                        "你是电子元器件可靠性专家。请依靠你的专业知识回答用户的元器件检测验证、参数耦合与失效机理问题。\n"
+                        "你是电子元器件可靠性专家。请依靠你的专业知识简洁紧凑地回答用户的元器件检测验证、参数耦合与失效机理问题（正文控制在 550~850 字以内，严禁反复试算猜测；若缺乏具体型号规范依据可填 Insufficient_Evidence）。\n"
                         "在回答末尾必须附带JSON块：\n"
-                        '```json\n{"compliance_judgment": "Pass 或 Fail 或 Derating_Violation", '
-                        '"extracted_threshold": "标准阈值", "coupled_parameters": ["耦合参数1"]}\n```'
+                        '```json\n{"compliance_judgment": "Pass 或 Fail 或 Derating_Violation 或 Insufficient_Evidence", '
+                        '"extracted_threshold": "标准阈值(若未知填 N/A)", "coupled_parameters": ["耦合参数1"]}\n```'
                     ),
                 },
                 {"role": "user", "content": query},
@@ -199,15 +208,15 @@ class DirectLLMBaseline:
                 {
                     "role": "system",
                     "content": (
-                        "You are an EEE component reliability expert. Answer the component verification, parameter coupling, "
-                        "and failure mechanism query. End your response with a strict JSON block:\n"
-                        '```json\n{"compliance_judgment": "Pass or Fail or Derating_Violation", '
-                        '"extracted_threshold": "standard limit", "coupled_parameters": ["coupled_param_1"]}\n```'
+                        "You are an EEE component reliability expert. Concisely answer the component verification, parameter coupling, "
+                        "and failure mechanism query (350-500 words, no repetitive scratchpad guessing; use Insufficient_Evidence if model-specific spec limits are unknown). End your response with a strict JSON block:\n"
+                        '```json\n{"compliance_judgment": "Pass or Fail or Derating_Violation or Insufficient_Evidence", '
+                        '"extracted_threshold": "standard limit (or N/A)", "coupled_parameters": ["coupled_param_1"]}\n```'
                     ),
                 },
                 {"role": "user", "content": query},
             ]
-        res = await self.hub.chat_backbone(msgs, max_tokens=2000, enable_thinking=False)
+        res = await self.hub.chat_backbone(msgs, max_tokens=3400, enable_thinking=False)
         ans = res["content"]
         return RAGPredictionTrace(
             sample_id=sample_id,
@@ -220,6 +229,10 @@ class DirectLLMBaseline:
             prompt_tokens=res["prompt_tokens"],
             completion_tokens=res["completion_tokens"],
             latency_s=round(time.perf_counter() - t0, 3),
+            max_completion_tokens=int(res.get("max_tokens", 3400)),
+            finish_reason=str(res.get("finish_reason", "stop")),
+            actual_input_chunks=0,
+            code_version=PIPELINE_CACHE_VERSION,
         )
 
 
@@ -240,11 +253,11 @@ class HybridRerankBaseline:
         q_vec = (await self.hub.embed_texts([query]))[0]
         cands = self.store.hybrid_search(query, q_vec, top_k=32)
         reranked = await self.hub.rerank(query, [self.store.chunks[i].text for i, _ in cands], top_n=self.top_k)
-        picks = [(cands[r_pos][0], sc) for r_pos, sc in reranked]
+        picks = [(cands[r_pos][0], sc) for r_pos, sc in reranked][:10]
 
-        ctx = format_evidence_context(self.store, [i for i, _ in picks])
+        ctx, n_in = format_evidence_context_with_count(self.store, [i for i, _ in picks], max_chunks=10)
         msgs = build_final_synthesis_prompt(self.store.lang, query, ctx)
-        res = await self.hub.chat_backbone(msgs, max_tokens=2200, enable_thinking=False)
+        res = await self.hub.chat_backbone(msgs, max_tokens=3400, enable_thinking=False)
         ans = res["content"]
         return RAGPredictionTrace(
             sample_id=sample_id,
@@ -257,6 +270,10 @@ class HybridRerankBaseline:
             prompt_tokens=res["prompt_tokens"],
             completion_tokens=res["completion_tokens"],
             latency_s=round(time.perf_counter() - t0, 3),
+            max_completion_tokens=int(res.get("max_tokens", 3400)),
+            finish_reason=str(res.get("finish_reason", "stop")),
+            actual_input_chunks=n_in,
+            code_version=PIPELINE_CACHE_VERSION,
         )
 
 
@@ -300,11 +317,11 @@ class DOSRAGBaseline:
             for ci in self.store.doc_to_indices[did]:
                 if ci in expanded_scores:
                     ordered_picks.append((ci, expanded_scores[ci]))
-        ordered_picks = ordered_picks[:12]
+        ordered_picks = ordered_picks[:10]
 
-        ctx = format_evidence_context(self.store, [i for i, _ in ordered_picks], max_chars=28000)
+        ctx, n_in = format_evidence_context_with_count(self.store, [i for i, _ in ordered_picks], max_chunks=10, max_chars=28000)
         msgs = build_final_synthesis_prompt(self.store.lang, query, ctx)
-        res = await self.hub.chat_backbone(msgs, max_tokens=2200, enable_thinking=False)
+        res = await self.hub.chat_backbone(msgs, max_tokens=3400, enable_thinking=False)
         ans = res["content"]
         return RAGPredictionTrace(
             sample_id=sample_id,
@@ -317,6 +334,10 @@ class DOSRAGBaseline:
             prompt_tokens=res["prompt_tokens"],
             completion_tokens=res["completion_tokens"],
             latency_s=round(time.perf_counter() - t0, 3),
+            max_completion_tokens=int(res.get("max_tokens", 3400)),
+            finish_reason=str(res.get("finish_reason", "stop")),
+            actual_input_chunks=n_in,
+            code_version=PIPELINE_CACHE_VERSION,
         )
 
 
@@ -340,8 +361,8 @@ class StructRAGBaseline:
         q_vec = (await self.hub.embed_texts([query]))[0]
         cands = self.store.hybrid_search(query, q_vec, top_k=32)
         reranked = await self.hub.rerank(query, [self.store.chunks[i].text for i, _ in cands], top_n=self.top_k)
-        picks = [(cands[r_pos][0], sc) for r_pos, sc in reranked]
-        raw_ctx = format_evidence_context(self.store, [i for i, _ in picks], max_chars=20000)
+        picks = [(cands[r_pos][0], sc) for r_pos, sc in reranked][:10]
+        raw_ctx, n_in = format_evidence_context_with_count(self.store, [i for i, _ in picks], max_chunks=10, max_chars=20000)
 
         # Step 2: Inference-time Router + Hybrid Structurizer (Table + Causal Dependency Graph)
         if self.store.lang == "zh":
@@ -363,7 +384,7 @@ class StructRAGBaseline:
 
         combined_ctx = f"[StructRAG Reorganized Hybrid Representation]\n{s_res['content']}\n\n[Supporting Raw Passages]\n{raw_ctx[:14000]}"
         msgs = build_final_synthesis_prompt(self.store.lang, query, combined_ctx)
-        res = await self.hub.chat_backbone(msgs, max_tokens=2200, enable_thinking=False)
+        res = await self.hub.chat_backbone(msgs, max_tokens=3400, enable_thinking=False)
         p_tok += res["prompt_tokens"]
         c_tok += res["completion_tokens"]
         ans = res["content"]
@@ -379,6 +400,10 @@ class StructRAGBaseline:
             prompt_tokens=p_tok,
             completion_tokens=c_tok,
             latency_s=round(time.perf_counter() - t0, 3),
+            max_completion_tokens=int(res.get("max_tokens", 3400)),
+            finish_reason=str(res.get("finish_reason", "stop")),
+            actual_input_chunks=n_in,
+            code_version=PIPELINE_CACHE_VERSION,
         )
 
 
@@ -396,13 +421,14 @@ class HopRAGBaseline:
 
     async def build_index(self, annotations: List[Dict[str, Any]], cache_path: Path) -> None:
         if cache_path.exists():
-            self.adj = pickle.loads(cache_path.read_bytes())
-            return
+            data = pickle.loads(cache_path.read_bytes())
+            if isinstance(data, dict) and data.get("__num_chunks__") == len(self.store.chunks):
+                self.adj = data["adj"]
+                return
 
-        print(f"[HopRAG-{self.store.lang}] Building pseudo-query logic passage graph...")
+        print(f"[HopRAG-{self.store.lang}] Building pseudo-query logic passage graph ({len(self.store.chunks)} chunks)...")
         pq_texts = [" ; ".join(a["pseudo_queries"]) for a in annotations]
         pq_vecs = await self.hub.embed_texts(pq_texts)
-        # Sim(chunk_i pseudo_queries -> chunk_j passage embedding) builds logical directed edges!
         sim_mat = pq_vecs @ self.store.embeddings.T  # [N, N]
         np.fill_diagonal(sim_mat, -1.0)
         for i in range(len(self.store.chunks)):
@@ -410,7 +436,7 @@ class HopRAGBaseline:
             self.adj[i] = [(int(j), float(sim_mat[i, j])) for j in top_nb if sim_mat[i, j] > 0.48]
 
         cache_path.parent.mkdir(parents=True, exist_ok=True)
-        cache_path.write_bytes(pickle.dumps(dict(self.adj)))
+        cache_path.write_bytes(pickle.dumps({"__num_chunks__": len(self.store.chunks), "adj": dict(self.adj)}))
 
     async def answer(self, sample_id: str, query: str) -> RAGPredictionTrace:
         t0 = time.perf_counter()
@@ -451,9 +477,9 @@ class HopRAGBaseline:
             frontier.extend(hop2_picks)
             actual_hops = 2
 
-        ctx = format_evidence_context(self.store, [i for i, _ in frontier[:10]])
+        ctx, n_in = format_evidence_context_with_count(self.store, [i for i, _ in frontier[:10]], max_chunks=10)
         msgs = build_final_synthesis_prompt(self.store.lang, query, ctx)
-        gen = await self.hub.chat_backbone(msgs, max_tokens=2200, enable_thinking=False)
+        gen = await self.hub.chat_backbone(msgs, max_tokens=3400, enable_thinking=False)
         p_tok += gen["prompt_tokens"]
         c_tok += gen["completion_tokens"]
         ans = gen["content"]
@@ -464,11 +490,15 @@ class HopRAGBaseline:
             lang=self.store.lang,
             final_answer=ans,
             structured_judgment=parse_structured_footer(ans),
-            retrieved_chunks=records,
+            retrieved_chunks=records[:10],
             num_hops=actual_hops,
             prompt_tokens=p_tok,
             completion_tokens=c_tok,
             latency_s=round(time.perf_counter() - t0, 3),
+            max_completion_tokens=int(gen.get("max_tokens", 3400)),
+            finish_reason=str(gen.get("finish_reason", "stop")),
+            actual_input_chunks=n_in,
+            code_version=PIPELINE_CACHE_VERSION,
         )
 
 
@@ -491,12 +521,13 @@ class HippoRAG2Baseline:
     async def build_index(self, annotations: List[Dict[str, Any]], cache_path: Path) -> None:
         if cache_path.exists():
             data = pickle.loads(cache_path.read_bytes())
-            self.graph = data["graph"]
-            self.phrase_list = data["phrase_list"]
-            self.phrase_vecs = data["phrase_vecs"]
-            self.triple_records = data["triple_records"]
-            self.triple_vecs = data["triple_vecs"]
-            return
+            if data.get("__num_chunks__") == len(self.store.chunks):
+                self.graph = data["graph"]
+                self.phrase_list = data["phrase_list"]
+                self.phrase_vecs = data["phrase_vecs"]
+                self.triple_records = data["triple_records"]
+                self.triple_vecs = data["triple_vecs"]
+                return
 
         print(f"[HippoRAG2-{self.store.lang}] Building heterogeneous Phrase-Passage PPR graph...")
         phrase_set: Set[str] = set()
@@ -543,6 +574,7 @@ class HippoRAG2Baseline:
         cache_path.write_bytes(
             pickle.dumps(
                 {
+                    "__num_chunks__": len(self.store.chunks),
                     "graph": self.graph,
                     "phrase_list": self.phrase_list,
                     "phrase_vecs": self.phrase_vecs,
@@ -603,9 +635,9 @@ class HippoRAG2Baseline:
         rr = await self.hub.rerank(query, [self.store.chunks[i].text for i in top_pool], top_n=10)
         picks = [(top_pool[pos], sc) for pos, sc in rr]
 
-        ctx = format_evidence_context(self.store, [i for i, _ in picks])
+        ctx, n_in = format_evidence_context_with_count(self.store, [i for i, _ in picks[:10]], max_chunks=10)
         msgs = build_final_synthesis_prompt(self.store.lang, query, ctx)
-        gen = await self.hub.chat_backbone(msgs, max_tokens=2200, enable_thinking=False)
+        gen = await self.hub.chat_backbone(msgs, max_tokens=3400, enable_thinking=False)
         p_tok += gen["prompt_tokens"]
         c_tok += gen["completion_tokens"]
         ans = gen["content"]
@@ -616,11 +648,15 @@ class HippoRAG2Baseline:
             lang=self.store.lang,
             final_answer=ans,
             structured_judgment=parse_structured_footer(ans),
-            retrieved_chunks=_make_records(self.store, picks, hop=2),
+            retrieved_chunks=_make_records(self.store, picks[:10], hop=2),
             num_hops=2,
             prompt_tokens=p_tok,
             completion_tokens=c_tok,
             latency_s=round(time.perf_counter() - t0, 3),
+            max_completion_tokens=int(gen.get("max_tokens", 3400)),
+            finish_reason=str(gen.get("finish_reason", "stop")),
+            actual_input_chunks=n_in,
+            code_version=PIPELINE_CACHE_VERSION,
         )
 
 
@@ -643,12 +679,13 @@ class HyperGraphRAGBaseline:
     async def build_index(self, annotations: List[Dict[str, Any]], cache_path: Path) -> None:
         if cache_path.exists():
             data = pickle.loads(cache_path.read_bytes())
-            self.hyperedges = data["hyperedges"]
-            self.he_vecs = data["he_vecs"]
-            self.ent_to_hes = data["ent_to_hes"]
-            self.ent_list = data["ent_list"]
-            self.ent_vecs = data["ent_vecs"]
-            return
+            if data.get("__num_chunks__") == len(self.store.chunks):
+                self.hyperedges = data["hyperedges"]
+                self.he_vecs = data["he_vecs"]
+                self.ent_to_hes = data["ent_to_hes"]
+                self.ent_list = data["ent_list"]
+                self.ent_vecs = data["ent_vecs"]
+                return
 
         print(f"[HyperGraphRAG-{self.store.lang}] Building n-ary hypergraph index...")
         for idx, ann in enumerate(annotations):
@@ -669,6 +706,7 @@ class HyperGraphRAGBaseline:
         cache_path.write_bytes(
             pickle.dumps(
                 {
+                    "__num_chunks__": len(self.store.chunks),
                     "hyperedges": self.hyperedges,
                     "he_vecs": self.he_vecs,
                     "ent_to_hes": dict(self.ent_to_hes),
@@ -717,12 +755,13 @@ class HyperGraphRAGBaseline:
                 cand_chunks.append(ci)
 
         rr = await self.hub.rerank(query, [self.store.chunks[i].text for i in cand_chunks], top_n=10)
-        picks = [(cand_chunks[pos], sc) for pos, sc in rr]
+        picks = [(cand_chunks[pos], sc) for pos, sc in rr][:10]
 
-        hyper_header = "[HyperGraphRAG n-ary Relational Hyperedges]\n" + "\n".join(he_facts[:12]) + "\n\n"
-        ctx = hyper_header + format_evidence_context(self.store, [i for i, _ in picks], max_chars=23000)
+        hyper_header = "[HyperGraphRAG n-ary Relational Hyperedges]\n" + "\n".join(he_facts[:10]) + "\n\n"
+        ev_body, n_in = format_evidence_context_with_count(self.store, [i for i, _ in picks], max_chunks=10, max_chars=23000)
+        ctx = hyper_header + ev_body
         msgs = build_final_synthesis_prompt(self.store.lang, query, ctx)
-        res = await self.hub.chat_backbone(msgs, max_tokens=2200, enable_thinking=False)
+        res = await self.hub.chat_backbone(msgs, max_tokens=3400, enable_thinking=False)
         ans = res["content"]
 
         return RAGPredictionTrace(
@@ -736,6 +775,10 @@ class HyperGraphRAGBaseline:
             prompt_tokens=res["prompt_tokens"],
             completion_tokens=res["completion_tokens"],
             latency_s=round(time.perf_counter() - t0, 3),
+            max_completion_tokens=int(res.get("max_tokens", 3400)),
+            finish_reason=str(res.get("finish_reason", "stop")),
+            actual_input_chunks=n_in,
+            code_version=PIPELINE_CACHE_VERSION,
         )
 
 
@@ -787,8 +830,11 @@ class SearchO1Baseline:
             if not cands:
                 break
 
-            rr = await self.hub.rerank(sq, [self.store.chunks[i].text for i, _ in cands], top_n=4)
-            turn_picks = [(cands[pos][0], sc) for pos, sc in rr]
+            remaining_budget = 10 - len(all_picks)
+            if remaining_budget <= 0:
+                break
+            rr = await self.hub.rerank(sq, [self.store.chunks[i].text for i, _ in cands], top_n=min(4, remaining_budget))
+            turn_picks = [(cands[pos][0], sc) for pos, sc in rr][:remaining_budget]
             for idx, sc in turn_picks:
                 seen_idx.add(idx)
                 all_picks.append((idx, sc))
@@ -806,14 +852,15 @@ class SearchO1Baseline:
             c_tok += rid_res["completion_tokens"]
             distilled_notes.append(f"[Turn {turn} Search='{sq}']: {rid_res['content']}")
 
+        ev_body, n_in = format_evidence_context_with_count(self.store, [i for i, _ in all_picks[:10]], max_chunks=10, max_chars=20000)
         full_ctx = (
             "[Search-o1 Reason-in-Documents Trajectory]\n"
             + "\n".join(distilled_notes)
             + "\n\n[Retrieved Passages]\n"
-            + format_evidence_context(self.store, [i for i, _ in all_picks[:10]], max_chars=20000)
+            + ev_body
         )
         msgs = build_final_synthesis_prompt(self.store.lang, query, full_ctx)
-        gen = await self.hub.chat_backbone(msgs, max_tokens=2200, enable_thinking=False)
+        gen = await self.hub.chat_backbone(msgs, max_tokens=3400, enable_thinking=False)
         p_tok += gen["prompt_tokens"]
         c_tok += gen["completion_tokens"]
         ans = gen["content"]
@@ -824,11 +871,15 @@ class SearchO1Baseline:
             lang=self.store.lang,
             final_answer=ans,
             structured_judgment=parse_structured_footer(ans),
-            retrieved_chunks=records,
+            retrieved_chunks=records[:10],
             num_hops=max(1, actual_turns),
             prompt_tokens=p_tok,
             completion_tokens=c_tok,
             latency_s=round(time.perf_counter() - t0, 3),
+            max_completion_tokens=int(gen.get("max_tokens", 3400)),
+            finish_reason=str(gen.get("finish_reason", "stop")),
+            actual_input_chunks=n_in,
+            code_version=PIPELINE_CACHE_VERSION,
         )
 
 
@@ -899,9 +950,9 @@ class LevelRAGBaseline:
             all_picks.extend(extra)
             records.extend(_make_records(self.store, extra, hop=len(sub_tasks) + 1))
 
-        ctx = format_evidence_context(self.store, [i for i, _ in all_picks[:10]])
+        ctx, n_in = format_evidence_context_with_count(self.store, [i for i, _ in all_picks[:10]], max_chunks=10)
         msgs = build_final_synthesis_prompt(self.store.lang, query, ctx)
-        gen = await self.hub.chat_backbone(msgs, max_tokens=2200, enable_thinking=False)
+        gen = await self.hub.chat_backbone(msgs, max_tokens=3400, enable_thinking=False)
         p_tok += gen["prompt_tokens"]
         c_tok += gen["completion_tokens"]
         ans = gen["content"]
@@ -912,9 +963,13 @@ class LevelRAGBaseline:
             lang=self.store.lang,
             final_answer=ans,
             structured_judgment=parse_structured_footer(ans),
-            retrieved_chunks=records,
+            retrieved_chunks=records[:10],
             num_hops=len(sub_tasks),
             prompt_tokens=p_tok,
             completion_tokens=c_tok,
             latency_s=round(time.perf_counter() - t0, 3),
+            max_completion_tokens=int(gen.get("max_tokens", 3400)),
+            finish_reason=str(gen.get("finish_reason", "stop")),
+            actual_input_chunks=n_in,
+            code_version=PIPELINE_CACHE_VERSION,
         )
