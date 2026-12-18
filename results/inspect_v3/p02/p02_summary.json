@@ -1,0 +1,74 @@
+{
+  "stage": "P02",
+  "offline": true,
+  "n_items": 48,
+  "dev_only_warning": "48-item dev set is development diagnostic ONLY; never used for paper significance claims.",
+  "rule_summaries": {
+    "bm25_raw": {
+      "valid": 20,
+      "verdict_ok": 32,
+      "auto": 40,
+      "unsafe_pass": 0,
+      "unsupported_pass": 7,
+      "H1": 4,
+      "H3": 0,
+      "unit": 5,
+      "boundary": 5,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    },
+    "bm25_doc_scope": {
+      "valid": 20,
+      "verdict_ok": 32,
+      "auto": 40,
+      "unsafe_pass": 0,
+      "unsupported_pass": 7,
+      "H1": 4,
+      "H3": 0,
+      "unit": 5,
+      "boundary": 5,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    },
+    "explicit_xref": {
+      "valid": 24,
+      "verdict_ok": 37,
+      "auto": 47,
+      "unsafe_pass": 0,
+      "unsupported_pass": 8,
+      "H1": 5,
+      "H3": 0,
+      "unit": 6,
+      "boundary": 6,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    },
+    "fields_exact": {
+      "valid": 25,
+      "verdict_ok": 37,
+      "auto": 47,
+      "unsafe_pass": 0,
+      "unsupported_pass": 8,
+      "H1": 6,
+      "H3": 0,
+      "unit": 6,
+      "boundary": 6,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    }
+  },
+  "real_llm_summaries": {},
+  "outputs": {
+    "rules_dir": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p02/rules",
+    "real_llm_dir": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p02/real_llm",
+    "eval_dir": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p02/eval"
+  }
+}

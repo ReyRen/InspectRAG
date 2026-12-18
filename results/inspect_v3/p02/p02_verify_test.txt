@@ -1,0 +1,9 @@
+test_empty_evidence_and_foreign_citation_rejected (src.inspect_v3.test_p02.TestP02Contracts.test_empty_evidence_and_foreign_citation_rejected) ... ok
+test_failed_row_preserved_in_cost_and_error_ledgers (src.inspect_v3.test_p02.TestP02Contracts.test_failed_row_preserved_in_cost_and_error_ledgers) ... ok
+test_same_query_different_evidence_invalidates_cache (src.inspect_v3.test_p02.TestP02Contracts.test_same_query_different_evidence_invalidates_cache) ... ok
+test_unit_equivalence_boundary_and_expressions (src.inspect_v3.test_p02.TestP02Contracts.test_unit_equivalence_boundary_and_expressions) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.010s
+
+OK

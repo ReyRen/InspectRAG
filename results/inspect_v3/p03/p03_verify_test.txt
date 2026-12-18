@@ -1,0 +1,9 @@
+test_cross_reference_dependency_ablation (src.inspect_v3.test_p03.TestP03H1AndATRGuard.test_cross_reference_dependency_ablation) ... ok
+test_sql_guard_enforces_candidate_isolation_and_readonly (src.inspect_v3.test_p03.TestP03H1AndATRGuard.test_sql_guard_enforces_candidate_isolation_and_readonly) ... ok
+test_typical_vs_maximum_column_contrast (src.inspect_v3.test_p03.TestP03H1AndATRGuard.test_typical_vs_maximum_column_contrast) ... ok
+test_wrong_condition_same_page_not_credited (src.inspect_v3.test_p03.TestP03H1AndATRGuard.test_wrong_condition_same_page_not_credited) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.011s
+
+OK

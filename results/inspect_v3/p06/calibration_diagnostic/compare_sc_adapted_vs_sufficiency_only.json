@@ -1,0 +1,126 @@
+{
+  "method_a": "sc_adapted",
+  "method_b": "sufficiency_only",
+  "test_gold_hash": "0a545d0b67495a27099790e73c4c517436fbc2c5f7c7869da655d498f34212fc",
+  "report_a_hash": "61c4ea0b4aa4e657474541da24a41ea95d1682f0809b13df60bca3992eae2357",
+  "report_b_hash": "ed4c885ce58641ae1d83386af8a376e203410ca6c7967afbe3b23619278755bc",
+  "points": [
+    {
+      "policy": "fixed",
+      "keep_fraction": null,
+      "D_a": {
+        "n": 80,
+        "den": 158,
+        "value": 0.5063291139240507
+      },
+      "D_b": {
+        "n": 44,
+        "den": 158,
+        "value": 0.27848101265822783
+      },
+      "same_nonzero_coverage_D": false,
+      "both_budgets_reached": true,
+      "same_coverage_risk_comparable": false,
+      "common_auto_count": 44,
+      "N": 94,
+      "false_pass_only_a": [
+        "en_tier3_104",
+        "zh_tier2_009",
+        "zh_tier3_030",
+        "zh_tier3_084"
+      ],
+      "false_pass_only_b": [],
+      "risk_difference_a_minus_b": 0.0425531914893617
+    },
+    {
+      "policy": "rank",
+      "keep_fraction": 0.25,
+      "D_a": {
+        "n": 49,
+        "den": 158,
+        "value": 0.310126582278481
+      },
+      "D_b": {
+        "n": 49,
+        "den": 158,
+        "value": 0.310126582278481
+      },
+      "same_nonzero_coverage_D": true,
+      "both_budgets_reached": true,
+      "same_coverage_risk_comparable": true,
+      "common_auto_count": 46,
+      "N": 94,
+      "false_pass_only_a": [],
+      "false_pass_only_b": [
+        "zh_tier3_030"
+      ],
+      "risk_difference_a_minus_b": -0.010638297872340425
+    },
+    {
+      "policy": "rank",
+      "keep_fraction": 0.5,
+      "D_a": {
+        "n": 80,
+        "den": 158,
+        "value": 0.5063291139240507
+      },
+      "D_b": {
+        "n": 80,
+        "den": 158,
+        "value": 0.5063291139240507
+      },
+      "same_nonzero_coverage_D": true,
+      "both_budgets_reached": false,
+      "same_coverage_risk_comparable": false,
+      "common_auto_count": 80,
+      "N": 94,
+      "false_pass_only_a": [],
+      "false_pass_only_b": [],
+      "risk_difference_a_minus_b": 0.0
+    },
+    {
+      "policy": "rank",
+      "keep_fraction": 0.75,
+      "D_a": {
+        "n": 80,
+        "den": 158,
+        "value": 0.5063291139240507
+      },
+      "D_b": {
+        "n": 80,
+        "den": 158,
+        "value": 0.5063291139240507
+      },
+      "same_nonzero_coverage_D": true,
+      "both_budgets_reached": false,
+      "same_coverage_risk_comparable": false,
+      "common_auto_count": 80,
+      "N": 94,
+      "false_pass_only_a": [],
+      "false_pass_only_b": [],
+      "risk_difference_a_minus_b": 0.0
+    },
+    {
+      "policy": "rank",
+      "keep_fraction": 1.0,
+      "D_a": {
+        "n": 80,
+        "den": 158,
+        "value": 0.5063291139240507
+      },
+      "D_b": {
+        "n": 80,
+        "den": 158,
+        "value": 0.5063291139240507
+      },
+      "same_nonzero_coverage_D": true,
+      "both_budgets_reached": false,
+      "same_coverage_risk_comparable": false,
+      "common_auto_count": 80,
+      "N": 94,
+      "false_pass_only_a": [],
+      "false_pass_only_b": [],
+      "risk_difference_a_minus_b": 0.0
+    }
+  ]
+}

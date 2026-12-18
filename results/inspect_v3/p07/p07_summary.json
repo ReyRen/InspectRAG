@@ -1,0 +1,316 @@
+{
+  "stage": "P07",
+  "protocol_warning": "INTERNAL HOLDOUT (158 items / 23 clusters) IS PRE-ADJUDICATION DIAGNOSTIC ONLY (P01 dual human blind review pending). Isolated completely from legacy 76afa3c 19-method replay.",
+  "freeze": {
+    "stage": "P07_freeze",
+    "freeze_path": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/freeze.json",
+    "freeze_sha256": "fd91ec3f4c38f5f3d83742d064aa6bbaa1d15cddf6a1f1df2913c88af79e27b1",
+    "status": "partial_freeze_diagnostic_and_contracts_only"
+  },
+  "randomized_method_order": [
+    "inspect_v3",
+    "bm25_doc_scope",
+    "hybrid_rrf_rerank",
+    "direct"
+  ],
+  "e1_holdout158_scores": {
+    "direct": {
+      "all": {
+        "n": 158,
+        "verdict_correct": 68,
+        "verdict_acc": 0.4304,
+        "verdict_with_p1_visible": 0,
+        "verdict_with_p1_rate": 0.0,
+        "coverage_D": 0.6646,
+        "n_N": 94,
+        "false_pass_N": 18,
+        "false_pass_N_rate": 0.1915,
+        "parse_error": 12
+      },
+      "zh": {
+        "n": 105,
+        "verdict_correct": 48,
+        "verdict_acc": 0.4571,
+        "verdict_with_p1_visible": 0,
+        "verdict_with_p1_rate": 0.0,
+        "coverage_D": 0.6571,
+        "n_N": 62,
+        "false_pass_N": 9,
+        "false_pass_N_rate": 0.1452,
+        "parse_error": 8
+      },
+      "en": {
+        "n": 53,
+        "verdict_correct": 20,
+        "verdict_acc": 0.3774,
+        "verdict_with_p1_visible": 0,
+        "verdict_with_p1_rate": 0.0,
+        "coverage_D": 0.6792,
+        "n_N": 32,
+        "false_pass_N": 9,
+        "false_pass_N_rate": 0.2812,
+        "parse_error": 4
+      },
+      "Tier-1": {
+        "n": 35,
+        "verdict_correct": 12,
+        "verdict_acc": 0.3429,
+        "verdict_with_p1_visible": 0,
+        "verdict_with_p1_rate": 0.0,
+        "coverage_D": 0.6286,
+        "n_N": 21,
+        "false_pass_N": 5,
+        "false_pass_N_rate": 0.2381,
+        "parse_error": 3
+      },
+      "Tier-2": {
+        "n": 48,
+        "verdict_correct": 24,
+        "verdict_acc": 0.5,
+        "verdict_with_p1_visible": 0,
+        "verdict_with_p1_rate": 0.0,
+        "coverage_D": 0.7292,
+        "n_N": 33,
+        "false_pass_N": 7,
+        "false_pass_N_rate": 0.2121,
+        "parse_error": 3
+      },
+      "Tier-3": {
+        "n": 75,
+        "verdict_correct": 32,
+        "verdict_acc": 0.4267,
+        "verdict_with_p1_visible": 0,
+        "verdict_with_p1_rate": 0.0,
+        "coverage_D": 0.64,
+        "n_N": 40,
+        "false_pass_N": 6,
+        "false_pass_N_rate": 0.15,
+        "parse_error": 6
+      }
+    },
+    "bm25_doc_scope": {
+      "all": {
+        "n": 158,
+        "verdict_correct": 61,
+        "verdict_acc": 0.3861,
+        "verdict_with_p1_visible": 38,
+        "verdict_with_p1_rate": 0.2405,
+        "coverage_D": 0.4241,
+        "n_N": 94,
+        "false_pass_N": 6,
+        "false_pass_N_rate": 0.0638,
+        "parse_error": 15
+      },
+      "zh": {
+        "n": 105,
+        "verdict_correct": 54,
+        "verdict_acc": 0.5143,
+        "verdict_with_p1_visible": 32,
+        "verdict_with_p1_rate": 0.3048,
+        "coverage_D": 0.5524,
+        "n_N": 62,
+        "false_pass_N": 4,
+        "false_pass_N_rate": 0.0645,
+        "parse_error": 13
+      },
+      "en": {
+        "n": 53,
+        "verdict_correct": 7,
+        "verdict_acc": 0.1321,
+        "verdict_with_p1_visible": 6,
+        "verdict_with_p1_rate": 0.1132,
+        "coverage_D": 0.1698,
+        "n_N": 32,
+        "false_pass_N": 2,
+        "false_pass_N_rate": 0.0625,
+        "parse_error": 2
+      },
+      "Tier-1": {
+        "n": 35,
+        "verdict_correct": 12,
+        "verdict_acc": 0.3429,
+        "verdict_with_p1_visible": 9,
+        "verdict_with_p1_rate": 0.2571,
+        "coverage_D": 0.4,
+        "n_N": 21,
+        "false_pass_N": 2,
+        "false_pass_N_rate": 0.0952,
+        "parse_error": 3
+      },
+      "Tier-2": {
+        "n": 48,
+        "verdict_correct": 19,
+        "verdict_acc": 0.3958,
+        "verdict_with_p1_visible": 12,
+        "verdict_with_p1_rate": 0.25,
+        "coverage_D": 0.4375,
+        "n_N": 33,
+        "false_pass_N": 2,
+        "false_pass_N_rate": 0.0606,
+        "parse_error": 5
+      },
+      "Tier-3": {
+        "n": 75,
+        "verdict_correct": 30,
+        "verdict_acc": 0.4,
+        "verdict_with_p1_visible": 17,
+        "verdict_with_p1_rate": 0.2267,
+        "coverage_D": 0.4267,
+        "n_N": 40,
+        "false_pass_N": 2,
+        "false_pass_N_rate": 0.05,
+        "parse_error": 7
+      }
+    },
+    "hybrid_rrf_rerank": {
+      "all": {
+        "n": 158,
+        "verdict_correct": 61,
+        "verdict_acc": 0.3861,
+        "verdict_with_p1_visible": 37,
+        "verdict_with_p1_rate": 0.2342,
+        "coverage_D": 0.4114,
+        "n_N": 94,
+        "false_pass_N": 3,
+        "false_pass_N_rate": 0.0319,
+        "parse_error": 22
+      },
+      "zh": {
+        "n": 105,
+        "verdict_correct": 55,
+        "verdict_acc": 0.5238,
+        "verdict_with_p1_visible": 31,
+        "verdict_with_p1_rate": 0.2952,
+        "coverage_D": 0.5429,
+        "n_N": 62,
+        "false_pass_N": 1,
+        "false_pass_N_rate": 0.0161,
+        "parse_error": 18
+      },
+      "en": {
+        "n": 53,
+        "verdict_correct": 6,
+        "verdict_acc": 0.1132,
+        "verdict_with_p1_visible": 6,
+        "verdict_with_p1_rate": 0.1132,
+        "coverage_D": 0.1509,
+        "n_N": 32,
+        "false_pass_N": 2,
+        "false_pass_N_rate": 0.0625,
+        "parse_error": 4
+      },
+      "Tier-1": {
+        "n": 35,
+        "verdict_correct": 12,
+        "verdict_acc": 0.3429,
+        "verdict_with_p1_visible": 9,
+        "verdict_with_p1_rate": 0.2571,
+        "coverage_D": 0.4,
+        "n_N": 21,
+        "false_pass_N": 2,
+        "false_pass_N_rate": 0.0952,
+        "parse_error": 3
+      },
+      "Tier-2": {
+        "n": 48,
+        "verdict_correct": 20,
+        "verdict_acc": 0.4167,
+        "verdict_with_p1_visible": 11,
+        "verdict_with_p1_rate": 0.2292,
+        "coverage_D": 0.4167,
+        "n_N": 33,
+        "false_pass_N": 0,
+        "false_pass_N_rate": 0.0,
+        "parse_error": 8
+      },
+      "Tier-3": {
+        "n": 75,
+        "verdict_correct": 29,
+        "verdict_acc": 0.3867,
+        "verdict_with_p1_visible": 17,
+        "verdict_with_p1_rate": 0.2267,
+        "coverage_D": 0.4133,
+        "n_N": 40,
+        "false_pass_N": 1,
+        "false_pass_N_rate": 0.025,
+        "parse_error": 11
+      }
+    },
+    "inspect_v3": {
+      "all": {
+        "n": 158,
+        "verdict_correct": 70,
+        "verdict_acc": 0.443,
+        "verdict_with_p1_visible": 43,
+        "verdict_with_p1_rate": 0.2722,
+        "coverage_D": 0.5063,
+        "n_N": 94,
+        "false_pass_N": 3,
+        "false_pass_N_rate": 0.0319,
+        "parse_error": 1
+      },
+      "zh": {
+        "n": 105,
+        "verdict_correct": 62,
+        "verdict_acc": 0.5905,
+        "verdict_with_p1_visible": 35,
+        "verdict_with_p1_rate": 0.3333,
+        "coverage_D": 0.6571,
+        "n_N": 62,
+        "false_pass_N": 2,
+        "false_pass_N_rate": 0.0323,
+        "parse_error": 0
+      },
+      "en": {
+        "n": 53,
+        "verdict_correct": 8,
+        "verdict_acc": 0.1509,
+        "verdict_with_p1_visible": 8,
+        "verdict_with_p1_rate": 0.1509,
+        "coverage_D": 0.2075,
+        "n_N": 32,
+        "false_pass_N": 1,
+        "false_pass_N_rate": 0.0312,
+        "parse_error": 1
+      },
+      "Tier-1": {
+        "n": 35,
+        "verdict_correct": 14,
+        "verdict_acc": 0.4,
+        "verdict_with_p1_visible": 11,
+        "verdict_with_p1_rate": 0.3143,
+        "coverage_D": 0.4571,
+        "n_N": 21,
+        "false_pass_N": 1,
+        "false_pass_N_rate": 0.0476,
+        "parse_error": 0
+      },
+      "Tier-2": {
+        "n": 48,
+        "verdict_correct": 23,
+        "verdict_acc": 0.4792,
+        "verdict_with_p1_visible": 14,
+        "verdict_with_p1_rate": 0.2917,
+        "coverage_D": 0.5625,
+        "n_N": 33,
+        "false_pass_N": 0,
+        "false_pass_N_rate": 0.0,
+        "parse_error": 0
+      },
+      "Tier-3": {
+        "n": 75,
+        "verdict_correct": 33,
+        "verdict_acc": 0.44,
+        "verdict_with_p1_visible": 18,
+        "verdict_with_p1_rate": 0.24,
+        "coverage_D": 0.4933,
+        "n_N": 40,
+        "false_pass_N": 2,
+        "false_pass_N_rate": 0.05,
+        "parse_error": 1
+      }
+    }
+  },
+  "costs_e1_summary_path": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/costs_e1_summary.json",
+  "costs_e7_summary_path": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/costs_e7_summary.json"
+}

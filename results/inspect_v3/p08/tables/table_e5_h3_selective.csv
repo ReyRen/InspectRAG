@@ -1,0 +1,5 @@
+﻿Selective Mode (Fixed Thresh),Cov(D),Acc Auto(D),False-Pass(N),False-Rej(P),Forced(U),Pass(U)
+native,50.6%,82.5%,9.6%,6.2%,0.0%,0.0%
+confidence_only,50.6%,82.5%,9.6%,6.2%,0.0%,0.0%
+sufficiency_only,27.8%,81.8%,5.3%,3.1%,0.0%,0.0%
+sc_adapted,50.6%,82.5%,9.6%,6.2%,0.0%,0.0%

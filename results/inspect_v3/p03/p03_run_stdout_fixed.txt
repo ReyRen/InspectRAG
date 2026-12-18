@@ -1,0 +1,95 @@
+{
+  "stage": "P03",
+  "offline": true,
+  "dev_only_warning": "48-item dev results are development diagnostic ONLY.",
+  "h1_and_ablation_scores": {
+    "conditional_bundle": {
+      "valid": 48,
+      "verdict_ok": 48,
+      "auto": 36,
+      "unsafe_pass": 0,
+      "unsupported_pass": 0,
+      "H1": 6,
+      "H3": 6,
+      "unit": 6,
+      "boundary": 6,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    },
+    "no_cross_reference": {
+      "valid": 41,
+      "verdict_ok": 42,
+      "auto": 30,
+      "unsafe_pass": 0,
+      "unsupported_pass": 0,
+      "H1": 5,
+      "H3": 5,
+      "unit": 5,
+      "boundary": 5,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    },
+    "no_contrast": {
+      "valid": 39,
+      "verdict_ok": 42,
+      "auto": 40,
+      "unsafe_pass": 0,
+      "unsupported_pass": 2,
+      "H1": 5,
+      "H3": 1,
+      "unit": 6,
+      "boundary": 6,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    },
+    "no_unknown_state": {
+      "valid": 25,
+      "verdict_ok": 37,
+      "auto": 47,
+      "unsafe_pass": 0,
+      "unsupported_pass": 4,
+      "H1": 6,
+      "H3": 0,
+      "unit": 6,
+      "boundary": 6,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    }
+  },
+  "negative_controls": {
+    "distractor_injection_invariant": "48/48",
+    "evidence_order_permutation_invariant": "48/48"
+  },
+  "atr_preflight": {
+    "atr_repo": "/storage-md0/renyuan/external_tools/ATR",
+    "atr_repo_present": true,
+    "sql_guard_smoke": {
+      "atr_guard_version": 1,
+      "legal_rows_returned": 2,
+      "foreign_table_blocked": true,
+      "ddl_write_blocked": true
+    },
+    "blind_questions_path": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p03/atr_work/questions_blind.jsonl",
+    "blind_questions_sha256": "3e04b829b6f35c6b27c20f64c293f4e209bbb63b725aa5e3b4963ece94651375",
+    "tables_exported": 5,
+    "atr_head_sha": "f9645a5968301bdb64572753d933c42f7ee74b28",
+    "atr_main_blob_sha": "358c8fcc23fa043fa69a66c69fa288969b2ef0b8",
+    "router_files_found": [],
+    "preflight_source_exit": 0,
+    "preflight_source_stdout": "{\n  \"status\": \"source_only\",\n  \"profile\": \"source\",\n  \"manual_checks\": [\n    \"check model, weights, table conversion and source hashes\",\n    \"verify service-side SQL validation, read-only database, route traces and budgets\",\n    \"review question text, ID randomness, prompts and all auxiliary inputs for leakage\"\n  ],\n  \"main_sha256\": \"3163c58ad41a2cfb47540f6cdcf6d246e3dbce957bde845b747d99de4895e428\"\n}",
+    "preflight_source_stderr": "",
+    "local_bge_dirs_present": {
+      "bge_m3": false,
+      "bge_reranker_v2_m3": false
+    },
+    "upstream_integration_notes": "Upstream ATR repo & online/main.py blob SHA verified (358c8fcc...); candidate-isolated read-only SQL guard (atr_guard_version=1) verified. Upstream ATR online/main.py uses local HuggingFace BGE directories and native backbone registry; full learned ATR execution requires mounting local BGE checkpoints & registering Server 66 Qwen3.8-27B in ATR config.py, so simplified baselines are NEVER renamed as ATR."
+  }
+}

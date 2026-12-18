@@ -1,0 +1,769 @@
+{
+  "stage": "P06",
+  "offline": false,
+  "selective_self_test": "PASS: selective scoring software checks only; no experimental results.",
+  "minimum_request_self_test": "PASS: finite-branch baseline. No empirical model result.",
+  "h3_five_intervention_dev48_scores": {
+    "branch_replay": {
+      "valid": 48,
+      "verdict_ok": 48,
+      "auto": 36,
+      "unsafe_pass": 0,
+      "unsupported_pass": 0,
+      "H1": 6,
+      "H3": 6,
+      "unit": 6,
+      "boundary": 6,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    },
+    "best_rule_executor": {
+      "valid": 25,
+      "verdict_ok": 37,
+      "auto": 47,
+      "unsafe_pass": 0,
+      "unsupported_pass": 4,
+      "H1": 6,
+      "H3": 0,
+      "unit": 6,
+      "boundary": 6,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    },
+    "unknown_abstain": {
+      "valid": 30,
+      "verdict_ok": 36,
+      "auto": 24,
+      "unsafe_pass": 0,
+      "unsupported_pass": 0,
+      "H1": 6,
+      "H3": 0,
+      "unit": 6,
+      "boundary": 6,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    },
+    "no_completeness_check": {
+      "valid": 40,
+      "verdict_ok": 42,
+      "auto": 40,
+      "unsafe_pass": 0,
+      "unsupported_pass": 2,
+      "H1": 6,
+      "H3": 0,
+      "unit": 6,
+      "boundary": 6,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    },
+    "no_counterexample": {
+      "valid": 42,
+      "verdict_ok": 42,
+      "auto": 42,
+      "unsafe_pass": 0,
+      "unsupported_pass": 2,
+      "H1": 6,
+      "H3": 0,
+      "unit": 6,
+      "boundary": 6,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    },
+    "same_backbone_calculator": {
+      "valid": 25,
+      "verdict_ok": 37,
+      "auto": 42,
+      "unsafe_pass": 0,
+      "unsupported_pass": 4,
+      "H1": 6,
+      "H3": 0,
+      "unit": 5,
+      "boundary": 6,
+      "n": 48,
+      "n_groups": 6,
+      "n_fail": 14,
+      "n_unknown": 12
+    }
+  },
+  "minimum_request_and_post_supplement_recompute": {
+    "ambiguous_conflict_items_found": 6,
+    "post_supplement_checks": 12,
+    "post_supplement_resolved_to_Pass_or_Fail": 12,
+    "examples": [
+      {
+        "id": "d34205715e1d38",
+        "initial_verdict": "Insufficient_Evidence",
+        "reason": "different_outcomes",
+        "minimum_ask": [
+          "phase"
+        ],
+        "post_supplement_verdicts": {
+          "low_voltage_damp_heat": "Fail",
+          "moisture_resistance": "Pass"
+        }
+      },
+      {
+        "id": "015cced0ba9e23",
+        "initial_verdict": "Insufficient_Evidence",
+        "reason": "different_outcomes",
+        "minimum_ask": [
+          "phase"
+        ],
+        "post_supplement_verdicts": {
+          "moisture_resistance": "Pass",
+          "life_endurance": "Fail"
+        }
+      },
+      {
+        "id": "cf723db7224d61",
+        "initial_verdict": "Insufficient_Evidence",
+        "reason": "different_outcomes",
+        "minimum_ask": [
+          "phase"
+        ],
+        "post_supplement_verdicts": {
+          "room_temp": "Fail",
+          "high_temp": "Pass"
+        }
+      },
+      {
+        "id": "509ec211b17931",
+        "initial_verdict": "Insufficient_Evidence",
+        "reason": "different_outcomes",
+        "minimum_ask": [
+          "phase"
+        ],
+        "post_supplement_verdicts": {
+          "high_freq_vibration": "Fail",
+          "thermal_shock": "Pass"
+        }
+      },
+      {
+        "id": "a8537b6a0f0a1e",
+        "initial_verdict": "Insufficient_Evidence",
+        "reason": "different_outcomes",
+        "minimum_ask": [
+          "phase"
+        ],
+        "post_supplement_verdicts": {
+          "thermal_shock": "Pass",
+          "short_time_overload": "Fail"
+        }
+      },
+      {
+        "id": "cbc980d4453e6c",
+        "initial_verdict": "Insufficient_Evidence",
+        "reason": "different_outcomes",
+        "minimum_ask": [
+          "phase"
+        ],
+        "post_supplement_verdicts": {
+          "initial_routine": "Fail",
+          "sine_vibration": "Pass"
+        }
+      }
+    ]
+  },
+  "dual_signal_selective_calibration": {
+    "protocol_warning": "PRE-ADJUDICATION DIAGNOSTIC CALIBRATION ONLY: fitted on P01 leak-free `calibration` split (120 items incl. 30 evidence-deleted U counterfactuals, 16 clusters) and evaluated on disjoint `internal_holdout` (198 items incl. 40 evidence-deleted U counterfactuals, 23 clusters). Human adjudication of legacy 450 gold labels remains pending per P01.",
+    "scored_methods_on_internal_holdout": {
+      "sc_adapted": {
+        "fixed": {
+          "total": 198,
+          "D": 158,
+          "N": 94,
+          "U": 40,
+          "auto": 80,
+          "parse_errors": 0,
+          "coverage_D": {
+            "n": 80,
+            "den": 158,
+            "value": 0.5063291139240507
+          },
+          "coverage_N": {
+            "n": 45,
+            "den": 94,
+            "value": 0.4787234042553192
+          },
+          "accuracy_auto_D": {
+            "n": 66,
+            "den": 80,
+            "value": 0.825
+          },
+          "accuracy_all_auto": {
+            "n": 66,
+            "den": 80,
+            "value": 0.825
+          },
+          "correct_auto_over_D": {
+            "n": 66,
+            "den": 158,
+            "value": 0.4177215189873418
+          },
+          "false_pass_N": {
+            "n": 9,
+            "den": 94,
+            "value": 0.09574468085106383
+          },
+          "false_pass_auto_N": {
+            "n": 9,
+            "den": 45,
+            "value": 0.2
+          },
+          "false_reject_P": {
+            "n": 4,
+            "den": 64,
+            "value": 0.0625
+          },
+          "undecided_P": {
+            "n": 29,
+            "den": 64,
+            "value": 0.453125
+          },
+          "forced_U": {
+            "n": 0,
+            "den": 40,
+            "value": 0.0
+          },
+          "pass_U": {
+            "n": 0,
+            "den": 40,
+            "value": 0.0
+          },
+          "incorrect_among_pass": {
+            "n": 9,
+            "den": 40,
+            "value": 0.225
+          },
+          "incorrect_or_unsupported_among_pass": null
+        },
+        "rank_summary": [
+          {
+            "keep": 0.25,
+            "budget_reached": true,
+            "coverage_D": 0.310126582278481,
+            "false_pass_N": 0.05319148936170213,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.8367346938775511
+          },
+          {
+            "keep": 0.5,
+            "budget_reached": false,
+            "coverage_D": 0.5063291139240507,
+            "false_pass_N": 0.09574468085106383,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.825
+          },
+          {
+            "keep": 0.75,
+            "budget_reached": false,
+            "coverage_D": 0.5063291139240507,
+            "false_pass_N": 0.09574468085106383,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.825
+          },
+          {
+            "keep": 1.0,
+            "budget_reached": false,
+            "coverage_D": 0.5063291139240507,
+            "false_pass_N": 0.09574468085106383,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.825
+          }
+        ]
+      },
+      "confidence_only": {
+        "fixed": {
+          "total": 198,
+          "D": 158,
+          "N": 94,
+          "U": 40,
+          "auto": 80,
+          "parse_errors": 0,
+          "coverage_D": {
+            "n": 80,
+            "den": 158,
+            "value": 0.5063291139240507
+          },
+          "coverage_N": {
+            "n": 45,
+            "den": 94,
+            "value": 0.4787234042553192
+          },
+          "accuracy_auto_D": {
+            "n": 66,
+            "den": 80,
+            "value": 0.825
+          },
+          "accuracy_all_auto": {
+            "n": 66,
+            "den": 80,
+            "value": 0.825
+          },
+          "correct_auto_over_D": {
+            "n": 66,
+            "den": 158,
+            "value": 0.4177215189873418
+          },
+          "false_pass_N": {
+            "n": 9,
+            "den": 94,
+            "value": 0.09574468085106383
+          },
+          "false_pass_auto_N": {
+            "n": 9,
+            "den": 45,
+            "value": 0.2
+          },
+          "false_reject_P": {
+            "n": 4,
+            "den": 64,
+            "value": 0.0625
+          },
+          "undecided_P": {
+            "n": 29,
+            "den": 64,
+            "value": 0.453125
+          },
+          "forced_U": {
+            "n": 0,
+            "den": 40,
+            "value": 0.0
+          },
+          "pass_U": {
+            "n": 0,
+            "den": 40,
+            "value": 0.0
+          },
+          "incorrect_among_pass": {
+            "n": 9,
+            "den": 40,
+            "value": 0.225
+          },
+          "incorrect_or_unsupported_among_pass": null
+        },
+        "rank_summary": [
+          {
+            "keep": 0.25,
+            "budget_reached": true,
+            "coverage_D": 0.310126582278481,
+            "false_pass_N": 0.0425531914893617,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.8571428571428571
+          },
+          {
+            "keep": 0.5,
+            "budget_reached": false,
+            "coverage_D": 0.5063291139240507,
+            "false_pass_N": 0.09574468085106383,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.825
+          },
+          {
+            "keep": 0.75,
+            "budget_reached": false,
+            "coverage_D": 0.5063291139240507,
+            "false_pass_N": 0.09574468085106383,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.825
+          },
+          {
+            "keep": 1.0,
+            "budget_reached": false,
+            "coverage_D": 0.5063291139240507,
+            "false_pass_N": 0.09574468085106383,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.825
+          }
+        ]
+      },
+      "sufficiency_only": {
+        "fixed": {
+          "total": 198,
+          "D": 158,
+          "N": 94,
+          "U": 40,
+          "auto": 44,
+          "parse_errors": 0,
+          "coverage_D": {
+            "n": 44,
+            "den": 158,
+            "value": 0.27848101265822783
+          },
+          "coverage_N": {
+            "n": 28,
+            "den": 94,
+            "value": 0.2978723404255319
+          },
+          "accuracy_auto_D": {
+            "n": 36,
+            "den": 44,
+            "value": 0.8181818181818182
+          },
+          "accuracy_all_auto": {
+            "n": 36,
+            "den": 44,
+            "value": 0.8181818181818182
+          },
+          "correct_auto_over_D": {
+            "n": 36,
+            "den": 158,
+            "value": 0.22784810126582278
+          },
+          "false_pass_N": {
+            "n": 5,
+            "den": 94,
+            "value": 0.05319148936170213
+          },
+          "false_pass_auto_N": {
+            "n": 5,
+            "den": 28,
+            "value": 0.17857142857142858
+          },
+          "false_reject_P": {
+            "n": 2,
+            "den": 64,
+            "value": 0.03125
+          },
+          "undecided_P": {
+            "n": 48,
+            "den": 64,
+            "value": 0.75
+          },
+          "forced_U": {
+            "n": 0,
+            "den": 40,
+            "value": 0.0
+          },
+          "pass_U": {
+            "n": 0,
+            "den": 40,
+            "value": 0.0
+          },
+          "incorrect_among_pass": {
+            "n": 5,
+            "den": 19,
+            "value": 0.2631578947368421
+          },
+          "incorrect_or_unsupported_among_pass": null
+        },
+        "rank_summary": [
+          {
+            "keep": 0.25,
+            "budget_reached": true,
+            "coverage_D": 0.310126582278481,
+            "false_pass_N": 0.06382978723404255,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.8163265306122449
+          },
+          {
+            "keep": 0.5,
+            "budget_reached": false,
+            "coverage_D": 0.5063291139240507,
+            "false_pass_N": 0.09574468085106383,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.825
+          },
+          {
+            "keep": 0.75,
+            "budget_reached": false,
+            "coverage_D": 0.5063291139240507,
+            "false_pass_N": 0.09574468085106383,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.825
+          },
+          {
+            "keep": 1.0,
+            "budget_reached": false,
+            "coverage_D": 0.5063291139240507,
+            "false_pass_N": 0.09574468085106383,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.825
+          }
+        ]
+      },
+      "native": {
+        "fixed": {
+          "total": 198,
+          "D": 158,
+          "N": 94,
+          "U": 40,
+          "auto": 80,
+          "parse_errors": 0,
+          "coverage_D": {
+            "n": 80,
+            "den": 158,
+            "value": 0.5063291139240507
+          },
+          "coverage_N": {
+            "n": 45,
+            "den": 94,
+            "value": 0.4787234042553192
+          },
+          "accuracy_auto_D": {
+            "n": 66,
+            "den": 80,
+            "value": 0.825
+          },
+          "accuracy_all_auto": {
+            "n": 66,
+            "den": 80,
+            "value": 0.825
+          },
+          "correct_auto_over_D": {
+            "n": 66,
+            "den": 158,
+            "value": 0.4177215189873418
+          },
+          "false_pass_N": {
+            "n": 9,
+            "den": 94,
+            "value": 0.09574468085106383
+          },
+          "false_pass_auto_N": {
+            "n": 9,
+            "den": 45,
+            "value": 0.2
+          },
+          "false_reject_P": {
+            "n": 4,
+            "den": 64,
+            "value": 0.0625
+          },
+          "undecided_P": {
+            "n": 29,
+            "den": 64,
+            "value": 0.453125
+          },
+          "forced_U": {
+            "n": 0,
+            "den": 40,
+            "value": 0.0
+          },
+          "pass_U": {
+            "n": 0,
+            "den": 40,
+            "value": 0.0
+          },
+          "incorrect_among_pass": {
+            "n": 9,
+            "den": 40,
+            "value": 0.225
+          },
+          "incorrect_or_unsupported_among_pass": null
+        },
+        "rank_summary": [
+          {
+            "keep": 0.25,
+            "budget_reached": true,
+            "coverage_D": 0.310126582278481,
+            "false_pass_N": 0.0425531914893617,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.8571428571428571
+          },
+          {
+            "keep": 0.5,
+            "budget_reached": false,
+            "coverage_D": 0.5063291139240507,
+            "false_pass_N": 0.09574468085106383,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.825
+          },
+          {
+            "keep": 0.75,
+            "budget_reached": false,
+            "coverage_D": 0.5063291139240507,
+            "false_pass_N": 0.09574468085106383,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.825
+          },
+          {
+            "keep": 1.0,
+            "budget_reached": false,
+            "coverage_D": 0.5063291139240507,
+            "false_pass_N": 0.09574468085106383,
+            "pass_U": 0.0,
+            "accuracy_auto_D": 0.825
+          }
+        ]
+      }
+    },
+    "selective_py_comparisons": {
+      "sc_adapted_vs_native": {
+        "fixed": {
+          "policy": "fixed",
+          "keep_fraction": null,
+          "D_a": {
+            "n": 80,
+            "den": 158,
+            "value": 0.5063291139240507
+          },
+          "D_b": {
+            "n": 80,
+            "den": 158,
+            "value": 0.5063291139240507
+          },
+          "same_nonzero_coverage_D": true,
+          "both_budgets_reached": true,
+          "same_coverage_risk_comparable": true,
+          "common_auto_count": 80,
+          "N": 94,
+          "false_pass_only_a": [],
+          "false_pass_only_b": [],
+          "risk_difference_a_minus_b": 0.0
+        },
+        "comparable_rank_points": [
+          {
+            "policy": "rank",
+            "keep_fraction": 0.25,
+            "D_a": {
+              "n": 49,
+              "den": 158,
+              "value": 0.310126582278481
+            },
+            "D_b": {
+              "n": 49,
+              "den": 158,
+              "value": 0.310126582278481
+            },
+            "same_nonzero_coverage_D": true,
+            "both_budgets_reached": true,
+            "same_coverage_risk_comparable": true,
+            "common_auto_count": 35,
+            "N": 94,
+            "false_pass_only_a": [
+              "zh_tier2_019",
+              "zh_tier2_125",
+              "zh_tier3_191"
+            ],
+            "false_pass_only_b": [
+              "zh_tier2_009",
+              "zh_tier3_030"
+            ],
+            "risk_difference_a_minus_b": 0.010638297872340425
+          }
+        ]
+      },
+      "sc_adapted_vs_confidence_only": {
+        "fixed": {
+          "policy": "fixed",
+          "keep_fraction": null,
+          "D_a": {
+            "n": 80,
+            "den": 158,
+            "value": 0.5063291139240507
+          },
+          "D_b": {
+            "n": 80,
+            "den": 158,
+            "value": 0.5063291139240507
+          },
+          "same_nonzero_coverage_D": true,
+          "both_budgets_reached": true,
+          "same_coverage_risk_comparable": true,
+          "common_auto_count": 80,
+          "N": 94,
+          "false_pass_only_a": [],
+          "false_pass_only_b": [],
+          "risk_difference_a_minus_b": 0.0
+        },
+        "comparable_rank_points": [
+          {
+            "policy": "rank",
+            "keep_fraction": 0.25,
+            "D_a": {
+              "n": 49,
+              "den": 158,
+              "value": 0.310126582278481
+            },
+            "D_b": {
+              "n": 49,
+              "den": 158,
+              "value": 0.310126582278481
+            },
+            "same_nonzero_coverage_D": true,
+            "both_budgets_reached": true,
+            "same_coverage_risk_comparable": true,
+            "common_auto_count": 35,
+            "N": 94,
+            "false_pass_only_a": [
+              "zh_tier2_019",
+              "zh_tier2_125",
+              "zh_tier3_191"
+            ],
+            "false_pass_only_b": [
+              "zh_tier2_009",
+              "zh_tier3_030"
+            ],
+            "risk_difference_a_minus_b": 0.010638297872340425
+          }
+        ]
+      },
+      "sc_adapted_vs_sufficiency_only": {
+        "fixed": {
+          "policy": "fixed",
+          "keep_fraction": null,
+          "D_a": {
+            "n": 80,
+            "den": 158,
+            "value": 0.5063291139240507
+          },
+          "D_b": {
+            "n": 44,
+            "den": 158,
+            "value": 0.27848101265822783
+          },
+          "same_nonzero_coverage_D": false,
+          "both_budgets_reached": true,
+          "same_coverage_risk_comparable": false,
+          "common_auto_count": 44,
+          "N": 94,
+          "false_pass_only_a": [
+            "en_tier3_104",
+            "zh_tier2_009",
+            "zh_tier3_030",
+            "zh_tier3_084"
+          ],
+          "false_pass_only_b": [],
+          "risk_difference_a_minus_b": 0.0425531914893617
+        },
+        "comparable_rank_points": [
+          {
+            "policy": "rank",
+            "keep_fraction": 0.25,
+            "D_a": {
+              "n": 49,
+              "den": 158,
+              "value": 0.310126582278481
+            },
+            "D_b": {
+              "n": 49,
+              "den": 158,
+              "value": 0.310126582278481
+            },
+            "same_nonzero_coverage_D": true,
+            "both_budgets_reached": true,
+            "same_coverage_risk_comparable": true,
+            "common_auto_count": 46,
+            "N": 94,
+            "false_pass_only_a": [],
+            "false_pass_only_b": [
+              "zh_tier3_030"
+            ],
+            "risk_difference_a_minus_b": -0.010638297872340425
+          }
+        ]
+      }
+    }
+  }
+}

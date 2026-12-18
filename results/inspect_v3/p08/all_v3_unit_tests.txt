@@ -1,0 +1,25 @@
+test_cluster_split_zero_leakage (src.inspect_v3.test_p01.TestP00AndP01.test_cluster_split_zero_leakage) ... ok
+test_full450_audit_linkage_blinding_and_judge_check (src.inspect_v3.test_p01.TestP00AndP01.test_full450_audit_linkage_blinding_and_judge_check) ... ok
+test_h2_blind_review_pack_strict_blinding_and_alignment (src.inspect_v3.test_p01.TestP00AndP01.test_h2_blind_review_pack_strict_blinding_and_alignment) ... ok
+test_legacy_76afa3c_results_untouched (src.inspect_v3.test_p01.TestP00AndP01.test_legacy_76afa3c_results_untouched) ... ok
+test_p00_artifacts_exist (src.inspect_v3.test_p01.TestP00AndP01.test_p00_artifacts_exist) ... ok
+test_stage_guard_rejects_unimplemented_reserved_stage (src.inspect_v3.test_p01.TestP00AndP01.test_stage_guard_rejects_unimplemented_reserved_stage) ... ok
+test_empty_evidence_and_foreign_citation_rejected (src.inspect_v3.test_p02.TestP02Contracts.test_empty_evidence_and_foreign_citation_rejected) ... ok
+test_failed_row_preserved_in_cost_and_error_ledgers (src.inspect_v3.test_p02.TestP02Contracts.test_failed_row_preserved_in_cost_and_error_ledgers) ... ok
+test_same_query_different_evidence_invalidates_cache (src.inspect_v3.test_p02.TestP02Contracts.test_same_query_different_evidence_invalidates_cache) ... ok
+test_unit_equivalence_boundary_and_expressions (src.inspect_v3.test_p02.TestP02Contracts.test_unit_equivalence_boundary_and_expressions) ... ok
+test_cross_reference_dependency_ablation (src.inspect_v3.test_p03.TestP03H1AndATRGuard.test_cross_reference_dependency_ablation) ... ok
+test_sql_guard_enforces_candidate_isolation_and_readonly (src.inspect_v3.test_p03.TestP03H1AndATRGuard.test_sql_guard_enforces_candidate_isolation_and_readonly) ... ok
+test_typical_vs_maximum_column_contrast (src.inspect_v3.test_p03.TestP03H1AndATRGuard.test_typical_vs_maximum_column_contrast) ... ok
+test_wrong_condition_same_page_not_credited (src.inspect_v3.test_p03.TestP03H1AndATRGuard.test_wrong_condition_same_page_not_credited) ... ok
+test_contract_roundtrip_and_full_135_schema (src.inspect_v3.test_p04.TestP04ExternalContract.test_contract_roundtrip_and_full_135_schema) ... ok
+test_edge_shuffle_preserves_exact_word_bag (src.inspect_v3.test_p05.TestP05BridgeContracts.test_edge_shuffle_preserves_exact_word_bag) ... ok
+test_upstream_bridge_scorers_self_test (src.inspect_v3.test_p05.TestP05BridgeContracts.test_upstream_bridge_scorers_self_test) ... ok
+test_h3_ablations_behave_distinctly (src.inspect_v3.test_p06.TestP06SelectiveAndH3.test_h3_ablations_behave_distinctly) ... ok
+test_minimum_request_and_post_supplement_recompute_all_6_groups (src.inspect_v3.test_p06.TestP06SelectiveAndH3.test_minimum_request_and_post_supplement_recompute_all_6_groups) ... ok
+test_upstream_selective_self_test (src.inspect_v3.test_p06.TestP06SelectiveAndH3.test_upstream_selective_self_test) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.094s
+
+OK

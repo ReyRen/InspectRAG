@@ -1,0 +1,39 @@
+{
+  "status": "automated_diagnostic_prescreen_only_human_review_pending",
+  "queue_total": 185,
+  "human_reviewed": 0,
+  "human_confirmed_positives": 0,
+  "human_pending": 185,
+  "diagnostic_route_counts_all_185": {
+    "explicit_reference": 32,
+    "mechanism_required": 39,
+    "direct": 114
+  },
+  "signals_all_185": {
+    "query_gives_target_param": 91,
+    "same_or_adjacent_p1_p2": 45,
+    "norm_direct_xref_signal": 82,
+    "common_prefix_already_covers_p2_tol0": 97,
+    "common_prefix_already_covers_p2_tol1": 135,
+    "prefix_drift_full_vs_hops2": 0
+  },
+  "prefix_uncovered_funnel": {
+    "uncovered_tol0_total": 88,
+    "uncovered_tol0_by_diag_route": {
+      "direct": 51,
+      "explicit_reference": 16,
+      "mechanism_required": 21
+    },
+    "uncovered_tol0_mechanism_required_candidates": 21,
+    "uncovered_tol0_mech_cand_distinct_clusters": 16,
+    "uncovered_tol1_total": 50,
+    "uncovered_tol1_by_diag_route": {
+      "direct": 25,
+      "explicit_reference": 9,
+      "mechanism_required": 16
+    },
+    "uncovered_tol1_mechanism_required_candidates": 16,
+    "uncovered_tol1_mech_cand_distinct_clusters": 12
+  },
+  "interpretation": "These counts are deterministic pre-screening indicators ONLY and must NOT be treated as confirmed H2 positives. Independent dual human blind review over h2_blind_review_pack.jsonl is required before locking H2 eligible items."
+}

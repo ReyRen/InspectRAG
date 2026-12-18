@@ -1,0 +1,36 @@
+{
+  "stage": "P04",
+  "dataset": "TechDatasheetQA (Mendeley Data V1, DOI 10.17632/pcdsrf6kyr.1)",
+  "expected_zip_sha256": "2df8825ceefe48b5a2833ae8fc9ee7eb394692829ecb76e6af4490be874aef01",
+  "official_archive_verified": false,
+  "actual_file_sha256": "f0e42302afad9327f1ab08fb672b4e748e2c86968efc144253266d66b1eb9edb",
+  "blocker": "Mendeley Data download URL returns Cloudflare anti-bot interstitial (`Just a moment...`). Per protocol and anti-bot policy, automated bypass is forbidden. User can download `TechDatasheetQA_v1.2.0_2026-12-14.zip` via browser from https://data.mendeley.com/datasets/pcdsrf6kyr/1 and place it at `/storage-md0/renyuan/external_datasets/TechDatasheetQA/TechDatasheetQA_v1.2.0_2026-12-14.zip` to unlock full E3 24-PDF blind execution.",
+  "score_external_self_test_exit": 0,
+  "score_external_self_test_stdout": "PASS E3 offline self-test (synthetic only)",
+  "contract_roundtrip_mock_ONLY": {
+    "warning": "SYNTHETIC SCHEMA CONTRACT TEST ONLY — NOT REAL EXTERNAL BENCHMARK RESULTS.",
+    "dev_only_exit": 0,
+    "lookup_dev_joint_mock": {
+      "hits": 20,
+      "n": 20,
+      "rate": 1.0
+    },
+    "manifest_135_counts_verified": true
+  },
+  "planned_5_methods": [
+    "bm25",
+    "hybrid_rrf_rerank",
+    "search_o1",
+    "atr_blind",
+    "inspect_v3"
+  ],
+  "reproducible_commands": {
+    "bm25": "PYTHONPATH=. /storage-md0/renyuan/.venvs/inspectrag/bin/python -m src.run_inspect_v3 --plan /storage-md0/renyuan/InspectRAG_BM25_probe_76afa3c/nextplan/configs/plan.json --stage external --experiment E3 --track blind_24docs --methods bm25 --split dev",
+    "hybrid_rrf_rerank": "PYTHONPATH=. /storage-md0/renyuan/.venvs/inspectrag/bin/python -m src.run_inspect_v3 --plan /storage-md0/renyuan/InspectRAG_BM25_probe_76afa3c/nextplan/configs/plan.json --stage external --experiment E3 --track blind_24docs --methods hybrid_rrf_rerank --split dev",
+    "search_o1": "PYTHONPATH=. /storage-md0/renyuan/.venvs/inspectrag/bin/python -m src.run_inspect_v3 --plan /storage-md0/renyuan/InspectRAG_BM25_probe_76afa3c/nextplan/configs/plan.json --stage external --experiment E3 --track blind_24docs --methods search_o1 --split dev",
+    "atr_blind": "PYTHONPATH=. /storage-md0/renyuan/.venvs/inspectrag/bin/python -m src.run_inspect_v3 --plan /storage-md0/renyuan/InspectRAG_BM25_probe_76afa3c/nextplan/configs/plan.json --stage external --experiment E3 --track blind_24docs --methods atr_blind --split dev",
+    "inspect_v3": "PYTHONPATH=. /storage-md0/renyuan/.venvs/inspectrag/bin/python -m src.run_inspect_v3 --plan /storage-md0/renyuan/InspectRAG_BM25_probe_76afa3c/nextplan/configs/plan.json --stage external --experiment E3 --track blind_24docs --methods inspect_v3 --split dev"
+  },
+  "e3_real_dev_scores": "pending_official_dataset_download",
+  "e3_real_test_scores": "sealed_for_P07_and_pending_official_dataset_download"
+}

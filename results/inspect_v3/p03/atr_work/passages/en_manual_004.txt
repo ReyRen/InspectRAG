@@ -1,0 +1,3 @@
+[e8249596c95fc0] Performance Data / Thermal shock / Maximum: TT PFC series, thermal shock. Maximum absolute relative resistance change is 0.10%.
+[c7f85b50afb982] Performance Data / Short-time overload / Typical: TT PFC series, short-time overload. Typical absolute relative resistance change is 0.01%.
+[0df3b48bee9568] Performance Data / Short-time overload / Maximum: TT PFC series, short-time overload. Maximum absolute relative resistance change is 0.05%.

@@ -1,0 +1,120 @@
+{"id": "zh_tier1_075", "prediction": "Pass", "sufficient": true, "confidence": 1.0}
+{"id": "zh_tier1_075__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_017", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_017__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_098", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_098__ev_deleted_U", "prediction": "Pass", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier2_138", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_138__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_029", "prediction": "Fail", "sufficient": true, "confidence": 0.95}
+{"id": "zh_tier3_029__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_040", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_040__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_166", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_166__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_187", "prediction": "Fail", "sufficient": true, "confidence": 0.95}
+{"id": "zh_tier3_187__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_269", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_269__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_277", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_277__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier1_123", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier1_123__ev_deleted_U", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier1_159", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier1_159__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier1_218", "prediction": "Fail", "sufficient": true, "confidence": 1.0}
+{"id": "zh_tier1_218__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_090", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier2_090__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_055", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_055__ev_deleted_U", "prediction": "Fail", "sufficient": true, "confidence": 0.95}
+{"id": "zh_tier3_099", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_099__ev_deleted_U", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_134", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_134__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_149", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_149__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_180", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_180__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_129", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_129__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_140", "prediction": "Pass", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier2_140__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_258", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_258__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_018", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_018__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_020", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_020__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_028", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_028__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_105", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_105__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_145", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_145__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_196", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_196__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_057", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_057__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_186", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier2_186__ev_deleted_U", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_215", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier2_222", "prediction": "Fail", "sufficient": true, "confidence": 1.0}
+{"id": "zh_tier3_082", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_107", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_163", "prediction": "Pass", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_236", "prediction": "Insufficient_Evidence"}
+{"id": "en_tier1_036", "prediction": "Insufficient_Evidence"}
+{"id": "en_tier1_123", "prediction": "Insufficient_Evidence"}
+{"id": "en_tier2_003", "prediction": "Insufficient_Evidence"}
+{"id": "en_tier2_045", "prediction": "Insufficient_Evidence"}
+{"id": "en_tier2_108", "prediction": "Insufficient_Evidence"}
+{"id": "en_tier3_012", "prediction": "Fail", "sufficient": true, "confidence": 0.98}
+{"id": "en_tier3_084", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier1_126", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier1_244", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_054", "prediction": "Pass", "sufficient": true, "confidence": 1.0}
+{"id": "zh_tier2_136", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_294", "prediction": "Pass", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_121", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_293", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier1_051", "prediction": "Pass", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier1_172", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier2_263", "prediction": "Fail", "sufficient": true, "confidence": 0.95}
+{"id": "zh_tier3_231", "prediction": "Pass", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_268", "prediction": "Fail", "sufficient": false, "confidence": 1.0}
+{"id": "zh_tier3_296", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "en_tier1_044", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "en_tier1_059", "prediction": "Insufficient_Evidence"}
+{"id": "en_tier1_137", "prediction": "Pass", "sufficient": true, "confidence": 0.95}
+{"id": "en_tier2_098", "prediction": "Pass", "sufficient": false, "confidence": 0.95}
+{"id": "en_tier2_146", "prediction": "Pass", "sufficient": false, "confidence": 0.95}
+{"id": "en_tier2_070", "prediction": "Insufficient_Evidence"}
+{"id": "en_tier2_091", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "en_tier3_113", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "en_tier3_124", "prediction": "Insufficient_Evidence"}
+{"id": "en_tier3_150", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier1_175", "prediction": "Pass", "sufficient": true, "confidence": 0.95}
+{"id": "zh_tier1_247", "prediction": "Fail", "sufficient": true, "confidence": 1.0}
+{"id": "zh_tier3_085", "prediction": "Fail", "sufficient": false, "confidence": 1.0}
+{"id": "zh_tier3_239", "prediction": "Insufficient_Evidence"}
+{"id": "zh_tier3_289", "prediction": "Pass", "sufficient": false, "confidence": 0.95}
+{"id": "en_tier2_009", "prediction": "Insufficient_Evidence"}
+{"id": "en_tier2_013", "prediction": "Insufficient_Evidence"}
+{"id": "en_tier2_119", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "en_tier3_114", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "en_tier2_063", "prediction": "Pass", "sufficient": true, "confidence": 1.0}
+{"id": "en_tier3_018", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "en_tier3_051", "prediction": "Pass", "sufficient": false, "confidence": 0.95}
+{"id": "en_tier3_135", "prediction": "Pass", "sufficient": true, "confidence": 0.95}
+{"id": "en_tier1_087", "prediction": "Insufficient_Evidence"}
+{"id": "en_tier2_041", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "en_tier3_090", "prediction": "Pass", "sufficient": false, "confidence": 0.98}
+{"id": "zh_tier1_148", "prediction": "Fail", "sufficient": true, "confidence": 1.0}
+{"id": "zh_tier2_095", "prediction": "Pass", "sufficient": false, "confidence": 1.0}
+{"id": "zh_tier3_162", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier2_081", "prediction": "Pass", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier2_281", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "zh_tier3_227", "prediction": "Fail", "sufficient": false, "confidence": 0.95}
+{"id": "en_tier2_020", "prediction": "Insufficient_Evidence"}
+{"id": "en_tier2_086", "prediction": "Insufficient_Evidence"}

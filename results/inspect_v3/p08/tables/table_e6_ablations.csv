@@ -1,0 +1,10 @@
+﻿Variant,Split,Valid Proof,Primary Metric,Unsupported Pass
+H1 Full (conditional_bundle),dev48,48/48,H1=6/6,Unsupp=0
+H1 - cross_reference,dev48,41/48,H1=5/6,Unsupp=0
+H1 - contrast,dev48,39/48,H1=5/6,Unsupp=2
+H1 - unknown_state,dev48,25/48,H1=6/6,Unsupp=4
+H3 Full (branch_replay),dev48,48/48,H3=6/6,Unsupp=0
+H3 unknown_abstain,dev48,30/48,H3=0/6,Unsupp=0
+H3 - completeness_check,dev48,40/48,H3=0/6,Unsupp=2
+H3 - counterexample,dev48,42/48,H3=0/6,Unsupp=2
+H3 same_backbone_calculator (Qwen3.8-27B),dev48,25/48,H3=0/6,Unsupp=4

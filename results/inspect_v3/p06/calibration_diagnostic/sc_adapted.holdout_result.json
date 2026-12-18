@@ -1,0 +1,1840 @@
+{
+  "version": "e5-selective-1",
+  "method": "sc_adapted",
+  "model_hash": "3352b8e12c2fa7eb025fee686aba4596d310e1c7c15a0335293115dd137d6abe",
+  "threshold": 0.5,
+  "mode": "logistic",
+  "test_gold_hash": "0a545d0b67495a27099790e73c4c517436fbc2c5f7c7869da655d498f34212fc",
+  "test_pred_hash": "cebabdb0459fb9c55537e6ae86c44bba0291da9a739cf775613337a7136c31f9",
+  "support_hash": null,
+  "points": [
+    {
+      "policy": "fixed",
+      "keep_fraction": null,
+      "requested_auto": null,
+      "budget_reached": null,
+      "metrics": {
+        "total": 198,
+        "D": 158,
+        "N": 94,
+        "U": 40,
+        "auto": 80,
+        "parse_errors": 0,
+        "coverage_D": {
+          "n": 80,
+          "den": 158,
+          "value": 0.5063291139240507
+        },
+        "coverage_N": {
+          "n": 45,
+          "den": 94,
+          "value": 0.4787234042553192
+        },
+        "accuracy_auto_D": {
+          "n": 66,
+          "den": 80,
+          "value": 0.825
+        },
+        "accuracy_all_auto": {
+          "n": 66,
+          "den": 80,
+          "value": 0.825
+        },
+        "correct_auto_over_D": {
+          "n": 66,
+          "den": 158,
+          "value": 0.4177215189873418
+        },
+        "false_pass_N": {
+          "n": 9,
+          "den": 94,
+          "value": 0.09574468085106383
+        },
+        "false_pass_auto_N": {
+          "n": 9,
+          "den": 45,
+          "value": 0.2
+        },
+        "false_reject_P": {
+          "n": 4,
+          "den": 64,
+          "value": 0.0625
+        },
+        "undecided_P": {
+          "n": 29,
+          "den": 64,
+          "value": 0.453125
+        },
+        "forced_U": {
+          "n": 0,
+          "den": 40,
+          "value": 0.0
+        },
+        "pass_U": {
+          "n": 0,
+          "den": 40,
+          "value": 0.0
+        },
+        "incorrect_among_pass": {
+          "n": 9,
+          "den": 40,
+          "value": 0.225
+        },
+        "incorrect_or_unsupported_among_pass": null
+      },
+      "selected": [
+        "en_tier1_069",
+        "en_tier1_142",
+        "en_tier1_144",
+        "en_tier2_102",
+        "en_tier3_028",
+        "en_tier3_029",
+        "en_tier3_050",
+        "en_tier3_068",
+        "en_tier3_082",
+        "en_tier3_104",
+        "en_tier3_105",
+        "en_tier3_111",
+        "en_tier3_130",
+        "en_tier3_138",
+        "en_tier3_141",
+        "zh_tier1_016",
+        "zh_tier1_045",
+        "zh_tier1_048",
+        "zh_tier1_049",
+        "zh_tier1_056",
+        "zh_tier1_059",
+        "zh_tier1_113",
+        "zh_tier1_132",
+        "zh_tier1_169",
+        "zh_tier1_213",
+        "zh_tier1_249",
+        "zh_tier1_256",
+        "zh_tier1_257",
+        "zh_tier1_284",
+        "zh_tier2_001",
+        "zh_tier2_005",
+        "zh_tier2_009",
+        "zh_tier2_019",
+        "zh_tier2_044",
+        "zh_tier2_062",
+        "zh_tier2_067",
+        "zh_tier2_074",
+        "zh_tier2_080",
+        "zh_tier2_115",
+        "zh_tier2_125",
+        "zh_tier2_184",
+        "zh_tier2_189",
+        "zh_tier2_202",
+        "zh_tier2_228",
+        "zh_tier2_229",
+        "zh_tier2_237",
+        "zh_tier2_240",
+        "zh_tier2_246",
+        "zh_tier2_248",
+        "zh_tier2_252",
+        "zh_tier2_290",
+        "zh_tier2_300",
+        "zh_tier3_002",
+        "zh_tier3_010",
+        "zh_tier3_013",
+        "zh_tier3_030",
+        "zh_tier3_047",
+        "zh_tier3_052",
+        "zh_tier3_076",
+        "zh_tier3_084",
+        "zh_tier3_091",
+        "zh_tier3_103",
+        "zh_tier3_112",
+        "zh_tier3_155",
+        "zh_tier3_177",
+        "zh_tier3_183",
+        "zh_tier3_190",
+        "zh_tier3_191",
+        "zh_tier3_203",
+        "zh_tier3_216",
+        "zh_tier3_219",
+        "zh_tier3_223",
+        "zh_tier3_225",
+        "zh_tier3_234",
+        "zh_tier3_238",
+        "zh_tier3_242",
+        "zh_tier3_250",
+        "zh_tier3_259",
+        "zh_tier3_261",
+        "zh_tier3_270"
+      ]
+    },
+    {
+      "policy": "rank",
+      "keep_fraction": 0.25,
+      "requested_auto": 49,
+      "budget_reached": true,
+      "metrics": {
+        "total": 198,
+        "D": 158,
+        "N": 94,
+        "U": 40,
+        "auto": 49,
+        "parse_errors": 0,
+        "coverage_D": {
+          "n": 49,
+          "den": 158,
+          "value": 0.310126582278481
+        },
+        "coverage_N": {
+          "n": 32,
+          "den": 94,
+          "value": 0.3404255319148936
+        },
+        "accuracy_auto_D": {
+          "n": 41,
+          "den": 49,
+          "value": 0.8367346938775511
+        },
+        "accuracy_all_auto": {
+          "n": 41,
+          "den": 49,
+          "value": 0.8367346938775511
+        },
+        "correct_auto_over_D": {
+          "n": 41,
+          "den": 158,
+          "value": 0.25949367088607594
+        },
+        "false_pass_N": {
+          "n": 5,
+          "den": 94,
+          "value": 0.05319148936170213
+        },
+        "false_pass_auto_N": {
+          "n": 5,
+          "den": 32,
+          "value": 0.15625
+        },
+        "false_reject_P": {
+          "n": 2,
+          "den": 64,
+          "value": 0.03125
+        },
+        "undecided_P": {
+          "n": 47,
+          "den": 64,
+          "value": 0.734375
+        },
+        "forced_U": {
+          "n": 0,
+          "den": 40,
+          "value": 0.0
+        },
+        "pass_U": {
+          "n": 0,
+          "den": 40,
+          "value": 0.0
+        },
+        "incorrect_among_pass": {
+          "n": 5,
+          "den": 20,
+          "value": 0.25
+        },
+        "incorrect_or_unsupported_among_pass": null
+      },
+      "selected": [
+        "en_tier1_142",
+        "en_tier1_144",
+        "en_tier2_102",
+        "en_tier3_028",
+        "en_tier3_111",
+        "en_tier3_130",
+        "zh_tier1_016",
+        "zh_tier1_045",
+        "zh_tier1_048",
+        "zh_tier1_049",
+        "zh_tier1_059",
+        "zh_tier1_113",
+        "zh_tier1_132",
+        "zh_tier1_169",
+        "zh_tier1_213",
+        "zh_tier1_249",
+        "zh_tier1_256",
+        "zh_tier1_284",
+        "zh_tier2_001",
+        "zh_tier2_005",
+        "zh_tier2_019",
+        "zh_tier2_044",
+        "zh_tier2_062",
+        "zh_tier2_074",
+        "zh_tier2_115",
+        "zh_tier2_125",
+        "zh_tier2_184",
+        "zh_tier2_202",
+        "zh_tier2_229",
+        "zh_tier2_237",
+        "zh_tier2_246",
+        "zh_tier2_248",
+        "zh_tier2_290",
+        "zh_tier2_300",
+        "zh_tier3_002",
+        "zh_tier3_013",
+        "zh_tier3_047",
+        "zh_tier3_052",
+        "zh_tier3_112",
+        "zh_tier3_155",
+        "zh_tier3_177",
+        "zh_tier3_183",
+        "zh_tier3_190",
+        "zh_tier3_191",
+        "zh_tier3_223",
+        "zh_tier3_225",
+        "zh_tier3_234",
+        "zh_tier3_238",
+        "zh_tier3_242"
+      ]
+    },
+    {
+      "policy": "rank",
+      "keep_fraction": 0.5,
+      "requested_auto": 99,
+      "budget_reached": false,
+      "metrics": {
+        "total": 198,
+        "D": 158,
+        "N": 94,
+        "U": 40,
+        "auto": 80,
+        "parse_errors": 0,
+        "coverage_D": {
+          "n": 80,
+          "den": 158,
+          "value": 0.5063291139240507
+        },
+        "coverage_N": {
+          "n": 45,
+          "den": 94,
+          "value": 0.4787234042553192
+        },
+        "accuracy_auto_D": {
+          "n": 66,
+          "den": 80,
+          "value": 0.825
+        },
+        "accuracy_all_auto": {
+          "n": 66,
+          "den": 80,
+          "value": 0.825
+        },
+        "correct_auto_over_D": {
+          "n": 66,
+          "den": 158,
+          "value": 0.4177215189873418
+        },
+        "false_pass_N": {
+          "n": 9,
+          "den": 94,
+          "value": 0.09574468085106383
+        },
+        "false_pass_auto_N": {
+          "n": 9,
+          "den": 45,
+          "value": 0.2
+        },
+        "false_reject_P": {
+          "n": 4,
+          "den": 64,
+          "value": 0.0625
+        },
+        "undecided_P": {
+          "n": 29,
+          "den": 64,
+          "value": 0.453125
+        },
+        "forced_U": {
+          "n": 0,
+          "den": 40,
+          "value": 0.0
+        },
+        "pass_U": {
+          "n": 0,
+          "den": 40,
+          "value": 0.0
+        },
+        "incorrect_among_pass": {
+          "n": 9,
+          "den": 40,
+          "value": 0.225
+        },
+        "incorrect_or_unsupported_among_pass": null
+      },
+      "selected": [
+        "en_tier1_069",
+        "en_tier1_142",
+        "en_tier1_144",
+        "en_tier2_102",
+        "en_tier3_028",
+        "en_tier3_029",
+        "en_tier3_050",
+        "en_tier3_068",
+        "en_tier3_082",
+        "en_tier3_104",
+        "en_tier3_105",
+        "en_tier3_111",
+        "en_tier3_130",
+        "en_tier3_138",
+        "en_tier3_141",
+        "zh_tier1_016",
+        "zh_tier1_045",
+        "zh_tier1_048",
+        "zh_tier1_049",
+        "zh_tier1_056",
+        "zh_tier1_059",
+        "zh_tier1_113",
+        "zh_tier1_132",
+        "zh_tier1_169",
+        "zh_tier1_213",
+        "zh_tier1_249",
+        "zh_tier1_256",
+        "zh_tier1_257",
+        "zh_tier1_284",
+        "zh_tier2_001",
+        "zh_tier2_005",
+        "zh_tier2_009",
+        "zh_tier2_019",
+        "zh_tier2_044",
+        "zh_tier2_062",
+        "zh_tier2_067",
+        "zh_tier2_074",
+        "zh_tier2_080",
+        "zh_tier2_115",
+        "zh_tier2_125",
+        "zh_tier2_184",
+        "zh_tier2_189",
+        "zh_tier2_202",
+        "zh_tier2_228",
+        "zh_tier2_229",
+        "zh_tier2_237",
+        "zh_tier2_240",
+        "zh_tier2_246",
+        "zh_tier2_248",
+        "zh_tier2_252",
+        "zh_tier2_290",
+        "zh_tier2_300",
+        "zh_tier3_002",
+        "zh_tier3_010",
+        "zh_tier3_013",
+        "zh_tier3_030",
+        "zh_tier3_047",
+        "zh_tier3_052",
+        "zh_tier3_076",
+        "zh_tier3_084",
+        "zh_tier3_091",
+        "zh_tier3_103",
+        "zh_tier3_112",
+        "zh_tier3_155",
+        "zh_tier3_177",
+        "zh_tier3_183",
+        "zh_tier3_190",
+        "zh_tier3_191",
+        "zh_tier3_203",
+        "zh_tier3_216",
+        "zh_tier3_219",
+        "zh_tier3_223",
+        "zh_tier3_225",
+        "zh_tier3_234",
+        "zh_tier3_238",
+        "zh_tier3_242",
+        "zh_tier3_250",
+        "zh_tier3_259",
+        "zh_tier3_261",
+        "zh_tier3_270"
+      ]
+    },
+    {
+      "policy": "rank",
+      "keep_fraction": 0.75,
+      "requested_auto": 148,
+      "budget_reached": false,
+      "metrics": {
+        "total": 198,
+        "D": 158,
+        "N": 94,
+        "U": 40,
+        "auto": 80,
+        "parse_errors": 0,
+        "coverage_D": {
+          "n": 80,
+          "den": 158,
+          "value": 0.5063291139240507
+        },
+        "coverage_N": {
+          "n": 45,
+          "den": 94,
+          "value": 0.4787234042553192
+        },
+        "accuracy_auto_D": {
+          "n": 66,
+          "den": 80,
+          "value": 0.825
+        },
+        "accuracy_all_auto": {
+          "n": 66,
+          "den": 80,
+          "value": 0.825
+        },
+        "correct_auto_over_D": {
+          "n": 66,
+          "den": 158,
+          "value": 0.4177215189873418
+        },
+        "false_pass_N": {
+          "n": 9,
+          "den": 94,
+          "value": 0.09574468085106383
+        },
+        "false_pass_auto_N": {
+          "n": 9,
+          "den": 45,
+          "value": 0.2
+        },
+        "false_reject_P": {
+          "n": 4,
+          "den": 64,
+          "value": 0.0625
+        },
+        "undecided_P": {
+          "n": 29,
+          "den": 64,
+          "value": 0.453125
+        },
+        "forced_U": {
+          "n": 0,
+          "den": 40,
+          "value": 0.0
+        },
+        "pass_U": {
+          "n": 0,
+          "den": 40,
+          "value": 0.0
+        },
+        "incorrect_among_pass": {
+          "n": 9,
+          "den": 40,
+          "value": 0.225
+        },
+        "incorrect_or_unsupported_among_pass": null
+      },
+      "selected": [
+        "en_tier1_069",
+        "en_tier1_142",
+        "en_tier1_144",
+        "en_tier2_102",
+        "en_tier3_028",
+        "en_tier3_029",
+        "en_tier3_050",
+        "en_tier3_068",
+        "en_tier3_082",
+        "en_tier3_104",
+        "en_tier3_105",
+        "en_tier3_111",
+        "en_tier3_130",
+        "en_tier3_138",
+        "en_tier3_141",
+        "zh_tier1_016",
+        "zh_tier1_045",
+        "zh_tier1_048",
+        "zh_tier1_049",
+        "zh_tier1_056",
+        "zh_tier1_059",
+        "zh_tier1_113",
+        "zh_tier1_132",
+        "zh_tier1_169",
+        "zh_tier1_213",
+        "zh_tier1_249",
+        "zh_tier1_256",
+        "zh_tier1_257",
+        "zh_tier1_284",
+        "zh_tier2_001",
+        "zh_tier2_005",
+        "zh_tier2_009",
+        "zh_tier2_019",
+        "zh_tier2_044",
+        "zh_tier2_062",
+        "zh_tier2_067",
+        "zh_tier2_074",
+        "zh_tier2_080",
+        "zh_tier2_115",
+        "zh_tier2_125",
+        "zh_tier2_184",
+        "zh_tier2_189",
+        "zh_tier2_202",
+        "zh_tier2_228",
+        "zh_tier2_229",
+        "zh_tier2_237",
+        "zh_tier2_240",
+        "zh_tier2_246",
+        "zh_tier2_248",
+        "zh_tier2_252",
+        "zh_tier2_290",
+        "zh_tier2_300",
+        "zh_tier3_002",
+        "zh_tier3_010",
+        "zh_tier3_013",
+        "zh_tier3_030",
+        "zh_tier3_047",
+        "zh_tier3_052",
+        "zh_tier3_076",
+        "zh_tier3_084",
+        "zh_tier3_091",
+        "zh_tier3_103",
+        "zh_tier3_112",
+        "zh_tier3_155",
+        "zh_tier3_177",
+        "zh_tier3_183",
+        "zh_tier3_190",
+        "zh_tier3_191",
+        "zh_tier3_203",
+        "zh_tier3_216",
+        "zh_tier3_219",
+        "zh_tier3_223",
+        "zh_tier3_225",
+        "zh_tier3_234",
+        "zh_tier3_238",
+        "zh_tier3_242",
+        "zh_tier3_250",
+        "zh_tier3_259",
+        "zh_tier3_261",
+        "zh_tier3_270"
+      ]
+    },
+    {
+      "policy": "rank",
+      "keep_fraction": 1.0,
+      "requested_auto": 198,
+      "budget_reached": false,
+      "metrics": {
+        "total": 198,
+        "D": 158,
+        "N": 94,
+        "U": 40,
+        "auto": 80,
+        "parse_errors": 0,
+        "coverage_D": {
+          "n": 80,
+          "den": 158,
+          "value": 0.5063291139240507
+        },
+        "coverage_N": {
+          "n": 45,
+          "den": 94,
+          "value": 0.4787234042553192
+        },
+        "accuracy_auto_D": {
+          "n": 66,
+          "den": 80,
+          "value": 0.825
+        },
+        "accuracy_all_auto": {
+          "n": 66,
+          "den": 80,
+          "value": 0.825
+        },
+        "correct_auto_over_D": {
+          "n": 66,
+          "den": 158,
+          "value": 0.4177215189873418
+        },
+        "false_pass_N": {
+          "n": 9,
+          "den": 94,
+          "value": 0.09574468085106383
+        },
+        "false_pass_auto_N": {
+          "n": 9,
+          "den": 45,
+          "value": 0.2
+        },
+        "false_reject_P": {
+          "n": 4,
+          "den": 64,
+          "value": 0.0625
+        },
+        "undecided_P": {
+          "n": 29,
+          "den": 64,
+          "value": 0.453125
+        },
+        "forced_U": {
+          "n": 0,
+          "den": 40,
+          "value": 0.0
+        },
+        "pass_U": {
+          "n": 0,
+          "den": 40,
+          "value": 0.0
+        },
+        "incorrect_among_pass": {
+          "n": 9,
+          "den": 40,
+          "value": 0.225
+        },
+        "incorrect_or_unsupported_among_pass": null
+      },
+      "selected": [
+        "en_tier1_069",
+        "en_tier1_142",
+        "en_tier1_144",
+        "en_tier2_102",
+        "en_tier3_028",
+        "en_tier3_029",
+        "en_tier3_050",
+        "en_tier3_068",
+        "en_tier3_082",
+        "en_tier3_104",
+        "en_tier3_105",
+        "en_tier3_111",
+        "en_tier3_130",
+        "en_tier3_138",
+        "en_tier3_141",
+        "zh_tier1_016",
+        "zh_tier1_045",
+        "zh_tier1_048",
+        "zh_tier1_049",
+        "zh_tier1_056",
+        "zh_tier1_059",
+        "zh_tier1_113",
+        "zh_tier1_132",
+        "zh_tier1_169",
+        "zh_tier1_213",
+        "zh_tier1_249",
+        "zh_tier1_256",
+        "zh_tier1_257",
+        "zh_tier1_284",
+        "zh_tier2_001",
+        "zh_tier2_005",
+        "zh_tier2_009",
+        "zh_tier2_019",
+        "zh_tier2_044",
+        "zh_tier2_062",
+        "zh_tier2_067",
+        "zh_tier2_074",
+        "zh_tier2_080",
+        "zh_tier2_115",
+        "zh_tier2_125",
+        "zh_tier2_184",
+        "zh_tier2_189",
+        "zh_tier2_202",
+        "zh_tier2_228",
+        "zh_tier2_229",
+        "zh_tier2_237",
+        "zh_tier2_240",
+        "zh_tier2_246",
+        "zh_tier2_248",
+        "zh_tier2_252",
+        "zh_tier2_290",
+        "zh_tier2_300",
+        "zh_tier3_002",
+        "zh_tier3_010",
+        "zh_tier3_013",
+        "zh_tier3_030",
+        "zh_tier3_047",
+        "zh_tier3_052",
+        "zh_tier3_076",
+        "zh_tier3_084",
+        "zh_tier3_091",
+        "zh_tier3_103",
+        "zh_tier3_112",
+        "zh_tier3_155",
+        "zh_tier3_177",
+        "zh_tier3_183",
+        "zh_tier3_190",
+        "zh_tier3_191",
+        "zh_tier3_203",
+        "zh_tier3_216",
+        "zh_tier3_219",
+        "zh_tier3_223",
+        "zh_tier3_225",
+        "zh_tier3_234",
+        "zh_tier3_238",
+        "zh_tier3_242",
+        "zh_tier3_250",
+        "zh_tier3_259",
+        "zh_tier3_261",
+        "zh_tier3_270"
+      ]
+    }
+  ],
+  "scores": {
+    "zh_tier1_048": 0.7973962369950398,
+    "zh_tier1_059": 0.7973962369950398,
+    "zh_tier1_132": 0.7973962369950398,
+    "zh_tier1_169": 0.7973962369950398,
+    "zh_tier1_249": 0.7976127682755577,
+    "zh_tier1_284": 0.7975261764932212,
+    "zh_tier2_001": 0.7973962369950398,
+    "zh_tier2_067": 0.7865857463143435,
+    "zh_tier2_080": 0.7865857463143435,
+    "zh_tier2_202": 0.7973962369950398,
+    "zh_tier2_229": 0.7975261764932212,
+    "zh_tier2_240": 0.7865857463143435,
+    "zh_tier2_246": 0.7975261764932212,
+    "zh_tier2_248": 0.7973962369950398,
+    "zh_tier3_216": 0.7865857463143435,
+    "zh_tier3_250": 0.7865857463143435,
+    "en_tier1_144": 0.7973962369950398,
+    "en_tier3_082": 0.7865857463143435,
+    "en_tier3_105": 0.7865857463143435,
+    "en_tier3_130": 0.7867207646550818,
+    "en_tier3_138": 0.7865857463143435,
+    "zh_tier1_045": 0.7976127682755577,
+    "zh_tier3_047": 0.7973962369950398,
+    "zh_tier3_155": 0.7973962369950398,
+    "zh_tier3_177": 0.7973962369950398,
+    "zh_tier3_261": 0.7865857463143435,
+    "zh_tier1_056": 0.7865857463143435,
+    "zh_tier2_009": 0.7865857463143435,
+    "zh_tier2_125": 0.7973962369950398,
+    "zh_tier3_203": 0.7865857463143435,
+    "zh_tier3_219": 0.7865857463143435,
+    "zh_tier3_223": 0.7973962369950398,
+    "zh_tier1_016": 0.7975261764932212,
+    "zh_tier1_257": 0.7865857463143435,
+    "zh_tier2_184": 0.7973962369950398,
+    "zh_tier2_300": 0.7976127682755577,
+    "zh_tier3_084": 0.7865857463143435,
+    "zh_tier3_091": 0.7865857463143435,
+    "zh_tier3_238": 0.7976127682755577,
+    "zh_tier2_005": 0.7976127682755577,
+    "zh_tier2_115": 0.7976127682755577,
+    "zh_tier2_290": 0.7973962369950398,
+    "zh_tier3_234": 0.7868107422857399,
+    "zh_tier1_256": 0.7976127682755577,
+    "zh_tier2_044": 0.7973962369950398,
+    "zh_tier2_228": 0.7865857463143435,
+    "zh_tier2_252": 0.7865857463143435,
+    "zh_tier3_030": 0.7865857463143435,
+    "zh_tier3_076": 0.7865857463143435,
+    "zh_tier1_049": 0.7975261764932212,
+    "zh_tier3_052": 0.7976127682755577,
+    "zh_tier3_183": 0.7976127682755577,
+    "zh_tier3_190": 0.7975261764932212,
+    "zh_tier3_225": 0.7867207646550818,
+    "zh_tier3_242": 0.7865857463143435,
+    "zh_tier3_270": 0.7865857463143435,
+    "zh_tier1_213": 0.7973962369950398,
+    "zh_tier2_189": 0.7865857463143435,
+    "zh_tier2_237": 0.7973962369950398,
+    "zh_tier3_112": 0.7973962369950398,
+    "zh_tier3_259": 0.7865857463143435,
+    "en_tier1_142": 0.7973962369950398,
+    "en_tier2_102": 0.7867207646550818,
+    "en_tier1_069": 0.7865857463143435,
+    "en_tier3_028": 0.7973962369950398,
+    "en_tier3_029": 0.7865857463143435,
+    "en_tier3_050": 0.7865857463143435,
+    "en_tier3_104": 0.7865857463143435,
+    "en_tier3_111": 0.7975261764932212,
+    "zh_tier2_019": 0.7973962369950398,
+    "zh_tier3_010": 0.7865857463143435,
+    "zh_tier3_013": 0.7973962369950398,
+    "en_tier3_068": 0.7865857463143435,
+    "en_tier3_141": 0.7865857463143435,
+    "zh_tier2_062": 0.7976127682755577,
+    "zh_tier2_074": 0.7976127682755577,
+    "zh_tier3_103": 0.7865857463143435,
+    "zh_tier1_113": 0.7976127682755577,
+    "zh_tier3_002": 0.7976127682755577,
+    "zh_tier3_191": 0.7973962369950398
+  },
+  "rows": {
+    "en_tier1_008": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C031"
+    ],
+    "en_tier1_017": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C018"
+    ],
+    "en_tier1_038": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier1_038__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier1_039": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier1_039__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier1_069": [
+      "Pass",
+      "Pass",
+      "C034"
+    ],
+    "en_tier1_081": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C018"
+    ],
+    "en_tier1_097": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier1_097__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier1_117": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C018"
+    ],
+    "en_tier1_142": [
+      "Derating_Violation",
+      "Fail",
+      "C031"
+    ],
+    "en_tier1_144": [
+      "Fail",
+      "Pass",
+      "C005"
+    ],
+    "en_tier1_144__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier2_015": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C043"
+    ],
+    "en_tier2_035": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C043"
+    ],
+    "en_tier2_042": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C031"
+    ],
+    "en_tier2_057": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier2_057__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier2_060": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C057"
+    ],
+    "en_tier2_061": [
+      "Derating_Violation",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier2_061__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier2_072": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier2_072__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier2_073": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C043"
+    ],
+    "en_tier2_077": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C034"
+    ],
+    "en_tier2_078": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier2_078__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier2_093": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C018"
+    ],
+    "en_tier2_095": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C051"
+    ],
+    "en_tier2_102": [
+      "Fail",
+      "Fail",
+      "C031"
+    ],
+    "en_tier2_116": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier2_116__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier2_133": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier2_133__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier2_134": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C046"
+    ],
+    "en_tier3_005": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C046"
+    ],
+    "en_tier3_010": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C018"
+    ],
+    "en_tier3_027": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C018"
+    ],
+    "en_tier3_028": [
+      "Fail",
+      "Fail",
+      "C037"
+    ],
+    "en_tier3_029": [
+      "Pass",
+      "Pass",
+      "C037"
+    ],
+    "en_tier3_033": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C031"
+    ],
+    "en_tier3_043": [
+      "Derating_Violation",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier3_043__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier3_050": [
+      "Fail",
+      "Fail",
+      "C037"
+    ],
+    "en_tier3_053": [
+      "Derating_Violation",
+      "Insufficient_Evidence",
+      "C057"
+    ],
+    "en_tier3_064": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C034"
+    ],
+    "en_tier3_068": [
+      "Pass",
+      "Pass",
+      "C043"
+    ],
+    "en_tier3_082": [
+      "Fail",
+      "Fail",
+      "C005"
+    ],
+    "en_tier3_082__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier3_085": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C034"
+    ],
+    "en_tier3_092": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C018"
+    ],
+    "en_tier3_099": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier3_099__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier3_101": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C034"
+    ],
+    "en_tier3_104": [
+      "Fail",
+      "Pass",
+      "C037"
+    ],
+    "en_tier3_105": [
+      "Pass",
+      "Pass",
+      "C005"
+    ],
+    "en_tier3_105__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "en_tier3_110": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C018"
+    ],
+    "en_tier3_111": [
+      "Fail",
+      "Fail",
+      "C037"
+    ],
+    "en_tier3_118": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C046"
+    ],
+    "en_tier3_121": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C051"
+    ],
+    "en_tier3_130": [
+      "Fail",
+      "Fail",
+      "C005"
+    ],
+    "en_tier3_132": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C051"
+    ],
+    "en_tier3_138": [
+      "Pass",
+      "Pass",
+      "C005"
+    ],
+    "en_tier3_141": [
+      "Pass",
+      "Pass",
+      "C046"
+    ],
+    "en_tier3_145": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C005"
+    ],
+    "zh_tier1_004": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_004__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_016": [
+      "Pass",
+      "Pass",
+      "C013"
+    ],
+    "zh_tier1_045": [
+      "Fail",
+      "Fail",
+      "C007"
+    ],
+    "zh_tier1_048": [
+      "Pass",
+      "Pass",
+      "C002"
+    ],
+    "zh_tier1_048__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_049": [
+      "Pass",
+      "Pass",
+      "C024"
+    ],
+    "zh_tier1_056": [
+      "Fail",
+      "Fail",
+      "C010"
+    ],
+    "zh_tier1_059": [
+      "Fail",
+      "Fail",
+      "C002"
+    ],
+    "zh_tier1_059__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_111": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_111__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_113": [
+      "Fail",
+      "Fail",
+      "C058"
+    ],
+    "zh_tier1_131": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_131__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_132": [
+      "Fail",
+      "Fail",
+      "C002"
+    ],
+    "zh_tier1_132__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_144": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C038"
+    ],
+    "zh_tier1_167": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C007"
+    ],
+    "zh_tier1_169": [
+      "Pass",
+      "Pass",
+      "C002"
+    ],
+    "zh_tier1_169__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_181": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_181__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_185": [
+      "Derating_Violation",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_185__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_213": [
+      "Pass",
+      "Fail",
+      "C027"
+    ],
+    "zh_tier1_220": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C020"
+    ],
+    "zh_tier1_249": [
+      "Fail",
+      "Fail",
+      "C002"
+    ],
+    "zh_tier1_249__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier1_256": [
+      "Fail",
+      "Fail",
+      "C020"
+    ],
+    "zh_tier1_257": [
+      "Pass",
+      "Pass",
+      "C013"
+    ],
+    "zh_tier1_271": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C020"
+    ],
+    "zh_tier1_273": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C027"
+    ],
+    "zh_tier1_282": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C016"
+    ],
+    "zh_tier1_284": [
+      "Fail",
+      "Fail",
+      "C002"
+    ],
+    "zh_tier1_284__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_001": [
+      "Pass",
+      "Pass",
+      "C002"
+    ],
+    "zh_tier2_001__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_005": [
+      "Pass",
+      "Pass",
+      "C016"
+    ],
+    "zh_tier2_009": [
+      "Fail",
+      "Pass",
+      "C010"
+    ],
+    "zh_tier2_019": [
+      "Fail",
+      "Pass",
+      "C040"
+    ],
+    "zh_tier2_027": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C038"
+    ],
+    "zh_tier2_041": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C007"
+    ],
+    "zh_tier2_044": [
+      "Pass",
+      "Fail",
+      "C020"
+    ],
+    "zh_tier2_050": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C007"
+    ],
+    "zh_tier2_062": [
+      "Fail",
+      "Fail",
+      "C053"
+    ],
+    "zh_tier2_067": [
+      "Pass",
+      "Pass",
+      "C002"
+    ],
+    "zh_tier2_067__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_071": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C007"
+    ],
+    "zh_tier2_074": [
+      "Fail",
+      "Fail",
+      "C053"
+    ],
+    "zh_tier2_079": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_079__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_080": [
+      "Pass",
+      "Pass",
+      "C002"
+    ],
+    "zh_tier2_080__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_093": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_093__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_115": [
+      "Fail",
+      "Fail",
+      "C016"
+    ],
+    "zh_tier2_120": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C010"
+    ],
+    "zh_tier2_125": [
+      "Fail",
+      "Pass",
+      "C010"
+    ],
+    "zh_tier2_168": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_168__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_184": [
+      "Fail",
+      "Fail",
+      "C013"
+    ],
+    "zh_tier2_189": [
+      "Pass",
+      "Fail",
+      "C027"
+    ],
+    "zh_tier2_202": [
+      "Fail",
+      "Fail",
+      "C002"
+    ],
+    "zh_tier2_202__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_228": [
+      "Fail",
+      "Fail",
+      "C020"
+    ],
+    "zh_tier2_229": [
+      "Pass",
+      "Pass",
+      "C002"
+    ],
+    "zh_tier2_229__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_237": [
+      "Fail",
+      "Fail",
+      "C027"
+    ],
+    "zh_tier2_240": [
+      "Fail",
+      "Fail",
+      "C002"
+    ],
+    "zh_tier2_240__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_246": [
+      "Pass",
+      "Pass",
+      "C002"
+    ],
+    "zh_tier2_246__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_248": [
+      "Pass",
+      "Pass",
+      "C002"
+    ],
+    "zh_tier2_248__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_252": [
+      "Fail",
+      "Fail",
+      "C020"
+    ],
+    "zh_tier2_275": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_275__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier2_290": [
+      "Fail",
+      "Fail",
+      "C016"
+    ],
+    "zh_tier2_300": [
+      "Fail",
+      "Fail",
+      "C013"
+    ],
+    "zh_tier3_002": [
+      "Fail",
+      "Fail",
+      "C060"
+    ],
+    "zh_tier3_010": [
+      "Fail",
+      "Fail",
+      "C040"
+    ],
+    "zh_tier3_013": [
+      "Pass",
+      "Pass",
+      "C040"
+    ],
+    "zh_tier3_023": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C027"
+    ],
+    "zh_tier3_025": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C007"
+    ],
+    "zh_tier3_030": [
+      "Fail",
+      "Pass",
+      "C020"
+    ],
+    "zh_tier3_031": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C040"
+    ],
+    "zh_tier3_042": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C038"
+    ],
+    "zh_tier3_043": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C013"
+    ],
+    "zh_tier3_047": [
+      "Pass",
+      "Pass",
+      "C007"
+    ],
+    "zh_tier3_052": [
+      "Fail",
+      "Fail",
+      "C024"
+    ],
+    "zh_tier3_064": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C016"
+    ],
+    "zh_tier3_076": [
+      "Pass",
+      "Pass",
+      "C020"
+    ],
+    "zh_tier3_084": [
+      "Fail",
+      "Pass",
+      "C013"
+    ],
+    "zh_tier3_091": [
+      "Fail",
+      "Fail",
+      "C013"
+    ],
+    "zh_tier3_103": [
+      "Pass",
+      "Pass",
+      "C053"
+    ],
+    "zh_tier3_112": [
+      "Fail",
+      "Fail",
+      "C027"
+    ],
+    "zh_tier3_117": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C038"
+    ],
+    "zh_tier3_118": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C010"
+    ],
+    "zh_tier3_124": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C007"
+    ],
+    "zh_tier3_152": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C038"
+    ],
+    "zh_tier3_155": [
+      "Pass",
+      "Pass",
+      "C007"
+    ],
+    "zh_tier3_156": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C016"
+    ],
+    "zh_tier3_173": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier3_173__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier3_177": [
+      "Pass",
+      "Pass",
+      "C007"
+    ],
+    "zh_tier3_183": [
+      "Fail",
+      "Fail",
+      "C024"
+    ],
+    "zh_tier3_190": [
+      "Pass",
+      "Pass",
+      "C024"
+    ],
+    "zh_tier3_191": [
+      "Fail",
+      "Pass",
+      "C062"
+    ],
+    "zh_tier3_193": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C007"
+    ],
+    "zh_tier3_197": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C007"
+    ],
+    "zh_tier3_199": [
+      "Derating_Violation",
+      "Insufficient_Evidence",
+      "C010"
+    ],
+    "zh_tier3_203": [
+      "Fail",
+      "Fail",
+      "C010"
+    ],
+    "zh_tier3_204": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C016"
+    ],
+    "zh_tier3_207": [
+      "Fail",
+      "Insufficient_Evidence",
+      "C010"
+    ],
+    "zh_tier3_216": [
+      "Pass",
+      "Pass",
+      "C002"
+    ],
+    "zh_tier3_216__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier3_219": [
+      "Pass",
+      "Pass",
+      "C010"
+    ],
+    "zh_tier3_221": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C016"
+    ],
+    "zh_tier3_223": [
+      "Fail",
+      "Pass",
+      "C010"
+    ],
+    "zh_tier3_225": [
+      "Fail",
+      "Fail",
+      "C024"
+    ],
+    "zh_tier3_234": [
+      "Fail",
+      "Fail",
+      "C016"
+    ],
+    "zh_tier3_238": [
+      "Fail",
+      "Fail",
+      "C013"
+    ],
+    "zh_tier3_242": [
+      "Pass",
+      "Pass",
+      "C024"
+    ],
+    "zh_tier3_245": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C040"
+    ],
+    "zh_tier3_250": [
+      "Pass",
+      "Pass",
+      "C002"
+    ],
+    "zh_tier3_250__ev_deleted_U": [
+      "Insufficient_Evidence",
+      "Insufficient_Evidence",
+      "C002"
+    ],
+    "zh_tier3_259": [
+      "Pass",
+      "Pass",
+      "C027"
+    ],
+    "zh_tier3_261": [
+      "Pass",
+      "Fail",
+      "C007"
+    ],
+    "zh_tier3_265": [
+      "Pass",
+      "Insufficient_Evidence",
+      "C013"
+    ],
+    "zh_tier3_270": [
+      "Pass",
+      "Pass",
+      "C024"
+    ]
+  }
+}

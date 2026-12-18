@@ -16,6 +16,7 @@ datasets/parsed_corpus/_pdf_splits/
 datasets/parsed_corpus/_model_cache/
 datasets/parsed_corpus/_indices/
 datasets/parsed_corpus/*/*/parts/
+results/inspect_v3/**/*.sqlite
 
 # Two raw Chinese PDFs exceeding GitHub's 100 MB non-LFS blob limit
 # (Their complete MinerU v4 + VLM parsed outputs are tracked in datasets/parsed_corpus/zh/*/doc_structured.json)

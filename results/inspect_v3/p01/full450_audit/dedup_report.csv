@@ -1,0 +1,10 @@
+﻿id_a,id_b,lang,exact_norm_dup,char4_jaccard,same_part_and_p1,label_a,label_b,opposite_labels,part_a,part_b,p1_a,p1_b
+en_tier3_051,en_tier3_135,en,0,0.8062,0,Pass,Pass,0,PTF56,PTF56,en_manual_017:p3,en_manual_017:p1
+en_tier3_012,en_tier3_084,en,0,0.6148,0,Fail,Fail,0,147-0701-601,149-0901-811,en_manual_001:p36,en_manual_001:p6
+en_tier1_094,en_tier1_122,en,0,0.6118,0,Fail,Fail,0,"M39006/09-10 (CLR65, 10 µF, 25 V, T1 case)",M39006/22,en_manual_007:p2,en_manual_008:p3
+en_tier2_015,en_tier2_073,en,0,0.5956,0,Pass,Pass,0,"CKS51/10 (MIL-PRF-123, BP dielectric, 0805 case, 50 VDC)","CKS51/10 BX 331 B (MIL-PRF-123, 0805, 330 pF, 50 V)",en_manual_015:p4,en_manual_015:p6
+en_tier2_057,en_tier2_116,en,0,0.5836,0,Fail,Fail,0,CWR11 (MIL-PRF-55365/8),"150D (MIL-PRF-39003 hermetic tantalum capacitor, case code S)",en_manual_009:p6,en_manual_005:p15
+en_tier3_018,en_tier3_135,en,0,0.5794,0,Fail,Pass,1,PTF56,PTF56,en_manual_017:p2,en_manual_017:p1
+zh_tier3_199,zh_tier3_203,zh,0,0.5722,0,Derating_Violation,Fail,1,G RY99-A-3W-0.8Ω-G,G RY99-A-3W-0.8Ω-G,zh_spec_022:p6,zh_spec_022:p23
+en_tier3_018,en_tier3_051,en,0,0.569,0,Fail,Pass,1,PTF56,PTF56,en_manual_017:p2,en_manual_017:p3
+zh_tier1_220,zh_tier1_271,zh,0,0.3986,1,Fail,Pass,1,CAK45-A-35V-0.1μF-K,CAK45-A-35V-0.1μF-K,zh_spec_010:p7,zh_spec_010:p7

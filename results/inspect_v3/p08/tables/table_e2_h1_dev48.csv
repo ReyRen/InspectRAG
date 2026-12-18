@@ -1,0 +1,14 @@
+﻿Method,Valid Proof,Verdict OK,H1 Pair,H3 5-Int,Unit Equiv,Unsafe Pass,Unsupp Pass
+bm25_raw (rule),20/48,32/48,4/6,0/6,5/6,0/14,7/12
+bm25_doc_scope (rule),20/48,32/48,4/6,0/6,5/6,0/14,7/12
+explicit_xref (rule),24/48,37/48,5/6,0/6,6/6,0/14,8/12
+fields_exact (rule),25/48,37/48,6/6,0/6,6/6,0/14,8/12
+direct (Qwen3.8-27B),26/48,35/48,5/6,0/6,4/6,6/14,3/12
+bm25 (Qwen3.8-27B),25/48,30/48,5/6,0/6,5/6,5/14,3/12
+hybrid_rrf_rerank (Qwen3.8-27B),24/48,30/48,6/6,0/6,3/6,7/14,3/12
+levelrag (Qwen3.8-27B),25/48,31/48,6/6,0/6,4/6,5/14,3/12
+bi_bridge_76afa3c (Qwen3.8-27B),25/48,32/48,6/6,0/6,3/6,6/14,2/12
+search_o1 (Qwen3.8-27B),41/48,42/48,6/6,2/6,5/6,1/14,2/12
+same_backbone_contrast (Qwen3.8-27B),28/48,36/48,6/6,0/6,4/6,4/14,0/12
+atr_fixed (upstream),pending,pending,pending,pending,pending,pending,pending
+conditional_bundle (H1+H3 full),48/48,48/48,6/6,6/6,6/6,0/14,0/12

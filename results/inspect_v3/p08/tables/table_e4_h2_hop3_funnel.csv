@@ -1,0 +1,12 @@
+﻿Hop-3 Method (<=2 added),Uncov tol0 (88),MechCand tol0 (21),Uncov tol1 (50),MechCand tol1 (16),Avg Chunks
+bm25_doc_scope,32/88,6/21,21/50,6/16,2.00
+explicit_xref,7/88,0/21,8/50,2/16,1.43
+same_backbone_rewrite,24/88,5/21,16/50,6/16,2.00
+flat_cards,29/88,6/21,19/50,6/16,2.00
+cop_hop3,2/88,0/21,1/50,0/16,0.07
+edge_shuffle_17,32/88,6/21,21/50,6/16,2.00
+edge_shuffle_41,30/88,6/21,20/50,6/16,2.00
+edge_shuffle_73,32/88,6/21,21/50,6/16,2.00
+no_mech,31/88,6/21,21/50,6/16,2.00
+no_gap_gate,29/88,5/21,18/50,6/16,2.00
+mechanism_gap,29/88,5/21,18/50,6/16,1.98

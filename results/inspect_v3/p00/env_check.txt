@@ -1,0 +1,31 @@
+Python: Python 3.13.2
+Packages:
+httpx==0.29.0
+matplotlib==3.11.2
+networkx==3.7
+numpy==2.5.5
+openai==3.69.1
+pandas==3.1.2
+PyYAML==6.0.5
+rank-bm25==0.2.2
+scikit-learn==1.10.0
+scipy==1.18.1
+seaborn==0.13.2
+Server 230 GPUs:
+0, NVIDIA GeForce RTX 3090, 0 %, 1 MiB, 24576 MiB
+1, NVIDIA GeForce RTX 3090, 0 %, 3948 MiB, 24576 MiB
+2, NVIDIA GeForce RTX 3090, 0 %, 1 MiB, 24576 MiB
+3, NVIDIA GeForce RTX 3090, 0 %, 1 MiB, 24576 MiB
+4, NVIDIA GeForce RTX 3090, 0 %, 1 MiB, 24576 MiB
+5, NVIDIA GeForce RTX 3090, 0 %, 1 MiB, 24576 MiB
+6, NVIDIA GeForce RTX 3090, 0 %, 18675 MiB, 24576 MiB
+7, NVIDIA GeForce RTX 3090, 0 %, 19169 MiB, 24576 MiB
+Endpoints (unauthenticated probe, HTTP status only, no keys logged):
+  http://172.18.36.230:18083/v1/models => HTTP 200
+  http://172.18.36.230:18084/v1/models => HTTP 200
+  http://172.18.127.66:19502/v1/models => HTTP 401
+  http://172.18.127.66:19503/v1/models => HTTP 401
+  http://172.18.127.66:19510/v1/models => HTTP 401
+  http://172.18.127.66:19511/v1/models => HTTP 401
+  http://172.18.127.67:19502/v1/models => HTTP 000000
+  http://172.18.127.67:19503/v1/models => HTTP 000000

@@ -1,0 +1,2 @@
+run_id,method,source_snapshot,hardware,extract_s,build_s,cpu_hours,gpu_hours,index_bytes,peak_vram_mb,offline_input_tokens,offline_output_tokens,notes
+p02_v1,bm25_and_bge_online,76afa3c_dev48,server230_rtx3090,0.0,0.02,0.0001,0.0001,0,0,0,0,On-the-fly candidate-level BM25 + live BGE-M3/Reranker on 48 blinded dev items.

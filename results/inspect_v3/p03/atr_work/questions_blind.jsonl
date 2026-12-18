@@ -1,0 +1,48 @@
+{"question_id": "5c96fce1a7709d", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，常规接触电阻试验初测，常闭接触对（1、3）电阻实测 80 mΩ。"}
+{"question_id": "2fbe595938af12", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. TT PFC 1206, nominal and initial measured resistance 1000 Ω, thermal shock, final reading 1001 Ω. Assess relative resistance change."}
+{"question_id": "87323aa8ae4c5b", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，正弦振动试验后，常闭接触对（1、3）电阻实测 80 mΩ。"}
+{"question_id": "17bda5f2cb71aa", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. TT PFC 1206, nominal and initial measured resistance 1000 Ω, thermal shock, final reading 1000.8 Ω. Assess relative resistance change."}
+{"question_id": "f361e415ad24a6", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. TT PFC 1206, nominal and initial measured resistance 1000 Ω, thermal shock, final reading 1.0008 kΩ. Assess relative resistance change."}
+{"question_id": "d34205715e1d38", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G CC41L-0603-CG-50V-390J-Z，电容量 39 pF，仅可能是“耐湿试验后”或“稳态湿热（低电压）试验后”，具体情况未记录，25 ℃ 绝缘电阻实测 3500 MΩ。"}
+{"question_id": "015cced0ba9e23", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G RY99-A-3W-0.8Ω-G，标称和试前阻值均为 0.800 Ω，仅可能是“耐湿试验”或“寿命试验”，具体情况未记录，试后阻值 0.860 Ω。仅判阻值变化。"}
+{"question_id": "7ff00ef7fdce97", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G CC41L-0603-CG-50V-390J-Z，电容量 39 pF，耐湿试验后，25 ℃ 绝缘电阻实测 3500 MΩ。"}
+{"question_id": "39de3af75c66d5", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G RY99-A-3W-0.8Ω-G，标称和试前阻值均为 0.800 Ω，耐湿试验，试后阻值 0.860 Ω。仅判阻值变化。"}
+{"question_id": "74e57ec05c886f", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，常规接触电阻试验初测，常闭接触对（1、3）电阻实测 80 mΩ。"}
+{"question_id": "961f860c7d00f6", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. TT PFC 1206, nominal and initial measured resistance 1000 Ω, exactly one of thermal shock or short-time overload applies, but the record does not say which, final reading 1001.5 Ω. Assess relative resistance change."}
+{"question_id": "59b0707145456c", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. TT PFC 1206, nominal and initial measured resistance 1000 Ω, exactly one of thermal shock or short-time overload applies, but the record does not say which, final reading 1000.3 Ω. Assess relative resistance change."}
+{"question_id": "983d1cb131149e", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G RY99-A-3W-0.8Ω-G，标称和试前阻值均为 0.800 Ω，仅可能是“耐湿试验”或“寿命试验”，具体情况未记录，试后阻值 0.820 Ω。仅判阻值变化。"}
+{"question_id": "cf723db7224d61", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，仅可能是“常温条件”或“高温条件”，具体情况未记录，接触件与外壳之间的绝缘电阻实测 75 MΩ。"}
+{"question_id": "17132dce3f68e4", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G RY99-A-3W-0.8Ω-G，标称和试前阻值均为 0.800 Ω，耐湿试验，试后阻值 0.860 Ω。仅判阻值变化。"}
+{"question_id": "f112f8ba00c65d", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，仅可能是“常温条件”或“高温条件”，具体情况未记录，接触件与外壳之间的绝缘电阻实测 120 MΩ。"}
+{"question_id": "ee60b987a8b58d", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，常温条件，接触件与外壳之间的绝缘电阻实测 100 MΩ。"}
+{"question_id": "5bf2d25fb389a4", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，常规接触电阻试验初测，常闭接触对（1、3）电阻实测 50 mΩ。"}
+{"question_id": "5dce6d32494764", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. TT PFC 1206, nominal and initial measured resistance 1000 Ω, short-time overload, final reading 1000.8 Ω. Assess relative resistance change."}
+{"question_id": "e21c02d50d6170", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. Vishay RWR81S, nominal and initial measured resistance 100 Ω, high-frequency vibration, final reading 100.150 Ω. Assess absolute resistance change."}
+{"question_id": "f9b9e927809b21", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. Vishay RWR81S, nominal and initial measured resistance 100 Ω, thermal shock, final reading 100.205 Ω. Assess absolute resistance change."}
+{"question_id": "fa925cf3c53622", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G CC41L-0603-CG-50V-390J-Z，电容量 39 pF，稳态湿热（低电压）试验后，25 ℃ 绝缘电阻实测 3500 MΩ。"}
+{"question_id": "e0744ba63fef37", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. Vishay RWR81S, nominal and initial measured resistance 100 Ω, thermal shock, final reading 100.150 Ω. Assess absolute resistance change."}
+{"question_id": "509ec211b17931", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. Vishay RWR81S, nominal and initial measured resistance 100 Ω, exactly one of thermal shock or high-frequency vibration applies, but the record does not say which, final reading 100.150 Ω. Assess absolute resistance change."}
+{"question_id": "e7f543310f2dc5", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G CC41L-0603-CG-50V-390J-Z，电容量 39 pF，耐湿试验后，25 ℃ 绝缘电阻实测 3500 MΩ。"}
+{"question_id": "d9ba67e8daea19", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. Vishay RWR81S, nominal and initial measured resistance 100 Ω, exactly one of thermal shock or high-frequency vibration applies, but the record does not say which, final reading 100.300 Ω. Assess absolute resistance change."}
+{"question_id": "7593eaf4293ced", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，仅可能是“常规接触电阻试验初测”或“正弦振动试验后”，具体情况未记录，常闭接触对（1、3）电阻实测 110 mΩ。"}
+{"question_id": "2cbf1a29637d35", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G CC41L-0603-CG-50V-390J-Z，电容量 39 pF，耐湿试验后，25 ℃ 绝缘电阻实测 3000 MΩ。"}
+{"question_id": "915f85a0f6cd0b", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，常温条件，接触件与外壳之间的绝缘电阻实测 75 MΩ。"}
+{"question_id": "02b038cfb7083b", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，常温条件，接触件与外壳之间的绝缘电阻实测 75 MΩ。"}
+{"question_id": "c71b20f1b9ea51", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G RY99-A-3W-0.8Ω-G，标称和试前阻值均为 0.800 Ω，寿命试验，试后阻值 0.860 Ω。仅判阻值变化。"}
+{"question_id": "47b7e5c74d9103", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G RY99-A-3W-0.8Ω-G，标称和试前阻值均为 0.800 Ω，仅可能是“耐湿试验”或“寿命试验”，具体情况未记录，试后阻值 0.900 Ω。仅判阻值变化。"}
+{"question_id": "1bd9ac1220ce71", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. Vishay RWR81S, nominal and initial measured resistance 100 Ω, exactly one of thermal shock or high-frequency vibration applies, but the record does not say which, final reading 100.030 Ω. Assess absolute resistance change."}
+{"question_id": "182da37def46c4", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. Vishay RWR81S, nominal and initial measured resistance 100 Ω, thermal shock, final reading 100150 mΩ. Assess absolute resistance change."}
+{"question_id": "2001d4206a40ce", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，仅可能是“常温条件”或“高温条件”，具体情况未记录，接触件与外壳之间的绝缘电阻实测 40 MΩ。"}
+{"question_id": "dc9c117c3c551c", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. Vishay RWR81S, nominal and initial measured resistance 100 Ω, thermal shock, final reading 100.150 Ω. Assess absolute resistance change."}
+{"question_id": "9a6dd72468d106", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，常温条件，接触件与外壳之间的绝缘电阻实测 75000 kΩ。"}
+{"question_id": "4249f1e2844918", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，高温条件，接触件与外壳之间的绝缘电阻实测 75 MΩ。"}
+{"question_id": "0752d4d1e8d27f", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G RY99-A-3W-0.8Ω-G，标称和试前阻值均为 0.800 Ω，耐湿试验，试后阻值 860 mΩ。仅判阻值变化。"}
+{"question_id": "a8537b6a0f0a1e", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. TT PFC 1206, nominal and initial measured resistance 1000 Ω, exactly one of thermal shock or short-time overload applies, but the record does not say which, final reading 1000.8 Ω. Assess relative resistance change."}
+{"question_id": "331995b3e660af", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G RY99-A-3W-0.8Ω-G，标称和试前阻值均为 0.800 Ω，耐湿试验，试后阻值 0.862 Ω。仅判阻值变化。"}
+{"question_id": "f75701f55e5099", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G CC41L-0603-CG-50V-390J-Z，电容量 39 pF，耐湿试验后，25 ℃ 绝缘电阻实测 3.5 GΩ。"}
+{"question_id": "311a39ced7271f", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，常规接触电阻试验初测，常闭接触对（1、3）电阻实测 0.080 Ω。"}
+{"question_id": "cbc980d4453e6c", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，仅可能是“常规接触电阻试验初测”或“正弦振动试验后”，具体情况未记录，常闭接触对（1、3）电阻实测 80 mΩ。"}
+{"question_id": "37c71b2441ef45", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。DK2，仅可能是“常规接触电阻试验初测”或“正弦振动试验后”，具体情况未记录，常闭接触对（1、3）电阻实测 40 mΩ。"}
+{"question_id": "668b4f440de371", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G CC41L-0603-CG-50V-390J-Z，电容量 39 pF，仅可能是“耐湿试验后”或“稳态湿热（低电压）试验后”，具体情况未记录，25 ℃ 绝缘电阻实测 2500 MΩ。"}
+{"question_id": "20157a27811ae8", "question": "Use only supplied evidence. Judge this one numerical requirement, assuming the procedure was valid. TT PFC 1206, nominal and initial measured resistance 1000 Ω, thermal shock, final reading 1000.8 Ω. Assess relative resistance change."}
+{"question_id": "f8627ea1154c11", "question": "仅依据给定证据，假设试验程序有效，只判断此数值单项。G CC41L-0603-CG-50V-390J-Z，电容量 39 pF，仅可能是“耐湿试验后”或“稳态湿热（低电压）试验后”，具体情况未记录，25 ℃ 绝缘电阻实测 12000 MΩ。"}

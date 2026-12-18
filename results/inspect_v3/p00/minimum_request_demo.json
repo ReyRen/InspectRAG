@@ -1,0 +1,23 @@
+{
+  "verdict": "Insufficient_Evidence",
+  "reason": "different_outcomes",
+  "proof": [
+    {
+      "id": "initial",
+      "verdict": "Fail",
+      "evidence": [
+        "zh_spec_016.p6.b123"
+      ]
+    },
+    {
+      "id": "post",
+      "verdict": "Pass",
+      "evidence": [
+        "zh_spec_016.p7.b154"
+      ]
+    }
+  ],
+  "ask": [
+    "phase"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "total_items_scanned": 450,
+  "exact_normalized_duplicate_pairs": 0,
+  "high_similarity_pairs_ge_0_55": 8,
+  "same_part_p1_pairs_ge_0_35": 1,
+  "opposite_label_near_dup_pairs": 4,
+  "near_duplicate_clusters_size_gt1": 6
+}

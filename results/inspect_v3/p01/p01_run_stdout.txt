@@ -1,0 +1,122 @@
+{
+  "stage": "P01",
+  "offline_only": true,
+  "human_review_completed": false,
+  "full450_audit": {
+    "total_items": 450,
+    "gold_label_distribution": {
+      "Pass": 187,
+      "Fail": 244,
+      "Derating_Violation": 19
+    },
+    "insufficient_evidence_gold_count": 0,
+    "v1_0_mapping": {
+      "exact_query_sha256": 152,
+      "unique_source_part_page": 71,
+      "synthesized_or_repaired_unmatched": 227
+    },
+    "audit76_linked_by_query_sha256": {
+      "false_pass_17_matched": 17,
+      "screen_87_matched": 87,
+      "overlap_17_and_87": 17,
+      "union_flagged": 87
+    },
+    "judge_anchoring_across_8550_eval_rows": {
+      "total_eval_rows": 8550,
+      "four_values_equal_example": 6449,
+      "four_values_equal_pct": 75.43,
+      "whole_example_json_equal": 1263,
+      "keypoint_count_mismatch": 55
+    },
+    "uniform_450_deterministic_risk_signals": {
+      "id_cycle_matches": 177,
+      "id_cycle_match_pct": 39.33,
+      "has_unit_risk": 379,
+      "has_multiplier_pct_risk": 188,
+      "has_test_phase_condition_risk": 314,
+      "insuff_cue_with_pass_fail_gold": 22,
+      "ref_label_conflict": 30,
+      "kp_multi_label_flag": 22
+    },
+    "dedup": {
+      "total_items_scanned": 450,
+      "exact_normalized_duplicate_pairs": 0,
+      "high_similarity_pairs_ge_0_55": 8,
+      "same_part_p1_pairs_ge_0_35": 1,
+      "opposite_label_near_dup_pairs": 4,
+      "near_duplicate_clusters_size_gt1": 6
+    },
+    "human_review_pending": 450
+  },
+  "h2_feasibility": {
+    "status": "automated_diagnostic_prescreen_only_human_review_pending",
+    "queue_total": 185,
+    "human_reviewed": 0,
+    "human_confirmed_positives": 0,
+    "human_pending": 185,
+    "diagnostic_route_counts_all_185": {
+      "explicit_reference": 32,
+      "mechanism_required": 39,
+      "direct": 114
+    },
+    "signals_all_185": {
+      "query_gives_target_param": 91,
+      "same_or_adjacent_p1_p2": 45,
+      "norm_direct_xref_signal": 82,
+      "common_prefix_already_covers_p2_tol0": 97,
+      "common_prefix_already_covers_p2_tol1": 135,
+      "prefix_drift_full_vs_hops2": 0
+    },
+    "prefix_uncovered_funnel": {
+      "uncovered_tol0_total": 88,
+      "uncovered_tol0_by_diag_route": {
+        "direct": 51,
+        "explicit_reference": 16,
+        "mechanism_required": 21
+      },
+      "uncovered_tol0_mechanism_required_candidates": 21,
+      "uncovered_tol0_mech_cand_distinct_clusters": 16,
+      "uncovered_tol1_total": 50,
+      "uncovered_tol1_by_diag_route": {
+        "direct": 25,
+        "explicit_reference": 9,
+        "mechanism_required": 16
+      },
+      "uncovered_tol1_mechanism_required_candidates": 16,
+      "uncovered_tol1_mech_cand_distinct_clusters": 12
+    },
+    "interpretation": "These counts are deterministic pre-screening indicators ONLY and must NOT be treated as confirmed H2 positives. Independent dual human blind review over h2_blind_review_pack.jsonl is required before locking H2 eligible items."
+  },
+  "splits": {
+    "seed": 20261217,
+    "n_primary_clusters": 62,
+    "n_clusters_if_merging_universal_standards": 60,
+    "split_summary": {
+      "dev_diagnostic": {
+        "n_clusters": 23,
+        "n_items_total": 202,
+        "n_zh": 135,
+        "n_en": 67
+      },
+      "calibration": {
+        "n_clusters": 16,
+        "n_items_total": 90,
+        "n_zh": 60,
+        "n_en": 30
+      },
+      "internal_holdout": {
+        "n_clusters": 23,
+        "n_items_total": 158,
+        "n_zh": 105,
+        "n_en": 53
+      }
+    },
+    "zero_leakage_assertions_passed": true
+  },
+  "outputs": {
+    "h2_blind_review_dir": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p01/h2_blind_review",
+    "full450_audit_dir": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p01/full450_audit",
+    "splits_dir": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p01/splits",
+    "audit_jsonl": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/audit.jsonl"
+  }
+}

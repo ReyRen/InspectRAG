@@ -1,0 +1,9 @@
+﻿Dataset / Audit Dimension,Count / Ratio,Cluster / Scope,Adjudication Status
+Legacy v1.1 Benchmark (ZH / EN),450 (300 / 150),62 primary clusters (60 w/ univ std),0/450 human adjudicated (dev diagnostic only)
+Gold Label Split (Pass / Fail / Derating / Insuff),187 / 244 / 19 / 0,Zero Insufficient_Evidence gold,Requires new U counterfactuals
+Audit76 Linkage (17 False-Pass / 87 Screen),17/17 & 87/87 matched,Union = 87 flagged items,Pending human review
+"Legacy Judge Anchoring (8,550 eval rows)","6,449 (75.43%) 4-val exact","1,263 full JSON; 55 KP len mismatch",Legacy Judge scores retired
+H2 Tier-3 Queue (185 items),Uncov tol0=88 (21 mech cand),Uncov tol1=50 (16 mech cand),0/185 human confirmed (pending)
+Leak-Free Split: dev / cal / internal_holdout,202 / 90 / 158,23 / 16 / 23 clusters (0 leak),Pre-adjudication diagnostic
+Counterfactual Pilot Suite (H1/H3),48 items (6 groups x 8),5 source clusters,Dev contract only (no significance)
+External TechDatasheetQA (E3),20 dev / 40 lookup / 75 struct,24 vendor PDFs,Pending manual Cloudflare download

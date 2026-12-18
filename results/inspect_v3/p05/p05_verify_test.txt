@@ -1,0 +1,7 @@
+test_edge_shuffle_preserves_exact_word_bag (src.inspect_v3.test_p05.TestP05BridgeContracts.test_edge_shuffle_preserves_exact_word_bag) ... ok
+test_upstream_bridge_scorers_self_test (src.inspect_v3.test_p05.TestP05BridgeContracts.test_upstream_bridge_scorers_self_test) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.129s
+
+OK

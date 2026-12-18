@@ -1,0 +1,15 @@
+{
+  "valid": 30,
+  "verdict_ok": 36,
+  "auto": 24,
+  "unsafe_pass": 0,
+  "unsupported_pass": 0,
+  "H1": 6,
+  "H3": 0,
+  "unit": 6,
+  "boundary": 6,
+  "n": 48,
+  "n_groups": 6,
+  "n_fail": 14,
+  "n_unknown": 12
+}

@@ -1,0 +1,103 @@
+run_id,experiment,method,masked_id,stage,status,reason,trace_file,include_in_denominator
+p07_holdout158_v1,E1_internal_holdout,inspect_v3,en_tier3_099,infer,parse_error,"json_parse_error:Could not parse JSON from response: To determine the compliance of the CWR11 capacitor, we must analyze the provided spe",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/inspect_v3_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,zh_tier2_093,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,en_tier1_097,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,en_tier3_082,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,zh_tier3_193,infer,parse_error,"json_parse_error:Could not parse JSON from response: ```json
+{
+  ""verdict"": ""Fail"",
+  ""cited_pages"": [
+    ""zh_spec_026:p12""
+  ],
+  ""reas",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,zh_tier2_009,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,zh_tier2_125,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,zh_tier3_207,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,zh_tier3_223,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,zh_tier1_257,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,zh_tier3_043,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,zh_tier2_044,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Fail"",
+""cited_pages"": [
+""zh_spec_010:p4""
+],
+""reason"": ""根据规范表1，A壳封装的L标准",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,zh_tier3_076,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,zh_tier1_213,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,zh_tier2_189,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,bm25_doc_scope,zh_tier3_010,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier1_048,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier2_080,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier2_093,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier2_275,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,en_tier2_078,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,en_tier3_130,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,en_tier3_145,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier3_197,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier2_009,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier2_125,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier3_118,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier3_203,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier3_223,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Fail"",
+""cited_pages"": [
+""zh_spec_022:p8""
+],
+""reason"": ""根据规范第3.17条（对应4.",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier1_257,infer,parse_error,"json_parse_error:Could not parse JSON from response: ```json
+{
+  ""verdict"": ""Pass"",
+  ""cited_pages"": [
+    ""zh_spec_012:p20"",
+    ""zh_spe",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier3_084,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier3_265,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier2_044,infer,parse_error,"json_parse_error:Could not parse JSON from response: ```json
+{
+  ""verdict"": ""Fail"",
+  ""cited_pages"": [
+    ""zh_spec_010:p4""
+  ],
+  ""reaso",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier3_076,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier1_213,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier2_189,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,en_tier3_104,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,hybrid_rrf_rerank,zh_tier3_031,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,direct,zh_tier2_275,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Fail"",
+""reason"": ""焊盘端部到PCB边缘距离C=0.50mm和D=0.50mm通常低于标准IPC-7351或厂商推荐的最小安",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/direct_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,direct,en_tier1_144,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Pass"",
+""reason"": ""MIL-PRF-55365 Section 4.1.1.1 specifies the post-tes",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/direct_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,direct,en_tier3_043,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Fail"",
+""reason"": ""Capacitance (34.2 µF) is below the typical -10% limi",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/direct_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,direct,en_tier3_130,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Fail"",
+""reason"": ""Capacitance deviation of -18.0% exceeds the standard",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/direct_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,direct,zh_tier3_177,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Insufficient_Evidence"",
+""reason"": ""The provided text describes a speci",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/direct_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,direct,zh_tier2_009,infer,parse_error,"json_parse_error:Could not parse JSON from response: ```json
+{
+  ""verdict"": ""Pass"",
+  ""reason"": ""实测冲击电压26.0V低于标准规定的极限阈值25.3V（计算依据：√(800×0",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/direct_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,direct,zh_tier3_207,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Fail"",
+""reason"": ""1. 主参数判定：标称阻值0.8Ω，实测0.95Ω，偏差为(0.95-0.8)/0.8 = 18.75%",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/direct_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,direct,zh_tier1_257,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Pass"",
+""reason"": ""型号CB CC41L-0603-BC-50V-330J-Z中，'330'代表标称电容量33pF，'J'代",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/direct_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,direct,zh_tier2_252,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Pass"",
+""reason"": ""实测工作电压26V低于35V额定电压对应的降额限值（通常为额定电压的70%，即24.5V，或根据特定军标",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/direct_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,direct,zh_tier1_213,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Pass"",
+""reason"": ""根据 MIL-PRF-123 及通用 2 类 MLCC 降额规范，直流工作电压降额阈值通常为额定电压的 ",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/direct_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,direct,en_tier3_028,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Fail"",
+""reason"": ""Post-test resistance of 1000.8 Ω represents a +0.08%",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/direct_holdout158_raw.jsonl,1
+p07_holdout158_v1,E1_internal_holdout,direct,zh_tier3_245,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Insufficient_Evidence"",
+""reason"": ""The specific 'detailed specificatio",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/direct_holdout158_raw.jsonl,1

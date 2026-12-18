@@ -1,0 +1,125 @@
+{
+  "stage": "P08",
+  "paired_h1_h2_h3_diagnostic": {
+    "H1": {
+      "units": 6,
+      "clusters": 5,
+      "full_hits": 6,
+      "control_hits": 6,
+      "a_only": 0,
+      "b_only": 0,
+      "delta": 0.0,
+      "p_two_sided": 1.0,
+      "holm_p": 1,
+      "bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "warning": "Few independent clusters. Exploratory estimates only.",
+      "test": "exhaustive_cluster_swap"
+    },
+    "H2": {
+      "units": 21,
+      "clusters": 16,
+      "full_hits": 5,
+      "control_hits": 6,
+      "a_only": 0,
+      "b_only": 1,
+      "delta": -0.047619047619047616,
+      "p_two_sided": 1.0,
+      "holm_p": 1,
+      "bootstrap95": [
+        -0.16666666666666666,
+        0.0
+      ],
+      "test": "exhaustive_cluster_swap"
+    },
+    "H3": {
+      "units": 6,
+      "clusters": 5,
+      "full_hits": 6,
+      "control_hits": 0,
+      "a_only": 6,
+      "b_only": 0,
+      "delta": 1.0,
+      "p_two_sided": 0.0625,
+      "holm_p": 0.1875,
+      "bootstrap95": [
+        1.0,
+        1.0
+      ],
+      "warning": "Few independent clusters. Exploratory estimates only.",
+      "test": "exhaustive_cluster_swap"
+    }
+  },
+  "paired_e1_holdout_diagnostic": {
+    "H1": {
+      "units": 158,
+      "clusters": 23,
+      "full_hits": 70,
+      "control_hits": 61,
+      "a_only": 18,
+      "b_only": 9,
+      "delta": 0.056962025316455694,
+      "p_two_sided": 0.109375,
+      "holm_p": 0.328125,
+      "bootstrap95": [
+        0.0,
+        0.11290322580645161
+      ],
+      "test": "exhaustive_cluster_swap"
+    },
+    "H2": {
+      "units": 0,
+      "clusters": 0,
+      "full_hits": 0,
+      "control_hits": 0,
+      "a_only": 0,
+      "b_only": 0,
+      "delta": null,
+      "p_two_sided": null,
+      "holm_p": null,
+      "bootstrap95": null,
+      "warning": "Fewer than two independent clusters. No inference."
+    },
+    "H3": {
+      "units": 0,
+      "clusters": 0,
+      "full_hits": 0,
+      "control_hits": 0,
+      "a_only": 0,
+      "b_only": 0,
+      "delta": null,
+      "p_two_sided": null,
+      "holm_p": null,
+      "bootstrap95": null,
+      "warning": "Fewer than two independent clusters. No inference."
+    }
+  },
+  "tables_generated": [
+    "table_0_data_audit.csv",
+    "table_0_data_audit.tex",
+    "table_e1_main_internal_holdout.csv",
+    "table_e1_main_internal_holdout.tex",
+    "table_e2_h1_dev48.csv",
+    "table_e2_h1_dev48.tex",
+    "table_e3_external_status.csv",
+    "table_e3_external_status.tex",
+    "table_e4_h2_hop3_funnel.csv",
+    "table_e4_h2_hop3_funnel.tex",
+    "table_e5_h3_selective.csv",
+    "table_e5_h3_selective.tex",
+    "table_e6_ablations.csv",
+    "table_e6_ablations.tex",
+    "table_e7_efficiency.csv",
+    "table_e7_efficiency.tex"
+  ],
+  "outputs": {
+    "paired_json": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p08/paired.json",
+    "costs_summary_json": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p08/costs_summary.json",
+    "claim_status_csv": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p08/claim_status.csv",
+    "claim_status_md": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p08/claim_status.md",
+    "case_studies_md": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p08/case_studies.md",
+    "tables_dir": "/storage-md0/renyuan/InspectRAG/results/inspect_v3/p08/tables"
+  }
+}

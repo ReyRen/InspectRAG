@@ -1,0 +1,2 @@
+asset_id,kind,name,version_or_sha,url_or_doi,license,status,notes
+E3_TDQ_V1,external_benchmark,TechDatasheetQA_v1.2.0_2026-12-14.zip,2df8825ceefe48b5a2833ae8fc9ee7eb394692829ecb76e6af4490be874aef01,https://data.mendeley.com/datasets/pcdsrf6kyr/1 (DOI 10.17632/pcdsrf6kyr.1),CC BY 4.0 (annotations); vendor PDF rights separate,blocked_cloudflare_manual_download_required,Mendeley Data file_downloaded endpoint returned Cloudflare anti-bot challenge; manual browser download required per protocol.

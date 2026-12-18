@@ -1,0 +1,15 @@
+Located 14 source spans. Content still requires independent review.
+PASS: development assertions only. No model evaluated.
+PASS: synthetic unit checks only. No experimental results.
+PASS: artificial inputs only. No research result.
+PASS: finite-branch baseline. No empirical model result.
+{
+  "self_test": "ok",
+  "fixtures": "synthetic only"
+}
+PASS E3 offline self-test (synthetic only)
+PASS: CoP-inspired prompt assembly, synthetic fixtures only.
+PASS: selective scoring software checks only; no experimental results.
+PASS: paired runtime accounting. Synthetic tests only.
+PASS: 9 task cards and dependencies. No experiment executed.
+PASS: 10 offline test suites, E1-E7 registry and 185 queue IDs. No new inference.

@@ -1,0 +1,17 @@
+run_id,experiment,method,masked_id,stage,status,reason,trace_file,include_in_denominator
+p07_e7_coldwarm24_v1,E7_efficiency_paired,bm25_doc_scope,zh_tier2_093,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_e7_coldwarm24_v1,E7_efficiency_paired,bm25_doc_scope,en_tier1_097,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/bm25_doc_scope_holdout158_raw.jsonl,1
+p07_e7_coldwarm24_v1,E7_efficiency_paired,hybrid_rrf_rerank,zh_tier1_048,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_e7_coldwarm24_v1,E7_efficiency_paired,hybrid_rrf_rerank,zh_tier2_080,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_e7_coldwarm24_v1,E7_efficiency_paired,hybrid_rrf_rerank,zh_tier2_093,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_e7_coldwarm24_v1,E7_efficiency_paired,hybrid_rrf_rerank,en_tier2_078,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/hybrid_rrf_rerank_holdout158_raw.jsonl,1
+p07_e7_coldwarm24_v1,E7_efficiency_paired,direct,en_tier1_144,infer,parse_error,"json_parse_error:Could not parse JSON from response: {
+""verdict"": ""Pass"",
+""reason"": ""MIL-PRF-55365 Section 4.1.1.1 specifies the post-tes",/storage-md0/renyuan/InspectRAG/results/inspect_v3/p07/raw_readonly/direct_holdout158_raw.jsonl,1
+p07_e7_coldwarm24_v1,E7_efficiency_paired,bm25_doc_scope,zh_tier2_093,infer,parse_error,json_parse_error:'list' object has no attribute 'get',,1
+p07_e7_coldwarm24_v1,E7_efficiency_paired,hybrid_rrf_rerank,zh_tier1_048,infer,parse_error,json_parse_error:'list' object has no attribute 'get',,1
+p07_e7_coldwarm24_v1,E7_efficiency_paired,hybrid_rrf_rerank,zh_tier2_080,infer,parse_error,json_parse_error:'list' object has no attribute 'get',,1
+p07_e7_coldwarm24_v1,E7_efficiency_paired,hybrid_rrf_rerank,zh_tier2_093,infer,parse_error,json_parse_error:'list' object has no attribute 'get',,1
+p07_e7_coldwarm24_v1,E7_efficiency_paired,hybrid_rrf_rerank,en_tier1_144,infer,parse_error,json_parse_error:'list' object has no attribute 'get',,1
+p07_e7_coldwarm24_v1,E7_efficiency_paired,hybrid_rrf_rerank,en_tier2_061,infer,parse_error,json_parse_error:'list' object has no attribute 'get',,1
+p07_e7_coldwarm24_v1,E7_efficiency_paired,hybrid_rrf_rerank,en_tier2_078,infer,parse_error,json_parse_error:'list' object has no attribute 'get',,1

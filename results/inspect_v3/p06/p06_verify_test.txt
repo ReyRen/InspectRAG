@@ -1,0 +1,8 @@
+test_h3_ablations_behave_distinctly (src.inspect_v3.test_p06.TestP06SelectiveAndH3.test_h3_ablations_behave_distinctly) ... ok
+test_minimum_request_and_post_supplement_recompute_all_6_groups (src.inspect_v3.test_p06.TestP06SelectiveAndH3.test_minimum_request_and_post_supplement_recompute_all_6_groups) ... ok
+test_upstream_selective_self_test (src.inspect_v3.test_p06.TestP06SelectiveAndH3.test_upstream_selective_self_test) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.149s
+
+OK

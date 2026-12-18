@@ -1,0 +1,6 @@
+test_contract_roundtrip_and_full_135_schema (src.inspect_v3.test_p04.TestP04ExternalContract.test_contract_roundtrip_and_full_135_schema) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.154s
+
+OK

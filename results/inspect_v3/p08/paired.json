@@ -1,0 +1,52 @@
+{
+  "H1": {
+    "units": 6,
+    "clusters": 5,
+    "full_hits": 6,
+    "control_hits": 6,
+    "a_only": 0,
+    "b_only": 0,
+    "delta": 0.0,
+    "p_two_sided": 1.0,
+    "holm_p": 1,
+    "bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "warning": "Few independent clusters. Exploratory estimates only.",
+    "test": "exhaustive_cluster_swap"
+  },
+  "H2": {
+    "units": 21,
+    "clusters": 16,
+    "full_hits": 5,
+    "control_hits": 6,
+    "a_only": 0,
+    "b_only": 1,
+    "delta": -0.047619047619047616,
+    "p_two_sided": 1.0,
+    "holm_p": 1,
+    "bootstrap95": [
+      -0.16666666666666666,
+      0.0
+    ],
+    "test": "exhaustive_cluster_swap"
+  },
+  "H3": {
+    "units": 6,
+    "clusters": 5,
+    "full_hits": 6,
+    "control_hits": 0,
+    "a_only": 6,
+    "b_only": 0,
+    "delta": 1.0,
+    "p_two_sided": 0.0625,
+    "holm_p": 0.1875,
+    "bootstrap95": [
+      1.0,
+      1.0
+    ],
+    "warning": "Few independent clusters. Exploratory estimates only.",
+    "test": "exhaustive_cluster_swap"
+  }
+}

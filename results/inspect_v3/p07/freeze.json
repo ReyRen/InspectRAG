@@ -1,0 +1,80 @@
+{
+  "corpus_sha": "815e35e334851007a9e5765bee4a03908e98040b57884dd8a39d1d571a24b203",
+  "test_split_sha": "421e7e41e679791fb5264393e0d9f0f23ac62ad52ef7272460f5d685798a0409",
+  "gold_sha": "50db2370453b5837ffd73f04870728f2bddf0c935d9dfcee1de8d3e6c4bc4453",
+  "review_status": "pending_independent_dual_human_review_for_internal_450_and_h2_185",
+  "model_ids": {
+    "backbone_llm": "Qwen3.8-27B (Server 66 dual vLLM :19502/:19503)",
+    "embedding": "bge-m3:latest (Server 230 :18084)",
+    "reranker": "bge-reranker-v2-m3 (Server 230 :18083)"
+  },
+  "prompts_sha": "5d2602950a690be440b83d08d15e61c1f41a7cf3adf1e371f56a4bf4ada91dca",
+  "limits_and_units_sha": "66b479a834fb5747e937b79c612e9daa1741a2393492eab114c57b8d41147c5b",
+  "strategy_config_sha": "fae6efad5487fc90dcb89927eeb8d767245f334f1e7b517e46a632465b8b0f82",
+  "budget_sha": "b287ec4296adf3b7ca27fd1cc2a2ddfab5172fba1c7f25acc11f5d7aa80e69d3",
+  "power_plan": {
+    "seed": 20261217,
+    "internal_holdout_items": 158,
+    "internal_holdout_clusters": 23,
+    "dev48_groups": 6,
+    "note": "Cluster-level paired bootstrap (10,000 draws) & cluster-swap permutation with 3-family Holm correction."
+  },
+  "minimum_effect_by_hypothesis": {
+    "H1": 0.15,
+    "H2": 0.1,
+    "H3": 0.15
+  },
+  "primary_control_by_hypothesis": {
+    "H1": "same_backbone_contrast",
+    "H2": "bm25_doc_scope",
+    "H3": "unknown_abstain_and_sc_adapted"
+  },
+  "calibration_policy": {
+    "calibration_split": "p01_calibration_16clusters_90items_plus_30U",
+    "model_file": "results/inspect_v3/p06/calibration_diagnostic/sc_adapted.model.json",
+    "model_sha": "51582d6f6dfcccc5242bc970d1df2d4fd87cb895a9b5da8072e9282177d79ed3",
+    "keep_grid": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "common_coverage_targets": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "status": "partial_freeze_diagnostic_and_contracts_only",
+  "base_sha": "76afa3c538585e9767f74e45ac8b9bd20b5381ba",
+  "actual_code_sha": "15fa9d8a3c922bf3c9007716e7e6c333adb2e21650d2313635ffccc8f2b68ffc",
+  "experiments_sha": "1b9a488c4daf9955a771a6bafb10348d41840ae9986753b21b848d7d9fbfcf40",
+  "dev_split_sha": "421e7e41e679791fb5264393e0d9f0f23ac62ad52ef7272460f5d685798a0409",
+  "cal_split_sha": "421e7e41e679791fb5264393e0d9f0f23ac62ad52ef7272460f5d685798a0409",
+  "independent_holdout": false,
+  "scoring_code_sha": "7d4ea54b2f059e956d0b925d7d5e8c7b46573dc834d2edc982c2332388e7d0e2",
+  "source_register_sha": "f8a9ec5b9e473504b6311b58b6cab20e325378a361c7d1b9291f02ac5d44c612",
+  "atr_upstream_sha": "f9645a5968301bdb64572753d933c42f7ee74b28",
+  "e3_conversion_sha": "cb45b7225bb2a958bb959c24c1f203351e28a71cc56ef059e4e167deafdacd5b",
+  "declared_tracks": [
+    "E1_internal_holdout_pre_adjudication_diagnostic",
+    "E2_H1_dev48_fixed_candidates",
+    "E4_H2_hop3_185_diagnostic_prescreen",
+    "E5_H3_dev48_and_holdout_selective_diagnostic",
+    "E6_paired_ablations",
+    "E7_matched_cold_warm_efficiency"
+  ],
+  "scope_of_confirmation": "RESTRICTED TO DEVELOPMENT & PRE-ADJUDICATION DIAGNOSTIC EVALUATION. Formal blind confirmatory claims remain blocked on: (1) P01 dual human blind review & adjudication, (2) manual browser download of Cloudflare-gated TechDatasheetQA (E3), and (3) ATR learned router weights + local HuggingFace BGE mount.",
+  "additional_test_families": [
+    "E1_internal_holdout_bilingual",
+    "E5_selective_risk_curve",
+    "E7_paired_efficiency"
+  ],
+  "omissions_with_reasons": {
+    "P01_dual_human_blind_review": "No independent human expert labels submitted yet; 0/185 H2 and 0/450 450-item adjudicated.",
+    "E3_TechDatasheetQA_real_pdfs": "Mendeley Data download URL returns Cloudflare anti-bot interstitial (`Just a moment...`). Per protocol and anti-bot policy, automated bypass is forbidden. User can download `TechDatasheetQA_v1.2.0_2026-12-14.zip` via browser from https://data.mendeley.com/datasets/pcdsrf6kyr/1 and place it at `/storage-md0/renyuan/external_datasets/TechDatasheetQA/TechDatasheetQA_v1.2.0_2026-12-14.zip` to unlock full E3 24-PDF blind execution.",
+    "ATR_learned_full_execution": "atr-router.zip (247MB) GitHub release download timed out and local HF bge-m3 dirs not mounted inside ATR repo; static source preflight & SQL guard verified, simplified baselines NOT renamed as ATR."
+  },
+  "external_overlap_report": "pending_official_E3_archive_download"
+}

@@ -1,0 +1,3 @@
+evidence_id,page,locator,statement
+8a43c0c32d602f,3,Performance / Thermal shock / Test limits,"Vishay RWR series, thermal shock. The absolute resistance change must not exceed 0.2% of R plus 0.005 Ω."
+f0271cc2ca02e4,3,"Performance / Vibration, high frequency / Test limits","Vishay RWR series, high-frequency vibration. The absolute resistance change must not exceed 0.1% of R plus 0.005 Ω."

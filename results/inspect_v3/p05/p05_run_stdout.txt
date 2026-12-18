@@ -1,0 +1,295 @@
+{
+  "stage": "P05",
+  "offline": false,
+  "status_note": "DIAGNOSTIC PRE-SCREEN STRATIFICATION ONLY. Human dual blind review of the 185-item H2 queue remains pending (human_confirmed_eligible = 0). No confirmatory H2 claim is made here.",
+  "n_items": 185,
+  "score_bridge_self_test": "PASS: synthetic unit checks only. No experimental results.",
+  "cop_plan_self_test": "PASS: CoP-inspired prompt assembly, synthetic fixtures only.",
+  "cop_plan_185_exit": 0,
+  "pool_coverage_gaps": {
+    "uncovered_tol0_total": 88,
+    "uncovered_tol0_missing_from_pool": 6,
+    "uncovered_tol1_total": 50,
+    "uncovered_tol1_missing_from_pool": 6,
+    "items_with_zero_grounded_mech_paths": 10
+  },
+  "edge_shuffle_changed_items": {
+    "17": 152,
+    "41": 152,
+    "73": 152
+  },
+  "results_by_stratum": {
+    "uncovered_tol0": {
+      "bm25_doc_scope": {
+        "n": 88,
+        "gain_tol0": 32,
+        "gain_tol1": 21,
+        "avg_added_chunks": 2.0
+      },
+      "explicit_xref": {
+        "n": 88,
+        "gain_tol0": 7,
+        "gain_tol1": 8,
+        "avg_added_chunks": 1.43
+      },
+      "same_backbone_rewrite": {
+        "n": 88,
+        "gain_tol0": 24,
+        "gain_tol1": 16,
+        "avg_added_chunks": 2.0
+      },
+      "flat_cards": {
+        "n": 88,
+        "gain_tol0": 29,
+        "gain_tol1": 19,
+        "avg_added_chunks": 2.0
+      },
+      "cop_hop3": {
+        "n": 88,
+        "gain_tol0": 2,
+        "gain_tol1": 1,
+        "avg_added_chunks": 0.07
+      },
+      "edge_shuffle_17": {
+        "n": 88,
+        "gain_tol0": 32,
+        "gain_tol1": 21,
+        "avg_added_chunks": 2.0
+      },
+      "edge_shuffle_41": {
+        "n": 88,
+        "gain_tol0": 30,
+        "gain_tol1": 20,
+        "avg_added_chunks": 2.0
+      },
+      "edge_shuffle_73": {
+        "n": 88,
+        "gain_tol0": 32,
+        "gain_tol1": 21,
+        "avg_added_chunks": 2.0
+      },
+      "no_mech": {
+        "n": 88,
+        "gain_tol0": 31,
+        "gain_tol1": 21,
+        "avg_added_chunks": 2.0
+      },
+      "no_gap_gate": {
+        "n": 88,
+        "gain_tol0": 29,
+        "gain_tol1": 18,
+        "avg_added_chunks": 2.0
+      },
+      "mechanism_gap": {
+        "n": 88,
+        "gain_tol0": 29,
+        "gain_tol1": 18,
+        "avg_added_chunks": 1.98
+      }
+    },
+    "uncovered_tol0_mechanism_required": {
+      "bm25_doc_scope": {
+        "n": 21,
+        "gain_tol0": 6,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "explicit_xref": {
+        "n": 21,
+        "gain_tol0": 0,
+        "gain_tol1": 2,
+        "avg_added_chunks": 1.05
+      },
+      "same_backbone_rewrite": {
+        "n": 21,
+        "gain_tol0": 5,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "flat_cards": {
+        "n": 21,
+        "gain_tol0": 6,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "cop_hop3": {
+        "n": 21,
+        "gain_tol0": 0,
+        "gain_tol1": 0,
+        "avg_added_chunks": 0.0
+      },
+      "edge_shuffle_17": {
+        "n": 21,
+        "gain_tol0": 6,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "edge_shuffle_41": {
+        "n": 21,
+        "gain_tol0": 6,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "edge_shuffle_73": {
+        "n": 21,
+        "gain_tol0": 6,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "no_mech": {
+        "n": 21,
+        "gain_tol0": 6,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "no_gap_gate": {
+        "n": 21,
+        "gain_tol0": 5,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "mechanism_gap": {
+        "n": 21,
+        "gain_tol0": 5,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      }
+    },
+    "uncovered_tol1": {
+      "bm25_doc_scope": {
+        "n": 50,
+        "gain_tol0": 15,
+        "gain_tol1": 21,
+        "avg_added_chunks": 2.0
+      },
+      "explicit_xref": {
+        "n": 50,
+        "gain_tol0": 1,
+        "gain_tol1": 8,
+        "avg_added_chunks": 1.24
+      },
+      "same_backbone_rewrite": {
+        "n": 50,
+        "gain_tol0": 10,
+        "gain_tol1": 16,
+        "avg_added_chunks": 2.0
+      },
+      "flat_cards": {
+        "n": 50,
+        "gain_tol0": 12,
+        "gain_tol1": 19,
+        "avg_added_chunks": 2.0
+      },
+      "cop_hop3": {
+        "n": 50,
+        "gain_tol0": 1,
+        "gain_tol1": 1,
+        "avg_added_chunks": 0.04
+      },
+      "edge_shuffle_17": {
+        "n": 50,
+        "gain_tol0": 15,
+        "gain_tol1": 21,
+        "avg_added_chunks": 2.0
+      },
+      "edge_shuffle_41": {
+        "n": 50,
+        "gain_tol0": 14,
+        "gain_tol1": 20,
+        "avg_added_chunks": 2.0
+      },
+      "edge_shuffle_73": {
+        "n": 50,
+        "gain_tol0": 15,
+        "gain_tol1": 21,
+        "avg_added_chunks": 2.0
+      },
+      "no_mech": {
+        "n": 50,
+        "gain_tol0": 15,
+        "gain_tol1": 21,
+        "avg_added_chunks": 2.0
+      },
+      "no_gap_gate": {
+        "n": 50,
+        "gain_tol0": 13,
+        "gain_tol1": 18,
+        "avg_added_chunks": 2.0
+      },
+      "mechanism_gap": {
+        "n": 50,
+        "gain_tol0": 13,
+        "gain_tol1": 18,
+        "avg_added_chunks": 1.96
+      }
+    },
+    "uncovered_tol1_mechanism_required": {
+      "bm25_doc_scope": {
+        "n": 16,
+        "gain_tol0": 4,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "explicit_xref": {
+        "n": 16,
+        "gain_tol0": 0,
+        "gain_tol1": 2,
+        "avg_added_chunks": 0.88
+      },
+      "same_backbone_rewrite": {
+        "n": 16,
+        "gain_tol0": 4,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "flat_cards": {
+        "n": 16,
+        "gain_tol0": 4,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "cop_hop3": {
+        "n": 16,
+        "gain_tol0": 0,
+        "gain_tol1": 0,
+        "avg_added_chunks": 0.0
+      },
+      "edge_shuffle_17": {
+        "n": 16,
+        "gain_tol0": 4,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "edge_shuffle_41": {
+        "n": 16,
+        "gain_tol0": 4,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "edge_shuffle_73": {
+        "n": 16,
+        "gain_tol0": 4,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "no_mech": {
+        "n": 16,
+        "gain_tol0": 4,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "no_gap_gate": {
+        "n": 16,
+        "gain_tol0": 4,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      },
+      "mechanism_gap": {
+        "n": 16,
+        "gain_tol0": 4,
+        "gain_tol1": 6,
+        "avg_added_chunks": 2.0
+      }
+    }
+  }
+}
