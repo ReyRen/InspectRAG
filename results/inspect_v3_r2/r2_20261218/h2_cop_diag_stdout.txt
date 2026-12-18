@@ -1,0 +1,15 @@
+{
+  "n_inspected": 30,
+  "n_mech_candidates": 21,
+  "parse_ok_count": 30,
+  "empty_checks_count": 30,
+  "nonempty_checks_count": 0,
+  "exact_empty_json_count": 0,
+  "sample_raw_responses": [
+    "{\n  \"checks\": []\n}",
+    "{\n  \"checks\": []\n}",
+    "{\n  \"checks\": []\n}",
+    "{\n  \"checks\": []\n}",
+    "{\n  \"checks\": []\n}"
+  ]
+}

@@ -1,46 +1,42 @@
-"""Exact Decimal unit normalization, expression replay, and multi-world branch combiner.
+"""Exact Decimal unit normalization, dimensionful conversion, expression replay, and branch combiner.
 
 Strictly blind: never imports or reads any gold benchmark files.
+R2 Hardening:
+- Case-sensitive M (Mega = 10^6) vs m (milli = 10^-3) parsing: NEVER lowercases before distinguishing Mohm vs mohm.
+- Full SI resistance aliases: uΩ/μΩ, mΩ/mohm, Ω/ohm, kΩ/kohm, MΩ/Mohm, GΩ/Gohm.
+- Dimensionful cross-reference evaluation (`eval_min_ir_limit` converts every constant & RC product before min()).
+- Explicit `UnknownUnitError` so unrecognized units trigger `Insufficient_Evidence` instead of silent mis-scaling.
 """
 
 from __future__ import annotations
 
 import re
 from dataclasses import dataclass
-from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
+from decimal import Decimal, InvalidOperation
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 UNK = "Insufficient_Evidence"
 
-# Canonical resistance scales (base: Ohm)
+
+class UnknownUnitError(ValueError):
+    """Raised when a physical unit is unknown or dimensionally incompatible."""
+
+
+# Canonical resistance scales (base: Ohm) — strictly case-sensitive keys!
 RES_UNIT_TO_OHM: Dict[str, Decimal] = {
+    "μΩ": Decimal("1e-6"),
     "mΩ": Decimal("1e-3"),
-    "mohm": Decimal("1e-3"),
-    "mω": Decimal("1e-3"),
     "Ω": Decimal("1"),
-    "ohm": Decimal("1"),
-    "ω": Decimal("1"),
     "kΩ": Decimal("1e3"),
-    "kohm": Decimal("1e3"),
-    "kω": Decimal("1e3"),
     "MΩ": Decimal("1e6"),
-    "Mohm": Decimal("1e6"),
-    "Mω": Decimal("1e6"),
     "GΩ": Decimal("1e9"),
-    "Gohm": Decimal("1e9"),
-    "Gω": Decimal("1e9"),
 }
 
 # Canonical capacitance scales (base: uF)
 CAP_UNIT_TO_UF: Dict[str, Decimal] = {
     "pF": Decimal("1e-6"),
-    "pf": Decimal("1e-6"),
     "nF": Decimal("1e-3"),
-    "nf": Decimal("1e-3"),
     "μF": Decimal("1"),
-    "µF": Decimal("1"),
-    "uF": Decimal("1"),
-    "uf": Decimal("1"),
     "mF": Decimal("1e3"),
     "F": Decimal("1e6"),
 }
@@ -49,8 +45,6 @@ CAP_UNIT_TO_UF: Dict[str, Decimal] = {
 CURR_UNIT_TO_MA: Dict[str, Decimal] = {
     "nA": Decimal("1e-6"),
     "μA": Decimal("1e-3"),
-    "µA": Decimal("1e-3"),
-    "uA": Decimal("1e-3"),
     "mA": Decimal("1"),
     "A": Decimal("1e3"),
 }
@@ -65,39 +59,160 @@ VOLT_UNIT_TO_V: Dict[str, Decimal] = {
     "kV": Decimal("1e3"),
 }
 
-_UNIT_ALIAS: Dict[str, str] = {
-    "mohm": "mΩ",
-    "mω": "mΩ",
-    "mΩ": "mΩ",
-    "ohm": "Ω",
-    "ω": "Ω",
-    "Ω": "Ω",
-    "kohm": "kΩ",
-    "kω": "kΩ",
-    "kΩ": "kΩ",
-    "Mohm": "MΩ",
-    "Mω": "MΩ",
-    "MΩ": "MΩ",
-    "Gohm": "GΩ",
-    "Gω": "GΩ",
-    "GΩ": "GΩ",
-    "µF": "μF",
-    "uF": "μF",
-    "µA": "μA",
-    "uA": "μA",
-    "µs": "μs",
-    "us": "μs",
-    "pct": "%",
-    "percent": "%",
+# Canonical RC product scales (base: MΩ·μF = Ω·F = seconds)
+RC_UNIT_TO_MOHM_UF: Dict[str, Decimal] = {
+    "MΩ·μF": Decimal("1"),
+    "GΩ·μF": Decimal("1e3"),
+    "kΩ·μF": Decimal("1e-3"),
+    "Ω·F": Decimal("1"),
+    "MΩ·nF": Decimal("1e-3"),
+    "MΩ·pF": Decimal("1e-6"),
+    "s": Decimal("1"),
 }
 
+# Strictly case-sensitive alias map (NEVER .lower() before matching M vs m!)
+_UNIT_ALIAS: Dict[str, str] = {
+    # Resistance — Mega (10^6)
+    "MΩ": "MΩ",
+    "MΩ": "MΩ",
+    "Mω": "MΩ",
+    "Mohm": "MΩ",
+    "MOhm": "MΩ",
+    "MOHM": "MΩ",
+    "Mohms": "MΩ",
+    "MOhms": "MΩ",
+    "megohm": "MΩ",
+    "Megohm": "MΩ",
+    # Resistance — Giga (10^9)
+    "GΩ": "GΩ",
+    "GΩ": "GΩ",
+    "Gω": "GΩ",
+    "Gohm": "GΩ",
+    "GOhm": "GΩ",
+    "GOHM": "GΩ",
+    "Gohms": "GΩ",
+    # Resistance — kilo (10^3)
+    "kΩ": "kΩ",
+    "KΩ": "kΩ",
+    "kΩ": "kΩ",
+    "KΩ": "kΩ",
+    "kω": "kΩ",
+    "kohm": "kΩ",
+    "kOhm": "kΩ",
+    "Kohm": "kΩ",
+    "KOhm": "kΩ",
+    "KOHM": "kΩ",
+    "kohms": "kΩ",
+    # Resistance — milli (10^-3)
+    "mΩ": "mΩ",
+    "mΩ": "mΩ",
+    "mω": "mΩ",
+    "mohm": "mΩ",
+    "mOhm": "mΩ",
+    "mohms": "mΩ",
+    "mOhms": "mΩ",
+    # Resistance — micro (10^-6)
+    "μΩ": "μΩ",
+    "µΩ": "μΩ",
+    "uΩ": "μΩ",
+    "μΩ": "μΩ",
+    "µΩ": "μΩ",
+    "uohm": "μΩ",
+    "μohm": "μΩ",
+    "µohm": "μΩ",
+    # Resistance — base Ohm (1)
+    "Ω": "Ω",
+    "Ω": "Ω",
+    "ω": "Ω",
+    "ohm": "Ω",
+    "Ohm": "Ω",
+    "OHM": "Ω",
+    "ohms": "Ω",
+    "Ohms": "Ω",
+    # Capacitance
+    "pF": "pF",
+    "pf": "pF",
+    "nF": "nF",
+    "nf": "nF",
+    "μF": "μF",
+    "µF": "μF",
+    "uF": "μF",
+    "uf": "μF",
+    "mF": "mF",
+    "F": "F",
+    # Current
+    "nA": "nA",
+    "μA": "μA",
+    "µA": "μA",
+    "uA": "μA",
+    "mA": "mA",
+    "A": "A",
+    # Voltage
+    "mV": "mV",
+    "V": "V",
+    "Vdc": "Vdc",
+    "VDC": "Vdc",
+    "Vac": "Vac",
+    "VAC": "Vac",
+    "Vrms": "Vrms",
+    "VRMS": "Vrms",
+    "kV": "kV",
+    "KV": "kV",
+    # RC products
+    "MΩ·μF": "MΩ·μF",
+    "MΩ·µF": "MΩ·μF",
+    "MΩ·uF": "MΩ·μF",
+    "MΩ*μF": "MΩ·μF",
+    "Mohm·uF": "MΩ·μF",
+    "Mohm·μF": "MΩ·μF",
+    "MOhm·uF": "MΩ·μF",
+    "GΩ·μF": "GΩ·μF",
+    "GΩ·uF": "GΩ·μF",
+    "Gohm·uF": "GΩ·μF",
+    "kΩ·μF": "kΩ·μF",
+    "kΩ·uF": "kΩ·μF",
+    "Ω·F": "Ω·F",
+    "MΩ·nF": "MΩ·nF",
+    "MΩ·pF": "MΩ·pF",
+    # Temperature & percent
+    "℃": "℃",
+    "°C": "℃",
+    "°c": "℃",
+    "%": "%",
+    "pct": "%",
+    "percent": "%",
+    "μs": "μs",
+    "µs": "μs",
+    "us": "μs",
+    "ms": "ms",
+}
 
-def canon_unit(unit: str) -> str:
-    u = (unit or "").strip()
-    if u in _UNIT_ALIAS:
-        return _UNIT_ALIAS[u]
-    u = u.replace("Ω", "Ω").replace("µ", "μ").replace("−", "-")
-    return _UNIT_ALIAS.get(u, u)
+ALL_KNOWN_UNITS = (
+    set(RES_UNIT_TO_OHM)
+    | set(CAP_UNIT_TO_UF)
+    | set(CURR_UNIT_TO_MA)
+    | set(VOLT_UNIT_TO_V)
+    | set(RC_UNIT_TO_MOHM_UF)
+    | {"%", "℃", "μs", "ms"}
+)
+
+
+def canon_unit(unit: str, strict: bool = False) -> str:
+    """Normalize electrical unit symbol WITHOUT losing Mega (M) vs milli (m) case distinction."""
+    raw = (unit or "").strip().replace("Ω", "Ω").replace("µ", "μ").replace("−", "-")
+    if raw in _UNIT_ALIAS:
+        return _UNIT_ALIAS[raw]
+    # Normalize dot/spacing inside RC product like "MΩ · μF"
+    compact = re.sub(r"\s+", "", raw)
+    if compact in _UNIT_ALIAS:
+        return _UNIT_ALIAS[compact]
+    if strict:
+        raise UnknownUnitError(f"Unknown electrical unit: {unit!r}")
+    return raw
+
+
+def is_known_unit(unit: str) -> bool:
+    return canon_unit(unit, strict=False) in ALL_KNOWN_UNITS
 
 
 def to_decimal(val: Any) -> Decimal:
@@ -121,16 +236,16 @@ def fmt_decimal(d: Decimal) -> str:
 
 
 def convert_unit(value: Any, from_unit: str, to_unit: str) -> Decimal:
-    """Exact Decimal unit conversion across electrical scales."""
+    """Exact Decimal unit conversion across electrical scales. Raises UnknownUnitError if unknown/incompatible."""
     v = to_decimal(value)
-    fu = canon_unit(from_unit)
-    tu = canon_unit(to_unit)
+    fu = canon_unit(from_unit, strict=True)
+    tu = canon_unit(to_unit, strict=True)
     if fu == tu:
         return v
-    for table in (RES_UNIT_TO_OHM, CAP_UNIT_TO_UF, CURR_UNIT_TO_MA, VOLT_UNIT_TO_V):
+    for table in (RES_UNIT_TO_OHM, CAP_UNIT_TO_UF, CURR_UNIT_TO_MA, VOLT_UNIT_TO_V, RC_UNIT_TO_MOHM_UF):
         if fu in table and tu in table:
             return (v * table[fu]) / table[tu]
-    raise ValueError(f"Incompatible units: {from_unit!r} -> {to_unit!r}")
+    raise UnknownUnitError(f"Incompatible units: {from_unit!r} ({fu}) -> {to_unit!r} ({tu})")
 
 
 def compare_op(value: Any, op: str, limit: Any) -> str:
@@ -162,8 +277,12 @@ def combine_branch_verdicts(branch_verdicts: Sequence[str], exhaustive: bool = T
     return next(iter(uniq)) if len(uniq) == 1 else UNK
 
 
-def replay_branches(branches: Sequence[Dict[str, Any]], available_evidence_ids: set[str], exhaustive: bool = True) -> Tuple[str, List[Dict[str, Any]]]:
-    """Deterministically verify and replay a list of structured branches against available evidence."""
+def replay_branches(
+    branches: Sequence[Dict[str, Any]],
+    available_evidence_ids: set[str],
+    exhaustive: bool = True,
+) -> Tuple[str, List[Dict[str, Any]]]:
+    """Deterministically verify and replay structured branches against available evidence."""
     if not exhaustive or not branches:
         return UNK, []
     replayed: List[Dict[str, Any]] = []
@@ -179,7 +298,7 @@ def replay_branches(branches: Sequence[Dict[str, Any]], available_evidence_ids: 
             op = "=="
         val_d = to_decimal(b["value"])
         lim_d = to_decimal(b["limit"])
-        unit = canon_unit(str(b.get("unit") or ""))
+        unit = canon_unit(str(b.get("unit") or ""), strict=True)
         dec = compare_op(val_d, op, lim_d)
         verdicts.append(dec)
         replayed.append(
@@ -217,15 +336,27 @@ def eval_linear_r_limit(pct: Any, r_nominal_ohm: Any, additive_ohm: Any) -> Deci
     return (p * r) + b
 
 
-def eval_min_ir_limit(fixed_mohm: Any, rc_product_mohm_uf: Any, cap_val: Any, cap_unit: str) -> Decimal:
-    """Evaluate min(fixed_mohm, rc_product_mohm_uf / C_uF) in MΩ."""
-    f_val = to_decimal(fixed_mohm)
-    rc_val = to_decimal(rc_product_mohm_uf)
+def eval_min_ir_limit(
+    fixed_val: Any,
+    rc_product_val: Any,
+    cap_val: Any,
+    cap_unit: str,
+    fixed_unit: str = "MΩ",
+    rc_unit: str = "MΩ·μF",
+    target_unit: str = "MΩ",
+) -> Decimal:
+    """Dimensionful evaluation of min(fixed_limit, rc_product / C) in target_unit (default MΩ).
+
+    Converts BOTH `fixed_val` (e.g., `10 GΩ` -> `10000 MΩ`) and `rc_product_val` before min().
+    """
+    f_mohm = convert_unit(fixed_val, fixed_unit, "MΩ")
+    rc_mohm_uf = convert_unit(rc_product_val, rc_unit, "MΩ·μF")
     c_uf = convert_unit(cap_val, cap_unit, "μF")
     if c_uf <= 0:
         raise ValueError("Capacitance must be positive")
-    prod_lim = rc_val / c_uf
-    return min(f_val, prod_lim)
+    prod_mohm = rc_mohm_uf / c_uf
+    ans_mohm = min(f_mohm, prod_mohm)
+    return convert_unit(ans_mohm, "MΩ", target_unit)
 
 
 @dataclass
@@ -233,40 +364,55 @@ class Quantity:
     value: Decimal
     unit: str
     raw: str
+    span: Tuple[int, int] = (0, 0)
 
+
+# Strictly CASE-SENSITIVE unit pattern (no re.IGNORECASE!) so Mohm (10^6) and mohm (10^-3) never collide!
+_UNIT_ALT = (
+    r"MΩ·μF|MΩ·µF|MΩ·uF|Mohm·μF|Mohm·uF|GΩ·μF|GΩ·uF|kΩ·μF|kΩ·uF|Ω·F|"
+    r"GΩ|GΩ|Gω|Gohm|GOhm|GOHM|Gohms|"
+    r"MΩ|MΩ|Mω|Mohm|MOhm|MOHM|Mohms|MOhms|megohm|Megohm|"
+    r"kΩ|KΩ|kΩ|KΩ|kω|kohm|kOhm|Kohm|KOhm|KOHM|kohms|"
+    r"mΩ|mΩ|mω|mohm|mOhm|mohms|mOhms|"
+    r"μΩ|µΩ|uΩ|μΩ|µΩ|uohm|μohm|µohm|"
+    r"Ω|Ω|ω|ohms|Ohms|ohm|Ohm|OHM|"
+    r"pF|pf|nF|nf|μF|µF|uF|uf|mF|F|"
+    r"nA|μA|µA|uA|mA|A|"
+    r"kV|KV|mV|Vrms|VRMS|Vdc|VDC|Vac|VAC|V|"
+    r"%|℃|°C|°c"
+)
 
 _QTY_RE = re.compile(
-    r"(?:(?<=^)|(?<=[\s,，;；:：=（(]))([+-]?\d+(?:\.\d+)?)\s*(mΩ|kΩ|MΩ|GΩ|Ω|mohm|kohm|Mohm|Gohm|ohm|pF|nF|μF|µF|uF|mF|nA|μA|µA|uA|mA|A|kV|mV|Vrms|Vdc|Vac|V|%|℃|°C)",
-    re.IGNORECASE,
+    rf"(?:(?<=^)|(?<=[\s,，;；:：=（(为达至到约]))([+-]?\d+(?:\.\d+)?)\s*({_UNIT_ALT})(?![A-Za-z])"
+)
+
+# Detects a numeric measurement followed by an alphabetic unit token that failed known-unit recognition
+_UNKNOWN_UNIT_PROBE_RE = re.compile(
+    r"(?:实测|reading|measured|limit|上限|下限|exceed|least)\s*(?:为|is|of)?\s*([+-]?\d+(?:\.\d+)?)\s*([A-Za-zΩΩμµ]{2,10})\b"
 )
 
 
+def detect_unknown_unit_tokens(text: str) -> List[str]:
+    """Identify numeric measurements carrying unrecognized units (e.g. 'foobarOhm', 'XΩ')."""
+    unknowns: List[str] = []
+    for m in _UNKNOWN_UNIT_PROBE_RE.finditer(text or ""):
+        cand_u = m.group(2)
+        if not is_known_unit(cand_u) and cand_u.lower() not in ("at", "in", "of", "to", "or", "is", "by", "as"):
+            unknowns.append(cand_u)
+    return unknowns
+
+
 def extract_quantities(text: str) -> List[Quantity]:
-    """Extract physical quantities while ignoring hyphen-delimited ratings inside part numbers (e.g. RY99-A-3W-0.8Ω-G)."""
+    """Extract case-accurate physical quantities while ignoring hyphen-delimited ratings inside part numbers."""
     out: List[Quantity] = []
-    # Strip hyphen-embedded part code tokens like `-0.8Ω-` or `-50V-` only when immediately adjacent to hyphens on both sides or preceded by alnum+hyphen
-    cleaned = re.sub(r"(?<=[A-Za-z0-9])-\d+(?:\.\d+)?(?:mΩ|kΩ|MΩ|GΩ|Ω|pF|nF|μF|uF|V|W|A)(?=-[A-Za-z0-9]|\b)", " ", text or "")
+    # Mask hyphen-embedded part code ratings (e.g. RY99-A-3W-0.8Ω-G or CC41-0402-CG-50V-1000pF)
+    cleaned = re.sub(
+        r"(?<=[A-Za-z0-9])-\d+(?:\.\d+)?(?:mΩ|kΩ|MΩ|GΩ|Ω|pF|nF|μF|uF|V|W|A)(?=-[A-Za-z0-9]|\b)",
+        " ",
+        text or "",
+    )
     for m in _QTY_RE.finditer(cleaned):
         raw_u = m.group(2)
-        # Preserve case sensitivity for mΩ vs MΩ, mF vs μF, mA vs A
-        u = canon_unit(raw_u)
-        if raw_u == "mΩ" or raw_u.lower() == "mohm":
-            u = "mΩ"
-        elif raw_u == "MΩ" or raw_u == "Mohm":
-            u = "MΩ"
-        elif raw_u == "kΩ" or raw_u.lower() == "kohm":
-            u = "kΩ"
-        elif raw_u == "GΩ" or raw_u.lower() == "gohm":
-            u = "GΩ"
-        elif raw_u in ("Ω", "ohm", "OHM", "ω", "Ω"):
-            u = "Ω"
-        elif raw_u in ("pF", "pf"):
-            u = "pF"
-        elif raw_u in ("nF", "nf"):
-            u = "nF"
-        elif raw_u in ("μF", "µF", "uF", "uf"):
-            u = "μF"
-        elif raw_u in ("℃", "°C", "°c"):
-            u = "℃"
-        out.append(Quantity(value=to_decimal(m.group(1)), unit=u, raw=m.group(0)))
+        u = canon_unit(raw_u, strict=False)
+        out.append(Quantity(value=to_decimal(m.group(1)), unit=u, raw=m.group(0), span=(m.start(), m.end())))
     return out

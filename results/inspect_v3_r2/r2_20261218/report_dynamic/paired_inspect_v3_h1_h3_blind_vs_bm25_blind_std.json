@@ -1,0 +1,44 @@
+{
+  "H1": {
+    "units": 158,
+    "clusters": 23,
+    "full_hits": 45,
+    "control_hits": 38,
+    "a_only": 11,
+    "b_only": 4,
+    "delta": 0.04430379746835443,
+    "p_two_sided": 0.0654296875,
+    "holm_p": 0.1962890625,
+    "bootstrap95": [
+      0.006993006993006993,
+      0.08433734939759036
+    ],
+    "test": "exhaustive_cluster_swap"
+  },
+  "H2": {
+    "units": 0,
+    "clusters": 0,
+    "full_hits": 0,
+    "control_hits": 0,
+    "a_only": 0,
+    "b_only": 0,
+    "delta": null,
+    "p_two_sided": null,
+    "holm_p": null,
+    "bootstrap95": null,
+    "warning": "Fewer than two independent clusters. No inference."
+  },
+  "H3": {
+    "units": 0,
+    "clusters": 0,
+    "full_hits": 0,
+    "control_hits": 0,
+    "a_only": 0,
+    "b_only": 0,
+    "delta": null,
+    "p_two_sided": null,
+    "holm_p": null,
+    "bootstrap95": null,
+    "warning": "Fewer than two independent clusters. No inference."
+  }
+}

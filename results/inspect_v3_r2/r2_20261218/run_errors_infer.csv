@@ -1,0 +1,36 @@
+run_id,experiment,method,masked_id,stage,status,reason,trace_file,include_in_denominator
+r2_20261218,E1_r2_factorial,inspect_v3_h1_h3_blind,q_482172f02f4e,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/inspect_v3_h1_h3_blind_raw.jsonl,1
+r2_20261218,E1_r2_factorial,inspect_v3_h1_h3_blind,q_0c42213d72a5,infer,parse_error,"json_parse_error:Could not parse JSON from response: ```json
+{
+  ""verdict"": ""Fail"",
+  ""cited_clauses"": [
+    ""zh_spec_026:p12""
+  ],
+  ""ap",/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/inspect_v3_h1_h3_blind_raw.jsonl,1
+r2_20261218,E1_r2_factorial,inspect_v3_h1_h3_blind,q_c730e673102d,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/inspect_v3_h1_h3_blind_raw.jsonl,1
+r2_20261218,E1_r2_factorial,inspect_v3_h1_h3_blind,q_7fe36a4f9eb6,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/inspect_v3_h1_h3_blind_raw.jsonl,1
+r2_20261218,E1_r2_factorial,inspect_v3_h1_h3_oracle,q_f9b2871b4d00,infer,parse_error,"json_parse_error:Could not parse JSON from response: ```json
+{
+  ""verdict"": ""Fail"",
+  ""cited_clauses"": [
+    ""zh_spec_020:p6""
+  ],
+  ""app",/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/inspect_v3_h1_h3_oracle_raw.jsonl,1
+r2_20261218,E1_r2_factorial,direct,q_e5187e3ae469,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/direct_raw.jsonl,1
+r2_20261218,E1_r2_factorial,bm25_blind_v3prompt,q_482172f02f4e,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/bm25_blind_v3prompt_raw.jsonl,1
+r2_20261218,E1_r2_factorial,bm25_blind_v3prompt,q_c730e673102d,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/bm25_blind_v3prompt_raw.jsonl,1
+r2_20261218,E1_r2_factorial,bm25_blind_v3prompt,q_02dc0a3e2399,infer,parse_error,"json_parse_error:Could not parse JSON from response: ```json
+{
+  ""verdict"": ""Fail"",
+  ""cited_clauses"": [
+    ""zh_spec_017:p8""
+  ],
+  ""app",/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/bm25_blind_v3prompt_raw.jsonl,1
+r2_20261218,E1_r2_factorial,bm25_blind_v3prompt,q_5ded193b9774,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/bm25_blind_v3prompt_raw.jsonl,1
+r2_20261218,E1_r2_factorial,bm25_blind_v3prompt,q_65bd3b51025f,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/bm25_blind_v3prompt_raw.jsonl,1
+r2_20261218,E1_r2_factorial,hybrid_blind_std,q_e1ef66938aee,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/hybrid_blind_std_raw.jsonl,1
+r2_20261218,E1_r2_factorial,hybrid_blind_std,q_02dc0a3e2399,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/hybrid_blind_std_raw.jsonl,1
+r2_20261218,E1_r2_factorial,hybrid_blind_v3prompt,q_77b8dfd79ba2,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/hybrid_blind_v3prompt_raw.jsonl,1
+r2_20261218,E1_r2_factorial,hybrid_blind_v3prompt,q_d5a6c03270e8,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/hybrid_blind_v3prompt_raw.jsonl,1
+r2_20261218,E1_r2_factorial,hybrid_blind_v3prompt,q_02dc0a3e2399,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/hybrid_blind_v3prompt_raw.jsonl,1
+r2_20261218,E1_r2_factorial,bm25_blind_std,q_7fe36a4f9eb6,infer,parse_error,json_parse_error:'list' object has no attribute 'get',/storage-md0/renyuan/InspectRAG/results/inspect_v3_r2/r2_20261218/raw_readonly/bm25_blind_std_raw.jsonl,1

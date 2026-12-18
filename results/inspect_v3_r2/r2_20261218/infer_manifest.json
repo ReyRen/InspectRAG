@@ -1,0 +1,26 @@
+{
+  "schema": "inspectrag-r2-infer-manifest/2",
+  "run_id": "r2_20261218",
+  "freeze_sha256": "942e69e6631055b8208c28f8aa0590871d1cdafbd4f4972a0a08fb5ecca8060d",
+  "randomized_method_order": [
+    "bm25_oracle_std",
+    "inspect_v3_h1_h3_blind",
+    "inspect_v3_h1_h3_oracle",
+    "direct",
+    "bm25_blind_v3prompt",
+    "hybrid_blind_std",
+    "hybrid_blind_v3prompt",
+    "bm25_blind_std"
+  ],
+  "n_items": 158,
+  "raw_files_sha256": {
+    "bm25_oracle_std_raw.jsonl": "99f835e0e22f4a36919387981600bce1b9ffb1ad4ff0084d8ad7f1f361a1bf55",
+    "inspect_v3_h1_h3_blind_raw.jsonl": "d8e6af25734edd8ad5e4c4c570085f8ebfbf0b5e3586dddf927204d8bbabf5c2",
+    "inspect_v3_h1_h3_oracle_raw.jsonl": "55b208ed3747b116df619f3274f036992a999cde59d78436ab3295998a84fcb9",
+    "direct_raw.jsonl": "6b5a94c44f8926f8a21e3edc8af17e487c7e1e57a85ddc1274ba293c49850691",
+    "bm25_blind_v3prompt_raw.jsonl": "083d382df4493ea5c8966aa9e4d1b91bc21d45c287fea0a6e2dcdd808d2309fe",
+    "hybrid_blind_std_raw.jsonl": "e2db47dcc6404d69cf67d741beb0eb1d0710a39fe438c947b91ba78cefc66aa2",
+    "hybrid_blind_v3prompt_raw.jsonl": "48e0023e80894ef99dfa58c8ab6759cd24de3e0f810af7e67efab1fa957aae7e",
+    "bm25_blind_std_raw.jsonl": "56391d289da4e9a8d3e6ef71dc230d3b4331430b124273ce91b54155f6c3fd2b"
+  }
+}

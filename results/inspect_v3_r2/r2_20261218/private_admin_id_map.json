@@ -1,0 +1,1266 @@
+[
+  {
+    "masked_id": "q_39d2e7869f21",
+    "sample_id": "zh_tier1_004",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_9642500d51cf",
+    "sample_id": "zh_tier1_048",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_45c1309648fb",
+    "sample_id": "zh_tier1_059",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_defc016e1844",
+    "sample_id": "zh_tier1_111",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_eb23e04cee3c",
+    "sample_id": "zh_tier1_131",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_62c119477182",
+    "sample_id": "zh_tier1_132",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_590c00356dd3",
+    "sample_id": "zh_tier1_169",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_0853a0430d07",
+    "sample_id": "zh_tier1_181",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_6c6bb4033973",
+    "sample_id": "zh_tier1_185",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_fde97131b5f6",
+    "sample_id": "zh_tier1_249",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_fd1a6a9827db",
+    "sample_id": "zh_tier1_284",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_a485bb8d8971",
+    "sample_id": "zh_tier2_001",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_35d8fe036f35",
+    "sample_id": "zh_tier2_067",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_f2d689bba195",
+    "sample_id": "zh_tier2_079",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_6834fcb47261",
+    "sample_id": "zh_tier2_080",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_92549aebcd6f",
+    "sample_id": "zh_tier2_093",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_f29452ef624b",
+    "sample_id": "zh_tier2_168",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_29c10d1255bc",
+    "sample_id": "zh_tier2_202",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_75f4953472e9",
+    "sample_id": "zh_tier2_229",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_a3c3ad628fad",
+    "sample_id": "zh_tier2_240",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_a0bf91b3c39d",
+    "sample_id": "zh_tier2_246",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_df5fc2e99a3c",
+    "sample_id": "zh_tier2_248",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_9a78e3cf6a9d",
+    "sample_id": "zh_tier2_275",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_4035cc1e2727",
+    "sample_id": "zh_tier3_173",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_3fcb2decfe98",
+    "sample_id": "zh_tier3_216",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_611253e90f60",
+    "sample_id": "zh_tier3_250",
+    "cluster": "C002",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_manual_003"
+  },
+  {
+    "masked_id": "q_e14a0de1f309",
+    "sample_id": "en_tier1_038",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-1",
+    "oracle_doc_id": "en_manual_009"
+  },
+  {
+    "masked_id": "q_482172f02f4e",
+    "sample_id": "en_tier1_039",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-1",
+    "oracle_doc_id": "en_manual_009"
+  },
+  {
+    "masked_id": "q_094888fe8988",
+    "sample_id": "en_tier1_097",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-1",
+    "oracle_doc_id": "en_manual_005"
+  },
+  {
+    "masked_id": "q_1d39ec458b47",
+    "sample_id": "en_tier1_144",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-1",
+    "oracle_doc_id": "en_manual_009"
+  },
+  {
+    "masked_id": "q_0a24aee60f55",
+    "sample_id": "en_tier2_057",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_manual_009"
+  },
+  {
+    "masked_id": "q_5ad0c3bcd802",
+    "sample_id": "en_tier2_061",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_manual_009"
+  },
+  {
+    "masked_id": "q_880d091f5860",
+    "sample_id": "en_tier2_072",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_manual_009"
+  },
+  {
+    "masked_id": "q_abeddc0aa5be",
+    "sample_id": "en_tier2_078",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_manual_005"
+  },
+  {
+    "masked_id": "q_daacd9ea5007",
+    "sample_id": "en_tier2_116",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_manual_005"
+  },
+  {
+    "masked_id": "q_a7ad641e6778",
+    "sample_id": "en_tier2_133",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_manual_005"
+  },
+  {
+    "masked_id": "q_feb70f511cf0",
+    "sample_id": "en_tier3_043",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_009"
+  },
+  {
+    "masked_id": "q_e1ef66938aee",
+    "sample_id": "en_tier3_082",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_005"
+  },
+  {
+    "masked_id": "q_e5187e3ae469",
+    "sample_id": "en_tier3_099",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_009"
+  },
+  {
+    "masked_id": "q_f4a19f36977a",
+    "sample_id": "en_tier3_105",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_009"
+  },
+  {
+    "masked_id": "q_1a20fd72178d",
+    "sample_id": "en_tier3_130",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_005"
+  },
+  {
+    "masked_id": "q_cb7d3c5f8527",
+    "sample_id": "en_tier3_138",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_005"
+  },
+  {
+    "masked_id": "q_0ba88f77f7e6",
+    "sample_id": "en_tier3_145",
+    "cluster": "C005",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_009"
+  },
+  {
+    "masked_id": "q_fd6182cab010",
+    "sample_id": "zh_tier1_045",
+    "cluster": "C007",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_spec_026"
+  },
+  {
+    "masked_id": "q_7470a585d3a7",
+    "sample_id": "zh_tier1_167",
+    "cluster": "C007",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_spec_026"
+  },
+  {
+    "masked_id": "q_75f6766a9b6c",
+    "sample_id": "zh_tier2_041",
+    "cluster": "C007",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_026"
+  },
+  {
+    "masked_id": "q_e22cf1d69556",
+    "sample_id": "zh_tier2_050",
+    "cluster": "C007",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_026"
+  },
+  {
+    "masked_id": "q_f5c6782f3574",
+    "sample_id": "zh_tier2_071",
+    "cluster": "C007",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_026"
+  },
+  {
+    "masked_id": "q_b7c1092c761a",
+    "sample_id": "zh_tier3_025",
+    "cluster": "C007",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_026"
+  },
+  {
+    "masked_id": "q_212dd9cee2b5",
+    "sample_id": "zh_tier3_047",
+    "cluster": "C007",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_026"
+  },
+  {
+    "masked_id": "q_090469f1027a",
+    "sample_id": "zh_tier3_124",
+    "cluster": "C007",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_026"
+  },
+  {
+    "masked_id": "q_f3bbfe668b3a",
+    "sample_id": "zh_tier3_155",
+    "cluster": "C007",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_026"
+  },
+  {
+    "masked_id": "q_a39c8100e66b",
+    "sample_id": "zh_tier3_177",
+    "cluster": "C007",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_026"
+  },
+  {
+    "masked_id": "q_0c42213d72a5",
+    "sample_id": "zh_tier3_193",
+    "cluster": "C007",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_026"
+  },
+  {
+    "masked_id": "q_47fed90adf3b",
+    "sample_id": "zh_tier3_197",
+    "cluster": "C007",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_026"
+  },
+  {
+    "masked_id": "q_1565b910edca",
+    "sample_id": "zh_tier3_261",
+    "cluster": "C007",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_026"
+  },
+  {
+    "masked_id": "q_acd97dab6241",
+    "sample_id": "zh_tier1_056",
+    "cluster": "C010",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_spec_022"
+  },
+  {
+    "masked_id": "q_c730e673102d",
+    "sample_id": "zh_tier2_009",
+    "cluster": "C010",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_022"
+  },
+  {
+    "masked_id": "q_b984afbf0f2a",
+    "sample_id": "zh_tier2_120",
+    "cluster": "C010",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_022"
+  },
+  {
+    "masked_id": "q_bbbf40a5affd",
+    "sample_id": "zh_tier2_125",
+    "cluster": "C010",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_022"
+  },
+  {
+    "masked_id": "q_5fc36f6a3f5b",
+    "sample_id": "zh_tier3_118",
+    "cluster": "C010",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_022"
+  },
+  {
+    "masked_id": "q_31fac3752e6a",
+    "sample_id": "zh_tier3_199",
+    "cluster": "C010",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_022"
+  },
+  {
+    "masked_id": "q_aea3eccc68ac",
+    "sample_id": "zh_tier3_203",
+    "cluster": "C010",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_022"
+  },
+  {
+    "masked_id": "q_2f0517d4b28c",
+    "sample_id": "zh_tier3_207",
+    "cluster": "C010",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_022"
+  },
+  {
+    "masked_id": "q_59e8a7e92c4c",
+    "sample_id": "zh_tier3_219",
+    "cluster": "C010",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_022"
+  },
+  {
+    "masked_id": "q_77b8dfd79ba2",
+    "sample_id": "zh_tier3_223",
+    "cluster": "C010",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_022"
+  },
+  {
+    "masked_id": "q_8bc05aaf3e02",
+    "sample_id": "zh_tier1_016",
+    "cluster": "C013",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_spec_012"
+  },
+  {
+    "masked_id": "q_2ef58d707b70",
+    "sample_id": "zh_tier1_257",
+    "cluster": "C013",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_spec_012"
+  },
+  {
+    "masked_id": "q_a448fc9c034a",
+    "sample_id": "zh_tier2_184",
+    "cluster": "C013",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_012"
+  },
+  {
+    "masked_id": "q_d72a62b058ef",
+    "sample_id": "zh_tier2_300",
+    "cluster": "C013",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_012"
+  },
+  {
+    "masked_id": "q_36b64db45c7a",
+    "sample_id": "zh_tier3_043",
+    "cluster": "C013",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_012"
+  },
+  {
+    "masked_id": "q_d8e74ba0263f",
+    "sample_id": "zh_tier3_084",
+    "cluster": "C013",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_012"
+  },
+  {
+    "masked_id": "q_a0f68a36aeab",
+    "sample_id": "zh_tier3_091",
+    "cluster": "C013",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_012"
+  },
+  {
+    "masked_id": "q_6554854535ea",
+    "sample_id": "zh_tier3_238",
+    "cluster": "C013",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_012"
+  },
+  {
+    "masked_id": "q_d5a6c03270e8",
+    "sample_id": "zh_tier3_265",
+    "cluster": "C013",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_012"
+  },
+  {
+    "masked_id": "q_b28ce2810d77",
+    "sample_id": "zh_tier1_282",
+    "cluster": "C016",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_spec_015"
+  },
+  {
+    "masked_id": "q_5857e407c9fb",
+    "sample_id": "zh_tier2_005",
+    "cluster": "C016",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_015"
+  },
+  {
+    "masked_id": "q_820c3d975663",
+    "sample_id": "zh_tier2_115",
+    "cluster": "C016",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_015"
+  },
+  {
+    "masked_id": "q_49336667369a",
+    "sample_id": "zh_tier2_290",
+    "cluster": "C016",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_015"
+  },
+  {
+    "masked_id": "q_6606ff6fd71a",
+    "sample_id": "zh_tier3_064",
+    "cluster": "C016",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_015"
+  },
+  {
+    "masked_id": "q_7a28e9f04de2",
+    "sample_id": "zh_tier3_156",
+    "cluster": "C016",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_015"
+  },
+  {
+    "masked_id": "q_ee5399f97ccd",
+    "sample_id": "zh_tier3_204",
+    "cluster": "C016",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_015"
+  },
+  {
+    "masked_id": "q_fe3d87a0c09b",
+    "sample_id": "zh_tier3_221",
+    "cluster": "C016",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_015"
+  },
+  {
+    "masked_id": "q_015b7da9aa3f",
+    "sample_id": "zh_tier3_234",
+    "cluster": "C016",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_015"
+  },
+  {
+    "masked_id": "q_4614184cd1db",
+    "sample_id": "en_tier1_017",
+    "cluster": "C018",
+    "lang": "en",
+    "tier": "Tier-1",
+    "oracle_doc_id": "en_manual_012"
+  },
+  {
+    "masked_id": "q_984596186d58",
+    "sample_id": "en_tier1_081",
+    "cluster": "C018",
+    "lang": "en",
+    "tier": "Tier-1",
+    "oracle_doc_id": "en_manual_012"
+  },
+  {
+    "masked_id": "q_f518a0492d91",
+    "sample_id": "en_tier1_117",
+    "cluster": "C018",
+    "lang": "en",
+    "tier": "Tier-1",
+    "oracle_doc_id": "en_manual_012"
+  },
+  {
+    "masked_id": "q_0021cae76e6f",
+    "sample_id": "en_tier2_093",
+    "cluster": "C018",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_manual_012"
+  },
+  {
+    "masked_id": "q_276481f57265",
+    "sample_id": "en_tier3_010",
+    "cluster": "C018",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_012"
+  },
+  {
+    "masked_id": "q_f243d0b62da2",
+    "sample_id": "en_tier3_027",
+    "cluster": "C018",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_012"
+  },
+  {
+    "masked_id": "q_97706d157808",
+    "sample_id": "en_tier3_092",
+    "cluster": "C018",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_012"
+  },
+  {
+    "masked_id": "q_ec895f78e31f",
+    "sample_id": "en_tier3_110",
+    "cluster": "C018",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_012"
+  },
+  {
+    "masked_id": "q_832bc1120482",
+    "sample_id": "zh_tier1_220",
+    "cluster": "C020",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_spec_010"
+  },
+  {
+    "masked_id": "q_d777a603b1de",
+    "sample_id": "zh_tier1_256",
+    "cluster": "C020",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_spec_010"
+  },
+  {
+    "masked_id": "q_479b17a7f744",
+    "sample_id": "zh_tier1_271",
+    "cluster": "C020",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_spec_010"
+  },
+  {
+    "masked_id": "q_0e721e24ced7",
+    "sample_id": "zh_tier2_044",
+    "cluster": "C020",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_010"
+  },
+  {
+    "masked_id": "q_71088d689a19",
+    "sample_id": "zh_tier2_228",
+    "cluster": "C020",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_010"
+  },
+  {
+    "masked_id": "q_365ed0cbafe2",
+    "sample_id": "zh_tier2_252",
+    "cluster": "C020",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_010"
+  },
+  {
+    "masked_id": "q_8ad94f68d34a",
+    "sample_id": "zh_tier3_030",
+    "cluster": "C020",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_010"
+  },
+  {
+    "masked_id": "q_b3272cd5bc28",
+    "sample_id": "zh_tier3_076",
+    "cluster": "C020",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_010"
+  },
+  {
+    "masked_id": "q_aa34d78ba68b",
+    "sample_id": "zh_tier1_049",
+    "cluster": "C024",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_spec_024"
+  },
+  {
+    "masked_id": "q_70c0a5812145",
+    "sample_id": "zh_tier3_052",
+    "cluster": "C024",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_024"
+  },
+  {
+    "masked_id": "q_329f3557f348",
+    "sample_id": "zh_tier3_183",
+    "cluster": "C024",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_024"
+  },
+  {
+    "masked_id": "q_b17a6e29a9c5",
+    "sample_id": "zh_tier3_190",
+    "cluster": "C024",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_024"
+  },
+  {
+    "masked_id": "q_062b10885938",
+    "sample_id": "zh_tier3_225",
+    "cluster": "C024",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_024"
+  },
+  {
+    "masked_id": "q_5eede222330e",
+    "sample_id": "zh_tier3_242",
+    "cluster": "C024",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_024"
+  },
+  {
+    "masked_id": "q_246d86d39f16",
+    "sample_id": "zh_tier3_270",
+    "cluster": "C024",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_024"
+  },
+  {
+    "masked_id": "q_805f88a8e7d3",
+    "sample_id": "zh_tier1_213",
+    "cluster": "C027",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_spec_020"
+  },
+  {
+    "masked_id": "q_6e017f85b5ff",
+    "sample_id": "zh_tier1_273",
+    "cluster": "C027",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_spec_020"
+  },
+  {
+    "masked_id": "q_db2dd8a2e514",
+    "sample_id": "zh_tier2_189",
+    "cluster": "C027",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_020"
+  },
+  {
+    "masked_id": "q_c8c158cc4251",
+    "sample_id": "zh_tier2_237",
+    "cluster": "C027",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_020"
+  },
+  {
+    "masked_id": "q_f9b2871b4d00",
+    "sample_id": "zh_tier3_023",
+    "cluster": "C027",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_020"
+  },
+  {
+    "masked_id": "q_ac47c5e0914e",
+    "sample_id": "zh_tier3_112",
+    "cluster": "C027",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_020"
+  },
+  {
+    "masked_id": "q_a180904ebfff",
+    "sample_id": "zh_tier3_259",
+    "cluster": "C027",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_020"
+  },
+  {
+    "masked_id": "q_25ed5a1ce9a2",
+    "sample_id": "en_tier1_008",
+    "cluster": "C031",
+    "lang": "en",
+    "tier": "Tier-1",
+    "oracle_doc_id": "en_spec_006"
+  },
+  {
+    "masked_id": "q_26cbe98c7da9",
+    "sample_id": "en_tier1_142",
+    "cluster": "C031",
+    "lang": "en",
+    "tier": "Tier-1",
+    "oracle_doc_id": "en_spec_006"
+  },
+  {
+    "masked_id": "q_1ed083e031f5",
+    "sample_id": "en_tier2_042",
+    "cluster": "C031",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_spec_006"
+  },
+  {
+    "masked_id": "q_d6e75b7bae4c",
+    "sample_id": "en_tier2_102",
+    "cluster": "C031",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_spec_006"
+  },
+  {
+    "masked_id": "q_37e25b8deeeb",
+    "sample_id": "en_tier3_033",
+    "cluster": "C031",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_spec_006"
+  },
+  {
+    "masked_id": "q_57f13de658f4",
+    "sample_id": "en_tier1_069",
+    "cluster": "C034",
+    "lang": "en",
+    "tier": "Tier-1",
+    "oracle_doc_id": "en_manual_013"
+  },
+  {
+    "masked_id": "q_9e0ca252758b",
+    "sample_id": "en_tier2_077",
+    "cluster": "C034",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_manual_013"
+  },
+  {
+    "masked_id": "q_ab297552af4b",
+    "sample_id": "en_tier3_064",
+    "cluster": "C034",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_013"
+  },
+  {
+    "masked_id": "q_e80c8797648c",
+    "sample_id": "en_tier3_085",
+    "cluster": "C034",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_013"
+  },
+  {
+    "masked_id": "q_874f3d3cfdd7",
+    "sample_id": "en_tier3_101",
+    "cluster": "C034",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_013"
+  },
+  {
+    "masked_id": "q_7fe36a4f9eb6",
+    "sample_id": "en_tier3_028",
+    "cluster": "C037",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_004"
+  },
+  {
+    "masked_id": "q_1eda51b3d237",
+    "sample_id": "en_tier3_029",
+    "cluster": "C037",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_004"
+  },
+  {
+    "masked_id": "q_4ce35de3b452",
+    "sample_id": "en_tier3_050",
+    "cluster": "C037",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_004"
+  },
+  {
+    "masked_id": "q_74483d615c00",
+    "sample_id": "en_tier3_104",
+    "cluster": "C037",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_004"
+  },
+  {
+    "masked_id": "q_a56dbba13a0b",
+    "sample_id": "en_tier3_111",
+    "cluster": "C037",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_004"
+  },
+  {
+    "masked_id": "q_747abb4d939c",
+    "sample_id": "zh_tier1_144",
+    "cluster": "C038",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_manual_007"
+  },
+  {
+    "masked_id": "q_3ac9ed495546",
+    "sample_id": "zh_tier2_027",
+    "cluster": "C038",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_007"
+  },
+  {
+    "masked_id": "q_238d76a3684c",
+    "sample_id": "zh_tier3_042",
+    "cluster": "C038",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_manual_007"
+  },
+  {
+    "masked_id": "q_2e1c292df6cf",
+    "sample_id": "zh_tier3_117",
+    "cluster": "C038",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_manual_007"
+  },
+  {
+    "masked_id": "q_c3dbf696e22f",
+    "sample_id": "zh_tier3_152",
+    "cluster": "C038",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_manual_007"
+  },
+  {
+    "masked_id": "q_68e0b58dff4e",
+    "sample_id": "zh_tier2_019",
+    "cluster": "C040",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_spec_018"
+  },
+  {
+    "masked_id": "q_dc99bd751789",
+    "sample_id": "zh_tier3_010",
+    "cluster": "C040",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_018"
+  },
+  {
+    "masked_id": "q_fb16c9398c1d",
+    "sample_id": "zh_tier3_013",
+    "cluster": "C040",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_018"
+  },
+  {
+    "masked_id": "q_02dc0a3e2399",
+    "sample_id": "zh_tier3_031",
+    "cluster": "C040",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_018"
+  },
+  {
+    "masked_id": "q_f540621b72cc",
+    "sample_id": "zh_tier3_245",
+    "cluster": "C040",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_018"
+  },
+  {
+    "masked_id": "q_5ded193b9774",
+    "sample_id": "en_tier2_015",
+    "cluster": "C043",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_manual_015"
+  },
+  {
+    "masked_id": "q_635fde205b36",
+    "sample_id": "en_tier2_035",
+    "cluster": "C043",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_manual_015"
+  },
+  {
+    "masked_id": "q_da6b49dcd7f2",
+    "sample_id": "en_tier2_073",
+    "cluster": "C043",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_manual_015"
+  },
+  {
+    "masked_id": "q_6cb7b7c2b83a",
+    "sample_id": "en_tier3_068",
+    "cluster": "C043",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_015"
+  },
+  {
+    "masked_id": "q_65bd3b51025f",
+    "sample_id": "en_tier2_134",
+    "cluster": "C046",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_manual_010"
+  },
+  {
+    "masked_id": "q_e5335475d1f9",
+    "sample_id": "en_tier3_005",
+    "cluster": "C046",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_010"
+  },
+  {
+    "masked_id": "q_59b567fe6428",
+    "sample_id": "en_tier3_118",
+    "cluster": "C046",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_010"
+  },
+  {
+    "masked_id": "q_5ee3490ec1d3",
+    "sample_id": "en_tier3_141",
+    "cluster": "C046",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_manual_010"
+  },
+  {
+    "masked_id": "q_77814f358cca",
+    "sample_id": "en_tier2_095",
+    "cluster": "C051",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_spec_008"
+  },
+  {
+    "masked_id": "q_fd974efca680",
+    "sample_id": "en_tier3_121",
+    "cluster": "C051",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_spec_008"
+  },
+  {
+    "masked_id": "q_916b74e0eea6",
+    "sample_id": "en_tier3_132",
+    "cluster": "C051",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_spec_008"
+  },
+  {
+    "masked_id": "q_13eed1f866be",
+    "sample_id": "zh_tier2_062",
+    "cluster": "C053",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_001"
+  },
+  {
+    "masked_id": "q_6cdcb139aa65",
+    "sample_id": "zh_tier2_074",
+    "cluster": "C053",
+    "lang": "zh",
+    "tier": "Tier-2",
+    "oracle_doc_id": "zh_manual_001"
+  },
+  {
+    "masked_id": "q_9451b061062d",
+    "sample_id": "zh_tier3_103",
+    "cluster": "C053",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_manual_001"
+  },
+  {
+    "masked_id": "q_dc270dce6570",
+    "sample_id": "en_tier2_060",
+    "cluster": "C057",
+    "lang": "en",
+    "tier": "Tier-2",
+    "oracle_doc_id": "en_spec_004"
+  },
+  {
+    "masked_id": "q_94dd24e5c94d",
+    "sample_id": "en_tier3_053",
+    "cluster": "C057",
+    "lang": "en",
+    "tier": "Tier-3",
+    "oracle_doc_id": "en_spec_004"
+  },
+  {
+    "masked_id": "q_0f0019c2d76c",
+    "sample_id": "zh_tier1_113",
+    "cluster": "C058",
+    "lang": "zh",
+    "tier": "Tier-1",
+    "oracle_doc_id": "zh_manual_009"
+  },
+  {
+    "masked_id": "q_f995e6ca85b9",
+    "sample_id": "zh_tier3_002",
+    "cluster": "C060",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_manual_010"
+  },
+  {
+    "masked_id": "q_7e6b22dcf472",
+    "sample_id": "zh_tier3_191",
+    "cluster": "C062",
+    "lang": "zh",
+    "tier": "Tier-3",
+    "oracle_doc_id": "zh_spec_011"
+  }
+]

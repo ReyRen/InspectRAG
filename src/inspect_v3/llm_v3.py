@@ -103,30 +103,40 @@ class V3ModelClient:
             "temperature": temperature,
             "chat_template_kwargs": {"enable_thinking": False},
         }
-        t0 = time.perf_counter()
+        t_submit = time.perf_counter()
         retries = 0
         last_err = ""
         async with self._sem:
+            t_start = time.perf_counter()
+            queue_wait_ms = (t_start - t_submit) * 1000.0
             for attempt in range(max_retries + 1):
                 url = f"{self._next_url()}/chat/completions"
+                t_call = time.perf_counter()
                 try:
                     resp = await self._client.post(url, headers=headers, json=payload)
                     if resp.status_code != 200:
                         raise RuntimeError(f"HTTP {resp.status_code}: {resp.text[:200]}")
                     data = resp.json()
-                    msg = data["choices"][0]["message"]
+                    choice = data["choices"][0]
+                    msg = choice["message"]
+                    finish_reason = str(choice.get("finish_reason") or "")
                     raw_content = msg.get("content") or ""
                     cleaned = strip_think_tags(raw_content)
                     usage = data.get("usage") or {}
+                    now = time.perf_counter()
                     return {
                         "status": "ok",
                         "content": cleaned,
                         "raw_content": raw_content,
+                        "finish_reason": finish_reason,
+                        "truncated": finish_reason == "length",
                         "calls": 1,
                         "input_tokens": int(usage.get("prompt_tokens") or 0),
                         "output_tokens": int(usage.get("completion_tokens") or 0),
                         "retries": retries,
-                        "elapsed_ms": (time.perf_counter() - t0) * 1000.0,
+                        "queue_wait_ms": queue_wait_ms,
+                        "service_ms": (now - t_call) * 1000.0,
+                        "elapsed_ms": (now - t_submit) * 1000.0,
                         "error": "",
                     }
                 except httpx.TimeoutException as e:
@@ -138,15 +148,20 @@ class V3ModelClient:
                 if attempt < max_retries:
                     await asyncio.sleep(0.5 * (attempt + 1))
 
+        now = time.perf_counter()
         return {
             "status": "timeout" if "timeout" in last_err.lower() else "error",
             "content": "",
             "raw_content": "",
+            "finish_reason": "error",
+            "truncated": False,
             "calls": 1,
             "input_tokens": 0,
             "output_tokens": 0,
             "retries": retries,
-            "elapsed_ms": (time.perf_counter() - t0) * 1000.0,
+            "queue_wait_ms": queue_wait_ms,
+            "service_ms": (now - t_start) * 1000.0,
+            "elapsed_ms": (now - t_submit) * 1000.0,
             "error": last_err[:300],
         }
 

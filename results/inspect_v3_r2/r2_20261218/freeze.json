@@ -1,0 +1,61 @@
+{
+  "schema": "inspectrag-r2-freeze/2",
+  "run_id": "r2_20261218",
+  "seed": 20261217,
+  "track": "all",
+  "methods": [
+    "direct",
+    "bm25_blind_std",
+    "hybrid_blind_std",
+    "bm25_blind_v3prompt",
+    "hybrid_blind_v3prompt",
+    "inspect_v3_h1_h3_blind",
+    "bm25_oracle_std",
+    "inspect_v3_h1_h3_oracle"
+  ],
+  "adjudication_status": "UNADJUDICATED_DIAGNOSTIC",
+  "matched_protocol": {
+    "max_tokens": 768,
+    "top_k_pages": 4,
+    "rerank_pool": 10,
+    "chars_per_page": 2400,
+    "identical_json_schema": true,
+    "blind_full_corpus_no_gold_doc": true
+  },
+  "git_head_sha": "no_git_dir",
+  "git_working_diff_sha256": null,
+  "code_files_sha256": {
+    "src/inspect_v3/__init__.py": "c58b3943df63a991a7dd1e13557e88e91c374d74865104cc4eee01698514e14b",
+    "src/inspect_v3/audit_p01.py": "da93a98652b9e999c7965b1d744ff49cfa7a300ebd3ae7cd934e4b13d65cc2e8",
+    "src/inspect_v3/bridge_p05.py": "84bae7483e0d9181ff749e77423d4a55b4d7b4475820c29d2ac5b369701916aa",
+    "src/inspect_v3/freeze_infer_p07.py": "6e6560eb5dbbfd6b7b0086896358500def53045344363309da425869027c356e",
+    "src/inspect_v3/h1_atr_p03.py": "b19ab65ab17dcab20627823c7b481319c380c52e9e87fce17d6aa9ec232d4a92",
+    "src/inspect_v3/llm_v3.py": "7eef1bc0606a065e2109cd8ad99fded71b746cef87ff9766f1d0e7bbebb548ab",
+    "src/inspect_v3/pilot_p02.py": "de9bbb6b1d2d22b6f05402916c2ef22808381c219bbcbb355f29375ff81927f4",
+    "src/inspect_v3/r2_pipeline.py": "3fbcd3c4d60b0249d1529b49712e4564ad6073f91ae87aa9d31cd28f3e107f3e",
+    "src/inspect_v3/report_p08.py": "7fff02b8d225e5748a6ee3e4763505917550bbe4d5bd419e08c107a73aec7377",
+    "src/inspect_v3/selective_p06.py": "4272ebe0e670585ac69cdcaa2f7086397e45f7846564cb1eaba0069bfa681e71",
+    "src/inspect_v3/techdatasheet_p04.py": "cb45b7225bb2a958bb959c24c1f203351e28a71cc56ef059e4e167deafdacd5b",
+    "src/inspect_v3/telemetry.py": "cead449e80e9244ea9e787a0e1f1a42e813bbea4c3319dedd6e025c1c8112eee",
+    "src/inspect_v3/test_p01.py": "dc17ca9dc6204c605998ba238a19e6a88a99e30db4701676cb17cd3075df047a",
+    "src/inspect_v3/test_p02.py": "1e3b3d58faf5f1d7bb543c628a082da9d5a5e928b235b7a26dc90bd945ca719d",
+    "src/inspect_v3/test_p03.py": "412811d11236cda7222dc1b29a7e2a129bf52e663b652a72fc2da771d1ba32e6",
+    "src/inspect_v3/test_p04.py": "0362d94aa7ec025f3011a1170f972e4abd3394d402b578b7cdf57af9a480768e",
+    "src/inspect_v3/test_p05.py": "6cff54be58f5962b18e389f2c4e018f0ca12d4a7baca4b307daa0889e1b2fe8e",
+    "src/inspect_v3/test_p06.py": "9288d49b533e281571f04e32eac6253d13c755c9c46fb80e5d29cb782d0dfe9f",
+    "src/inspect_v3/test_stress_r2.py": "4dc3084f1c9d6ba348756aeab8a69e8c2a9b61086cd93bd5114e0aca6f2f48f3",
+    "src/inspect_v3/test_track_a_c.py": "9e8537366c3742b2490c15e1232c05e8f5fa4d28c811a716b0b7a3d3c85f6d2e",
+    "src/inspect_v3/units_expr.py": "6c9ed4b054862ed2c451833264a0c0d84657a060aeeb3a6665165da33935eeba",
+    "src/run_inspect_v3.py": "11d2513061056386424060eacdaf611f2c1f5a90f3e0fd3540d1d0a863cf5346"
+  },
+  "code_manifest_sha256": "501a4d16da1d8be38399f6e5b162bd19645389a4ffdac03ffb03c1d6d115a390",
+  "plan_sha256": "b287ec4296adf3b7ca27fd1cc2a2ddfab5172fba1c7f25acc11f5d7aa80e69d3",
+  "scorers_sha256": {
+    "check_pilot": "d187db959f1ffbd4704eb0194fbb04cba28d5525ec36190fdee20fb21803fd35",
+    "paired": "05a7033f9f310cbe65fb8555721e626760637ac8590d5db455401a3d0ef99f4f",
+    "cost_report": "abe83e8029f4803d2ddee8769c725a8fbc2228983ed665849b2eb6d900fd6f12",
+    "selective": "faa63a5a7aeef39f62f044322e12e270404a88b7a113552a47ceaaea45c9e181"
+  },
+  "dataset_registry_sha256": "b88d48f6e654e73384427e139260694d9e0e92fdae3e3c1c9c506aa5e5bde850",
+  "prompts_sha256": "b4a617e7e17eb86a407a89a25ea3817833d2b7a2756c74606cc9407be05b09bd"
+}

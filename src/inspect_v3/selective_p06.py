@@ -24,12 +24,12 @@ from typing import Any, Dict, List, Optional, Tuple
 
 from src.common.llm_clients import extract_json_from_text
 from src.inspect_v3.h1_atr_p03 import (
-    _AMBIGUITY_CUE_RE,
     _evaluate_clause_on_query,
     _series_compatible,
     extract_conditions,
     extract_quantity_types,
     extract_series_tokens,
+    parse_condition_assertions,
     predict_conditional_bundle,
 )
 from src.inspect_v3.llm_v3 import V3ModelClient
@@ -54,8 +54,8 @@ def predict_h3_variant(item: Dict[str, Any], variant: str) -> Dict[str, Any]:
     q = item["query"]
     evs = item.get("evidence") or []
     avail = {e["evidence_id"] for e in evs}
-    q_conds = extract_conditions(q)
-    is_ambig = bool(_AMBIGUITY_CUE_RE.search(q)) and len(q_conds) >= 2
+    cond_info = parse_condition_assertions(q)
+    is_ambig = bool(cond_info["exhaustive_declared"] or len(cond_info["positive"]) >= 2)
 
     if variant == "branch_replay":
         res = predict_conditional_bundle(item, use_cross_reference=True, use_contrast=True, use_unknown_state=True)
@@ -91,7 +91,7 @@ def predict_h3_variant(item: Dict[str, Any], variant: str) -> Dict[str, Any]:
             cands = non_typ
         brs = []
         for c in cands:
-            b = _evaluate_clause_on_query(q, c, evs, use_cross_reference=True)
+            b, _ = _evaluate_clause_on_query(q, c, evs, use_cross_reference=True)
             if b:
                 brs.append(b)
         if not brs:
@@ -99,7 +99,7 @@ def predict_h3_variant(item: Dict[str, Any], variant: str) -> Dict[str, Any]:
         if not is_ambig:
             # Take single best BM25 surviving clause even when true clause was deleted (missing variant!)
             rk = bm25_rank(q, [f"{e.get('locator','')} {e.get('statement','')}" for e in cands])
-            b0 = _evaluate_clause_on_query(q, cands[rk[0][0]], evs, use_cross_reference=True)
+            b0, _ = _evaluate_clause_on_query(q, cands[rk[0][0]], evs, use_cross_reference=True)
             brs = [b0] if b0 else brs[:1]
         v, rep = replay_branches(brs, avail, exhaustive=True)
         return {"id": item["id"], "verdict": v, "branches": [{k: b[k] for k in ("evidence_ids", "op", "limit", "value", "unit")} for b in rep]}
@@ -120,7 +120,7 @@ def predict_h3_variant(item: Dict[str, Any], variant: str) -> Dict[str, Any]:
 def verify_minimum_request_and_recompute(pack_dir: Path, inputs: List[Dict[str, Any]]) -> Dict[str, Any]:
     """Run nextplan/tools/minimum_request.py on every ambiguous item and verify post-supplement resolution."""
     minreq = _load_minreq_module(pack_dir)
-    ambig_items = [x for x in inputs if _AMBIGUITY_CUE_RE.search(x["query"])]
+    ambig_items = [x for x in inputs if parse_condition_assertions(x["query"])["exhaustive_declared"]]
     cases = []
     ambig_detected = 0
     recompute_resolved = 0
@@ -434,7 +434,7 @@ async def run_p06_selective_async(
                             "group": gid,
                             "cluster": cid,
                             "verdict": it["gold_compliance_label"],
-                            "status": "ADJUDICATED",  # Diagnostic pre-adjudication split ONLY (explicitly labeled in metadata!)
+                            "status": "UNADJUDICATED_DIAGNOSTIC",
                         }
                     )
                     infer_rows.append({"id": sid, "query": it["query"], "visible_context": ctx})
@@ -451,7 +451,7 @@ async def run_p06_selective_async(
                                     "group": f"{gid}_u",
                                     "cluster": cid,
                                     "verdict": UNK,
-                                    "status": "ADJUDICATED",
+                                    "status": "UNADJUDICATED_DIAGNOSTIC",
                                 }
                             )
                             infer_rows.append({"id": u_id, "query": it["query"], "visible_context": u_ctx})

@@ -1,0 +1,3 @@
+run_id,experiment,method,masked_id,stage,status,reason,trace_file,include_in_denominator
+r2_e7_fair_v1,E7_fair_stratified,bm25_blind_std,q_7fe36a4f9eb6,infer,parse_error,json_parse_error:'list' object has no attribute 'get',,1
+r2_e7_fair_v1,E7_fair_stratified,inspect_v3_h1_h3_blind,q_7fe36a4f9eb6,infer,parse_error,json_parse_error:'list' object has no attribute 'get',,1
