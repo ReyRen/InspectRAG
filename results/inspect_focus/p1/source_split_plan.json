@@ -1,0 +1,131 @@
+{
+  "repo_commit_baseline": "eee110f",
+  "total_normative_named_docs_audited": 66,
+  "exposure_strata_counts": {
+    "candidate_same_source_new_clause": 24,
+    "excluded": 14,
+    "same_source_dev_cluster_overlap": 17,
+    "known_dev_focus_AF": 6,
+    "known_dev_old48": 5
+  },
+  "independent_same_source_new_clause_clusters_count": 19,
+  "independent_same_source_new_clause_clusters": {
+    "CLU_CONN_38999_599A": [
+      "zh_spec_026",
+      "en_manual_002"
+    ],
+    "CLU_EN_JOHNSON_MMW": [
+      "en_manual_001"
+    ],
+    "CLU_EN_MIL_STD_202G": [
+      "en_spec_003"
+    ],
+    "CLU_EN_NASA_EEE002": [
+      "en_spec_007"
+    ],
+    "CLU_EN_VISHAY_39003": [
+      "en_manual_005",
+      "en_manual_013"
+    ],
+    "CLU_EN_VISHAY_39006": [
+      "en_manual_007",
+      "en_manual_008"
+    ],
+    "CLU_EN_VISHAY_55182": [
+      "en_manual_010"
+    ],
+    "CLU_EN_VISHAY_DIODES": [
+      "en_manual_011"
+    ],
+    "CLU_EN_VISHAY_MILCER": [
+      "en_manual_006",
+      "en_manual_015"
+    ],
+    "CLU_EN_VISHAY_PREC_RES": [
+      "en_manual_017"
+    ],
+    "CLU_ZH_4326_ALEL": [
+      "zh_spec_014"
+    ],
+    "CLU_ZH_707_XTAL": [
+      "zh_manual_002"
+    ],
+    "CLU_ZH_795_HUAXING": [
+      "zh_manual_012"
+    ],
+    "CLU_ZH_873_DIODE": [
+      "zh_manual_001"
+    ],
+    "CLU_ZH_877_WEIGUANG": [
+      "zh_manual_011"
+    ],
+    "CLU_ZH_893_YONGXING": [
+      "zh_manual_005",
+      "zh_spec_003"
+    ],
+    "CLU_ZH_SUZHOU_OPTO": [
+      "zh_manual_004"
+    ],
+    "CLU_ZH_YUNKE_PASSIVE": [
+      "zh_manual_003"
+    ],
+    "CLU_ZH_ZHENHUAFU_MAG": [
+      "zh_manual_007"
+    ]
+  },
+  "dev_clusters": {
+    "CLU_HONGMING_MLCC_OLD48": [
+      "zh_spec_004",
+      "zh_spec_012",
+      "zh_spec_017",
+      "zh_spec_018",
+      "zh_spec_019",
+      "zh_spec_020"
+    ],
+    "CLU_PFC_RES_OLD48": [
+      "en_manual_004"
+    ],
+    "CLU_QAG_DK2_OLD48": [
+      "zh_spec_016"
+    ],
+    "CLU_QEL_SMA_DEV": [
+      "zh_spec_023",
+      "zh_spec_024",
+      "zh_spec_025",
+      "en_manual_003"
+    ],
+    "CLU_QHJ_MLCC_DEV": [
+      "zh_spec_001",
+      "zh_spec_002",
+      "zh_spec_013",
+      "zh_spec_015"
+    ],
+    "CLU_QMM_TANT_DEV": [
+      "zh_spec_005",
+      "zh_spec_006",
+      "zh_spec_007",
+      "zh_spec_008",
+      "zh_spec_009",
+      "zh_spec_010"
+    ],
+    "CLU_QRV_RES_OLD48": [
+      "zh_spec_011",
+      "zh_spec_021",
+      "zh_spec_022"
+    ],
+    "CLU_VISHAY_39007_OLD48": [
+      "en_manual_018"
+    ],
+    "CLU_VISHAY_55342_DEV": [
+      "en_manual_014"
+    ],
+    "CLU_VISHAY_CWR11_DEV": [
+      "en_manual_009"
+    ],
+    "CLU_VISHAY_VO617_DEV": [
+      "en_manual_020"
+    ]
+  },
+  "completely_unseen_valid_docs_in_current_repo": 0,
+  "scientific_honesty_rule": "All 64 valid normative documents in datasets/parsed_corpus/ appeared in legacy_450 (n450 >= 1); the only two n450==0 normative-named docs are excluded (en_spec_001 misnamed thesis, zh_spec_007 1-page cover). Therefore, unseen clauses drawn from the 19 independent same-source-new-clause clusters can support same-source new-clause evaluation ONLY, and MUST NOT be claimed as cross-manual unseen generalization unless brand-new external manuals are ingested and frozen prior to confirmatory testing."
+}

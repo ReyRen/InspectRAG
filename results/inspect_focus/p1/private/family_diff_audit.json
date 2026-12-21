@@ -1,0 +1,155 @@
+{
+  "families": {
+    "A": {
+      "A_vs_B_switch_only": true,
+      "target_condition_field": [
+        "phase"
+      ],
+      "AB_to_U_mask_only": true,
+      "U_to_PF_reading_only": true,
+      "U_to_D_counterexample_delete_and_isolation": true,
+      "D_target_survives": false,
+      "D_placeholder_count": 1,
+      "U_to_Dneg_irrelevant_mask_preserves_U": true,
+      "Dneg_placeholder_count": 1,
+      "Q_checks": {
+        "Q": {
+          "id": "20755e7575ea",
+          "unknown_askable_count": 2,
+          "eligible_ge_2": true,
+          "expected_action": "Ask",
+          "optimal_sets": [
+            [
+              "phase",
+              "shape"
+            ]
+          ],
+          "optimal_cost": 2,
+          "ask_all_cost": 2,
+          "beats_ask_all": false,
+          "b4_in_feasible_worlds": false
+        }
+      },
+      "all_passed": true
+    },
+    "B": {
+      "A_vs_B_switch_only": true,
+      "target_condition_field": [
+        "readout_C"
+      ],
+      "AB_to_U_mask_only": true,
+      "U_to_PF_reading_only": true,
+      "U_to_D_counterexample_delete_and_isolation": true,
+      "D_target_survives": false,
+      "D_placeholder_count": 1,
+      "U_to_Dneg_irrelevant_mask_preserves_U": true,
+      "Dneg_placeholder_count": 1,
+      "Q_checks": {
+        "Q": {
+          "id": "c9a45661f0e5",
+          "unknown_askable_count": 2,
+          "eligible_ge_2": true,
+          "expected_action": "Ask",
+          "optimal_sets": [
+            [
+              "readout_C"
+            ]
+          ],
+          "optimal_cost": 1,
+          "ask_all_cost": 2,
+          "beats_ask_all": true,
+          "b4_in_feasible_worlds": true
+        },
+        "Q_both": {
+          "id": "eb7ee4485f45",
+          "unknown_askable_count": 2,
+          "eligible_ge_2": true,
+          "expected_action": "Ask",
+          "optimal_sets": [
+            [
+              "program",
+              "readout_C"
+            ]
+          ],
+          "optimal_cost": 2,
+          "ask_all_cost": 2,
+          "beats_ask_all": false,
+          "b4_in_feasible_worlds": true
+        }
+      },
+      "all_passed": true
+    },
+    "C": {
+      "A_vs_B_switch_only": true,
+      "target_condition_field": [
+        "readout_C"
+      ],
+      "AB_to_U_mask_only": true,
+      "U_to_PF_reading_only": true,
+      "U_to_D_counterexample_delete_and_isolation": true,
+      "D_target_survives": false,
+      "D_placeholder_count": 1,
+      "U_to_Dneg_irrelevant_mask_preserves_U": true,
+      "Dneg_placeholder_count": 1,
+      "Q_checks": {
+        "Q": {
+          "id": "018bf8ab131b",
+          "unknown_askable_count": 3,
+          "eligible_ge_2": true,
+          "expected_action": "Ask",
+          "optimal_sets": [
+            [
+              "case",
+              "readout_C"
+            ]
+          ],
+          "optimal_cost": 2,
+          "ask_all_cost": 5,
+          "beats_ask_all": true,
+          "b4_in_feasible_worlds": false
+        },
+        "Q_cost_flip": {
+          "id": "b2aa881a5522",
+          "unknown_askable_count": 3,
+          "eligible_ge_2": true,
+          "expected_action": "Ask",
+          "optimal_sets": [
+            [
+              "cap_uF",
+              "readout_C"
+            ]
+          ],
+          "optimal_cost": 2,
+          "ask_all_cost": 5,
+          "beats_ask_all": true,
+          "b4_in_feasible_worlds": false
+        },
+        "Q_proxy_fails": {
+          "id": "57c14cb2ec5f",
+          "unknown_askable_count": 3,
+          "eligible_ge_2": true,
+          "expected_action": "Ask",
+          "optimal_sets": [
+            [
+              "cap_uF",
+              "readout_C"
+            ]
+          ],
+          "optimal_cost": 4,
+          "ask_all_cost": 5,
+          "beats_ask_all": true,
+          "b4_in_feasible_worlds": false
+        }
+      },
+      "all_passed": true
+    }
+  },
+  "global_checks": {
+    "unique_ids": true,
+    "core_count": 21,
+    "control_count": 6,
+    "public_key_leaks": [],
+    "part_code_leaks_in_query": [],
+    "all_families_passed": true
+  }
+}
