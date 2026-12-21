@@ -1,0 +1,118 @@
+{
+  "revision": "eee110f6979202da19ee767be2ad0bca0893f787",
+  "status": "DEV_DRAFT_ONLY",
+  "n_items": 48,
+  "n_groups": 6,
+  "n_primary_documents": 5,
+  "c3": "UNTESTED",
+  "methods": {
+    "rule_replay": {
+      "verdict_matches_of_48": 48,
+      "strict_of_48": 48,
+      "c2_strict_of_18": 18,
+      "groups_of_6": {
+        "c1_sources": 6,
+        "c1_rules": 6,
+        "switch_ab_strict": 6,
+        "c2_triplet": 6,
+        "known_missing": 6
+      },
+      "by_variant": {
+        "a": {
+          "n": 6,
+          "strict": 6,
+          "empty": 0
+        },
+        "b": {
+          "n": 6,
+          "strict": 6,
+          "empty": 0
+        },
+        "ambiguous": {
+          "n": 6,
+          "strict": 6,
+          "empty": 0
+        },
+        "robust_pass": {
+          "n": 6,
+          "strict": 6,
+          "empty": 0
+        },
+        "robust_fail": {
+          "n": 6,
+          "strict": 6,
+          "empty": 0
+        },
+        "missing": {
+          "n": 6,
+          "strict": 6,
+          "empty": 6
+        },
+        "unit": {
+          "n": 6,
+          "strict": 6,
+          "empty": 0
+        },
+        "boundary": {
+          "n": 6,
+          "strict": 6,
+          "empty": 0
+        }
+      }
+    },
+    "archived_calculator": {
+      "verdict_matches_of_48": 25,
+      "strict_of_48": 24,
+      "c2_strict_of_18": 18,
+      "groups_of_6": {
+        "c1_sources": 0,
+        "c1_rules": 0,
+        "switch_ab_strict": 0,
+        "c2_triplet": 6,
+        "known_missing": 6
+      },
+      "by_variant": {
+        "a": {
+          "n": 6,
+          "strict": 0,
+          "empty": 6
+        },
+        "b": {
+          "n": 6,
+          "strict": 0,
+          "empty": 5
+        },
+        "ambiguous": {
+          "n": 6,
+          "strict": 6,
+          "empty": 0
+        },
+        "robust_pass": {
+          "n": 6,
+          "strict": 6,
+          "empty": 0
+        },
+        "robust_fail": {
+          "n": 6,
+          "strict": 6,
+          "empty": 0
+        },
+        "missing": {
+          "n": 6,
+          "strict": 6,
+          "empty": 6
+        },
+        "unit": {
+          "n": 6,
+          "strict": 0,
+          "empty": 6
+        },
+        "boundary": {
+          "n": 6,
+          "strict": 0,
+          "empty": 6
+        }
+      }
+    }
+  }
+}

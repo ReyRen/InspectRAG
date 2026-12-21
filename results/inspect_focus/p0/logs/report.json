@@ -1,0 +1,19 @@
+{
+  "status": "DEVELOPMENT_ONLY",
+  "unit_tests": "passed",
+  "structured_checks": 16,
+  "structured_designs": 39,
+  "repository": "pinned source fragments, fixtures and archived predictions verified",
+  "model_calls": 0,
+  "formal_evaluation": false,
+  "sources": {
+    "documents": 6,
+    "family_candidates": 6,
+    "rule_candidates": 23,
+    "unique_blocks": 28,
+    "note": "Coordinates and PDF SHA fields matched. Content interpretation and PDF review are pending."
+  },
+  "raw_dev": 7,
+  "archived_cases": 48,
+  "legacy_groups": 6
+}
