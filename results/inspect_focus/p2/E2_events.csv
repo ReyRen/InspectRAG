@@ -1,0 +1,10 @@
+freeze,claim,family,slot,baseline,full,control
+DEV_ONLY_UNREVIEWED_P2,C1,A,A,same_llm_multiselect,1,1
+DEV_ONLY_UNREVIEWED_P2,C1,A,B,same_llm_multiselect,1,1
+DEV_ONLY_UNREVIEWED_P2,C1,A,U,same_llm_multiselect,1,1
+DEV_ONLY_UNREVIEWED_P2,C1,B,A,same_llm_multiselect,1,1
+DEV_ONLY_UNREVIEWED_P2,C1,B,B,same_llm_multiselect,1,1
+DEV_ONLY_UNREVIEWED_P2,C1,B,U,same_llm_multiselect,1,0
+DEV_ONLY_UNREVIEWED_P2,C1,C,A,same_llm_multiselect,1,0
+DEV_ONLY_UNREVIEWED_P2,C1,C,B,same_llm_multiselect,1,1
+DEV_ONLY_UNREVIEWED_P2,C1,C,U,same_llm_multiselect,1,1

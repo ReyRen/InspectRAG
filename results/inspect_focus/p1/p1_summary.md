@@ -1,35 +1,24 @@
-# P1 阶段完成汇报与证明边界说明（`p1_summary.md`）
+# P1 阶段完成汇报与证明边界说明（`p1_summary.md`，已含条件修正）
 
-- **阶段范围**：严格按 `tasks/P1.md` 完成 A/B/C 三开发族原文受控造题、六类干预 + `D_neg` 等量无关遮蔽 + 合格 `Q` 样例、全量候选来源登记表、盲审队列与来源簇划分方案（`0` 次模型调用，未扩展算法，未触碰旧实验结果，未替人签名）。
-- **审定状态**：全部样例均为 **`DEV_ONLY_UNREVIEWED`**；`zh_spec_010` 中 `B4` 跨条款回指（`§3.11.3` 85℃ → `§3.11.1` 85℃ × 2）严格标记为 **`DEV_HYPOTHESIS_UNREVIEWED`**。
+- **阶段范围**：按 `tasks/P1.md` 与 P1 条件审核要求，完成 A/B/C 三开发族原文受控造题（零条款号泄漏、统一补齐表头与脚注）、六类干预 + `D_neg` + 合格 `Q`、公开输入直算审计与两类错误回归测试、全量候选来源登记与盲审队列（`0` 次模型调用）。
+- **审定状态**：全部样例均为 **`DEV_ONLY_UNREVIEWED`**；`zh_spec_010` 中 `B4` 跨条款回指严格标记为 **`DEV_HYPOTHESIS_UNREVIEWED`**。
 
 ## 一、P1 交付文件清单（`results/inspect_focus/p1/`）
 
 | 文件 | 角色与隔离边界 | 记录数 |
 |---|---|---:|
-| `public/dev_abc_core.jsonl` | 公开开发输入（仅 `{id, query, evidence}`，无语义随机 ID，A/B/C 各 7 槽位） | 21 |
+| `public/dev_abc_core.jsonl` | 公开开发输入（仅 `{id, query, evidence}`，零条款号泄漏，补齐表头与脚注） | 21 |
 | `public/dev_abc_controls.jsonl` | 公开配套对照（3 条等量无关遮蔽 `D_neg` + 3 条多字段 `Q` 敏感性对照） | 6 |
-| `private/dev_abc_core_expected.jsonl` | 私有预期、工况-单元格映射、独立神谕验算与 `B4` 假设标记（严禁发给预测端） | 21 |
-| `private/dev_abc_controls_expected.jsonl` | 私有对照预期（验证 `D_neg` 保持 `U` 动作及 `Q` 成本/读数翻转） | 6 |
-| `private/family_diff_audit.json` & `family_diff_report.md` | 自动化族级干预、缓存/哈希隔离、零残留与零标签泄漏核验报告 | 3 族全通过 |
-| `source_registry.csv` | 全量 66 份规范类文档 + 外部未见来源占位行（严格对齐 `templates/source_registry.csv`） | 67 |
-| `review_queue_abc.csv` | 人工盲审队列（严格对齐 `templates/review.csv`，签名与裁决列全部留空） | 27 |
+| `private/dev_abc_core_expected.jsonl` | 私有预期、工况-单元格映射、独立神谕验算与 `B4` 假设标记 | 21 |
+| `private/dev_abc_controls_expected.jsonl` | 私有对照预期 | 6 |
+| `private/family_diff_audit.json` & `family_diff_report.md` | 基于公开输入直算的干预、哈希隔离、零残留与零泄漏审计报告 | 3 族全通过 |
+| `source_registry.csv` | 全量 66 份规范类文档 + 外部未见来源占位行（对齐 `templates/source_registry.csv`） | 67 |
+| `review_queue_abc.csv` | 人工盲审队列（对齐 `templates/review.csv`，签名与裁决列全部留空） | 27 |
 | `source_split_plan.json` | 连通分量来源簇与三层历史暴露隔离方案 | 1 |
 
-## 二、66 份规范类文档历史暴露与来源簇清点（关键诚实发现）
+## 二、66 份规范类文档历史暴露与来源簇清点
 
-- **已知开发（`known_dev`，仅用于开发）**：共 **11** 份（Focus 开发族 A–F `6` 份 + 旧 48 题 `5` 份）；另有 **17** 份文档与已知开发文档共享同标准/同厂连通分量来源簇（归入 `dev_cluster_pool_only`，禁止进入留出集）。
-- **明确排除（`excluded`）**：共 **14** 份（含错名机械论文 `en_spec_001`、仅 1 页封面 0 表的 `zh_spec_007`、4 份单页外形图及 8 份指南/幻灯片/免责声明）。
-- **同来源新条款候选（`candidate_same_source_new_clause`）**：共 **24** 份文档，按同标准/同厂/跨语种标准（如 `GJB599A + MIL-DTL-38999`）合并为 **19** 个与已知开发零重叠的独立来源簇。因其在其他页曾出现于旧 450 题，**仅可用于“同来源新判据”验证，严禁宣称为“跨手册完全未见泛化”**。
-- **完全未见来源（`completely_unseen_source`）**：当前仓库 `datasets/parsed_corpus/` 中有效规范文档为 **`0` 份**（唯一 2 份 `n450=0` 文档正是被排除的 `en_spec_001` 与 `zh_spec_007`）。若后续正式确认性实验需主张跨手册未见泛化，必须在冻结前新引入并解析完全未见外部手册。
-
-## 三、P1 证明边界声明
-
-- **P1 能够证明什么**：
-  1. A/B/C 三个开发族已从真实规范页块建成保留完整表头、上下文与自然干扰（含 `§3.11.2`）的原文受控测试集，且 C 族核心 7 条与 `tools/raw_demo.py` 字节级一致；
-  2. 自动化差异核验确认六类干预（`A↔B`、`A/B→U`、`U→P/F`、`U→D`）、等量无关遮蔽负控（`D_neg`）与多字段 `Q` 资格均成立，且公开输入零标签泄漏、零料号容量码泄漏、`D` 零残留副本且与 `U`/`D_neg` 严格异 ID 异哈希；
-  3. 全仓库 66 份规范类文档的历史暴露层级、连通分量来源簇和 `0` 份有效未见手册的现状已如实登记，盲审队列已按原模板建好且无任何伪造签名。
-- **P1 尚不能证明什么**：
-  1. **不能证明**任何 LLM 或检索方法在 C1/C2/C3/E1 上的实际效果（P1 为 0 模型调用数据构造与审计阶段）；
-  2. **不能证明**人工金标已冻结（全部 27 条仍为 `DEV_ONLY_UNREVIEWED`，`zh_spec_023` `<` vs `<=` 边界符与 `zh_spec_010` `B4` 跨条款回指均待领域专家对照原 PDF 盲审裁定）；
-  3. **不能证明**当前语料已具备“跨手册完全未见泛化”测试集（当前仓库独立簇仅属于“同来源新条款”层级）。
+- **已知开发（`known_dev`）**：**11** 份；另有 **17** 份与已知开发共享来源簇（归入 `dev_cluster_pool_only`）。
+- **明确排除（`excluded`）**：**14** 份（含错名论文 `en_spec_001`、仅 1 页封面 `zh_spec_007`、单页外形图及指南/幻灯片）。
+- **同来源新条款候选（`candidate_same_source_new_clause`）**：**24** 份文档，合并为 **19** 个与已知开发零重叠的独立来源簇（仅可用于同来源新判据验证）。
+- **完全未见来源（`completely_unseen_source`）**：当前仓库有效规范文档为 **`0` 份**。

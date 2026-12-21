@@ -1,0 +1,101 @@
+{
+  "stage": "P2_E2_C1_ONLY",
+  "claim": "C1",
+  "experiment": "E2",
+  "status": "DEV_ONLY_UNREVIEWED",
+  "n_items": 9,
+  "methods": [
+    "simple_field_filter",
+    "same_llm_multiselect",
+    "full"
+  ],
+  "budget": {
+    "backbone": "Qwen3.8-27B",
+    "temperature": 0.0,
+    "max_tokens_per_call": 768
+  },
+  "all_families_ABU_identical_evidence": true,
+  "items": [
+    {
+      "id": "77c819775d7e",
+      "family": "A",
+      "slot": "A",
+      "doc_id": "zh_spec_023",
+      "n_evidence_blocks": 4,
+      "evidence_sha256": "4bceb86f71ba9b14f53f601922db51f6b245748c7bcfa5dd1b247d8778a2e2b3",
+      "query_sha256": "a7b26b68b4ef3ea9ce0ef680cbdc3b6144f58d59451afcc816d87d17c2559cba"
+    },
+    {
+      "id": "9399ff39cd7c",
+      "family": "A",
+      "slot": "B",
+      "doc_id": "zh_spec_023",
+      "n_evidence_blocks": 4,
+      "evidence_sha256": "4bceb86f71ba9b14f53f601922db51f6b245748c7bcfa5dd1b247d8778a2e2b3",
+      "query_sha256": "b2fe02ea9ba9041464d39c4ad3713f42388c64bb062dd823a01b36c2b655588e"
+    },
+    {
+      "id": "191afcd4f15f",
+      "family": "A",
+      "slot": "U",
+      "doc_id": "zh_spec_023",
+      "n_evidence_blocks": 4,
+      "evidence_sha256": "4bceb86f71ba9b14f53f601922db51f6b245748c7bcfa5dd1b247d8778a2e2b3",
+      "query_sha256": "8006b70d824727f4e1e7297cdfdda95fc52b963474e780ef7249f58de7b89471"
+    },
+    {
+      "id": "d4f017592c6e",
+      "family": "B",
+      "slot": "A",
+      "doc_id": "zh_spec_010",
+      "n_evidence_blocks": 25,
+      "evidence_sha256": "4b39813509aa06739dc76fec1dbfe3fe69e2abe45f3380b6a9edfc445088db90",
+      "query_sha256": "80a9b56d6b17cb3312645609eeadeed01972859dec8b733722b1f081831546b5"
+    },
+    {
+      "id": "637d3f8551db",
+      "family": "B",
+      "slot": "B",
+      "doc_id": "zh_spec_010",
+      "n_evidence_blocks": 25,
+      "evidence_sha256": "4b39813509aa06739dc76fec1dbfe3fe69e2abe45f3380b6a9edfc445088db90",
+      "query_sha256": "b04b069b16794fbf903413741dad9361a23ba3ac3ca0e89c921101adbdd51b78"
+    },
+    {
+      "id": "a91e838cfb57",
+      "family": "B",
+      "slot": "U",
+      "doc_id": "zh_spec_010",
+      "n_evidence_blocks": 25,
+      "evidence_sha256": "4b39813509aa06739dc76fec1dbfe3fe69e2abe45f3380b6a9edfc445088db90",
+      "query_sha256": "1de036b07ed44b0da0ab92f1d6314623305e7cb9ae6a31e5d52712cca9fbe8b5"
+    },
+    {
+      "id": "ec2feba0c222",
+      "family": "C",
+      "slot": "A",
+      "doc_id": "en_manual_009",
+      "n_evidence_blocks": 4,
+      "evidence_sha256": "13ac342f4a4fcd12f26d1a7d5d729dff59f8921ea03552fa9c522917b9d70a72",
+      "query_sha256": "0b9fd5b90ddff256c2dc8656ed28c34faf4ab7cb78abd6e8472e41bd2b56f506"
+    },
+    {
+      "id": "c1fd8fd6dfb4",
+      "family": "C",
+      "slot": "B",
+      "doc_id": "en_manual_009",
+      "n_evidence_blocks": 4,
+      "evidence_sha256": "13ac342f4a4fcd12f26d1a7d5d729dff59f8921ea03552fa9c522917b9d70a72",
+      "query_sha256": "ccc6d8656e1c0b140075871058160f009e563df0c4c1c2881b598df9da8d8bc6"
+    },
+    {
+      "id": "4a6fa497a7e6",
+      "family": "C",
+      "slot": "U",
+      "doc_id": "en_manual_009",
+      "n_evidence_blocks": 4,
+      "evidence_sha256": "13ac342f4a4fcd12f26d1a7d5d729dff59f8921ea03552fa9c522917b9d70a72",
+      "query_sha256": "7492efd2b4775ed14b190505a984125290ce00225922bb0eab58c8d5c8ba8b3a"
+    }
+  ]
+}

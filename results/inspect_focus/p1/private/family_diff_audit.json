@@ -1,6 +1,7 @@
 {
   "families": {
     "A": {
+      "public_recomputed_sha256_ABU": "4bceb86f71ba9b14f53f601922db51f6b245748c7bcfa5dd1b247d8778a2e2b3",
       "A_vs_B_switch_only": true,
       "target_condition_field": [
         "phase"
@@ -15,6 +16,7 @@
       "Q_checks": {
         "Q": {
           "id": "20755e7575ea",
+          "public_evidence_matches_U": true,
           "unknown_askable_count": 2,
           "eligible_ge_2": true,
           "expected_action": "Ask",
@@ -33,6 +35,7 @@
       "all_passed": true
     },
     "B": {
+      "public_recomputed_sha256_ABU": "4b39813509aa06739dc76fec1dbfe3fe69e2abe45f3380b6a9edfc445088db90",
       "A_vs_B_switch_only": true,
       "target_condition_field": [
         "readout_C"
@@ -47,6 +50,7 @@
       "Q_checks": {
         "Q": {
           "id": "c9a45661f0e5",
+          "public_evidence_matches_U": true,
           "unknown_askable_count": 2,
           "eligible_ge_2": true,
           "expected_action": "Ask",
@@ -62,6 +66,7 @@
         },
         "Q_both": {
           "id": "eb7ee4485f45",
+          "public_evidence_matches_U": true,
           "unknown_askable_count": 2,
           "eligible_ge_2": true,
           "expected_action": "Ask",
@@ -80,6 +85,7 @@
       "all_passed": true
     },
     "C": {
+      "public_recomputed_sha256_ABU": "13ac342f4a4fcd12f26d1a7d5d729dff59f8921ea03552fa9c522917b9d70a72",
       "A_vs_B_switch_only": true,
       "target_condition_field": [
         "readout_C"
@@ -94,6 +100,7 @@
       "Q_checks": {
         "Q": {
           "id": "018bf8ab131b",
+          "public_evidence_matches_U": true,
           "unknown_askable_count": 3,
           "eligible_ge_2": true,
           "expected_action": "Ask",
@@ -110,6 +117,7 @@
         },
         "Q_cost_flip": {
           "id": "b2aa881a5522",
+          "public_evidence_matches_U": true,
           "unknown_askable_count": 3,
           "eligible_ge_2": true,
           "expected_action": "Ask",
@@ -126,6 +134,7 @@
         },
         "Q_proxy_fails": {
           "id": "57c14cb2ec5f",
+          "public_evidence_matches_U": true,
           "unknown_askable_count": 3,
           "eligible_ge_2": true,
           "expected_action": "Ask",
@@ -148,8 +157,10 @@
     "unique_ids": true,
     "core_count": 21,
     "control_count": 6,
+    "public_private_sha256_mismatches": [],
     "public_key_leaks": [],
     "part_code_leaks_in_query": [],
+    "clause_number_leaks_in_query": [],
     "all_families_passed": true
   }
 }

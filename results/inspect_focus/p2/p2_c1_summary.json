@@ -1,0 +1,372 @@
+{
+  "status": "DEV_ONLY_UNREVIEWED",
+  "pack_checks_c1_cross_verified": true,
+  "n_items": 9,
+  "n_families": 3,
+  "methods": {
+    "simple_field_filter": {
+      "item_pass": 0,
+      "item_total": 9,
+      "family_all_slots_pass": 0,
+      "family_all_slots_by_family": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "under_selection_items": 6,
+      "over_selection_items": 6,
+      "parse_errors": 0,
+      "total_calls": 0,
+      "total_input_tokens": 0,
+      "total_output_tokens": 0
+    },
+    "same_llm_multiselect": {
+      "item_pass": 7,
+      "item_total": 9,
+      "family_all_slots_pass": 1,
+      "family_all_slots_by_family": {
+        "A": 1,
+        "B": 0,
+        "C": 0
+      },
+      "under_selection_items": 1,
+      "over_selection_items": 1,
+      "parse_errors": 1,
+      "total_calls": 9,
+      "total_input_tokens": 18281,
+      "total_output_tokens": 4017
+    },
+    "full": {
+      "item_pass": 9,
+      "item_total": 9,
+      "family_all_slots_pass": 3,
+      "family_all_slots_by_family": {
+        "A": 1,
+        "B": 1,
+        "C": 1
+      },
+      "under_selection_items": 0,
+      "over_selection_items": 0,
+      "parse_errors": 0,
+      "total_calls": 18,
+      "total_input_tokens": 23481,
+      "total_output_tokens": 4717
+    }
+  },
+  "error_examples": {
+    "under_selection_sample": [
+      {
+        "method": "simple_field_filter",
+        "id": "77c819775d7e",
+        "family": "A",
+        "slot": "A",
+        "c1_pass": 0,
+        "parse_error": false,
+        "has_under_selection": true,
+        "has_over_selection": true,
+        "missed_worlds": [],
+        "extra_worlds": [],
+        "per_world_cites": {
+          "phase=初始|shape=直式": {
+            "cites": [
+              "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|初始]=3.0",
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ],
+            "missed_required_cites": [
+              "zh_spec_023:p10:b148:5.13_lt_table2"
+            ],
+            "extra_or_unmapped_cites": [
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ]
+          }
+        },
+        "canonical_pred": {
+          "worlds": {
+            "phase=初始|shape=直式": {
+              "r_A1": {
+                "cites": [
+                  "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|初始]=3.0",
+                  "zh_spec_023:p10:b149:distractor_other_row_or_col"
+                ]
+              }
+            }
+          }
+        },
+        "telemetry": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "elapsed_ms": 0.0,
+          "parse_error": false
+        }
+      },
+      {
+        "method": "simple_field_filter",
+        "id": "9399ff39cd7c",
+        "family": "A",
+        "slot": "B",
+        "c1_pass": 0,
+        "parse_error": false,
+        "has_under_selection": true,
+        "has_over_selection": true,
+        "missed_worlds": [],
+        "extra_worlds": [],
+        "per_world_cites": {
+          "phase=环境试验后|shape=直式": {
+            "cites": [
+              "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|环境试验后]=4.0",
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ],
+            "missed_required_cites": [
+              "zh_spec_023:p10:b148:5.13_lt_table2"
+            ],
+            "extra_or_unmapped_cites": [
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ]
+          }
+        },
+        "canonical_pred": {
+          "worlds": {
+            "phase=环境试验后|shape=直式": {
+              "r_A2": {
+                "cites": [
+                  "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|环境试验后]=4.0",
+                  "zh_spec_023:p10:b149:distractor_other_row_or_col"
+                ]
+              }
+            }
+          }
+        },
+        "telemetry": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "elapsed_ms": 0.0,
+          "parse_error": false
+        }
+      },
+      {
+        "method": "simple_field_filter",
+        "id": "191afcd4f15f",
+        "family": "A",
+        "slot": "U",
+        "c1_pass": 0,
+        "parse_error": false,
+        "has_under_selection": true,
+        "has_over_selection": true,
+        "missed_worlds": [],
+        "extra_worlds": [],
+        "per_world_cites": {
+          "phase=初始|shape=直式": {
+            "cites": [
+              "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|初始]=3.0",
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ],
+            "missed_required_cites": [
+              "zh_spec_023:p10:b148:5.13_lt_table2"
+            ],
+            "extra_or_unmapped_cites": [
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ]
+          },
+          "phase=环境试验后|shape=直式": {
+            "cites": [
+              "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|环境试验后]=4.0",
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ],
+            "missed_required_cites": [
+              "zh_spec_023:p10:b148:5.13_lt_table2"
+            ],
+            "extra_or_unmapped_cites": [
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ]
+          }
+        },
+        "canonical_pred": {
+          "worlds": {
+            "phase=初始|shape=直式": {
+              "r_A1": {
+                "cites": [
+                  "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|初始]=3.0",
+                  "zh_spec_023:p10:b149:distractor_other_row_or_col"
+                ]
+              }
+            },
+            "phase=环境试验后|shape=直式": {
+              "r_A2": {
+                "cites": [
+                  "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|环境试验后]=4.0",
+                  "zh_spec_023:p10:b149:distractor_other_row_or_col"
+                ]
+              }
+            }
+          }
+        },
+        "telemetry": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "elapsed_ms": 0.0,
+          "parse_error": false
+        }
+      }
+    ],
+    "over_selection_sample": [
+      {
+        "method": "simple_field_filter",
+        "id": "77c819775d7e",
+        "family": "A",
+        "slot": "A",
+        "c1_pass": 0,
+        "parse_error": false,
+        "has_under_selection": true,
+        "has_over_selection": true,
+        "missed_worlds": [],
+        "extra_worlds": [],
+        "per_world_cites": {
+          "phase=初始|shape=直式": {
+            "cites": [
+              "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|初始]=3.0",
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ],
+            "missed_required_cites": [
+              "zh_spec_023:p10:b148:5.13_lt_table2"
+            ],
+            "extra_or_unmapped_cites": [
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ]
+          }
+        },
+        "canonical_pred": {
+          "worlds": {
+            "phase=初始|shape=直式": {
+              "r_A1": {
+                "cites": [
+                  "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|初始]=3.0",
+                  "zh_spec_023:p10:b149:distractor_other_row_or_col"
+                ]
+              }
+            }
+          }
+        },
+        "telemetry": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "elapsed_ms": 0.0,
+          "parse_error": false
+        }
+      },
+      {
+        "method": "simple_field_filter",
+        "id": "9399ff39cd7c",
+        "family": "A",
+        "slot": "B",
+        "c1_pass": 0,
+        "parse_error": false,
+        "has_under_selection": true,
+        "has_over_selection": true,
+        "missed_worlds": [],
+        "extra_worlds": [],
+        "per_world_cites": {
+          "phase=环境试验后|shape=直式": {
+            "cites": [
+              "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|环境试验后]=4.0",
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ],
+            "missed_required_cites": [
+              "zh_spec_023:p10:b148:5.13_lt_table2"
+            ],
+            "extra_or_unmapped_cites": [
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ]
+          }
+        },
+        "canonical_pred": {
+          "worlds": {
+            "phase=环境试验后|shape=直式": {
+              "r_A2": {
+                "cites": [
+                  "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|环境试验后]=4.0",
+                  "zh_spec_023:p10:b149:distractor_other_row_or_col"
+                ]
+              }
+            }
+          }
+        },
+        "telemetry": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "elapsed_ms": 0.0,
+          "parse_error": false
+        }
+      },
+      {
+        "method": "simple_field_filter",
+        "id": "191afcd4f15f",
+        "family": "A",
+        "slot": "U",
+        "c1_pass": 0,
+        "parse_error": false,
+        "has_under_selection": true,
+        "has_over_selection": true,
+        "missed_worlds": [],
+        "extra_worlds": [],
+        "per_world_cites": {
+          "phase=初始|shape=直式": {
+            "cites": [
+              "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|初始]=3.0",
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ],
+            "missed_required_cites": [
+              "zh_spec_023:p10:b148:5.13_lt_table2"
+            ],
+            "extra_or_unmapped_cites": [
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ]
+          },
+          "phase=环境试验后|shape=直式": {
+            "cites": [
+              "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|环境试验后]=4.0",
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ],
+            "missed_required_cites": [
+              "zh_spec_023:p10:b148:5.13_lt_table2"
+            ],
+            "extra_or_unmapped_cites": [
+              "zh_spec_023:p10:b149:distractor_other_row_or_col"
+            ]
+          }
+        },
+        "canonical_pred": {
+          "worlds": {
+            "phase=初始|shape=直式": {
+              "r_A1": {
+                "cites": [
+                  "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|初始]=3.0",
+                  "zh_spec_023:p10:b149:distractor_other_row_or_col"
+                ]
+              }
+            },
+            "phase=环境试验后|shape=直式": {
+              "r_A2": {
+                "cites": [
+                  "zh_spec_023:p10:b149:cell[直式配电缆|中心接触件|环境试验后]=4.0",
+                  "zh_spec_023:p10:b149:distractor_other_row_or_col"
+                ]
+              }
+            }
+          }
+        },
+        "telemetry": {
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "elapsed_ms": 0.0,
+          "parse_error": false
+        }
+      }
+    ]
+  }
+}

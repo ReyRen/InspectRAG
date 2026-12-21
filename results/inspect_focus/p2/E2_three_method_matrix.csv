@@ -1,0 +1,10 @@
+id,family,slot,simple_field_filter,same_llm_multiselect,full,sff_under,sff_over,ms_under,ms_over,full_under,full_over
+77c819775d7e,A,A,0,1,1,1,1,0,0,0,0
+9399ff39cd7c,A,B,0,1,1,1,1,0,0,0,0
+191afcd4f15f,A,U,0,1,1,1,1,0,0,0,0
+d4f017592c6e,B,A,0,1,1,1,0,0,0,0,0
+637d3f8551db,B,B,0,1,1,1,0,0,0,0,0
+a91e838cfb57,B,U,0,0,1,1,0,1,0,0,0
+ec2feba0c222,C,A,0,0,1,0,1,0,1,0,0
+c1fd8fd6dfb4,C,B,0,1,1,0,1,0,0,0,0
+4a6fa497a7e6,C,U,0,1,1,0,1,0,0,0,0
