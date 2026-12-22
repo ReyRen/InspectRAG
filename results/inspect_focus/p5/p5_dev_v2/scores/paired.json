@@ -1,0 +1,97 @@
+{
+  "status": "AUDIT_ONLY",
+  "adjudication_verified": false,
+  "formal_results_authorized": false,
+  "freeze": "P5-DESIGN-76e7002fb081",
+  "baseline": "same_llm_multibranch_plus_greedy",
+  "seed": 20261222,
+  "claims": {
+    "C1": {
+      "state": "DESCRIPTIVE_ONLY",
+      "n_clusters": 1,
+      "n_families": 1,
+      "inference": null,
+      "full_macro": 1.0,
+      "control_macro": 1.0,
+      "diff_pp": 0.0,
+      "family_results": {
+        "full": 0,
+        "tie": 1,
+        "control": 0
+      },
+      "cluster_results": {
+        "full": 0,
+        "tie": 1,
+        "control": 0
+      },
+      "leave_one_cluster_out_range_pp": null,
+      "cluster_details": [
+        {
+          "cluster": "CLU_EN_VISHAY_39006_DEV",
+          "families": 1,
+          "full": 1,
+          "control": 1,
+          "diff_pp": 0.0
+        }
+      ]
+    },
+    "C2": {
+      "state": "DESCRIPTIVE_ONLY",
+      "n_clusters": 1,
+      "n_families": 1,
+      "inference": null,
+      "full_macro": 1.0,
+      "control_macro": 1.0,
+      "diff_pp": 0.0,
+      "family_results": {
+        "full": 0,
+        "tie": 1,
+        "control": 0
+      },
+      "cluster_results": {
+        "full": 0,
+        "tie": 1,
+        "control": 0
+      },
+      "leave_one_cluster_out_range_pp": null,
+      "cluster_details": [
+        {
+          "cluster": "CLU_EN_VISHAY_39006_DEV",
+          "families": 1,
+          "full": 1,
+          "control": 1,
+          "diff_pp": 0.0
+        }
+      ]
+    },
+    "C3": {
+      "state": "DESCRIPTIVE_ONLY",
+      "n_clusters": 1,
+      "n_families": 1,
+      "inference": null,
+      "full_macro": 0.0,
+      "control_macro": 0.0,
+      "diff_pp": 0.0,
+      "family_results": {
+        "full": 0,
+        "tie": 1,
+        "control": 0
+      },
+      "cluster_results": {
+        "full": 0,
+        "tie": 1,
+        "control": 0
+      },
+      "leave_one_cluster_out_range_pp": null,
+      "cluster_details": [
+        {
+          "cluster": "CLU_EN_VISHAY_39006_DEV",
+          "families": 1,
+          "full": 0,
+          "control": 0,
+          "diff_pp": 0.0
+        }
+      ]
+    }
+  }
+}

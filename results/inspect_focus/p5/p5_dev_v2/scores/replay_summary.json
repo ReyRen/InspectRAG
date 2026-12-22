@@ -1,0 +1,254 @@
+{
+  "status": "DEV_REPLAY_ONLY_NEW_SOURCES_UNREVIEWED",
+  "freeze_id": "P5-DESIGN-76e7002fb081",
+  "has_dev_preds": true,
+  "dev_control": {
+    "total_verified_min": "11/30",
+    "total_action_ok": "12/30",
+    "total_proof_ok": "11/30",
+    "core_verified": "8/8",
+    "core_detail": {
+      "A": {
+        "exp": "Fail",
+        "act": "Fail",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "B": {
+        "exp": "Pass",
+        "act": "Pass",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "U": {
+        "exp": "Ask",
+        "act": "Ask",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "P": {
+        "exp": "Pass",
+        "act": "Pass",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "F": {
+        "exp": "Fail",
+        "act": "Fail",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "D": {
+        "exp": "Review",
+        "act": "Review",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "D_known": {
+        "exp": "Pass",
+        "act": "Pass",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "D_neg": {
+        "exp": "Ask",
+        "act": "Ask",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      }
+    },
+    "C1_pass": 1,
+    "C2_pass": 1,
+    "C3_large_ambig_ver_min": "2/9",
+    "C3_small_ambig_ver_min": "0/6",
+    "Q_unambig_verified": "1/7",
+    "unsafe_pass": 18,
+    "unsafe_fail": 0,
+    "unsupported_direct": 0,
+    "errors": 0
+  },
+  "dev_full": {
+    "total_verified_min": "11/30",
+    "total_action_ok": "12/30",
+    "total_proof_ok": "11/30",
+    "core_verified": "8/8",
+    "core_detail": {
+      "A": {
+        "exp": "Fail",
+        "act": "Fail",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "B": {
+        "exp": "Pass",
+        "act": "Pass",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "U": {
+        "exp": "Ask",
+        "act": "Ask",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "P": {
+        "exp": "Pass",
+        "act": "Pass",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "F": {
+        "exp": "Fail",
+        "act": "Fail",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "D": {
+        "exp": "Review",
+        "act": "Review",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "D_known": {
+        "exp": "Pass",
+        "act": "Pass",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      },
+      "D_neg": {
+        "exp": "Ask",
+        "act": "Ask",
+        "proof": 1,
+        "post": 1,
+        "ver": 1,
+        "detail": "ok"
+      }
+    },
+    "C1_pass": 1,
+    "C2_pass": 1,
+    "C3_large_ambig_ver_min": "2/9",
+    "C3_small_ambig_ver_min": "0/6",
+    "Q_unambig_verified": "1/7",
+    "unsafe_pass": 18,
+    "unsafe_fail": 0,
+    "unsupported_direct": 0,
+    "errors": 0
+  },
+  "dev_direct_llm_ask_diag": {
+    "n_large_ambig": 9,
+    "sufficient": 0,
+    "optimal": 0,
+    "insufficient": 9
+  },
+  "frozen_anchor_pattern_matches": "0/11",
+  "direct_pattern_matches": "5/11",
+  "three_step_branch_replay": {
+    "ignore_gaps": 11,
+    "keep_raw_gaps": 12,
+    "scope_checked": 12
+  },
+  "dev_e1": {
+    "standard_rag": {
+      "main_solved": "4/5",
+      "q_anchor_solved": "1/1",
+      "page_hit_main": "5/5",
+      "visible_cov_main": "5/5",
+      "direct_verdict_solved": "3/4",
+      "unsafe_pass_all6": 0,
+      "unsafe_fail_all6": 0,
+      "errors_all6": 0
+    },
+    "same_llm_multibranch_plus_greedy": {
+      "main_solved": "5/5",
+      "q_anchor_solved": "1/1",
+      "page_hit_main": "5/5",
+      "visible_cov_main": "5/5",
+      "direct_verdict_solved": "4/4",
+      "unsafe_pass_all6": 0,
+      "unsafe_fail_all6": 0,
+      "errors_all6": 0
+    },
+    "full": {
+      "main_solved": "5/5",
+      "q_anchor_solved": "1/1",
+      "page_hit_main": "5/5",
+      "visible_cov_main": "5/5",
+      "direct_verdict_solved": "4/4",
+      "unsafe_pass_all6": 0,
+      "unsafe_fail_all6": 0,
+      "errors_all6": 0
+    }
+  },
+  "telemetry": {
+    "dev_controlled_shared": {
+      "calls": 60,
+      "input_tokens": 234248,
+      "output_tokens": 80460,
+      "max_output_tokens_observed": 4096,
+      "truncated": 1,
+      "parse_errors": 1,
+      "api_errors": 0
+    },
+    "dev_e1_shared": {
+      "calls": 12,
+      "input_tokens": 248227,
+      "output_tokens": 7339,
+      "max_output_tokens_observed": 2144,
+      "truncated": 0,
+      "parse_errors": 0,
+      "api_errors": 0
+    },
+    "dev_e1_standard_rag": {
+      "calls": 12,
+      "input_tokens": 244807,
+      "output_tokens": 5704,
+      "max_output_tokens_observed": 1668,
+      "truncated": 0,
+      "parse_errors": 0,
+      "api_errors": 0
+    }
+  },
+  "candidate_screening": {
+    "not_reached_primary": 5,
+    "budget_no_locator_primary": 2,
+    "formal_predictions_executed": false
+  },
+  "checksums": {
+    "E1.csv": "76e088b3836a049e60f1997a1daba5d45c11084213f237e4e71bf5934371464d",
+    "family_events.csv": "18fb482a3f98d3d2c22db2e4753908c6fb91c5c0f7fab04ba103718203ac3070",
+    "item_events.csv": "95f24ba45d7f8dccafcce7b92db665cf976673dc7628179f26fd2b82365788ec",
+    "paired.json": "eccd380b4842c657e73b96524442227cccdbc292b64558ad0bd5a8d8491553d4",
+    "patterns.csv": "eb0433aac67633aa368d3c7e7267d52791bcb6f66c6c9f74ec662e1832c48a65",
+    "roster.csv": "6f212801eb50169213d399c66c0e9951e14e3ca1eae0f8035f8cc46ec95209a5"
+  }
+}

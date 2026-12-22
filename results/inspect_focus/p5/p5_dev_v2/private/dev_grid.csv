@@ -1,0 +1,23 @@
+﻿scope,interval,reading,worlds,action,class_at_y,min_fields,optimal
+small,"[0,2]",1,8,Pass,BASE_ENOUGH,0,none
+large,"[0,2]",1,14,Pass,BASE_ENOUGH,0,none
+small,"(2,3]",2.5,8,Ask,SWAP,2,cap_uF+readout_temp | case_code+readout_temp
+large,"(2,3]",2.5,14,Ask,SWAP,2,cap_uF+readout_temp | case_code+readout_temp
+small,"(3,5]",4,8,Ask,BASE_ENOUGH,1,readout_temp
+large,"(3,5]",4,14,Ask,SWAP,2,cap_uF+readout_temp | case_code+readout_temp
+small,"(5,6]",5.5,8,Ask,BASE_ENOUGH,1,readout_temp
+large,"(5,6]",5.5,14,Ask,SWAP,2,cap_uF+readout_temp | case_code+readout_temp
+small,"(6,7]",6.5,8,Ask,BASE_ENOUGH,1,readout_temp
+large,"(6,7]",6.5,14,Ask,FINE_REQUIRED,2,cap_uF+readout_temp
+small,"(7,9]",8,8,Ask,BASE_ENOUGH,1,readout_temp
+large,"(7,9]",8,14,Ask,BASE_ENOUGH,1,readout_temp
+small,"(9,14]",11.5,8,Ask,SWAP,2,cap_uF+readout_temp | case_code+readout_temp
+large,"(9,14]",11.5,14,Ask,SWAP,2,cap_uF+readout_temp | case_code+readout_temp
+small,"(14,20]",17,8,Fail,BASE_ENOUGH,0,none
+large,"(14,20]",17,14,Ask,SWAP,2,cap_uF+readout_temp | case_code+readout_temp
+small,"(20,24]",22,8,Fail,BASE_ENOUGH,0,none
+large,"(20,24]",22,14,Ask,SWAP,2,cap_uF+readout_temp | case_code+readout_temp
+small,"(24,25]",24.5,8,Fail,BASE_ENOUGH,0,none
+large,"(24,25]",24.5,14,Ask,FINE_REQUIRED,2,cap_uF+readout_temp
+small,"(25,infinity)",26,8,Fail,BASE_ENOUGH,0,none
+large,"(25,infinity)",26,14,Fail,BASE_ENOUGH,0,none

@@ -1,0 +1,46 @@
+{
+  "snapshot": "823d209c918accb72db23a3057cb8fb1f8235353",
+  "status": "PAGE_METADATA_ONLY_NO_ADJUDICATION",
+  "selection_order": [
+    "not_reached",
+    "budget_no_locator",
+    "screened_or_located"
+  ],
+  "legacy_sample_count": 450,
+  "page_counts": "projected_ids",
+  "by_tier": {
+    "not_reached": {
+      "clusters": 5,
+      "documents": 6,
+      "remaining_pages": 1621
+    },
+    "budget_no_locator": {
+      "clusters": 2,
+      "documents": 3,
+      "remaining_pages": 56
+    },
+    "screened_or_located": {
+      "clusters": 8,
+      "documents": 8,
+      "remaining_pages": 753
+    },
+    "excluded_p4_family": {
+      "clusters": 4,
+      "documents": 7,
+      "remaining_pages": 0
+    }
+  },
+  "inputs_sha256_lf": {
+    "results/inspect_focus/p1/source_registry.csv": "24d412524f050fa501f177a2242573942a5af22dc3e4be905917dc5fd77f29f3",
+    "results/inspect_focus/p1/source_split_plan.json": "14e7a9d626f4aa6dbae6960bbbbbbbf799fe98b7e2e84acb2d7a6f06f57da402",
+    "results/inspect_focus/p4/screening_log.csv": "7d99ee298862a3dac1bb326250ae9379d657ff0bc8333990bd99da15ad4b117b",
+    "datasets/benchmark/inspect_rag_bench_en.jsonl": "528d71def5fb3bcaa927bb14c0d096015b8f5fbfac25fed00a0c88516b22a0fa",
+    "datasets/benchmark/inspect_rag_bench_zh.jsonl": "dde4c13e41e68af81e4b5f3090e3dbf758952613b96ac6778ebb898278cdf5e3"
+  },
+  "page_index_sha256_lf": "b45fd625b9f76267b54d9cea4b5350d2d5a8001356958a94b40d2070b2f00881",
+  "outputs_sha256_lf": {
+    "blocked_pages.csv": "72afbd2fdecee7f67371528996e38091483a17f872e560abd9d99ad7ebbe2510",
+    "document_queue.csv": "a05184695a57700f278d5c0299a3058f6ad15c2e2c1102fa7bd2cd6048f161d3",
+    "eligible_pages.csv": "cf37cd48352858dd2f244c97d4184dafba554f52cbbc50fb370c2fc3d29f16d3"
+  }
+}

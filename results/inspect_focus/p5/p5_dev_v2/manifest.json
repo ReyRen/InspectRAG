@@ -1,0 +1,64 @@
+{
+  "run_id": "p5_dev_v2",
+  "created_at_utc": "2026-12-22T07:18:52.712001+00:00",
+  "baseline_snapshot": "823d209c918accb72db23a3057cb8fb1f8235353",
+  "actual_git_head": "UNKNOWN_NO_GIT",
+  "config_path": "/storage-md0/renyuan/InspectRAG_P5_823d209/config/protocol.json",
+  "config_sha256": "541a772e3d54293a9fc8aa13f3dac6522a92e1d8c9e7fb8886afa3d5a6b00ad2",
+  "environment": {
+    "python": "3.10.19",
+    "platform": "Linux-5.4.0-91-generic-x86_64-with-glibc2.31"
+  },
+  "pinned_inputs": {
+    "results/inspect_focus/p1/source_registry.csv": {
+      "expected": "24d412524f050fa501f177a2242573942a5af22dc3e4be905917dc5fd77f29f3",
+      "actual": "24d412524f050fa501f177a2242573942a5af22dc3e4be905917dc5fd77f29f3",
+      "matched": true
+    },
+    "results/inspect_focus/p1/source_split_plan.json": {
+      "expected": "14e7a9d626f4aa6dbae6960bbbbbbbf799fe98b7e2e84acb2d7a6f06f57da402",
+      "actual": "14e7a9d626f4aa6dbae6960bbbbbbbf799fe98b7e2e84acb2d7a6f06f57da402",
+      "matched": true
+    },
+    "results/inspect_focus/p4/screening_log.csv": {
+      "expected": "7d99ee298862a3dac1bb326250ae9379d657ff0bc8333990bd99da15ad4b117b",
+      "actual": "7d99ee298862a3dac1bb326250ae9379d657ff0bc8333990bd99da15ad4b117b",
+      "matched": true
+    },
+    "datasets/benchmark/inspect_rag_bench_en.jsonl": {
+      "expected": "528d71def5fb3bcaa927bb14c0d096015b8f5fbfac25fed00a0c88516b22a0fa",
+      "actual": "528d71def5fb3bcaa927bb14c0d096015b8f5fbfac25fed00a0c88516b22a0fa",
+      "matched": true
+    },
+    "datasets/benchmark/inspect_rag_bench_zh.jsonl": {
+      "expected": "dde4c13e41e68af81e4b5f3090e3dbf758952613b96ac6778ebb898278cdf5e3",
+      "actual": "dde4c13e41e68af81e4b5f3090e3dbf758952613b96ac6778ebb898278cdf5e3",
+      "matched": true
+    }
+  },
+  "source_groups": {
+    "not_reached": {
+      "clusters": 5,
+      "documents": 6,
+      "remaining_pages": 1621
+    },
+    "budget_no_locator": {
+      "clusters": 2,
+      "documents": 3,
+      "remaining_pages": 56
+    },
+    "screened_or_located": {
+      "clusters": 8,
+      "documents": 8,
+      "remaining_pages": 753
+    },
+    "excluded_p4_family": {
+      "clusters": 4,
+      "documents": 7,
+      "remaining_pages": 0
+    }
+  },
+  "projected_page_ids": 2622,
+  "selection_frame_sha256": "a09b8f503fdea5ac42a84a5f46bf1ffb1da1af7786eba302dbdead85d9698918",
+  "replay_command": "python -m src.inspect_focus.run_p5 replay --run /storage-md0/renyuan/InspectRAG/results/inspect_focus/p5/p5_dev_v2 --offline"
+}

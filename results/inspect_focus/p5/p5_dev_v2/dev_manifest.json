@@ -1,0 +1,15 @@
+{
+  "status": "DEVELOPMENT_ONLY_NOT_MODEL_RESULTS",
+  "source_block_sha256": "b25669dd853e0c36de2853184542bfccac6874849852b2fefd29fd875b829101",
+  "core": 8,
+  "unique_intervals": 11,
+  "thresholds": 10,
+  "nested_lots": 2,
+  "paired_grid": 22,
+  "public_inputs": 30,
+  "e1_inputs": 6,
+  "q_anchor_slot": "Q_large_4",
+  "numeric_cross_checks": 2112,
+  "dev_inputs_sha256": "e0da3a12a5ee818c9a971317685b6188afb1f44b4969bf2d3a2a1e5381ff8fac",
+  "dev_references_sha256": "bfb6ee84050cb2a784361c941b3670d3b69bdc5714055bc0abe7b304d2f89086"
+}

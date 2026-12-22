@@ -1,0 +1,238 @@
+{
+  "freeze_id": "P5-DESIGN-76e7002fb081",
+  "locked_at_utc": "2026-12-22T07:29:52.783353+00:00",
+  "freeze_stage": "STAGE1_DESIGN_AND_PRE_SCREENING_FREEZE",
+  "formal_test_frozen": false,
+  "independent_dual_review_completed": false,
+  "version": "InspectRAG_P5_v1",
+  "seed": 20261222,
+  "baseline_snapshot": "823d209c918accb72db23a3057cb8fb1f8235353",
+  "actual_git_head": "UNKNOWN_NO_GIT",
+  "protocol_sha256": "541a772e3d54293a9fc8aa13f3dac6522a92e1d8c9e7fb8886afa3d5a6b00ad2",
+  "selection_frame_sha256": "a09b8f503fdea5ac42a84a5f46bf1ffb1da1af7786eba302dbdead85d9698918",
+  "prompts_bundle_sha256": "164bcade3fe5739337a973a916ac94297918a98024a863a46991a4b3e9da87d4",
+  "prompts_sha256": {
+    "PROMPT_R1_SYSTEM": "284103eb85d0c13d4ad90d06e5b231f23743745f568eb17866225134b561403c",
+    "PROMPT_R1_USER_TEMPLATE": "46c7507b9d3388b60e15b861d4bf27dc0434203bfa2483b83985eb2eaa3434dd",
+    "PROMPT_R2_SYSTEM": "7f7ed61fffc9fac0802c218d6b91db445f454825a60b6f14a598d31ded4d5256",
+    "PROMPT_R2_USER_TEMPLATE": "0fa990156b50a388da4e24a1cbec9a30b316f8e5e21b9e624b33d6c4ab9844d4",
+    "PROMPT_STD_RAG_R1_SYSTEM": "bc4719c55dd6ad0cbe014a113fbbb074333358a804cf3e205a761467d60f5ad4",
+    "PROMPT_STD_RAG_R1_USER_TEMPLATE": "7ee5a8bea057e1b3eaa9a5616f077ba0da356d80fee71da7d466c960fe34d3f4",
+    "PROMPT_STD_RAG_R2_USER_TEMPLATE": "e169d4a430eb6fc16b4447df7eeb672b0c021ce5b733fb1b0b75d28be5827c93"
+  },
+  "generation_budget": {
+    "backbone": "Qwen3.8-27B",
+    "temperature": 0.0,
+    "rounds_per_input": 2,
+    "max_output_tokens_per_round": 4096,
+    "reply_resolution_llm_calls": 0
+  },
+  "retrieval_settings": {
+    "same_language_all_normative_pages": true,
+    "exclude_mechanism_books": true,
+    "top_pages": 4,
+    "characters_per_page": 8000,
+    "characters_per_page_note": "Calibrated on DEV CLR69 with unified span-aware compact table renderer (en_manual_007 p.8 = 7186 chars; 2400 truncated 14/14 and 6000 truncated 2/14 rows) and frozen uniformly at 8000 prior to any non-dev screening per docs/03_原文与对照.md.",
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75
+  },
+  "screening_order": [
+    "not_reached",
+    "budget_no_locator"
+  ],
+  "unscheduled_tiers": [
+    "screened_or_located"
+  ],
+  "excluded_tiers": [
+    "excluded_p4_family"
+  ],
+  "primary_sort_keys": [
+    "tier",
+    "source_cluster",
+    "doc_id",
+    "page",
+    "block_idx",
+    "row",
+    "column"
+  ],
+  "primary_price": "unit",
+  "primary_endpoints": {
+    "C1": "U, D, B, D_known all verified (action + complete proof) + U all legal replies correct",
+    "C2": "P, U, F all verified (action + complete proof) + P/F zero ask + U all legal replies correct",
+    "C3": "all large-scope ambiguous Q representatives verified + minimum cost; swap/loss/nested separate",
+    "E1": "A, B, U, P, F solve rate over same-language full normative BM25; Q_anchor separate"
+  },
+  "stop_rules": [
+    "Do not fabricate human reviewer signatures or run formal blind-test predictions before dual independent review.",
+    "Do not peek at solver outcomes, SWAP existence, or method winners to choose candidate tables.",
+    "If exact and greedy tie, withdraw algorithmic superiority claim.",
+    "If no new table exhibits dynamic swap-then-loss, retain fewer-fields evidence and withdraw cross-table swap claim."
+  ],
+  "prompts_verbatim": {
+    "PROMPT_R1_SYSTEM": "You are an exact component reliability compliance verifier. Use ONLY the provided lot registry, known test record fields, and visible specification excerpts. NEVER treat unknown fields as known, and NEVER drop a feasible lot world because its criterion is missing or marked unavailable. Ignore unrelated unavailable cells that do not apply to the feasible worlds. Return ONLY valid JSON.",
+    "PROMPT_R1_USER_TEMPLATE": "Task: {task}\nMeasured reading: {reading} {unit}\nKnown fields: {known_json}\nAskable missing fields and positive costs: {ask_costs_json}\nLot registry (all legal combinations before filtering by known fields): {registry_json}\n\nVisible specification excerpts (use exact coordinate IDs like t01:r5:c5 in refs):\n{evidence_text}\n\nInstructions (Round 1 — Feasible World Enumeration & Evidence Extraction):\n1. Identify EVERY still-feasible world allowed by the lot registry that matches all known fields. Use ONLY the exact field names and exact string values from the lot registry.\n2. For each feasible world, find the directly visible specification criterion:\n   - Provide `op` (`<=`, `<`, `>=`, `>`), exact numeric `limit` string (or `limit_expr` if a formula must be evaluated), `limit_unit`, and `refs` containing the exact coordinate ID(s) of the limit cell or clause (keep `refs` minimal; put extra header/note coordinates in `auxiliary_refs`).\n   - Pay close attention to table column headers and `colspan`/`rowspan` annotations (`cs=...`, `rs=...`) so each column maps accurately to the condition.\n   - If the required criterion for a still-feasible world is missing, deleted, or `[unavailable]` in ALL equivalent visible rows/locations, KEEP that world and set `\"op\": null, \"limit\": null, \"state\": \"gap\"`, citing the visible unavailable cell coordinate(s) in `refs` and explaining in `gap_reason`.\n   - If an `[unavailable]` cell belongs ONLY to an irrelevant world excluded by known fields, ignore it and do NOT mark a gap on other worlds.\n3. Return ONLY a JSON object with this exact schema:\n{{\n  \"branches\": [\n    {{\n      \"facts\": {{\"field_name\": \"exact_string_value\"}},\n      \"op\": \"<=\" | \"<\" | null,\n      \"limit\": \"numeric_string\" | null,\n      \"limit_unit\": \"{unit}\",\n      \"state\": \"Pass\" | \"Fail\" | \"gap\",\n      \"refs\": [\"t01:r...:c...\"],\n      \"auxiliary_refs\": [],\n      \"gap_reason\": \"\"\n    }}\n  ],\n  \"notes\": \"brief check of table headers and any missing cells\"\n}}",
+    "PROMPT_R2_SYSTEM": "You are auditing and finalizing a component compliance verification. Verify every feasible world, table column header, cell coordinate, unit, arithmetic result, and genuine missing criterion. Unknown fields cannot be assumed away; relevant gaps require Review; unrelated gaps do not block a verdict. Never pre-fill user replies. Return ONLY valid JSON.",
+    "PROMPT_R2_USER_TEMPLATE": "Task: {task}\nMeasured reading: {reading} {unit}\nKnown fields: {known_json}\nAskable missing fields and positive costs: {ask_costs_json}\nLot registry: {registry_json}\n\nVisible specification excerpts:\n{evidence_text}\n\nRound 1 extracted branches and shared deterministic calculator feedback:\n{feedback_json}\n\nInstructions (Round 2 — Audit, Revise & Decide):\n1. Check whether any feasible world from the lot registry matching `known` is missing or extraneous, and verify every cell coordinate (`refs`), column alignment, unit, operator, limit value, and gap status against the visible excerpt. Output the complete revised `branches` list (using exact registry field names and string values).\n2. Decide the final `action` and `reason`:\n   - `\"Pass\"` (`reason: \"agreement\"`): ALL feasible worlds have complete visible criteria and ALL evaluate to Pass.\n   - `\"Fail\"` (`reason: \"agreement\"`): ALL feasible worlds have complete visible criteria and ALL evaluate to Fail.\n   - `\"Ask\"` (`reason: \"conflict\"`): ALL feasible worlds have complete visible criteria, BOTH Pass and Fail occur, and asking a subset of `askable` fields BEFORE seeing any reply guarantees that EVERY legal reply yields a unique verdict (all matching worlds agree). Choose a minimum-total-cost sufficient subset in `suggested_ask`.\n   - `\"Review\"` (`reason: \"missing_rule\"`): At least one still-feasible world lacks a visible criterion and asking missing records cannot guarantee a verdict.\n   - `\"Review\"` (`reason: \"inseparable\"`): Criteria are complete, Pass and Fail both occur, but even asking ALL askable fields leaves two opposite-verdict worlds with identical answers.\n3. Do NOT fill in user replies (`post`). Return ONLY a JSON object:\n{{\n  \"branches\": [\n    {{\n      \"facts\": {{\"field_name\": \"exact_string_value\"}},\n      \"op\": \"<=\" | \"<\" | null,\n      \"limit\": \"numeric_string\" | null,\n      \"limit_unit\": \"{unit}\",\n      \"state\": \"Pass\" | \"Fail\" | \"gap\",\n      \"refs\": [\"t01:r...:c...\"],\n      \"auxiliary_refs\": [],\n      \"gap_reason\": \"\"\n    }}\n  ],\n  \"action\": \"Pass\" | \"Fail\" | \"Ask\" | \"Review\",\n  \"reason\": \"agreement\" | \"conflict\" | \"missing_rule\" | \"inseparable\",\n  \"suggested_ask\": [\"field_name_if_Ask_else_empty\"]\n}}",
+    "PROMPT_STD_RAG_R1_SYSTEM": "You are a component compliance verifier answering from retrieved specification pages. Use ONLY the retrieved excerpts and provided lot registry and known fields. Do not invent limits not shown in the excerpts. Return ONLY valid JSON.",
+    "PROMPT_STD_RAG_R1_USER_TEMPLATE": "Task: {task}\nMeasured reading: {reading} {unit}\nKnown fields: {known_json}\nAskable missing fields and positive costs: {ask_costs_json}\nLot registry: {registry_json}\n\nRetrieved specification excerpts:\n{evidence_text}\n\nInstructions (Round 1):\nExtract the relevant specification criteria from the retrieved excerpts for the feasible worlds matching the lot registry and known fields. For each world you identify, provide `facts`, `op`, `limit`, `limit_unit`, `state` (`Pass`, `Fail`, or `gap` if not visible in retrieved excerpts), and exact `refs` coordinate(s). Return ONLY JSON:\n{{\n  \"branches\": [\n    {{\n      \"facts\": {{\"field_name\": \"exact_string_value\"}},\n      \"op\": \"<=\" | \"<\" | null,\n      \"limit\": \"numeric_string\" | null,\n      \"limit_unit\": \"{unit}\",\n      \"state\": \"Pass\" | \"Fail\" | \"gap\",\n      \"refs\": [\"p01:r...:c...\"],\n      \"gap_reason\": \"\"\n    }}\n  ]\n}}",
+    "PROMPT_STD_RAG_R2_USER_TEMPLATE": "Task: {task}\nMeasured reading: {reading} {unit}\nKnown fields: {known_json}\nAskable missing fields and positive costs: {ask_costs_json}\nLot registry: {registry_json}\n\nRetrieved specification excerpts:\n{evidence_text}\n\nRound 1 extraction and calculator feedback:\n{feedback_json}\n\nInstructions (Round 2):\nFinalize your compliance decision (`Pass`, `Fail`, `Ask`, or `Review`), `reason` (`agreement`, `conflict`, `missing_rule`, or `inseparable`), revised `branches` with exact `refs`, and `ask` (list of fields to request in one round if `action==\"Ask\"`, else `[]`). Do NOT pre-fill replies. Return ONLY JSON:\n{{\n  \"branches\": [\n    {{\n      \"facts\": {{\"field_name\": \"exact_string_value\"}},\n      \"op\": \"<=\" | \"<\" | null,\n      \"limit\": \"numeric_string\" | null,\n      \"limit_unit\": \"{unit}\",\n      \"state\": \"Pass\" | \"Fail\" | \"gap\",\n      \"refs\": [\"p01:r...:c...\"],\n      \"gap_reason\": \"\"\n    }}\n  ],\n  \"action\": \"Pass\" | \"Fail\" | \"Ask\" | \"Review\",\n  \"reason\": \"agreement\" | \"conflict\" | \"missing_rule\" | \"inseparable\",\n  \"ask\": []\n}}"
+  },
+  "protocol_snapshot": {
+    "name": "InspectRAG_P5_v1_proposed",
+    "repository": "ReyRen/InspectRAG",
+    "base": "823d209c918accb72db23a3057cb8fb1f8235353",
+    "state": "DESIGN_NOT_A_FROZEN_TEST",
+    "scope": "single scalar upper limit, complete finite legal lot, valid procedure",
+    "actions": [
+      "Pass",
+      "Fail",
+      "Ask",
+      "Review",
+      "Error"
+    ],
+    "seed": 20261222,
+    "one_request": true,
+    "all_legal_replies": true,
+    "primary_price": "unit",
+    "raw_control": "same_llm_multibranch_plus_greedy",
+    "raw_candidate": "full",
+    "raw_shared_extraction": true,
+    "primary_scope": "large",
+    "controlled": {
+      "core": [
+        "A",
+        "B",
+        "U",
+        "P",
+        "F",
+        "D",
+        "D_known",
+        "D_neg"
+      ],
+      "C1": {
+        "required": [
+          "U",
+          "D",
+          "B",
+          "D_known"
+        ],
+        "endpoint": "four_correct_actions_and_complete_proofs_plus_U_all_replies"
+      },
+      "C2": {
+        "required": [
+          "P",
+          "U",
+          "F"
+        ],
+        "endpoint": "three_correct_actions_and_complete_proofs_plus_U_all_replies"
+      },
+      "C3": {
+        "required": "all large-scope ambiguous Q interval representatives, one per large interval",
+        "endpoint": "verified_all_replies_and_minimum_for_every_required_Q",
+        "separate": "predeclared_pair_swap_then_loss_and_predicted_patterns",
+        "pattern_check": "At fixed scope and cost, both R+a and R+b minimal sufficient at one reading, R+b minimal sufficient but R+a insufficient at another. Preserve all alternate solutions and witnesses.",
+        "secondary_frozen_curve": "Apply Q_anchor extracted limits to other readouts without re-extraction. Resolve hidden missing-world errors as unverified.",
+        "unanimous": "Raw model calls retained, no prefilled action; report separately."
+      },
+      "analytic_intervals": "all union cut points, endpoints checked offline; representative per feasible interval",
+      "small_scope": "paired diagnostic only",
+      "mechanism_only": "D_neg; ABU binding; UPFD legacy; proof completeness; frozen branch replay"
+    },
+    "integration": {
+      "id": "E1",
+      "main": [
+        "A",
+        "B",
+        "U",
+        "P",
+        "F"
+      ],
+      "separate": [
+        "Q_anchor"
+      ],
+      "methods": [
+        "standard_rag",
+        "same_llm_multibranch_plus_greedy",
+        "full"
+      ],
+      "same_language_all_normative_pages": true,
+      "top_pages": 4,
+      "characters_per_page": 2400,
+      "k1": 1.5,
+      "b": 0.75,
+      "exclude_masks": true,
+      "dev_max_calls_per_complete_family": 24
+    },
+    "generation": {
+      "backbone": "Qwen3.8-27B",
+      "rounds_per_input": 2,
+      "max_output_tokens_per_round": 4096,
+      "temperature": 0.0,
+      "reply_resolution_llm_calls": 0,
+      "status": "development dry-run and freeze before any new-source predictions"
+    },
+    "data": {
+      "primary_tier": "not_reached",
+      "separate_tiers": [
+        "budget_no_locator",
+        "screened_or_located"
+      ],
+      "exclude_p4_clusters": true,
+      "exclude_legacy_gold_norm_pages": true,
+      "family_limit_per_cluster": 1,
+      "max_regular_families_per_tier": [
+        5,
+        2,
+        8
+      ],
+      "primary_order": [
+        "source_cluster",
+        "doc_id",
+        "page",
+        "block_idx",
+        "row",
+        "column"
+      ]
+    },
+    "inference": {
+      "unit": "source_cluster",
+      "draws": 20000,
+      "holm_planned": 3,
+      "minimum_clusters_for_inference": 10,
+      "default": "descriptive"
+    },
+    "dev_only": {
+      "source": "en_manual_007",
+      "page": 8,
+      "block_idx": 90,
+      "operator": "<=",
+      "voltage_groups": [
+        6,
+        8
+      ],
+      "common": [
+        "readout_temp"
+      ],
+      "coarse": "case_code",
+      "fine": "cap_uF",
+      "small": [
+        "T1",
+        "T2"
+      ],
+      "large": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "cuts": 10,
+      "intervals": 11,
+      "raw_input_count": 30,
+      "T4_thresholds_25C": {
+        "2200": "6",
+        "1800": "7"
+      }
+    },
+    "candidate_order": "Freeze both primary and budget_no_locator screening before predictions; report separately. screened_or_located is not scheduled."
+  }
+}
