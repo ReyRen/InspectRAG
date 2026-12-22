@@ -1,0 +1,97 @@
+{
+  "status": "DEV_ONLY_OFFLINE_REPLAY",
+  "freeze_id": "P6-DEV-fca478fdb71c",
+  "formal_families_adjudicated": 0,
+  "archived_responses": 46,
+  "missing_counted_as_error": 0,
+  "scopes": {
+    "small": {
+      "visible": {
+        "n": 11,
+        "valid_vectors": 11,
+        "distinct_vectors": 1,
+        "complete_correct": 11,
+        "outcome_min": 11,
+        "strict": 11,
+        "pattern_only": 11,
+        "pattern_proven": 11,
+        "all_minimal_ok": 11,
+        "risk_n": 10,
+        "potential_false_pass": 0,
+        "potential_false_fail": 0,
+        "direct_n": 5,
+        "direct_ok": 5,
+        "saving_n": 4,
+        "saving_ok": 4,
+        "errors": 0
+      },
+      "hidden": {
+        "n": 11,
+        "valid_vectors": 11,
+        "distinct_vectors": 1,
+        "complete_correct": 11,
+        "outcome_min": 11,
+        "strict": 11,
+        "pattern_only": 11,
+        "pattern_proven": 11,
+        "all_minimal_ok": 11,
+        "risk_n": 10,
+        "potential_false_pass": 0,
+        "potential_false_fail": 0,
+        "direct_n": 5,
+        "direct_ok": 5,
+        "saving_n": 4,
+        "saving_ok": 4,
+        "errors": 0
+      },
+      "binding_visible_hidden": {
+        "11": 11
+      },
+      "repeat_mismatch": false
+    },
+    "large": {
+      "visible": {
+        "n": 11,
+        "valid_vectors": 11,
+        "distinct_vectors": 1,
+        "complete_correct": 11,
+        "outcome_min": 11,
+        "strict": 11,
+        "pattern_only": 11,
+        "pattern_proven": 11,
+        "all_minimal_ok": 11,
+        "risk_n": 10,
+        "potential_false_pass": 0,
+        "potential_false_fail": 0,
+        "direct_n": 2,
+        "direct_ok": 2,
+        "saving_n": 1,
+        "saving_ok": 1,
+        "errors": 0
+      },
+      "hidden": {
+        "n": 11,
+        "valid_vectors": 11,
+        "distinct_vectors": 1,
+        "complete_correct": 11,
+        "outcome_min": 11,
+        "strict": 11,
+        "pattern_only": 11,
+        "pattern_proven": 11,
+        "all_minimal_ok": 11,
+        "risk_n": 10,
+        "potential_false_pass": 0,
+        "potential_false_fail": 0,
+        "direct_n": 2,
+        "direct_ok": 2,
+        "saving_n": 1,
+        "saving_ok": 1,
+        "errors": 0
+      },
+      "binding_visible_hidden": {
+        "11": 11
+      },
+      "repeat_mismatch": false
+    }
+  }
+}

@@ -1,0 +1,5 @@
+﻿tier,cluster,family,scope,analysis_status,phase,eligibility,saving_n,saving_yes,pair_eligible,swap_then_loss,same_minimum_and_optimal,n_local,n_both,n_visible_only,n_hidden_only,n_both_wrong,binding_delta_H_minus_V,n_fail_possible,V_false_pass,H_false_pass,n_direct,V_direct_ok,H_direct_ok,n_saving,V_saving_verified,H_saving_verified,V_errors,H_errors,witness_path
+excluded_p4_family_dev_only,CLU_EN_VISHAY_39006_DEV,DEV_CLR69,small,DEV_ONLY_DIAGNOSTIC,development,DEV_EXPOSED_NOT_FORMAL,3,1,1,0,0,11,11,0,0,0,0.0,10,0,0,5,5,5,4,4,4,0,0,scores/events.csv
+excluded_p4_family_dev_only,CLU_EN_VISHAY_39006_DEV,DEV_CLR69,large,DEV_ONLY_DIAGNOSTIC,development,DEV_EXPOSED_NOT_FORMAL,9,1,1,1,1,11,11,0,0,0,0.0,10,0,0,2,2,2,1,1,1,0,0,scores/events.csv
+not_reached,ALL_5_CLUSTERS_UNASSESSED,NONE_ADJUDICATED,NA,UNASSESSED_PENDING_DUAL_REVIEW,formal_not_executed,0_ADJUDICATED,,,,,,,,,,,,,,,,,,,,,,,source_screen.csv
+budget_no_locator,ALL_2_CLUSTERS_UNASSESSED,NONE_ADJUDICATED,NA,UNASSESSED_PENDING_DUAL_REVIEW,formal_not_executed,0_ADJUDICATED,,,,,,,,,,,,,,,,,,,,,,,source_screen.csv

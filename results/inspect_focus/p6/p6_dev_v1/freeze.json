@@ -1,0 +1,21 @@
+{
+  "freeze_id": "P6-DEV-fca478fdb71c",
+  "status": "DEV_ONLY_UNADJUDICATED_FOR_FORMAL_INFERENCE",
+  "formal_authorized": false,
+  "locked_at_utc": "2026-12-22T08:43:29.045804+00:00",
+  "design_id": "P6-DESIGN-548b0c3c894c",
+  "model": "Qwen3.8-27B",
+  "temperature": 0.0,
+  "max_tokens": 4096,
+  "max_retries": 0,
+  "seed": 20261222,
+  "jobs_expected": 46,
+  "files_sha256": {
+    "design.json": "8e3e6f9e9b32f53cca2855888e6e39c3dba40f44e430935e2ca4b9e4e2678646",
+    "public/jobs.jsonl": "e817573a578e6718a7fe9df1d2f4cd87cde5129e4a360e7da449df0bd9dc905d",
+    "private/roster.jsonl": "a405c71770c3124ee1469a2273b721735520fc5f6861e47b5f0fd6e569686af2",
+    "private/items.jsonl": "804fda76e803acdc733b89426d9b7049382e79cc7d0010a78f60cd47cfa24669",
+    "private/score_rows.jsonl": "8e57599fb7b2af34164ed1e627f0c8620f1a26993ba545901ae337edecb26724",
+    "roster.csv": "96d0aa76061a9894d2d33caea21f7cc41f657a15b6640ceb5a2163a8813b30b7"
+  }
+}
