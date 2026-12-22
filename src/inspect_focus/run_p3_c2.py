@@ -766,10 +766,28 @@ async def run_arm_full(
 
 
 # ---------------------------------------------------------------------------
-# Offline Isolation Replay (zero extra LLM calls, zero gold back-filling!)
+# Offline Isolation Replay (reads UNPROCESSED Round-2 call2_arithmetic_traces!)
 # ---------------------------------------------------------------------------
+def _aggregate_states(states: list[str], ignore_gap: bool = False) -> str:
+    s = set(states)
+    if ignore_gap:
+        s.discard("gap")
+    if not s or "gap" in s:
+        return "Review"
+    if s == {"Pass", "Fail"}:
+        return "Ask"
+    if s == {"Pass"}:
+        return "Pass"
+    if s == {"Fail"}:
+        return "Fail"
+    return "Error"
+
+
 def run_isolation_replay(raw_dir: Path, prepared_dir: Path, out_path: Path) -> dict[str, Any]:
-    """Replay visible-only vs independent-scope coverage rules on saved intermediate branches."""
+    """Replay visible-only, returned-with-raw-gaps, and saved-scope checks directly from
+    unprocessed Round-2 `call2_arithmetic_traces` (NEVER from post-merged `final_proof.branches`).
+    Zero LLM calls, zero gold back-filling.
+    """
     refs = {
         r["id"]: r
         for r in (
@@ -779,7 +797,11 @@ def run_isolation_replay(raw_dir: Path, prepared_dir: Path, out_path: Path) -> d
         )
     }
 
-    replay: dict[str, Any] = {"status": "OFFLINE_ISOLATION_REPLAY_ONLY", "model_calls": 0, "arms": {}}
+    replay: dict[str, Any] = {
+        "status": "OFFLINE_ISOLATION_REPLAY_FROM_CALL2_TRACES",
+        "model_calls": 0,
+        "arms": {},
+    }
     for arm in ("same_llm_multibranch", "full"):
         logs = [
             json.loads(l)
@@ -787,84 +809,90 @@ def run_isolation_replay(raw_dir: Path, prepared_dir: Path, out_path: Path) -> d
             if l.strip()
         ]
         per_item = []
-        vis_only_action_ok = 0
-        vis_only_d_false_pass = 0
-        cov_on_returned_ok = 0
-        indep_scope_replay_ok = 0
+        counts_21 = {"visible": 0, "returned": 0, "scope": 0, "actual": 0}
+        counts_12 = {"visible": 0, "returned": 0, "scope": 0, "actual": 0}
+        d_vis_pass = 0
+        d_act_pass = 0
+        trace_errors = 0
         indep_scope_available = 0
+        returned_to_actual_changes: list[str] = []
 
-        for lg in logs:
+        for idx, lg in enumerate(logs, start=1):
             cid = lg["id"]
             g = refs[cid]
             fp = lg.get("final_proof") or {}
-            branches = fp.get("branches") or []
+            traces = lg.get("call2_arithmetic_traces")
+            trace_err = lg.get("call2_arithmetic_error")
 
-            # 1. Visible-only replay (ignore gap branches)
-            if fp.get("action") == "Error" or not branches:
-                vis_act = "Error"
+            if trace_err or not isinstance(traces, list) or not traces:
+                trace_errors += 1
+                vis_act = ret_act = "Error"
+                indep_act = "Error" if arm == "full" else "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+                added_gaps = 0
             else:
-                vis_states = {b["state"] for b in branches if b.get("state") in ("Pass", "Fail")}
-                if not vis_states:
-                    vis_act = "Review"
-                elif len(vis_states) == 1:
-                    vis_act = next(iter(vis_states))
+                raw_states = [
+                    "gap" if t.get("state") == "gap" else str(t.get("computed_state") or "Error")
+                    for t in traces
+                ]
+                vis_act = _aggregate_states(raw_states, ignore_gap=True)
+                ret_act = _aggregate_states(raw_states, ignore_gap=False)
+                added_gaps = 0
+
+                scope = lg.get("audited_independent_scope")
+                if arm == "full" and isinstance(scope, dict) and scope.get("feasible_worlds"):
+                    indep_scope_available += 1
+                    scope_keys = {tuple(sorted(_clean_facts(w).items())) for w in scope["feasible_worlds"] if _clean_facts(w)}
+                    trace_keys = {tuple(sorted(_clean_facts(t.get("facts")).items())) for t in traces}
+                    added_gaps = len(scope_keys - trace_keys)
+                    indep_act = _aggregate_states(raw_states + ["gap"] * added_gaps, ignore_gap=False)
                 else:
-                    vis_act = "Ask"
-            vis_only_action_ok += int(vis_act == g["action"])
-            if g["slot"] == "D" and vis_act == "Pass":
-                vis_only_d_false_pass += 1
+                    indep_act = "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
 
-            # 2. Coverage-rule replay on returned branches (without adding missing worlds from gold!)
-            if fp.get("action") == "Error" or not branches:
-                ret_cov_act = "Error"
-            else:
-                all_st = {b.get("state") for b in branches}
-                if "gap" in all_st:
-                    ret_cov_act = "Review"
-                elif all_st == {"Pass"}:
-                    ret_cov_act = "Pass"
-                elif all_st == {"Fail"}:
-                    ret_cov_act = "Fail"
-                elif all_st == {"Pass", "Fail"}:
-                    ret_cov_act = "Ask"
-                else:
-                    ret_cov_act = "Error"
-            cov_on_returned_ok += int(ret_cov_act == g["action"])
+            actual_act = fp.get("action", "Error")
+            if ret_act != actual_act:
+                returned_to_actual_changes.append(f"{g['family']}/{g['slot']}")
+            if g["slot"] == "D":
+                if vis_act == "Pass":
+                    d_vis_pass += 1
+                if actual_act == "Pass":
+                    d_act_pass += 1
 
-            # 3. Independent-scope coverage replay (ONLY if arm saved independent_scope at prediction time!)
-            scope = lg.get("audited_independent_scope")
-            if isinstance(scope, dict) and scope.get("feasible_worlds") and fp.get("action") != "Error":
-                indep_scope_available += 1
-                indep_act, _, _ = formal_decide_from_scope(
-                    [_clean_facts(w) for w in scope["feasible_worlds"] if _clean_facts(w)],
-                    branches,
-                )
-                indep_scope_replay_ok += int(indep_act == g["action"])
-            else:
-                indep_act = "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+            for k, v in [("visible", vis_act), ("returned", ret_act), ("actual", actual_act)]:
+                if v == g["action"]:
+                    counts_21[k] += 1
+                    if g["main"]:
+                        counts_12[k] += 1
+            if arm == "full" and indep_act == g["action"]:
+                counts_21["scope"] += 1
+                if g["main"]:
+                    counts_12["scope"] += 1
 
             per_item.append({
+                "raw_line": idx,
                 "id": cid,
                 "family": g["family"],
                 "slot": g["slot"],
+                "main": bool(g["main"]),
                 "expected_action": g["action"],
-                "actual_action": fp.get("action"),
-                "visible_only_replay": vis_act,
-                "coverage_on_returned_branches_replay": ret_cov_act,
+                "visible_only": vis_act,
+                "returned_with_raw_gaps": ret_act,
                 "independent_scope_replay": indep_act,
+                "actual_action": actual_act,
+                "added_gaps_from_scope": added_gaps,
             })
 
-        replay["arms"][arm] = {
+        arm_summary: dict[str, Any] = {
             "n_items": len(logs),
-            "visible_only_replay_action_ok_of_21": vis_only_action_ok,
-            "visible_only_replay_D_false_pass_of_3": vis_only_d_false_pass,
-            "coverage_on_returned_branches_action_ok_of_21": cov_on_returned_ok,
+            "trace_errors": trace_errors,
+            "actions_21": {k: counts_21[k] for k in (["visible", "returned", "scope", "actual"] if arm == "full" else ["visible", "returned", "actual"])},
+            "actions_12_main": {k: counts_12[k] for k in (["visible", "returned", "scope", "actual"] if arm == "full" else ["visible", "returned", "actual"])},
+            "returned_to_actual_changes": returned_to_actual_changes,
+            "D_visible_false_pass_of_3": d_vis_pass,
+            "D_actual_false_pass_of_3": d_act_pass,
             "independent_scope_saved_items": indep_scope_available,
-            "independent_scope_replay_action_ok": (
-                indep_scope_replay_ok if indep_scope_available == len(logs) else "UNATTRIBUTABLE"
-            ),
             "per_item": per_item,
         }
+        replay["arms"][arm] = arm_summary
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(replay, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -949,11 +977,13 @@ def main() -> None:
     ap.add_argument("--max-concurrency", type=int, default=6)
     ap.add_argument("--replay-only", action="store_true")
     ap.add_argument("--prepared-dir", type=Path, default=None)
+    ap.add_argument("--replay-out", type=Path, default=None)
     args = ap.parse_args()
 
     if args.replay_only:
         assert args.prepared_dir is not None
-        res = run_isolation_replay(args.out / "raw", args.prepared_dir, args.out / "logic" / "isolation_replay.json")
+        out_p = args.replay_out or (args.out / "logic" / "isolation_replay.json")
+        res = run_isolation_replay(args.out / "raw", args.prepared_dir, out_p)
         print(json.dumps({k: v for k, v in res.items() if k != "arms"}, ensure_ascii=False, indent=2))
         for arm, info in res["arms"].items():
             print(arm, {k: v for k, v in info.items() if k != "per_item"})

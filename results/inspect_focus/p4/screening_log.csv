@@ -1,0 +1,20 @@
+﻿order,source_cluster,doc_ids,decision,locator,reason
+1,CLU_CONN_38999_599A,zh_spec_026;en_manual_002,INCLUDED_AS_IND1,en_manual_002 p.8 blk 132,"Clean 2-field (contact_size x seal_type), 6 worlds, 6 distinct max current limits (A, <=)"
+2,CLU_EN_JOHNSON_MMW,en_manual_001,SKIPPED_STRUCTURAL,N/A,Catalog tables are part-number/mechanical dimension listings without compact >=2-field acceptance limit matrix
+3,CLU_EN_MIL_STD_202G,en_spec_003,SKIPPED_STRUCTURAL,N/A,Test-method standard; acceptance limits deferred to individual component detail specs
+4,CLU_EN_NASA_EEE002,en_spec_007,SKIPPED_STRUCTURAL,N/A,Screening/qualification test matrices specify X/sampling plans rather than numeric part limit tables
+5,CLU_EN_VISHAY_39003,en_manual_005;en_manual_013,INCLUDED_AS_IND2,en_manual_005 p.12 blk 159,"Clean 3-field (rated_85C_V x temp_C x voltage_mode), 12 worlds, 11 distinct max voltage limits (V, <=)"
+6,CLU_EN_VISHAY_39006,en_manual_007;en_manual_008,INCLUDED_AS_IND3,en_manual_007 p.8 blk 90,"Clean 3-field (cap_uF, case_code, readout_temp), 8 worlds, 4 distinct max DCL limits (μA, <=)"
+7,CLU_EN_VISHAY_55182,en_manual_010,SKIPPED_BUDGET_CAP,p.2 blk 36 (dimensions),3 English clusters already filled; skipped before Chinese cluster scan
+8,CLU_EN_VISHAY_DIODES,en_manual_011,SKIPPED_BUDGET_CAP,N/A,3 English clusters already filled
+9,CLU_EN_VISHAY_MILCER,en_manual_006;en_manual_015,SKIPPED_BUDGET_CAP,N/A,3 English clusters already filled
+10,CLU_EN_VISHAY_PREC_RES,en_manual_017,SKIPPED_STRUCTURAL,p.1 blk 14,1-field (model -> single power/voltage limit per row)
+11,CLU_ZH_4326_ALEL,zh_spec_014,SKIPPED_STRUCTURAL,p.13 blk 157,Inspection plan table references external clause numbers without inline multi-field numeric limit matrix
+12,CLU_ZH_707_XTAL,zh_manual_002,SKIPPED_STRUCTURAL,p.3 blk 38,1-field (frequency band -> single resistance limit)
+13,CLU_ZH_795_HUAXING,zh_manual_012,SKIPPED_STRUCTURAL,p.32 blk 284,1-field part-number catalog rows
+14,CLU_ZH_873_DIODE,zh_manual_001,INCLUDED_AS_IND4,zh_manual_001 p.1 blk 21,"Clean 2-field Chinese spec (model x voltage_type), 6 worlds, 6 distinct max reverse voltage limits (V, <=)"
+15,CLU_ZH_877_WEIGUANG,zh_manual_011,NOT_REACHED_QUOTA_MET,N/A,Pre-registered 4-cluster independent P4 pilot quota reached (3 EN + 1 ZH)
+16,CLU_ZH_893_YONGXING,zh_manual_005;zh_spec_003,NOT_REACHED_QUOTA_MET,N/A,Quota reached
+17,CLU_ZH_SUZHOU_OPTO,zh_manual_004,NOT_REACHED_QUOTA_MET,N/A,Quota reached
+18,CLU_ZH_YUNKE_PASSIVE,zh_manual_003,NOT_REACHED_QUOTA_MET,N/A,Quota reached
+19,CLU_ZH_ZHENHUAFU_MAG,zh_manual_007,NOT_REACHED_QUOTA_MET,N/A,Quota reached
