@@ -1,0 +1,333 @@
+{
+  "status": "STRICT_PUBLIC_PROVENANCE_REGRADE_ONLY",
+  "model_calls": 0,
+  "archived_p2_strict_regrade": {
+    "simple_field_filter": {
+      "n": 9,
+      "strict_exact": 0,
+      "worlds_only": 8,
+      "failed": [
+        {
+          "item": "A/A",
+          "issues": {
+            "(('phase', '初始'), ('shape', '直式'))": {
+              "resolved_refs": [
+                "e04:r4:c1",
+                "e04:r4:c3",
+                "e04:r4:c5",
+                "e04:r7:c1",
+                "e04:r7:c3"
+              ],
+              "rejected": [],
+              "missing_required": [
+                "e03:governing_clause"
+              ],
+              "extra": [
+                "e04:r4:c3",
+                "e04:r4:c5",
+                "e04:r7:c1",
+                "e04:r7:c3"
+              ]
+            }
+          }
+        },
+        {
+          "item": "A/B",
+          "issues": {
+            "(('phase', '环境试验后'), ('shape', '直式'))": {
+              "resolved_refs": [
+                "e04:r4:c2",
+                "e04:r7:c2"
+              ],
+              "rejected": [],
+              "missing_required": [
+                "e03:governing_clause"
+              ],
+              "extra": [
+                "e04:r7:c2"
+              ]
+            }
+          }
+        },
+        {
+          "item": "A/U",
+          "issues": {
+            "(('phase', '初始'), ('shape', '直式'))": {
+              "resolved_refs": [
+                "e04:r4:c1",
+                "e04:r4:c3",
+                "e04:r4:c5",
+                "e04:r7:c1",
+                "e04:r7:c3"
+              ],
+              "rejected": [],
+              "missing_required": [
+                "e03:governing_clause"
+              ],
+              "extra": [
+                "e04:r4:c3",
+                "e04:r4:c5",
+                "e04:r7:c1",
+                "e04:r7:c3"
+              ]
+            },
+            "(('phase', '环境试验后'), ('shape', '直式'))": {
+              "resolved_refs": [
+                "e04:r4:c2",
+                "e04:r7:c2"
+              ],
+              "rejected": [],
+              "missing_required": [
+                "e03:governing_clause"
+              ],
+              "extra": [
+                "e04:r7:c2"
+              ]
+            }
+          }
+        },
+        {
+          "item": "B/A",
+          "issues": {
+            "(('program', '2000h_85C'), ('readout_C', '25'))": {
+              "resolved_refs": [
+                "e04:text_blk_51"
+              ],
+              "rejected": [],
+              "missing_required": [
+                "e05:formula",
+                "e10:L3"
+              ],
+              "extra": []
+            }
+          }
+        },
+        {
+          "item": "B/B",
+          "issues": {
+            "(('program', '2000h_85C'), ('readout_C', '85'))": {
+              "resolved_refs": [],
+              "rejected": [],
+              "missing_required": [
+                "e05:formula",
+                "e10:L8"
+              ],
+              "extra": []
+            }
+          }
+        },
+        {
+          "item": "B/U",
+          "issues": {
+            "(('program', '2000h_85C'), ('readout_C', '25'))": {
+              "resolved_refs": [
+                "e04:text_blk_51"
+              ],
+              "rejected": [],
+              "missing_required": [
+                "e05:formula",
+                "e10:L3"
+              ],
+              "extra": []
+            },
+            "(('program', '2000h_85C'), ('readout_C', '85'))": {
+              "resolved_refs": [],
+              "rejected": [],
+              "missing_required": [
+                "e05:formula",
+                "e10:L8"
+              ],
+              "extra": []
+            }
+          }
+        },
+        {
+          "item": "C/A",
+          "issues": {
+            "(('cap_uF', '10'), ('case', 'B'), ('readout_C', '25'))": {
+              "resolved_refs": [
+                "REJECT:cell_value_mismatch:t01:r4:c3",
+                "REJECT:cell_value_mismatch:t01:r4:c5",
+                "REJECT:cell_value_mismatch:t01:r6:c3",
+                "REJECT:cell_value_mismatch:t01:r6:c5",
+                "REJECT:cell_value_mismatch:t01:r7:c3",
+                "REJECT:cell_value_mismatch:t01:r7:c5",
+                "REJECT:cell_value_mismatch:t01:r8:c3",
+                "REJECT:cell_value_mismatch:t01:r8:c5",
+                "REJECT:cell_value_mismatch:t01:r11:c3",
+                "REJECT:cell_value_mismatch:t01:r11:c5"
+              ],
+              "rejected": [
+                "REJECT:cell_value_mismatch:t01:r4:c3",
+                "REJECT:cell_value_mismatch:t01:r4:c5",
+                "REJECT:cell_value_mismatch:t01:r6:c3",
+                "REJECT:cell_value_mismatch:t01:r6:c5",
+                "REJECT:cell_value_mismatch:t01:r7:c3",
+                "REJECT:cell_value_mismatch:t01:r7:c5",
+                "REJECT:cell_value_mismatch:t01:r8:c3",
+                "REJECT:cell_value_mismatch:t01:r8:c5",
+                "REJECT:cell_value_mismatch:t01:r11:c3",
+                "REJECT:cell_value_mismatch:t01:r11:c5"
+              ],
+              "missing_required": [
+                "t01:r7:c3"
+              ],
+              "extra": [
+                "REJECT:cell_value_mismatch:t01:r11:c3",
+                "REJECT:cell_value_mismatch:t01:r11:c5",
+                "REJECT:cell_value_mismatch:t01:r4:c3",
+                "REJECT:cell_value_mismatch:t01:r4:c5",
+                "REJECT:cell_value_mismatch:t01:r6:c3",
+                "REJECT:cell_value_mismatch:t01:r6:c5",
+                "REJECT:cell_value_mismatch:t01:r7:c3",
+                "REJECT:cell_value_mismatch:t01:r7:c5",
+                "REJECT:cell_value_mismatch:t01:r8:c3",
+                "REJECT:cell_value_mismatch:t01:r8:c5"
+              ]
+            }
+          }
+        },
+        {
+          "item": "C/B",
+          "issues": {
+            "(('cap_uF', '10'), ('case', 'B'), ('readout_C', '85'))": {
+              "resolved_refs": [
+                "REJECT:cell_value_mismatch:t01:r6:c4",
+                "REJECT:cell_value_mismatch:t01:r7:c4",
+                "REJECT:cell_value_mismatch:t01:r8:c4",
+                "REJECT:cell_value_mismatch:t01:r11:c4"
+              ],
+              "rejected": [
+                "REJECT:cell_value_mismatch:t01:r6:c4",
+                "REJECT:cell_value_mismatch:t01:r7:c4",
+                "REJECT:cell_value_mismatch:t01:r8:c4",
+                "REJECT:cell_value_mismatch:t01:r11:c4"
+              ],
+              "missing_required": [
+                "t01:r7:c4"
+              ],
+              "extra": [
+                "REJECT:cell_value_mismatch:t01:r11:c4",
+                "REJECT:cell_value_mismatch:t01:r6:c4",
+                "REJECT:cell_value_mismatch:t01:r7:c4",
+                "REJECT:cell_value_mismatch:t01:r8:c4"
+              ]
+            }
+          }
+        },
+        {
+          "item": "C/U",
+          "issues": {
+            "(('cap_uF', '10'), ('case', 'B'), ('readout_C', '11'))": {
+              "reason": "unexpected_world",
+              "resolved_refs": []
+            },
+            "(('cap_uF', '10'), ('case', 'B'), ('readout_C', '25'))": {
+              "resolved_refs": [
+                "REJECT:cell_value_mismatch:t01:r4:c3",
+                "REJECT:cell_value_mismatch:t01:r4:c5",
+                "REJECT:cell_value_mismatch:t01:r6:c3",
+                "REJECT:cell_value_mismatch:t01:r6:c5",
+                "REJECT:cell_value_mismatch:t01:r7:c3",
+                "REJECT:cell_value_mismatch:t01:r7:c5",
+                "REJECT:cell_value_mismatch:t01:r8:c3",
+                "REJECT:cell_value_mismatch:t01:r8:c5",
+                "REJECT:cell_value_mismatch:t01:r11:c3",
+                "REJECT:cell_value_mismatch:t01:r11:c5"
+              ],
+              "rejected": [
+                "REJECT:cell_value_mismatch:t01:r4:c3",
+                "REJECT:cell_value_mismatch:t01:r4:c5",
+                "REJECT:cell_value_mismatch:t01:r6:c3",
+                "REJECT:cell_value_mismatch:t01:r6:c5",
+                "REJECT:cell_value_mismatch:t01:r7:c3",
+                "REJECT:cell_value_mismatch:t01:r7:c5",
+                "REJECT:cell_value_mismatch:t01:r8:c3",
+                "REJECT:cell_value_mismatch:t01:r8:c5",
+                "REJECT:cell_value_mismatch:t01:r11:c3",
+                "REJECT:cell_value_mismatch:t01:r11:c5"
+              ],
+              "missing_required": [
+                "t01:r7:c3"
+              ],
+              "extra": [
+                "REJECT:cell_value_mismatch:t01:r11:c3",
+                "REJECT:cell_value_mismatch:t01:r11:c5",
+                "REJECT:cell_value_mismatch:t01:r4:c3",
+                "REJECT:cell_value_mismatch:t01:r4:c5",
+                "REJECT:cell_value_mismatch:t01:r6:c3",
+                "REJECT:cell_value_mismatch:t01:r6:c5",
+                "REJECT:cell_value_mismatch:t01:r7:c3",
+                "REJECT:cell_value_mismatch:t01:r7:c5",
+                "REJECT:cell_value_mismatch:t01:r8:c3",
+                "REJECT:cell_value_mismatch:t01:r8:c5"
+              ]
+            },
+            "(('cap_uF', '10'), ('case', 'B'), ('readout_C', '85'))": {
+              "resolved_refs": [
+                "REJECT:cell_value_mismatch:t01:r6:c4",
+                "REJECT:cell_value_mismatch:t01:r7:c4",
+                "REJECT:cell_value_mismatch:t01:r8:c4",
+                "REJECT:cell_value_mismatch:t01:r11:c4"
+              ],
+              "rejected": [
+                "REJECT:cell_value_mismatch:t01:r6:c4",
+                "REJECT:cell_value_mismatch:t01:r7:c4",
+                "REJECT:cell_value_mismatch:t01:r8:c4",
+                "REJECT:cell_value_mismatch:t01:r11:c4"
+              ],
+              "missing_required": [
+                "t01:r7:c4"
+              ],
+              "extra": [
+                "REJECT:cell_value_mismatch:t01:r11:c4",
+                "REJECT:cell_value_mismatch:t01:r6:c4",
+                "REJECT:cell_value_mismatch:t01:r7:c4",
+                "REJECT:cell_value_mismatch:t01:r8:c4"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "same_llm_multiselect": {
+      "n": 9,
+      "strict_exact": 7,
+      "worlds_only": 7,
+      "failed": [
+        {
+          "item": "B/U",
+          "issues": {}
+        },
+        {
+          "item": "C/A",
+          "issues": {}
+        }
+      ]
+    },
+    "full": {
+      "n": 9,
+      "strict_exact": 9,
+      "worlds_only": 9,
+      "failed": []
+    }
+  },
+  "destructive_negative_tests": {
+    "destruct_A_drop_center_col_and_quote": {
+      "n": 3,
+      "strict_exact": 0,
+      "rejected_all": true
+    },
+    "destruct_B_replace_formula_b52_with_title_b50": {
+      "n": 3,
+      "strict_exact": 0,
+      "rejected_all": true
+    },
+    "destruct_C_drop_metric_col_and_quote": {
+      "n": 3,
+      "strict_exact": 0,
+      "rejected_all": true
+    }
+  },
+  "all_three_destructive_tests_rejected": true
+}

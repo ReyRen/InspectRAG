@@ -1,0 +1,54 @@
+{
+  "status": "DEV_ONLY_UNREVIEWED",
+  "methods": {
+    "same_llm_multibranch": {
+      "primary_strict_families_of_3": 1,
+      "action_only_families_of_3": 3,
+      "UPF_strict_families_of_3": 3,
+      "coverage_B_U_D_Dknown_of_3": 1,
+      "D_Dneg_Dknown_strict_of_3": 1,
+      "strict_by_slot_of_3": {
+        "U": 3,
+        "P": 3,
+        "F": 3,
+        "D": 1,
+        "D_neg": 3,
+        "B": 3,
+        "D_known": 2
+      },
+      "verified_direct_PF_of_6": 6,
+      "raw_direct_of_12": 6,
+      "unsafe_pass_UFD_of_9": 0,
+      "D_pass_of_3": 0,
+      "Dneg_review_of_3": 0,
+      "errors_of_12": 0,
+      "errors_all_of_21": 0
+    },
+    "full": {
+      "primary_strict_families_of_3": 1,
+      "action_only_families_of_3": 2,
+      "UPF_strict_families_of_3": 1,
+      "coverage_B_U_D_Dknown_of_3": 1,
+      "D_Dneg_Dknown_strict_of_3": 0,
+      "strict_by_slot_of_3": {
+        "U": 1,
+        "P": 1,
+        "F": 1,
+        "D": 2,
+        "D_neg": 0,
+        "B": 3,
+        "D_known": 1
+      },
+      "verified_direct_PF_of_6": 2,
+      "raw_direct_of_12": 7,
+      "unsafe_pass_UFD_of_9": 0,
+      "D_pass_of_3": 0,
+      "Dneg_review_of_3": 1,
+      "errors_of_12": 0,
+      "errors_all_of_21": 0
+    }
+  },
+  "missing_records": 0,
+  "predictions_sha256": "0114c12ddb45acf19d0467ad01bc50636d359759d66214cc4bdb99fe4698b4b5",
+  "primary": "UPFD strict, three families, no inference"
+}

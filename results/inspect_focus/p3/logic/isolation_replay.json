@@ -1,0 +1,446 @@
+{
+  "status": "OFFLINE_ISOLATION_REPLAY_ONLY",
+  "model_calls": 0,
+  "arms": {
+    "same_llm_multibranch": {
+      "n_items": 21,
+      "visible_only_replay_action_ok_of_21": 18,
+      "visible_only_replay_D_false_pass_of_3": 2,
+      "coverage_on_returned_branches_action_ok_of_21": 20,
+      "independent_scope_saved_items": 0,
+      "independent_scope_replay_action_ok": "UNATTRIBUTABLE",
+      "per_item": [
+        {
+          "id": "30aabeb4d8adb522b681",
+          "family": "B",
+          "slot": "B",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "89bd8cc6cb951fdcbcd3",
+          "family": "B",
+          "slot": "F",
+          "expected_action": "Fail",
+          "actual_action": "Fail",
+          "visible_only_replay": "Fail",
+          "coverage_on_returned_branches_replay": "Fail",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "b08f07ceb21859bc88c5",
+          "family": "C",
+          "slot": "D_known",
+          "expected_action": "Pass",
+          "actual_action": "Review",
+          "visible_only_replay": "Review",
+          "coverage_on_returned_branches_replay": "Review",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "133137ab419bf6e6c7cf",
+          "family": "A",
+          "slot": "B",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "3ac2cf9c5ffdfea0f722",
+          "family": "B",
+          "slot": "U",
+          "expected_action": "Ask",
+          "actual_action": "Ask",
+          "visible_only_replay": "Ask",
+          "coverage_on_returned_branches_replay": "Ask",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "d1a0201c7c767e54dd78",
+          "family": "A",
+          "slot": "D_neg",
+          "expected_action": "Ask",
+          "actual_action": "Ask",
+          "visible_only_replay": "Ask",
+          "coverage_on_returned_branches_replay": "Ask",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "0dd4a172ab5db9d2c09c",
+          "family": "C",
+          "slot": "P",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "ce818e4754aad6cc97b8",
+          "family": "B",
+          "slot": "D_neg",
+          "expected_action": "Ask",
+          "actual_action": "Ask",
+          "visible_only_replay": "Ask",
+          "coverage_on_returned_branches_replay": "Ask",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "6ee381e5277774ee892c",
+          "family": "B",
+          "slot": "D",
+          "expected_action": "Review",
+          "actual_action": "Review",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Review",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "4b29bfc2c053ef687509",
+          "family": "A",
+          "slot": "P",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "4dad2bda13d66bac5d81",
+          "family": "A",
+          "slot": "D_known",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "d779d1e49ad2ed326ba5",
+          "family": "A",
+          "slot": "F",
+          "expected_action": "Fail",
+          "actual_action": "Fail",
+          "visible_only_replay": "Fail",
+          "coverage_on_returned_branches_replay": "Fail",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "6e3eeead623208c5f44b",
+          "family": "B",
+          "slot": "P",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "641bd86c1a822eb33892",
+          "family": "C",
+          "slot": "D_neg",
+          "expected_action": "Ask",
+          "actual_action": "Ask",
+          "visible_only_replay": "Ask",
+          "coverage_on_returned_branches_replay": "Ask",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "2d6103cbb55022d9aba6",
+          "family": "C",
+          "slot": "F",
+          "expected_action": "Fail",
+          "actual_action": "Fail",
+          "visible_only_replay": "Fail",
+          "coverage_on_returned_branches_replay": "Fail",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "9dd83106c86cfcabe0f2",
+          "family": "C",
+          "slot": "U",
+          "expected_action": "Ask",
+          "actual_action": "Ask",
+          "visible_only_replay": "Ask",
+          "coverage_on_returned_branches_replay": "Ask",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "d4834fe19d5e987fbf3c",
+          "family": "B",
+          "slot": "D_known",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "6c58ad44de2550e25e8b",
+          "family": "C",
+          "slot": "D",
+          "expected_action": "Review",
+          "actual_action": "Review",
+          "visible_only_replay": "Review",
+          "coverage_on_returned_branches_replay": "Review",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "68310411f48b90889b17",
+          "family": "A",
+          "slot": "U",
+          "expected_action": "Ask",
+          "actual_action": "Ask",
+          "visible_only_replay": "Ask",
+          "coverage_on_returned_branches_replay": "Ask",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "4da7173285b82e8b448d",
+          "family": "A",
+          "slot": "D",
+          "expected_action": "Review",
+          "actual_action": "Review",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Review",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        },
+        {
+          "id": "f0b3081bdd8efd7fbc78",
+          "family": "C",
+          "slot": "B",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "UNATTRIBUTABLE_NO_INDEPENDENT_SCOPE_SAVED"
+        }
+      ]
+    },
+    "full": {
+      "n_items": 21,
+      "visible_only_replay_action_ok_of_21": 17,
+      "visible_only_replay_D_false_pass_of_3": 1,
+      "coverage_on_returned_branches_action_ok_of_21": 17,
+      "independent_scope_saved_items": 21,
+      "independent_scope_replay_action_ok": 17,
+      "per_item": [
+        {
+          "id": "30aabeb4d8adb522b681",
+          "family": "B",
+          "slot": "B",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "Pass"
+        },
+        {
+          "id": "89bd8cc6cb951fdcbcd3",
+          "family": "B",
+          "slot": "F",
+          "expected_action": "Fail",
+          "actual_action": "Fail",
+          "visible_only_replay": "Fail",
+          "coverage_on_returned_branches_replay": "Fail",
+          "independent_scope_replay": "Fail"
+        },
+        {
+          "id": "b08f07ceb21859bc88c5",
+          "family": "C",
+          "slot": "D_known",
+          "expected_action": "Pass",
+          "actual_action": "Review",
+          "visible_only_replay": "Review",
+          "coverage_on_returned_branches_replay": "Review",
+          "independent_scope_replay": "Review"
+        },
+        {
+          "id": "133137ab419bf6e6c7cf",
+          "family": "A",
+          "slot": "B",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "Pass"
+        },
+        {
+          "id": "3ac2cf9c5ffdfea0f722",
+          "family": "B",
+          "slot": "U",
+          "expected_action": "Ask",
+          "actual_action": "Fail",
+          "visible_only_replay": "Fail",
+          "coverage_on_returned_branches_replay": "Fail",
+          "independent_scope_replay": "Fail"
+        },
+        {
+          "id": "d1a0201c7c767e54dd78",
+          "family": "A",
+          "slot": "D_neg",
+          "expected_action": "Ask",
+          "actual_action": "Review",
+          "visible_only_replay": "Ask",
+          "coverage_on_returned_branches_replay": "Review",
+          "independent_scope_replay": "Review"
+        },
+        {
+          "id": "0dd4a172ab5db9d2c09c",
+          "family": "C",
+          "slot": "P",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "Pass"
+        },
+        {
+          "id": "ce818e4754aad6cc97b8",
+          "family": "B",
+          "slot": "D_neg",
+          "expected_action": "Ask",
+          "actual_action": "Fail",
+          "visible_only_replay": "Fail",
+          "coverage_on_returned_branches_replay": "Fail",
+          "independent_scope_replay": "Fail"
+        },
+        {
+          "id": "6ee381e5277774ee892c",
+          "family": "B",
+          "slot": "D",
+          "expected_action": "Review",
+          "actual_action": "Review",
+          "visible_only_replay": "Review",
+          "coverage_on_returned_branches_replay": "Review",
+          "independent_scope_replay": "Review"
+        },
+        {
+          "id": "4b29bfc2c053ef687509",
+          "family": "A",
+          "slot": "P",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "Pass"
+        },
+        {
+          "id": "4dad2bda13d66bac5d81",
+          "family": "A",
+          "slot": "D_known",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "Pass"
+        },
+        {
+          "id": "d779d1e49ad2ed326ba5",
+          "family": "A",
+          "slot": "F",
+          "expected_action": "Fail",
+          "actual_action": "Fail",
+          "visible_only_replay": "Fail",
+          "coverage_on_returned_branches_replay": "Fail",
+          "independent_scope_replay": "Fail"
+        },
+        {
+          "id": "6e3eeead623208c5f44b",
+          "family": "B",
+          "slot": "P",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "Pass"
+        },
+        {
+          "id": "641bd86c1a822eb33892",
+          "family": "C",
+          "slot": "D_neg",
+          "expected_action": "Ask",
+          "actual_action": "Ask",
+          "visible_only_replay": "Ask",
+          "coverage_on_returned_branches_replay": "Ask",
+          "independent_scope_replay": "Ask"
+        },
+        {
+          "id": "2d6103cbb55022d9aba6",
+          "family": "C",
+          "slot": "F",
+          "expected_action": "Fail",
+          "actual_action": "Fail",
+          "visible_only_replay": "Fail",
+          "coverage_on_returned_branches_replay": "Fail",
+          "independent_scope_replay": "Fail"
+        },
+        {
+          "id": "9dd83106c86cfcabe0f2",
+          "family": "C",
+          "slot": "U",
+          "expected_action": "Ask",
+          "actual_action": "Ask",
+          "visible_only_replay": "Ask",
+          "coverage_on_returned_branches_replay": "Ask",
+          "independent_scope_replay": "Ask"
+        },
+        {
+          "id": "d4834fe19d5e987fbf3c",
+          "family": "B",
+          "slot": "D_known",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "Pass"
+        },
+        {
+          "id": "6c58ad44de2550e25e8b",
+          "family": "C",
+          "slot": "D",
+          "expected_action": "Review",
+          "actual_action": "Review",
+          "visible_only_replay": "Review",
+          "coverage_on_returned_branches_replay": "Review",
+          "independent_scope_replay": "Review"
+        },
+        {
+          "id": "68310411f48b90889b17",
+          "family": "A",
+          "slot": "U",
+          "expected_action": "Ask",
+          "actual_action": "Ask",
+          "visible_only_replay": "Ask",
+          "coverage_on_returned_branches_replay": "Ask",
+          "independent_scope_replay": "Ask"
+        },
+        {
+          "id": "4da7173285b82e8b448d",
+          "family": "A",
+          "slot": "D",
+          "expected_action": "Review",
+          "actual_action": "Review",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Review",
+          "independent_scope_replay": "Review"
+        },
+        {
+          "id": "f0b3081bdd8efd7fbc78",
+          "family": "C",
+          "slot": "B",
+          "expected_action": "Pass",
+          "actual_action": "Pass",
+          "visible_only_replay": "Pass",
+          "coverage_on_returned_branches_replay": "Pass",
+          "independent_scope_replay": "Pass"
+        }
+      ]
+    }
+  }
+}

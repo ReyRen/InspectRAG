@@ -1,0 +1,104 @@
+{
+  "status": "POST_HOC_ARCHIVED_SCORER_ONLY",
+  "model_calls": 0,
+  "diagnostics": {
+    "archive": {
+      "simple_field_filter": {
+        "n": 9,
+        "exact": 0,
+        "worlds_only": 8,
+        "failed": [
+          "A/A",
+          "A/B",
+          "A/U",
+          "B/A",
+          "B/B",
+          "B/U",
+          "C/A",
+          "C/B",
+          "C/U"
+        ]
+      },
+      "same_llm_multiselect": {
+        "n": 9,
+        "exact": 7,
+        "worlds_only": 7,
+        "failed": [
+          "B/U",
+          "C/A"
+        ]
+      },
+      "full": {
+        "n": 9,
+        "exact": 9,
+        "worlds_only": 9,
+        "failed": []
+      }
+    },
+    "public_known_filter": {
+      "simple_field_filter": {
+        "n": 9,
+        "exact": 0,
+        "worlds_only": 8,
+        "failed": [
+          "A/A",
+          "A/B",
+          "A/U",
+          "B/A",
+          "B/B",
+          "B/U",
+          "C/A",
+          "C/B",
+          "C/U"
+        ]
+      },
+      "same_llm_multiselect": {
+        "n": 9,
+        "exact": 8,
+        "worlds_only": 8,
+        "failed": [
+          "B/U"
+        ]
+      },
+      "full": {
+        "n": 9,
+        "exact": 9,
+        "worlds_only": 9,
+        "failed": []
+      }
+    },
+    "weakened_provenance": {
+      "simple_field_filter": {
+        "n": 9,
+        "exact": 0,
+        "worlds_only": 8,
+        "failed": [
+          "A/A",
+          "A/B",
+          "A/U",
+          "B/A",
+          "B/B",
+          "B/U",
+          "C/A",
+          "C/B",
+          "C/U"
+        ]
+      },
+      "same_llm_multiselect": {
+        "n": 9,
+        "exact": 7,
+        "worlds_only": 7,
+        "failed": [
+          "B/U",
+          "C/A"
+        ]
+      },
+      "full": {
+        "n": 9,
+        "exact": 9,
+        "worlds_only": 9,
+        "failed": []
+      }
+    }
+  }
+}

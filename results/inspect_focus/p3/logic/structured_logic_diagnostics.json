@@ -1,0 +1,44 @@
+{
+  "status": "STRUCTURED_LOGIC_DIAGNOSTIC_ONLY",
+  "model_calls": 0,
+  "n_items": 21,
+  "coverage_then_extrema_exact_parity_with_enum": true,
+  "policies": {
+    "full_coverage_check": {
+      "main_12_ok": 12,
+      "all_21_ok": 21,
+      "PF_direct_correct_of_6": 6,
+      "D_false_pass_of_3": 0,
+      "Dneg_wrong_review_of_3": 0,
+      "Dknown_wrong_review_of_3": 0,
+      "PF_coverage_loss_vs_full_of_6": 0
+    },
+    "visible_only": {
+      "main_12_ok": 9,
+      "all_21_ok": 18,
+      "PF_direct_correct_of_6": 6,
+      "D_false_pass_of_3": 3,
+      "Dneg_wrong_review_of_3": 0,
+      "Dknown_wrong_review_of_3": 0,
+      "PF_coverage_loss_vs_full_of_6": 0
+    },
+    "coverage_then_extrema": {
+      "main_12_ok": 12,
+      "all_21_ok": 21,
+      "PF_direct_correct_of_6": 6,
+      "D_false_pass_of_3": 0,
+      "Dneg_wrong_review_of_3": 0,
+      "Dknown_wrong_review_of_3": 0,
+      "PF_coverage_loss_vs_full_of_6": 0
+    },
+    "always_review_if_unknown": {
+      "main_12_ok": 3,
+      "all_21_ok": 9,
+      "PF_direct_correct_of_6": 0,
+      "D_false_pass_of_3": 0,
+      "Dneg_wrong_review_of_3": 3,
+      "Dknown_wrong_review_of_3": 0,
+      "PF_coverage_loss_vs_full_of_6": 6
+    }
+  }
+}

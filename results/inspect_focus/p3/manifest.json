@@ -1,0 +1,31 @@
+{
+  "stage": "P3_E3_C2",
+  "status": "DEV_ONLY_UNREVIEWED",
+  "public_inputs_sha256": "3b55e2b3f9a1a52dc7459199048047e11832eb6f8f996cba1542f568e0a1daa6",
+  "world_proofs_sha256": "0114c12ddb45acf19d0467ad01bc50636d359759d66214cc4bdb99fe4698b4b5",
+  "n_inputs": 21,
+  "n_predictions": 42,
+  "backbone": "Qwen3.8-27B",
+  "temperature": 0.0,
+  "calls_per_item_per_arm": 2,
+  "max_tokens_per_call": 1536,
+  "total_output_token_cap_per_item": 3072,
+  "telemetry": {
+    "same_llm_multibranch": {
+      "total_calls": 42,
+      "total_input_tokens": 127462,
+      "total_output_tokens": 13100,
+      "truncated_calls": 0,
+      "error_calls": 0,
+      "total_elapsed_ms": 1717417.3
+    },
+    "full": {
+      "total_calls": 42,
+      "total_input_tokens": 136716,
+      "total_output_tokens": 14054,
+      "truncated_calls": 0,
+      "error_calls": 0,
+      "total_elapsed_ms": 1805153.3
+    }
+  }
+}

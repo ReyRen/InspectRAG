@@ -1,0 +1,13 @@
+﻿freeze,claim,family,slot,baseline,full,control
+DEV_ONLY_P3,C2,A,U,same_llm_multibranch,1,1
+DEV_ONLY_P3,C2,A,P,same_llm_multibranch,1,1
+DEV_ONLY_P3,C2,A,F,same_llm_multibranch,1,1
+DEV_ONLY_P3,C2,A,D,same_llm_multibranch,1,1
+DEV_ONLY_P3,C2,B,U,same_llm_multibranch,0,1
+DEV_ONLY_P3,C2,B,P,same_llm_multibranch,0,1
+DEV_ONLY_P3,C2,B,F,same_llm_multibranch,0,1
+DEV_ONLY_P3,C2,B,D,same_llm_multibranch,1,0
+DEV_ONLY_P3,C2,C,U,same_llm_multibranch,0,1
+DEV_ONLY_P3,C2,C,P,same_llm_multibranch,0,1
+DEV_ONLY_P3,C2,C,F,same_llm_multibranch,0,1
+DEV_ONLY_P3,C2,C,D,same_llm_multibranch,0,0
